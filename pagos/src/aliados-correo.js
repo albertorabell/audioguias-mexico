@@ -112,7 +112,7 @@ export function correoResumen(aliado, mes, ventas, nombres) {
     'Detalle (fecha · guía · venta · comisión):',
     ...lineas,
     '',
-    'Te contactaremos para el pago. Si necesitas emitir factura, responde a este correo.',
+    'Te contactaremos para el pago.',
     '',
     PIE_ES,
   ];
@@ -124,7 +124,7 @@ export function correoResumen(aliado, mes, ventas, nombres) {
     `• Total sold: ${sumas(t.venta)}`,
     `• Commission owed to you: ${sumas(t.comision)}`,
     '',
-    'We will contact you about the payment. If you need to issue an invoice, reply to this email.',
+    'We will contact you about the payment.',
     '',
     PIE_EN,
   ];
