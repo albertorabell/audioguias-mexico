@@ -1,7 +1,7 @@
 // Publica los códigos de acceso de la hoja CODIGOS (CONTROL) en el servidor de pagos.
 // Uso:  PAGOS_API_URL=... CODES_KEY=... GOOGLE_SERVICE_ACCOUNT_JSON=... node scripts/publicar-codigos.mjs
 // También publica la hoja ALIADOS (hoteles, Airbnb, tours): slug, nombre, descuento (%), comision (%), activo (NO lo apaga), nota,
-// y para su página de bienvenida: bienvenida, bienvenida_en, sitios y logo (ver docs/ALIADOS.md).
+// y opcionales: bienvenida, bienvenida_en, sitios, logo y correo (avisos de venta y resumen mensual). Ver docs/ALIADOS.md.
 // Columnas de CODIGOS: codigo, sitio (id del sitio, o «todos»), horas (vacío = las del pase), usos (vacío = sin límite),
 // vence (AAAA-MM-DD, vacío = no vence), activo (NO apaga el código), nota (solo para ti).
 import { leerPestana } from './google-sheets-lib.mjs';
@@ -60,9 +60,9 @@ export function leerAliados(filas) {
 }
 
 /**
- * Columnas opcionales de ALIADOS para su página de bienvenida (xolotli.com/h/<slug>):
+ * Columnas opcionales de ALIADOS: su página de bienvenida (xolotli.com/h/<slug>) y su correo de avisos:
  * bienvenida (español), bienvenida_en (inglés; los demás idiomas la usan), sitios (ids de CONTROL separados por coma,
- * máximo 4, se muestran primero) y logo (archivo dentro de public/aliados/, por ejemplo casa-pepe.png, o una dirección https).
+ * máximo 4, se muestran primero), correo (aviso de cada venta y resumen del mes) y logo (archivo dentro de public/aliados/, por ejemplo casa-pepe.png, o una dirección https).
  * Lo vacío no se manda; lo mal escrito se avisa y se ignora sin tirar la fila.
  */
 export function extrasAliado(o, slug, fila, avisos) {
@@ -79,6 +79,11 @@ export function extrasAliado(o, slug, fila, avisos) {
     if (buenos.length !== ids.length) avisos.push(`Fila ${fila}: en «sitios» de ${slug} hay ids que no se entienden (usa los de CONTROL, como mna o teotihuacan).`);
     if (buenos.length > 4) avisos.push(`Fila ${fila}: ${slug} tiene más de 4 sitios; se usan los primeros 4.`);
     if (buenos.length) extra.sitios = buenos.slice(0, 4);
+  }
+  if (o.correo) {
+    const c = String(o.correo).trim().toLowerCase();
+    if (/^[^\s@<>"]{1,64}@[^\s@<>"]{1,200}\.[^\s@<>"]{2,20}$/.test(c)) extra.correo = c;
+    else avisos.push(`Fila ${fila}: el correo de ${slug} no parece un correo; no se le mandarán avisos de venta.`);
   }
   if (o.logo) {
     const v = String(o.logo).trim();

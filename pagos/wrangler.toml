@@ -21,6 +21,10 @@ STRIPE_PRICE_ID_MXN = "price_1UNkSRPWcFq3JIhnDC2ZhLZJ"
 STRIPE_PRICE_ID_USD = ""
 
 # Aquí se guardan los pases comprados
+# El día 1 de cada mes a las 9:00 de la Ciudad de México (15:00 UTC): resumen del mes anterior a cada aliado (hoteles, Airbnb).
+[triggers]
+crons = ["0 15 1 * *"]
+
 [[kv_namespaces]]
 binding = "PASES"
 id = "2a15cc7724a04b42b185a68b7bf799a5"
@@ -73,6 +77,10 @@ ACCESO_LIBRE = "0"
 # El price_ de Stripe en modo de prueba (el mismo que usa hoy el servidor real mientras Stripe esté en pruebas).
 STRIPE_PRICE_ID_MXN = "price_1UNkSRPWcFq3JIhnDC2ZhLZJ"
 STRIPE_PRICE_ID_USD = ""
+
+# La copia de pruebas no manda resúmenes a los aliados
+[env.pruebas.triggers]
+crons = []
 
 [[env.pruebas.kv_namespaces]]
 binding = "PASES"

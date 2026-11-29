@@ -133,3 +133,14 @@ test('leerAliados: bienvenida, sitios y logo opcionales para la página del alia
   // villas: un id que no se entiende y más de 4 sitios; sinlogo: logo que no sirve
   assert.equal(avisos.length, 3);
 });
+
+test('leerAliados: correo de avisos (se limpia; uno mal escrito se avisa)', () => {
+  const { aliados, avisos } = leerAliados([
+    ['slug', 'nombre', 'descuento', 'comision', 'correo'],
+    ['uno', 'Uno', '15', '10', ' Ventas@Hotel.MX '],
+    ['dos', 'Dos', '15', '10', 'hotel.mx'],
+  ]);
+  assert.equal(aliados[0].correo, 'ventas@hotel.mx');
+  assert.equal(aliados[1].correo, undefined);
+  assert.equal(avisos.length, 1);
+});
