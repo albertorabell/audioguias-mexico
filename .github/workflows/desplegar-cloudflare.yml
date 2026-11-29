@@ -72,7 +72,7 @@ jobs:
           fi
       - name: Recuperar las huellas de la publicación anterior (IndexNow)
         if: ${{ github.ref_name == 'main' }}
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: .indexnow
           key: indexnow-sin-uso
@@ -84,7 +84,7 @@ jobs:
         run: node scripts/indexnow.mjs
       - name: Guardar las huellas (IndexNow)
         if: ${{ github.ref_name == 'main' }}
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: .indexnow
           key: indexnow-${{ github.run_id }}
