@@ -962,6 +962,19 @@ test('aliados: se publican, /aliado no muestra la comisión y el checkout aplica
   assert.deepEqual(await r.json(), { saved: 1, removed: 1, rejected: [] });
 });
 
+test('aliados: la página de bienvenida trae saludo, sitios y logo limpios, nunca la comisión', async () => {
+  env.CODES_KEY = 'clave-de-codigos';
+  const auth = { Authorization: 'Bearer clave-de-codigos' };
+  await call('/admin/aliados', { headers: auth, body: { aliados: [
+    { slug: 'casa-pepe', nombre: 'Casa Pepe', off: 15, com: 10, saludo: '  Hola   huésped ', saludo_en: 'Hi guest', sitios: ['MNA', 'teotihuacan', 'mal id', 'mna', 'a1', 'b2', 'c3'], logo: '/aliados/casa-pepe.png' },
+    { slug: 'raro', nombre: 'Raro', off: 15, com: 10, logo: 'javascript:alert(1)', sitios: 'mna' },
+  ] } });
+  let r = await call('/aliado?slug=casa-pepe', { method: 'GET' });
+  assert.deepEqual(await r.json(), { slug: 'casa-pepe', nombre: 'Casa Pepe', percentOff: 15, saludo: 'Hola huésped', saludo_en: 'Hi guest', sitios: ['mna', 'teotihuacan', 'a1', 'b2'], logo: '/aliados/casa-pepe.png' });
+  r = await call('/aliado?slug=raro', { method: 'GET' });
+  assert.deepEqual(await r.json(), { slug: 'raro', nombre: 'Raro', percentOff: 15 });
+});
+
 test('aliados: la compra con enlace de hotel suma ventas y comisión en el reporte', async () => {
   env.CODES_KEY = 'clave-de-codigos';
   env.STATS_KEY = 'clave-de-stats';

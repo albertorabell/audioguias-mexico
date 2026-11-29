@@ -13,7 +13,7 @@
 //   POST /contacto     mensaje o reporte de error del formulario de la app; se guarda 90 días y avisa por correo
 //   GET  /mensajes     esos mensajes (solo con la clave STATS_KEY)
 //   GET  /estadisticas  resumen de esos conteos (solo con la clave STATS_KEY)
-//   GET  /aliado?slug=  nombre y descuento de un hotel/aliado activo (público; nunca la comisión)
+//   GET  /aliado?slug=  nombre, descuento y página de bienvenida (saludo, sitios, logo) de un aliado activo (público; nunca la comisión)
 //   POST /admin/aliados  el robot de GitHub publica la hoja ALIADOS (descuento y comisión de cada uno); solo con CODES_KEY
 //   GET  /aliados/reporte  visitas, compras y comisión por aliado (solo con la clave STATS_KEY)
 //   GET  /config     precios y forma de acceso (del sitio pedido con ?site=, o los de Stripe si no hay tabla) y reglas del pase
@@ -746,7 +746,24 @@ async function handleAliado(env, url, cors) {
   const slug = String(url.searchParams.get('slug') || '').trim().toLowerCase();
   const a = await loadAliado(env, slug);
   if (!a) return json({ error: 'not_found' }, 404, cors);
-  return json({ slug, nombre: a.nombre, percentOff: a.off }, 200, cors);
+  // Lo de su página de bienvenida (saludo, sitios recomendados, logo) solo sale si la hoja lo tiene
+  const extra = {};
+  for (const k of ['saludo', 'saludo_en', 'sitios', 'logo']) if (a[k]) extra[k] = a[k];
+  return json({ slug, nombre: a.nombre, percentOff: a.off, ...extra }, 200, cors);
+}
+
+/** Saludo, sitios y logo de la hoja ALIADOS, ya limpios (lo que no sirve se descarta en silencio). */
+function extrasAliado(a) {
+  const extra = {};
+  for (const k of ['saludo', 'saludo_en']) {
+    const v = String(a?.[k] || '').replace(/\s+/g, ' ').trim().slice(0, 200);
+    if (v) extra[k] = v;
+  }
+  const sitios = Array.isArray(a?.sitios) ? [...new Set(a.sitios.map((x) => String(x).toLowerCase()).filter((x) => /^[a-z0-9_]{2,40}$/.test(x)))].slice(0, 4) : [];
+  if (sitios.length) extra.sitios = sitios;
+  const logo = String(a?.logo || '');
+  if (/^https:\/\/[^\s"'<>]{4,300}$/i.test(logo) || /^\/aliados\/[a-z0-9_-]{2,60}\.(png|jpe?g|webp|svg)$/.test(logo)) extra.logo = logo;
+  return extra;
 }
 
 async function handleAdminAliados(request, env, cors) {
@@ -772,7 +789,7 @@ async function handleAdminAliados(request, env, cors) {
       continue;
     }
     keep.add(slug);
-    await env.PASES.put(aliadoKey(slug), JSON.stringify({ nombre: String(a.nombre || slug).slice(0, 80), off, com, active: a.active !== false }));
+    await env.PASES.put(aliadoKey(slug), JSON.stringify({ nombre: String(a.nombre || slug).slice(0, 80), off, com, active: a.active !== false, ...extrasAliado(a) }));
     result.saved++;
   }
   // Los que ya no están en la hoja se borran (sus ventas pasadas se conservan para el reporte)

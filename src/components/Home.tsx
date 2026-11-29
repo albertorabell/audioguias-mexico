@@ -10,6 +10,7 @@ import { isFreeAccess } from '../utils/license';
 import { InstallCard } from './InstallHelp';
 import { FooterLinks } from './FooterLinks';
 import { MuestraBoton } from './MuestraBoton';
+import { AliadoBienvenida } from './AliadoBienvenida';
 import { LanguageMenu, ThemeButton } from './ui/HeaderControls';
 import { TextSizeControl } from './ui/TextSizeControl';
 import { PieceImage } from './PieceImage';
@@ -138,6 +139,8 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, isLoading = fal
       </header>
 
       <main className="px-5">
+        {/* Si se entró por el enlace o QR de un hotel o Airbnb: su bienvenida y sus sitios recomendados */}
+        <AliadoBienvenida sites={active} onSelectSite={onSelectSite} />
         <section className="pt-5 pb-6">
           <h1 className="font-serif text-h1 font-medium tracking-[-0.02em] text-balance">{t.promesa}</h1>
           <p className="mt-3 text-[1.0625rem] leading-relaxed text-ink-2 max-w-[42ch]">{t.promesaSub}</p>
