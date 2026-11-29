@@ -67,10 +67,12 @@ jobs:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           CF_ANALYTICS_TOKEN: ${{ secrets.CF_ANALYTICS_TOKEN }}
           CF_SITE_TAG: ${{ secrets.CF_SITE_TAG }}
+          # Copia de los correos a los aliados (si no existe, se usa CONTACT_TO)
+          ALIADOS_COPIA: ${{ secrets.ALIADOS_COPIA }}
           # El ID de cuenta ya existe en GitHub (CLOUDFLARE_ACCOUNT_ID); el servidor lo recibe con otro nombre para consultar la analítica
           CF_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          for v in STRIPE_WEBHOOK_SECRET STATS_KEY CONTACT_TO RESEND_API_KEY CF_ANALYTICS_TOKEN CF_SITE_TAG CF_ACCOUNT_ID; do
+          for v in STRIPE_WEBHOOK_SECRET STATS_KEY CONTACT_TO RESEND_API_KEY CF_ANALYTICS_TOKEN CF_SITE_TAG CF_ACCOUNT_ID ALIADOS_COPIA; do
             if [ -n "${!v}" ]; then
               printf '%s' "${!v}" | npx --yes wrangler@4 secret put "$v"
             else

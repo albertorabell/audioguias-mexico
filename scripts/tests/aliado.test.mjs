@@ -13,3 +13,10 @@ test('slugDeRuta: solo /h/<slug> válido', () => {
   assert.equal(slugDeRuta('/h/ñandú'), '');
   assert.equal(slugDeRuta(''), '');
 });
+
+test('sitiosDelAliado: en el orden del aliado, en mayúsculas y solo los que existen', async () => {
+  const { sitiosDelAliado } = await import('../../src/utils/aliado.js');
+  assert.deepEqual(sitiosDelAliado({ sitios: ['teotihuacan', 'mna', 'no_existe', 'mna'] }, ['MNA', 'TEOTIHUACAN', 'COYOACAN']), ['TEOTIHUACAN', 'MNA']);
+  assert.deepEqual(sitiosDelAliado({}, ['MNA']), []);
+  assert.deepEqual(sitiosDelAliado(null, ['MNA']), []);
+});

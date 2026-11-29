@@ -115,3 +115,32 @@ test('leerAliados: porcentajes con % o coma, slug limpio y avisos', () => {
   ]);
   assert.equal(avisos.length, 3);
 });
+
+test('leerAliados: bienvenida, sitios y logo opcionales para la página del aliado', () => {
+  const { aliados, avisos } = leerAliados([
+    ['slug', 'nombre', 'descuento', 'comision', 'activo', 'bienvenida', 'bienvenida_en', 'sitios', 'logo'],
+    ['casa-pepe', 'Casa Pepe', '15', '10', '', '  Bienvenido a   Casa Pepe ', 'Welcome to Casa Pepe', 'MNA, templo_mayor_catedral;teotihuacan', 'Casa-Pepe.PNG'],
+    ['villas', 'Villas', '15', '10', '', '', '', 'teotihuacan, mal id!, mna, coyoacan, xochicalco, chalcatzingo', 'https://villas.mx/logo.png'],
+    ['sinlogo', 'Sin logo', '15', '10', '', '', '', '', 'logo raro.gif'],
+    ['simple', 'Simple', '15', '10', '', '', '', '', ''],
+  ]);
+  assert.deepEqual(aliados[0], { slug: 'casa-pepe', nombre: 'Casa Pepe', off: 15, com: 10, active: true, saludo: 'Bienvenido a Casa Pepe', saludo_en: 'Welcome to Casa Pepe', sitios: ['mna', 'templo_mayor_catedral', 'teotihuacan'], logo: '/aliados/casa-pepe.png' });
+  // «mal id!» se parte en «mal» (pasa: la app ignora los ids que no existen) e «id!» (se avisa)
+  assert.deepEqual(aliados[1].sitios, ['teotihuacan', 'mal', 'mna', 'coyoacan']);
+  assert.equal(aliados[1].logo, 'https://villas.mx/logo.png');
+  assert.equal(aliados[2].logo, undefined);
+  assert.deepEqual(aliados[3], { slug: 'simple', nombre: 'Simple', off: 15, com: 10, active: true });
+  // villas: un id que no se entiende y más de 4 sitios; sinlogo: logo que no sirve
+  assert.equal(avisos.length, 3);
+});
+
+test('leerAliados: correo de avisos (se limpia; uno mal escrito se avisa)', () => {
+  const { aliados, avisos } = leerAliados([
+    ['slug', 'nombre', 'descuento', 'comision', 'correo'],
+    ['uno', 'Uno', '15', '10', ' Ventas@Hotel.MX '],
+    ['dos', 'Dos', '15', '10', 'hotel.mx'],
+  ]);
+  assert.equal(aliados[0].correo, 'ventas@hotel.mx');
+  assert.equal(aliados[1].correo, undefined);
+  assert.equal(avisos.length, 1);
+});

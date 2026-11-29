@@ -13,9 +13,10 @@
 //   POST /contacto     mensaje o reporte de error del formulario de la app; se guarda 90 días y avisa por correo
 //   GET  /mensajes     esos mensajes (solo con la clave STATS_KEY)
 //   GET  /estadisticas  resumen de esos conteos (solo con la clave STATS_KEY)
-//   GET  /aliado?slug=  nombre y descuento de un hotel/aliado activo (público; nunca la comisión)
+//   GET  /aliado?slug=  nombre, descuento y página de bienvenida (saludo, sitios, logo) de un aliado activo (público; nunca la comisión)
 //   POST /admin/aliados  el robot de GitHub publica la hoja ALIADOS (descuento y comisión de cada uno); solo con CODES_KEY
 //   GET  /aliados/reporte  visitas, compras y comisión por aliado (solo con la clave STATS_KEY)
+//   POST /admin/aliados/resumen  ver o mandar el resumen mensual de los aliados (STATS_KEY); el día 1 se manda solo
 //   GET  /config     precios y forma de acceso (del sitio pedido con ?site=, o los de Stripe si no hay tabla) y reglas del pase
 //   POST /admin/codigos  el robot de GitHub publica los códigos de acceso (hoja CODIGOS); solo con la clave CODES_KEY
 //   GET  /admin/canjes   reporte de cuántas veces se usó cada código de acceso (solo con la clave CODES_KEY)
@@ -30,6 +31,7 @@
 
 import { signToken, verifyToken } from './token.js';
 import { COMBO, coverageOf, coversSite, getPrecios, siteForPiece } from './precios.js';
+import { correoResumen, correoResumenInterno, correoVenta, mesAnterior, mesDe, totales } from './aliados-correo.js';
 
 const CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'; // sin 0, O, 1, I, L para que no se confundan al dictarlo
 const SESSION_RE = /^cs_(test|live)_[A-Za-z0-9]{10,200}$/;
@@ -746,7 +748,24 @@ async function handleAliado(env, url, cors) {
   const slug = String(url.searchParams.get('slug') || '').trim().toLowerCase();
   const a = await loadAliado(env, slug);
   if (!a) return json({ error: 'not_found' }, 404, cors);
-  return json({ slug, nombre: a.nombre, percentOff: a.off }, 200, cors);
+  // Lo de su página de bienvenida (saludo, sitios recomendados, logo) solo sale si la hoja lo tiene
+  const extra = {};
+  for (const k of ['saludo', 'saludo_en', 'sitios', 'logo']) if (a[k]) extra[k] = a[k];
+  return json({ slug, nombre: a.nombre, percentOff: a.off, ...extra }, 200, cors);
+}
+
+/** Saludo, sitios y logo de la hoja ALIADOS, ya limpios (lo que no sirve se descarta en silencio). */
+function extrasAliado(a) {
+  const extra = {};
+  for (const k of ['saludo', 'saludo_en']) {
+    const v = String(a?.[k] || '').replace(/\s+/g, ' ').trim().slice(0, 200);
+    if (v) extra[k] = v;
+  }
+  const sitios = Array.isArray(a?.sitios) ? [...new Set(a.sitios.map((x) => String(x).toLowerCase()).filter((x) => /^[a-z0-9_]{2,40}$/.test(x)))].slice(0, 4) : [];
+  if (sitios.length) extra.sitios = sitios;
+  const logo = String(a?.logo || '');
+  if (/^https:\/\/[^\s"'<>]{4,300}$/i.test(logo) || /^\/aliados\/[a-z0-9_-]{2,60}\.(png|jpe?g|webp|svg)$/.test(logo)) extra.logo = logo;
+  return extra;
 }
 
 async function handleAdminAliados(request, env, cors) {
@@ -772,7 +791,8 @@ async function handleAdminAliados(request, env, cors) {
       continue;
     }
     keep.add(slug);
-    await env.PASES.put(aliadoKey(slug), JSON.stringify({ nombre: String(a.nombre || slug).slice(0, 80), off, com, active: a.active !== false }));
+    const correo = String(a.correo || '').trim().toLowerCase();
+    await env.PASES.put(aliadoKey(slug), JSON.stringify({ nombre: String(a.nombre || slug).slice(0, 80), off, com, active: a.active !== false, ...extrasAliado(a), ...(EMAIL_RE.test(correo) ? { correo } : {}) }));
     result.saved++;
   }
   // Los que ya no están en la hoja se borran (sus ventas pasadas se conservan para el reporte)
@@ -793,7 +813,99 @@ async function recordAllySale(env, session) {
   const slug = String(session.metadata?.aliado || '').toLowerCase();
   if (!ALIADO_RE.test(slug)) return;
   const a = await readAliado(env, slug);
-  await env.PASES.put(`as:${slug}:${sid12(session.id)}`, JSON.stringify({ at: Date.now(), site: session.metadata?.site_id || '', cur: String(session.currency || '').toLowerCase(), cents: Number(session.amount_total) || 0, com: a ? a.com : 0 }), { expirationTtl: SALE_TTL });
+  const venta = { at: Date.now(), site: session.metadata?.site_id || '', cur: String(session.currency || '').toLowerCase(), cents: Number(session.amount_total) || 0, com: a ? a.com : 0 };
+  await env.PASES.put(`as:${slug}:${sid12(session.id)}`, JSON.stringify(venta), { expirationTtl: SALE_TTL });
+  // Aviso al aliado (si tiene correo en la hoja). Un correo que falla no detiene la compra.
+  if (a?.correo && allyMailReady(env)) {
+    try {
+      const delMes = (await allySales(env, slug)).filter((v) => mesDe(v.at) === mesDe(venta.at));
+      const book = await getPrecios(env);
+      await sendAllyEmail(env, a.correo, correoVenta(a, venta, delMes, book?.sites?.[venta.site]?.nombre || venta.site));
+    } catch (e) {
+      console.error('aviso de venta al aliado', e && e.message);
+    }
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Correos a los aliados: aviso de cada venta y resumen del mes anterior el día 1 (tarea programada en wrangler.toml).
+// Necesita RESEND_API_KEY y un remitente (ALIADOS_FROM o, si no, RECOVERY_FROM). ALIADOS_COPIA (o, si no existe, CONTACT_TO) recibe copia oculta
+// de cada aviso y el resumen interno con lo que hay que pagar a cada aliado.
+// ---------------------------------------------------------------------------
+const allyMailReady = (env) => Boolean(env.RESEND_API_KEY && (env.ALIADOS_FROM || env.RECOVERY_FROM));
+
+async function sendAllyEmail(env, to, { subject, text }) {
+  const copia = String(env.ALIADOS_COPIA || env.CONTACT_TO || '').trim();
+  const res = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ from: env.ALIADOS_FROM || env.RECOVERY_FROM, reply_to: env.ALIADOS_RESPONDER || 'contacto@xolotli.com', to: [to], ...(copia && copia !== to ? { bcc: [copia] } : {}), subject, text }),
+    signal: AbortSignal.timeout(8000),
+  });
+  if (!res.ok) throw new Error(`Resend respondió ${res.status}`);
+}
+
+/** Ventas guardadas de un aliado (las reembolsadas ya no están), de la más vieja a la más nueva. */
+async function allySales(env, slug) {
+  const out = [];
+  const list = await env.PASES.list({ prefix: `as:${slug}:`, limit: 1000 });
+  for (const k of list.keys || []) {
+    const v = JSON.parse((await env.PASES.get(k.name)) || 'null');
+    if (v) out.push(v);
+  }
+  return out.sort((x, y) => x.at - y.at);
+}
+
+/**
+ * Resumen de un mes cerrado para cada aliado con ventas (y uno interno para ALIADOS_COPIA).
+ * Con enviar=false solo dice qué mandaría. Cada correo se manda una sola vez por mes (marca `am:<slug>:<mes>`).
+ */
+async function allyMonthlySummaries(env, mes, enviar) {
+  if (typeof env.PASES.list !== 'function') return { mes, aliados: [], error: 'not_configured' };
+  const book = await getPrecios(env);
+  const nombres = Object.fromEntries(Object.entries(book?.sites || {}).map(([id, x]) => [id, x.nombre]));
+  const filas = [];
+  const list = await env.PASES.list({ prefix: 'al:', limit: 1000 });
+  for (const k of list.keys || []) {
+    const slug = k.name.slice(3);
+    const a = JSON.parse((await env.PASES.get(k.name)) || 'null');
+    if (!a) continue;
+    const ventas = (await allySales(env, slug)).filter((v) => mesDe(v.at) === mes);
+    if (!ventas.length) continue;
+    const t = totales(ventas);
+    const fila = { slug, nombre: a.nombre, correo: a.correo || '', n: t.n, venta: t.venta, comision: t.comision, enviado: false };
+    const marca = `am:${slug}:${mes}`;
+    if (enviar && a.correo && allyMailReady(env) && !(await env.PASES.get(marca))) {
+      try {
+        await sendAllyEmail(env, a.correo, correoResumen(a, mes, ventas, nombres));
+        await env.PASES.put(marca, '1', { expirationTtl: 400 * 86400 });
+        fila.enviado = true;
+      } catch (e) {
+        console.error('resumen al aliado', slug, e && e.message);
+      }
+    }
+    filas.push(fila);
+  }
+  const copia = String(env.ALIADOS_COPIA || env.CONTACT_TO || '').trim();
+  if (enviar && copia && allyMailReady(env) && !(await env.PASES.get(`am:_interno:${mes}`))) {
+    try {
+      const { subject, text } = correoResumenInterno(mes, filas);
+      const res = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ from: env.ALIADOS_FROM || env.RECOVERY_FROM, to: [copia], subject, text }), signal: AbortSignal.timeout(8000) });
+      if (res.ok) await env.PASES.put(`am:_interno:${mes}`, '1', { expirationTtl: 400 * 86400 });
+    } catch (e) {
+      console.error('resumen interno de aliados', e && e.message);
+    }
+  }
+  return { mes, aliados: filas };
+}
+
+/** POST /admin/aliados/resumen { mes: "2026-12", enviar: false } con STATS_KEY: ver (o mandar) el resumen de un mes. */
+async function handleAllyMonthly(request, env, cors) {
+  const auth = request.headers.get('Authorization') || '';
+  if (!env.STATS_KEY || !timingSafeEqual(auth, `Bearer ${env.STATS_KEY}`)) return json({ error: 'unauthorized' }, 401, cors);
+  const body = (await readJson(request)) || {};
+  const mes = /^\d{4}-(0[1-9]|1[0-2])$/.test(String(body.mes || '')) ? String(body.mes) : mesAnterior(mesDe(Date.now()));
+  return json(await allyMonthlySummaries(env, mes, body.enviar === true), 200, cors);
 }
 
 async function handleAllyReport(request, env, url, cors) {
@@ -1433,6 +1545,7 @@ export default {
       if (url.pathname === '/aliado' && request.method === 'GET') return handleAliado(env, url, cors);
       if (url.pathname === '/aliados/reporte' && request.method === 'GET') return handleAllyReport(request, env, url, cors);
       if (url.pathname === '/admin/aliados' && request.method === 'POST') return handleAdminAliados(request, env, cors);
+      if (url.pathname === '/admin/aliados/resumen' && request.method === 'POST') return handleAllyMonthly(request, env, cors);
       if (url.pathname === '/health') return json({ ok: true }, 200, cors);
       if (url.pathname === '/config' && request.method === 'GET') return handleConfig(env, cfg, cors, url);
       if (url.pathname === '/admin/codigos' && request.method === 'POST') return handleAdminCodes(request, env, cors);
@@ -1457,5 +1570,15 @@ export default {
       console.error('error', e && e.message);
       return json({ error: 'server_error' }, 500, cors);
     }
+  },
+
+  /** Tarea programada (wrangler.toml → [triggers]): el día 1 manda a cada aliado el resumen del mes anterior. */
+  async scheduled(event, env, ctx) {
+    const ahora = Number(event?.scheduledTime) || Date.now();
+    // Solo el día 1 (hora de la Ciudad de México); si la tarea corre otro día no hace nada
+    if (new Date(ahora - 6 * 3600 * 1000).getUTCDate() !== 1) return;
+    const tarea = allyMonthlySummaries(env, mesAnterior(mesDe(ahora)), true).then((r) => console.log('resumen de aliados', r.mes, r.aliados.length));
+    if (ctx?.waitUntil) ctx.waitUntil(tarea);
+    else await tarea;
   },
 };

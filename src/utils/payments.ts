@@ -314,8 +314,30 @@ export function passShareUrl(code: string): string {
 }
 
 /** Nombre y descuento de un aliado activo (hotel, Airbnb…), para su enlace xolotli.com/h/<slug>. */
-export async function fetchAliado(slug: string): Promise<{ slug: string; nombre: string; percentOff: number } | null> {
+export interface AliadoPublico {
+  slug: string;
+  nombre: string;
+  percentOff: number;
+  /** Saludo propio en español y en inglés (los demás idiomas usan el inglés) */
+  saludo?: string;
+  saludo_en?: string;
+  /** Ids de CONTROL de los sitios que recomienda (se muestran primero) */
+  sitios?: string[];
+  /** /aliados/<archivo> o una dirección https */
+  logo?: string;
+}
+
+export async function fetchAliado(slug: string): Promise<AliadoPublico | null> {
   const r = await call(`/aliado?slug=${encodeURIComponent(slug)}`);
   if (!r.ok || typeof r.data?.slug !== 'string') return null;
-  return { slug: r.data.slug, nombre: String(r.data.nombre || r.data.slug), percentOff: Number(r.data.percentOff) || 0 };
+  const d = r.data;
+  return {
+    slug: d.slug,
+    nombre: String(d.nombre || d.slug),
+    percentOff: Number(d.percentOff) || 0,
+    ...(typeof d.saludo === 'string' ? { saludo: d.saludo } : {}),
+    ...(typeof d.saludo_en === 'string' ? { saludo_en: d.saludo_en } : {}),
+    ...(Array.isArray(d.sitios) ? { sitios: d.sitios.map(String) } : {}),
+    ...(typeof d.logo === 'string' ? { logo: d.logo } : {}),
+  };
 }

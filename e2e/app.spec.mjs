@@ -160,43 +160,43 @@ test('obra: corta o completa se elige en la barra de abajo, siempre a la vista; 
 
 test('idioma: pasa a inglés, se queda al recargar y vuelve a español', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByText('Escucha la historia frente a lo que estás viendo.')).toBeVisible();
+  await expect(page.getByText('México tiene historias extraordinarias. Escúchalas donde ocurrieron.')).toBeVisible();
   await expect(page.locator('#btn-language-selector')).toHaveText(/\bes\s*$/i);
 
   await elegirIdioma(page, 'English');
-  await expect(page.getByText('Hear the story right in front of what you are looking at.')).toBeVisible();
+  await expect(page.getByText('Mexico has extraordinary stories. Hear them where they happened.')).toBeVisible();
   await expect(page.locator('#btn-language-selector')).toHaveText(/\ben\s*$/i);
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   // El nombre del museo también cambia de idioma
   await expect(page.getByText('National Museum of Anthropology').first()).toBeVisible();
 
   await page.reload();
-  await expect(page.getByText('Hear the story right in front of what you are looking at.')).toBeVisible();
+  await expect(page.getByText('Mexico has extraordinary stories. Hear them where they happened.')).toBeVisible();
 
   await elegirIdioma(page, 'Español');
-  await expect(page.getByText('Escucha la historia frente a lo que estás viendo.')).toBeVisible();
+  await expect(page.getByText('México tiene historias extraordinarias. Escúchalas donde ocurrieron.')).toBeVisible();
   await expect(page.locator('html')).toHaveAttribute('lang', 'es');
 });
 
 test('idioma: pasa a francés (interfaz completa en francés), se queda al recargar y vuelve a español', async ({ page }) => {
   await page.goto('/');
   await elegirIdioma(page, 'Français');
-  await expect(page.getByText('Écoutez l’histoire juste devant ce que vous regardez.')).toBeVisible();
+  await expect(page.getByText('Le Mexique regorge d’histoires extraordinaires. Écoutez-les là où elles se sont déroulées.')).toBeVisible();
   await expect(page.locator('#btn-language-selector')).toHaveText(/\bfr\s*$/i);
   await expect(page.locator('html')).toHaveAttribute('lang', 'fr');
   await page.reload();
-  await expect(page.getByText('Écoutez l’histoire juste devant ce que vous regardez.')).toBeVisible();
+  await expect(page.getByText('Le Mexique regorge d’histoires extraordinaires. Écoutez-les là où elles se sont déroulées.')).toBeVisible();
   await elegirIdioma(page, 'Español');
-  await expect(page.getByText('Escucha la historia frente a lo que estás viendo.')).toBeVisible();
+  await expect(page.getByText('México tiene historias extraordinarias. Escúchalas donde ocurrieron.')).toBeVisible();
 });
 
 test('idioma: pasa a polaco (interfaz en polaco) y vuelve a español', async ({ page }) => {
   await page.goto('/');
   await elegirIdioma(page, 'Polski');
-  await expect(page.getByText('Posłuchaj historii tuż przed tym, na co patrzysz.')).toBeVisible();
+  await expect(page.getByText('Meksyk ma niezwykłe historie. Posłuchaj ich tam, gdzie się wydarzyły.')).toBeVisible();
   await expect(page.locator('html')).toHaveAttribute('lang', 'pl');
   await elegirIdioma(page, 'Español');
-  await expect(page.getByText('Escucha la historia frente a lo que estás viendo.')).toBeVisible();
+  await expect(page.getByText('México tiene historias extraordinarias. Escúchalas donde ocurrieron.')).toBeVisible();
 });
 
 test('idioma: una pieza sin traducción se muestra y se lee en español, y avisa', async ({ page }) => {
@@ -547,7 +547,7 @@ test('atrás: después de cambiar de pestaña desde una pieza, un solo "atrás" 
   await page.locator('#btn-nav-quick-search').click();
   await expect(page.locator('#input-search-pieces')).toBeVisible();
   await page.goBack();
-  await expect(page.getByText('Escucha la historia frente a lo que estás viendo.')).toBeVisible();
+  await expect(page.getByText('México tiene historias extraordinarias. Escúchalas donde ocurrieron.')).toBeVisible();
 });
 
 test('atrás: cierra la ventana del pase y la foto ampliada sin salir de la pieza', async ({ page }) => {
