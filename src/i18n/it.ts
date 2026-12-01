@@ -9,8 +9,8 @@ const rooms = (c: number) => p(c, 'sala', 'sale');
 
 export const IT_GROUPS: Record<string, any> = {
   common: {
-    appName: 'Xolo',
-    editorialBadge: 'Contenuto editoriale di Xolo',
+    appName: 'Xolotli',
+    editorialBadge: 'Contenuto editoriale di Xolotli',
     close: 'Chiudi',
     back: 'Indietro',
     loading: 'Caricamento…',
@@ -235,7 +235,7 @@ export const IT_GROUPS: Record<string, any> = {
     copied: 'Copiato!',
     share: 'Condividi',
     qrHint: 'Inquadra questo QR con l’altro telefono e il pass si attiva da solo.',
-    shareText: (site: string, code: string) => `Il mio codice Xolo per ${site}: ${code}. Inseriscilo su xolotli.com per entrare.`,
+    shareText: (site: string, code: string) => `Il mio codice Xolotli per ${site}: ${code}. Inseriscilo su xolotli.com per entrare.`,
     sampleListen: "Ascolta un campione gratuito",
     sampleStop: "Ferma il campione",
     offerTitle: (h: number) => `Accesso completo per ${h} giorni`,

@@ -21,8 +21,8 @@ export default defineConfig(() => {
         manifest: {
           id: '/',
           name: 'Xolotli',
-          short_name: 'Xolo',
-          description: 'PWA de audioguías para museos y sitios arqueológicos de México con modo offline.',
+          short_name: 'Xolotli',
+          description: 'Xolotli: audioguías de museos y zonas arqueológicas de México. Funcionan sin internet.',
           theme_color: '#FBF6EE',
           background_color: '#FBF6EE',
           display: 'standalone',
