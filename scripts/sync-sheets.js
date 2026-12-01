@@ -24,6 +24,7 @@ import { linkIds, hasBrokenLink } from '../src/utils/pieceLinks.js';
 import { hayClave, leerPestana } from './google-sheets-lib.mjs';
 import { PAGINAS } from './seo-lib.mjs';
 import { cargarSitios, estaPublicado, CONTROL_ID as CONTROL_ID_PRECIOS } from './sitios-lib.mjs';
+import { filasAObjetos, construirFichas, reporteFicha, conDuracion } from './ficha-lib.mjs';
 import { aplicarDefiniciones, partirRutas, leerDefinicionesRutas, construirRutasSitio, manifiestoSitio, entradaSitio, mezclarSites, leerAntesDeIr, leerCombos, construirPrecios, aplicarPreciosASites, aplicarControlASites, aplicarConteosASites } from './sitios-extra-lib.mjs';
 
 // ===== CONFIGURACIÓN (lo único que normalmente se toca) =====================
@@ -714,6 +715,31 @@ export async function sync() {
   const sitiosCtl = FUENTE_NUEVA ? await cargarSitios({ estricto: true }) : [];
   const teoCtl = sitiosCtl.find((x) => x.site_id === 'teotihuacan');
   const teoActivo = !FUENTE_NUEVA || (teoCtl && estaPublicado(teoCtl));
+
+  // «Prepara tu visita»: pestañas FICHA, HORARIOS, ENTRADAS y PLAN_B de CONTROL. Si hay un error NO se publica nada (la app se queda como estaba).
+  // Una pestaña que todavía no existe es normal (aviso); cualquier otro fallo de lectura detiene el sync para no publicar datos a medias.
+  let visitas = {};
+  if (FUENTE_NUEVA && sitiosCtl.length) {
+    const tablas = {};
+    for (const tab of ['FICHA', 'HORARIOS', 'ENTRADAS', 'PLAN_B']) {
+      try {
+        tablas[tab] = filasAObjetos(await leerPestana(CONTROL_ID_PRECIOS, tab));
+      } catch (e) {
+        if (/Unable to parse range/i.test(String(e && e.message))) {
+          console.warn(`::notice title=Prepara tu visita::La pestaña ${tab} todavía no existe en CONTROL: los sitios salen sin esos datos.`);
+          tablas[tab] = [];
+        } else throw new Error(`No se pudo leer la pestaña ${tab} de CONTROL: ${e && e.message ? e.message : e}`);
+      }
+    }
+    const ficha = construirFichas(sitiosCtl, tablas);
+    console.log(reporteFicha(ficha));
+    ficha.avisos.slice(0, 20).forEach((a) => console.warn(`::warning title=Prepara tu visita::${a}`));
+    if (ficha.errores.length) {
+      ficha.errores.forEach((e) => console.error(`::error title=Prepara tu visita::${e}`));
+      throw new Error(`Prepara tu visita: hay ${ficha.errores.length} error(es) en CONTROL (FICHA, HORARIOS, ENTRADAS o PLAN_B). No se publicó nada; corrígelos y vuelve a correr. El detalle está arriba en el registro.`);
+    }
+    visitas = ficha.visitas;
+  }
   if (!teoActivo) console.log('ℹ️  Teotihuacán está en publicar=NO en CONTROL: no se publica.');
   console.log('🔄 Leyendo salas y piezas de Teotihuacán…');
   const teoSalas = teoActivo ? await loadTab('teo_salas') : null;
@@ -876,6 +902,8 @@ export async function sync() {
     manifest.routes = routes.map(({ missing_ids, ...route }) => route);
     if (antesMna.length) manifest.before_visit = antesMna;
     else delete manifest.before_visit;
+    if (visitas.mna) manifest.visit = conDuracion(visitas.mna, manifest.routes);
+    else delete manifest.visit;
     write(siteJsonPath, manifest);
     write(mnaJsonPath, manifest);
     console.log('✅ Rutas sugeridas actualizadas en site.json y mna.json.');
@@ -892,6 +920,8 @@ export async function sync() {
       manifest.routes = teoRoutes;
       if (antesTeo.length) manifest.before_visit = antesTeo;
       else delete manifest.before_visit;
+      if (visitas.teotihuacan) manifest.visit = conDuracion(visitas.teotihuacan, manifest.routes);
+      else delete manifest.visit;
       write(teoManifestPath, manifest);
     }
     console.log(`✅ Teotihuacán: ${teo.rooms.length} zonas, ${teo.pieces.length} piezas (${teo.pieces.length - teoSinFoto} con foto) y rutas: ${teoRoutes.map((r) => `${r.name} (${r.stops.length})`).join(', ')}.`);
@@ -907,7 +937,7 @@ export async function sync() {
     for (const [kind, list] of Object.entries(avisosRutas)) { console.warn(`⚠️  ${kind}: ${list.length}`); list.slice(0, 8).forEach((m) => console.warn(`     - ${m}`)); }
     write(path.join(dir, 'rooms.json'), e.rooms);
     write(path.join(dir, 'pieces.json'), e.pieces.map((piece) => splitPiece(piece).pub));
-    write(path.join(dir, `${e.site.site_id}.json`), manifiestoSitio(e.site, rutasSitio, MAPAS_EN_VIVO[e.site.site_id], e.antesDeIr));
+    write(path.join(dir, `${e.site.site_id}.json`), manifiestoSitio(e.site, rutasSitio, MAPAS_EN_VIVO[e.site.site_id], e.antesDeIr, conDuracion(visitas[e.site.site_id], rutasSitio)));
     if (e.soloSeo) {
       entradasSeo.push(entradaSitio(e.site, e.rooms, e.pieces, {}, { preview: true }));
       console.log(`🔎 ${e.site.site_id}: solo para su página de Google (sin publicar en la app).`);

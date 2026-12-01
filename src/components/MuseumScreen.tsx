@@ -38,6 +38,7 @@ import { OfflineTourBanner } from './OfflineTourBanner';
 import { portadaTexts } from '../i18n/portada';
 import { IntroTour } from './IntroTour';
 import { RoutePreviewSheet } from './RoutePreviewSheet';
+import { PrepareVisit } from './PrepareVisit';
 import { RouteListRow, routeCovers } from './RouteListRow';
 import { esCaminata } from '../utils/caminata';
 
@@ -339,7 +340,7 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
                   {u.tabs.map}
                 </button>
               )}
-              {before.length > 0 && (
+              {(before.length > 0 || manifest?.visit) && (
                 <button type="button" id="btn-before-link" onClick={scrollToBefore} className={chip}>
                   <Info className="w-4 h-4 shrink-0" strokeWidth={2} />
                   {m.beforeTitle}
@@ -525,12 +526,17 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
         )}
 
         {/* Antes de ir: temas que se abren uno por uno */}
-        {before.length > 0 && (
+        {(before.length > 0 || manifest?.visit) && (
           <section id="before-visit" className="mt-12 px-5 scroll-mt-20" aria-labelledby="before-title">
             <h2 id="before-title" className="font-serif text-[1.625rem] leading-tight font-medium">
               {m.beforeTitle}
             </h2>
-            <ul className="mt-4 border-t border-line">
+            {manifest?.visit && (
+              <div className="mt-4">
+                <PrepareVisit visit={manifest.visit} siteId={site.id} siteName={site.name} lang={currentLanguage} />
+              </div>
+            )}
+            {before.length > 0 && <ul className="mt-5 border-t border-line">
               {before.map((item, i) => {
                 const Icon = TOPIC_ICONS[item.topic] || Info;
                 const open = openTopics.has(i);
@@ -567,7 +573,7 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
                   </li>
                 );
               })}
-            </ul>
+            </ul>}
           </section>
         )}
 

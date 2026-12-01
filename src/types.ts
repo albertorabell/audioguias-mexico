@@ -232,8 +232,50 @@ export interface SiteManifest {
   live_map?: LiveMapConfig;
   /** «Antes de ir»: cómo llegar, horarios, qué llevar… (pestaña ANTES_DE_IR del Sheet del sitio). */
   before_visit?: BeforeVisitItem[];
+  /** «Prepara tu visita»: datos prácticos estructurados (pestañas FICHA, HORARIOS, ENTRADAS y PLAN_B de CONTROL). */
+  visit?: SiteVisit;
   /** Hora de cierre del sitio («17:00»), para avisar si la ruta no alcanza. Confirmar siempre en el sitio oficial. */
   closing_time?: string;
+}
+
+/** Un día de horario: abre, cierra y último acceso (HH:MM, 24 h) y una nota con sus traducciones (`note_en`…). */
+export interface VisitHours {
+  open: string;
+  close: string;
+  last?: string;
+  [note: string]: string | undefined;
+}
+export interface VisitPrice {
+  kind: 'nacional' | 'extranjero' | 'residente' | 'estudiante' | 'nino' | 'gratis';
+  mxn: number;
+  free_sunday?: 'nacional' | 'residente' | 'todos';
+  [note: string]: string | number | undefined;
+}
+export interface VisitPlanB {
+  kind: 'audioguia' | 'lugar';
+  /** Solo con audioguía: el sitio de Xolotli al que lleva. */
+  site_id?: string;
+  lat?: number;
+  lng?: number;
+  /** nombre, nombre_en…, nota, nota_en… */
+  [text: string]: string | number | undefined;
+}
+export interface SiteVisit {
+  lat?: number;
+  lng?: number;
+  address?: string;
+  tz?: string;
+  duration?: { min: number; max: number };
+  best_time?: 'manana' | 'tarde' | 'cualquiera';
+  card?: 'si' | 'no' | 'parcial';
+  cloakroom?: 'si' | 'no' | 'parcial';
+  buy_url?: string;
+  /** lun…dom → horario, o null si ese día está cerrado. */
+  hours?: Record<'lun' | 'mar' | 'mie' | 'jue' | 'vie' | 'sab' | 'dom', VisitHours | null>;
+  prices?: VisitPrice[];
+  plan_b?: VisitPlanB[];
+  /** Fecha AAAA-MM-DD del dato más viejo de la ficha. */
+  verified_on?: string;
 }
 
 /** Un tema de «Antes de ir». `topic` elige el ícono; el texto admite párrafos (línea en blanco) y listas (líneas con «- »). */

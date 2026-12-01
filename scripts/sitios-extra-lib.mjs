@@ -104,7 +104,7 @@ export function leerAntesDeIr(filas) {
 }
 
 /** Manifiesto data/<sitio>/<sitio>.json que la app abre al entrar al sitio. */
-export function manifiestoSitio(sitio, rutas, mapaEnVivo, antesDeIr = []) {
+export function manifiestoSitio(sitio, rutas, mapaEnVivo, antesDeIr = [], visita = null) {
   const precio = Number(String(sitio.precio_mxn || '').replace(',', '.'));
   const usd = Number(String(sitio.precio_usd || '').replace(',', '.'));
   return {
@@ -118,6 +118,7 @@ export function manifiestoSitio(sitio, rutas, mapaEnVivo, antesDeIr = []) {
     routes: rutas,
     ...(mapaEnVivo ? { live_map: mapaEnVivo } : {}),
     ...(antesDeIr.length ? { before_visit: antesDeIr } : {}),
+    ...(visita && Object.keys(visita).length ? { visit: visita } : {}),
   };
 }
 
