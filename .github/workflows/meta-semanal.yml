@@ -1,0 +1,27 @@
+name: Reporte semanal de la meta de cobro
+
+# Cada lunes manda por correo cuántas visitas escucharon al menos un audio la semana pasada (meta: 200 por semana, 2 semanas seguidas).
+# También se puede correr a mano desde Actions. Necesita los secretos STATS_KEY y RESEND_API_KEY, y CONTACT_TO como destino.
+on:
+  schedule:
+    - cron: '17 14 * * 1'   # lunes 8:17 hora de Ciudad de México
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reporte:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Reporte y correo
+        env:
+          PAGOS_API_URL: ${{ vars.PAGOS_API_URL }}
+          STATS_KEY: ${{ secrets.STATS_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          CORREO_A: ${{ secrets.CONTACT_TO }}
+        run: node scripts/meta-semanal.mjs
