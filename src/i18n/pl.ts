@@ -23,7 +23,7 @@ export const PL_GROUPS: Record<string, any> = {
     premium: 'Premium',
     museumName: 'Narodowe Muzeum Antropologii',
     roomWord: 'Sala',
-    editorialBadge: 'Treści redakcyjne Xolo',
+    editorialBadge: 'Treści redakcyjne Xolotli',
     languageNames: { es: 'hiszpański', en: 'angielski', fr: 'francuski', pl: 'polski', de: 'niemiecki', pt: 'portugalski', it: 'włoski', ru: 'rosyjski', ja: 'japoński' },
   },
   chrome: {
@@ -209,7 +209,7 @@ export const PL_GROUPS: Record<string, any> = {
     copied: 'Skopiowano!',
     share: 'Udostępnij',
     qrHint: 'Zeskanuj ten kod QR drugim telefonem, a karnet aktywuje się sam.',
-    shareText: (site: string, code: string) => `Mój kod Xolo dla ${site}: ${code}. Wpisz go na xolotli.com, aby wejść.`,
+    shareText: (site: string, code: string) => `Mój kod Xolotli dla ${site}: ${code}. Wpisz go na xolotli.com, aby wejść.`,
     sampleListen: "Posłuchaj darmowej próbki",
     sampleStop: "Zatrzymaj próbkę",
     offerTitle: (h: number) => `Pełny dostęp na ${h} dni`,

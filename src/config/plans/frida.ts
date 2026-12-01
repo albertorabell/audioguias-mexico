@@ -41,7 +41,7 @@ export const FRIDA_PLAN: SitePlan = {
   },
   pins,
   areas: [],
-  source: T('Esquema de Xolo, aproximado', 'Xolo schematic, approximate', 'Schéma Xolo, approximatif', 'Schemat Xolo, orientacyjny', 'Xolo-Schema, ungefähr', 'Esquema Xolo, aproximado', 'Schema Xolo, approssimativo'),
+  source: T('Esquema de Xolotli, aproximado', 'Xolotli schematic, approximate', 'Schéma Xolotli, approximatif', 'Schemat Xolotli, orientacyjny', 'Xolotli-Schema, ungefähr', 'Esquema Xolotli, aproximado', 'Schema Xolotli, approssimativo'),
 };
 registerSitePlan(FRIDA_PLAN);
 

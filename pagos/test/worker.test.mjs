@@ -925,7 +925,7 @@ test('/recuperar: manda el código al correo de la compra, libera los teléfonos
   assert.equal(sent.length, 1);
   assert.deepEqual(sent[0].to, ['ana@correo.mx']);
   assert.ok(sent[0].text.includes(d.code));
-  assert.equal(sent[0].subject, 'Your Xolo pass');
+  assert.equal(sent[0].subject, 'Your Xolotli pass');
   // Los lugares del pase se liberaron: un teléfono nuevo entra con el código
   assert.equal(JSON.parse(await env.PASES.get('s:cs_test_PAGADA123456')).devices.length, 0);
   // Otro correo: misma respuesta, ningún envío

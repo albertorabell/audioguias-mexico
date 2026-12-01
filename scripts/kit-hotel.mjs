@@ -17,7 +17,7 @@ const GRIS = '#5b6560';
 export function textosKit({ nombre, descuento, gratis }) {
   return {
     es: {
-      titulo: 'México se escucha mejor con Xolo',
+      titulo: 'México se escucha mejor con Xolotli',
       sub: `Tu audioguía de bolsillo para museos y zonas arqueológicas de México. Cortesía de ${nombre}.`,
       oferta: gratis ? 'Acceso gratis para huéspedes' : `${descuento}% de descuento para huéspedes`,
       pasos: ['Escanea el código QR con la cámara de tu teléfono.', 'Elige el museo o sitio que vas a visitar.', 'Ponte los audífonos y escucha las historias donde ocurrieron.'],
@@ -26,7 +26,7 @@ export function textosKit({ nombre, descuento, gratis }) {
       tarjeta: 'Escanea y escucha',
     },
     en: {
-      titulo: 'Mexico sounds better with Xolo',
+      titulo: 'Mexico sounds better with Xolotli',
       sub: `Your pocket audio guide for museums and archaeological sites in Mexico. Courtesy of ${nombre}.`,
       oferta: gratis ? 'Free access for guests' : `${descuento}% off for guests`,
       pasos: ["Scan the QR code with your phone's camera.", "Pick the museum or site you're visiting.", 'Put on your headphones and hear the stories where they happened.'],
@@ -42,14 +42,14 @@ export const urlAliado = (slug) => `https://xolotli.com/h/${slug}`;
 async function armar({ slug, nombre, descuento, gratis, destino }) {
   const t = textosKit({ nombre, descuento, gratis });
   const qr = await QRCode.toBuffer(urlAliado(slug), { width: 900, margin: 1, errorCorrectionLevel: 'M' });
-  const doc = new PDFDocument({ size: 'LETTER', margin: 0, info: { Title: `Kit Xolo · ${nombre}`, Author: 'Xolo' } });
+  const doc = new PDFDocument({ size: 'LETTER', margin: 0, info: { Title: `Kit Xolotli · ${nombre}`, Author: 'Xolotli' } });
   doc.pipe(createWriteStream(destino));
   const W = doc.page.width;
   const H = doc.page.height;
 
   // Página 1: cartel de recepción (español arriba, inglés abajo, un QR al centro)
   doc.rect(0, 0, W, 120).fill(VERDE);
-  doc.fillColor('#fff').font('Helvetica-Bold').fontSize(34).text('Xolo', 48, 38);
+  doc.fillColor('#fff').font('Helvetica-Bold').fontSize(34).text('Xolotli', 48, 38);
   doc.font('Helvetica').fontSize(13).text('xolotli.com', 48, 80);
   const bloque = (idioma, y) => {
     const x = t[idioma];
@@ -77,7 +77,7 @@ async function armar({ slug, nombre, descuento, gratis, destino }) {
     const cx = (i % 2) * cw;
     const cy = Math.floor(i / 2) * ch;
     doc.save().dash(4, { space: 4 }).lineWidth(0.6).strokeColor('#999').rect(cx + 14, cy + 14, cw - 28, ch - 28).stroke().undash().restore();
-    doc.fillColor(VERDE).font('Helvetica-Bold').fontSize(20).text('Xolo', cx + 30, cy + 30, { width: cw - 60, align: 'center' });
+    doc.fillColor(VERDE).font('Helvetica-Bold').fontSize(20).text('Xolotli', cx + 30, cy + 30, { width: cw - 60, align: 'center' });
     doc.fillColor(TINTA).font('Helvetica-Bold').fontSize(11).text(t.es.oferta, cx + 30, cy + 58, { width: cw - 60, align: 'center' });
     doc.fillColor(GRIS).font('Helvetica').fontSize(9.5).text(t.en.oferta, cx + 30, cy + 74, { width: cw - 60, align: 'center' });
     doc.image(qr, cx + (cw - 120) / 2, cy + 98, { width: 120 });
@@ -89,7 +89,7 @@ async function armar({ slug, nombre, descuento, gratis, destino }) {
   // Página 3: guía para el personal
   doc.addPage();
   doc.rect(0, 0, W, 90).fill(VERDE);
-  doc.fillColor('#fff').font('Helvetica-Bold').fontSize(24).text('Xolo · Guía rápida para el personal', 48, 34);
+  doc.fillColor('#fff').font('Helvetica-Bold').fontSize(24).text('Xolotli · Guía rápida para el personal', 48, 34);
   doc.fillColor(TINTA).font('Helvetica-Bold').fontSize(13).text('Cómo explicarlo en 20 segundos', 48, 120);
   doc.font('Helvetica').fontSize(12).fillColor(TINTA);
   const guia = [

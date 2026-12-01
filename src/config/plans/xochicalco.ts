@@ -22,7 +22,7 @@ export const XOCHICALCO_PLAN: SitePlan = {
   },
   pins,
   areas: [],
-  source: T('Dibujo de Xolo según el plano del INAH', 'Xolo drawing based on the INAH plan', 'Dessin Xolo d’après le plan de l’INAH', 'Rysunek Xolo według planu INAH', 'Xolo-Zeichnung nach dem INAH-Plan', 'Desenho Xolo segundo a planta do INAH', 'Disegno Xolo secondo la pianta dell’INAH'),
+  source: T('Dibujo de Xolotli según el plano del INAH', 'Xolotli drawing based on the INAH plan', 'Dessin Xolotli d’après le plan de l’INAH', 'Rysunek Xolotli według planu INAH', 'Xolotli-Zeichnung nach dem INAH-Plan', 'Desenho Xolotli segundo a planta do INAH', 'Disegno Xolotli secondo la pianta dell’INAH'),
 };
 registerSitePlan(XOCHICALCO_PLAN);
 

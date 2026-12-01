@@ -580,7 +580,7 @@ export function armarPagina({ sitio, manifiesto = {}, salas = [], piezas = [], c
   const usdN = Number(sitio.pass_price_usd ?? manifiesto.pass_price_usd) || 0;
   const ofertas = [mxnN ? ofertaDigital(mxnN, 'MXN', url, lang) : null, usdN ? ofertaDigital(usdN, 'USD', url, lang) : null].filter(Boolean);
   const producto = !cfg.proximamente && ofertas.length
-    ? [{ '@type': 'Product', '@id': `${url}#audioguia`, name: titulo, description: descripcion, brand: { '@type': 'Brand', name: 'Xolo' }, ...(portada ? { image: `${DOMINIO}${portada}` } : {}), offers: ofertas }]
+    ? [{ '@type': 'Product', '@id': `${url}#audioguia`, name: titulo, description: descripcion, brand: { '@type': 'Brand', name: 'Xolotli' }, ...(portada ? { image: `${DOMINIO}${portada}` } : {}), offers: ofertas }]
     : [];
   const preguntas = cfg.proximamente ? [] : faqDeGuia({ lang, nombre, precioTexto: precio ? t.precio(precio) : '', nGratis, idiomas });
   const grafo = [
@@ -902,7 +902,7 @@ export function armarLlms(sitios) {
   };
   return `# Xolotli
 
-> Audioguías en el celular para museos y zonas arqueológicas de México (Ciudad de México, Teotihuacán, Chichén Itzá, Cuernavaca, Xochicalco, Chalcatzingo y más). Se escuchan frente a la obra, sin grupo, y funcionan sin internet una vez descargadas. Disponibles en español, inglés, francés, polaco, alemán, portugués e italiano. La marca de la app es Xolo; el sitio es xolotli.com.
+> Audioguías en el celular para museos y zonas arqueológicas de México (Ciudad de México, Teotihuacán, Chichén Itzá, Cuernavaca, Xochicalco, Chalcatzingo y más). Se escuchan frente a la obra, sin grupo, y funcionan sin internet una vez descargadas. Disponibles en español, inglés, francés, polaco, alemán, portugués e italiano. La marca de la app es Xolotli; el sitio es xolotli.com.
 
 Cada guía tiene una página pública con su descripción, recorridos, salas o zonas y las paradas que se pueden probar gratis. El texto completo de las demás paradas es de pago y no se publica en estas páginas.
 
@@ -1372,7 +1372,7 @@ export function armarPortadaIdioma({ lang, sitios = [], hubs = [], idiomas = IDI
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'WebSite', '@id': `${DOMINIO}/#sitio`, name: 'Xolotli', url: `${DOMINIO}/`, inLanguage: idiomas },
-      { '@type': 'Organization', '@id': `${DOMINIO}/#organizacion`, name: 'Xolotli', alternateName: 'Xolo', url: `${DOMINIO}/`, logo: `${DOMINIO}/pwa-512x512.png` },
+      { '@type': 'Organization', '@id': `${DOMINIO}/#organizacion`, name: 'Xolotli', url: `${DOMINIO}/`, logo: `${DOMINIO}/pwa-512x512.png` },
       { '@type': 'WebPage', '@id': url, url, name: t.titulo, description: t.desc, inLanguage: lang, isPartOf: { '@id': `${DOMINIO}/#sitio` } },
       itemListDe(lang, sitios),
     ],

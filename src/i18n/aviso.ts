@@ -34,7 +34,7 @@ const es: AvisoText = {
   share: 'Compartir la app',
   shared: 'Enlace copiado',
   close: 'Cerrar',
-  tagline: 'Xolo · El camino de la historia',
+  tagline: 'Xolotli · Tu compañero de viaje por México',
   privacyTitle: PRIVACY.es.title,
   privacyIntro: PRIVACY.es.intro,
   privacyBlocks: PRIVACY.es.blocks as [string, string][],
@@ -44,12 +44,12 @@ const es: AvisoText = {
     'Esta guía la hizo un chilango (nacido a una pedrada del Ángel de la Independencia), decidido a presumir y mostrar todo lo que mi bello país tiene para ofrecer.',
     'Me ayudó mi maravillosa esposa y nos acompañan nuestra perrita y nuestra gatita. Soy amante incondicional de todos los tacos y salsas, y viajero de México y del mundo: entiendo lo que uno quiere ver y aprender sin gastar tanto.',
     'Gracias por apoyar mi pequeño proyecto. Si quieres sugerir un cambio o un sitio nuevo, reportar una falla, agradecer o solo saludar (o mentar la madre), escríbeme a contacto@xolotli.com. Toda la retroalimentación es bienvenida.',
-    'Ojalá te guste. ¡Gracias! Xolo, el perro xoloitzcuintle del logo, es tu compañero de camino.',
+    'Ojalá te guste. ¡Gracias! ¿Y Xolo, el perro del logo? Es un xoloitzcuintle. Según la tradición mexica, estos perros acompañaban a las almas a cruzar el río en su camino al Mictlán. Nadie mejor para guiarte por México.',
   ],
   contactTitle: 'Contacto',
   contactBody: '¿Una duda, un dato que corregir o una idea para mejorar la app? Escríbenos y cuéntanos qué sitio y qué parada viste, y en qué teléfono.',
   contactCta: 'Escribir un correo',
-  shareText: 'Xolo: tu audioguía de bolsillo para museos y zonas arqueológicas de México.',
+  shareText: 'Xolotli: tu audioguía de bolsillo para museos y zonas arqueológicas de México.',
 };
 
 const en: AvisoText = {
@@ -59,7 +59,7 @@ const en: AvisoText = {
   share: 'Share the app',
   shared: 'Link copied',
   close: 'Close',
-  tagline: 'Xolo · The road through history',
+  tagline: 'Xolotli · Your travel companion in Mexico',
   privacyTitle: PRIVACY.en.title,
   privacyIntro: PRIVACY.en.intro,
   privacyBlocks: PRIVACY.en.blocks as [string, string][],
@@ -69,12 +69,12 @@ const en: AvisoText = {
     'This guide was made by a chilango (what we call people from Mexico City), born a stone’s throw from the Angel of Independence, determined to show off everything my beautiful country has to offer.',
     'My wonderful wife helped me, and our little dog and little cat keep us company. I’m an unconditional lover of tacos and salsas, and a traveller of Mexico and the world: I know what you want to see and learn without spending too much.',
     'Thank you for supporting my small project. If you want to suggest a change or a new site, report a problem, say thanks or just say hello (or give me a piece of your mind), write to me at contacto@xolotli.com. All feedback is welcome.',
-    'I hope you enjoy it. Thank you! Xolo, the xoloitzcuintle dog in the logo, is your travel companion.',
+    'I hope you enjoy it. Thank you! And Xolo, the dog in the logo? He’s a xoloitzcuintle. In Mexica tradition, these dogs guided souls across the river on their way to Mictlán. Who better to guide you through Mexico?',
   ],
   contactTitle: 'Contact',
   contactBody: 'A question, a fact to correct or an idea to improve the app? Write to us and tell us which site and stop you saw, and on which phone.',
   contactCta: 'Write an email',
-  shareText: 'Xolo: your pocket audio guide for museums and archaeological sites in Mexico.',
+  shareText: 'Xolotli: your pocket audio guide for museums and archaeological sites in Mexico.',
 };
 
 const fr: AvisoText = {
@@ -84,7 +84,7 @@ const fr: AvisoText = {
   share: "Partager l'appli",
   shared: 'Lien copié',
   close: 'Fermer',
-  tagline: "Xolo · Le chemin de l'histoire",
+  tagline: 'Xolotli · Votre compagnon de voyage au Mexique',
   privacyTitle: PRIVACY.fr.title,
   privacyIntro: PRIVACY.fr.intro,
   privacyBlocks: PRIVACY.fr.blocks as [string, string][],
@@ -94,12 +94,12 @@ const fr: AvisoText = {
     'Ce guide a été fait par un chilango (c’est ainsi qu’on appelle les habitants de Mexico), né à un jet de pierre de l’Ange de l’Indépendance, bien décidé à faire découvrir et à montrer fièrement tout ce que mon beau pays a à offrir.',
     'Ma merveilleuse épouse m’a aidé, et notre petite chienne et notre petite chatte nous tiennent compagnie. Je suis un amoureux inconditionnel des tacos et des salsas, et un voyageur du Mexique et du monde : je comprends ce qu’on veut voir et apprendre sans trop dépenser.',
     'Merci de soutenir mon petit projet. Pour suggérer un changement ou un nouveau site, signaler un problème, remercier, dire bonjour ou même m’envoyer promener, écrivez-moi à contacto@xolotli.com. Tous les retours sont les bienvenus.',
-    'J’espère que vous l’aimerez. Merci ! Xolo, le chien xoloitzcuintle du logo, est votre compagnon de route.',
+    'J’espère que vous l’aimerez. Merci ! Et Xolo, le chien du logo ? C’est un xoloitzcuintle. Selon la tradition mexica, ces chiens accompagnaient les âmes pour traverser le fleuve en route vers le Mictlán. Qui mieux que lui pour vous guider au Mexique ?',
   ],
   contactTitle: 'Contact',
   contactBody: "Une question, une information à corriger ou une idée pour améliorer l'appli ? Écrivez-nous en indiquant le site, l'étape et le téléphone utilisé.",
   contactCta: 'Écrire un e-mail',
-  shareText: "Xolo : votre audioguide de poche pour les musées et sites archéologiques du Mexique.",
+  shareText: "Xolotli : votre audioguide de poche pour les musées et sites archéologiques du Mexique.",
 };
 
 const pl: AvisoText = {
@@ -109,7 +109,7 @@ const pl: AvisoText = {
   share: 'Udostępnij aplikację',
   shared: 'Skopiowano link',
   close: 'Zamknij',
-  tagline: 'Xolo · Droga przez historię',
+  tagline: 'Xolotli · Twój towarzysz podróży po Meksyku',
   privacyTitle: PRIVACY.pl.title,
   privacyIntro: PRIVACY.pl.intro,
   privacyBlocks: PRIVACY.pl.blocks as [string, string][],
@@ -119,12 +119,12 @@ const pl: AvisoText = {
     'Ten przewodnik stworzył chilango (tak nazywa się mieszkańców miasta Meksyk), urodzony o rzut kamieniem od Anioła Niepodległości, zdecydowany pochwalić się wszystkim, co moja piękna ojczyzna ma do zaoferowania.',
     'Pomagała mi moja cudowna żona, a towarzyszą nam nasza suczka i kotka. Jestem bezgranicznym miłośnikiem tacos i salsy oraz podróżnikiem po Meksyku i świecie: wiem, co chce się zobaczyć i czego dowiedzieć, nie wydając zbyt wiele.',
     'Dziękuję, że wspierasz mój mały projekt. Jeśli chcesz zaproponować zmianę lub nowe miejsce, zgłosić usterkę, podziękować, po prostu się przywitać (albo mnie zrugać), napisz do mnie: contacto@xolotli.com. Każda opinia jest mile widziana.',
-    'Mam nadzieję, że ci się spodoba. Dziękuję! Xolo, pies xoloitzcuintle z logo, jest twoim towarzyszem w drodze.',
+    'Mam nadzieję, że ci się spodoba. Dziękuję! A Xolo, pies z logo? To xoloitzcuintle. Według tradycji Mexików takie psy przeprowadzały dusze przez rzekę w drodze do Mictlán. Kto lepiej poprowadzi cię po Meksyku?',
   ],
   contactTitle: 'Kontakt',
   contactBody: 'Pytanie, błąd w danych albo pomysł na ulepszenie aplikacji? Napisz i podaj, jakie miejsce i jaki przystanek oglądałeś oraz na jakim telefonie.',
   contactCta: 'Napisz e-mail',
-  shareText: 'Xolo: kieszonkowy audioprzewodnik po muzeach i stanowiskach archeologicznych Meksyku.',
+  shareText: 'Xolotli: kieszonkowy audioprzewodnik po muzeach i stanowiskach archeologicznych Meksyku.',
 };
 
 const de: AvisoText = {
@@ -134,7 +134,7 @@ const de: AvisoText = {
   share: 'App teilen',
   shared: 'Link kopiert',
   close: 'Schließen',
-  tagline: 'Xolo · Der Weg durch die Geschichte',
+  tagline: 'Xolotli · Dein Reisebegleiter durch Mexiko',
   privacyTitle: PRIVACY.de.title,
   privacyIntro: PRIVACY.de.intro,
   privacyBlocks: PRIVACY.de.blocks as [string, string][],
@@ -144,12 +144,12 @@ const de: AvisoText = {
     'Diesen Guide hat ein Chilango gemacht (so nennt man die Leute aus Mexiko-Stadt), geboren keinen Steinwurf vom Engel der Unabhängigkeit entfernt, fest entschlossen, all das zu zeigen, was mein schönes Land zu bieten hat.',
     'Meine wunderbare Frau hat mir geholfen, und unsere kleine Hündin und unsere kleine Katze begleiten uns. Ich bin ein bedingungsloser Liebhaber von Tacos und Salsas und reise durch Mexiko und die Welt: Ich weiß, was man sehen und lernen möchte, ohne viel Geld auszugeben.',
     'Danke, dass du mein kleines Projekt unterstützt. Wenn du eine Änderung oder einen neuen Ort vorschlagen, einen Fehler melden, danke sagen oder einfach hallo sagen (oder mich zusammenstauchen) willst, schreib mir an contacto@xolotli.com. Jede Rückmeldung ist willkommen.',
-    'Ich hoffe, es gefällt dir. Danke! Xolo, der Xoloitzcuintle-Hund im Logo, ist dein Begleiter unterwegs.',
+    'Ich hoffe, es gefällt dir. Danke! Und Xolo, der Hund im Logo? Er ist ein Xoloitzcuintle. Nach der Überlieferung der Mexica begleiteten diese Hunde die Seelen über den Fluss auf ihrem Weg nach Mictlán. Wer könnte dich besser durch Mexiko führen?',
   ],
   contactTitle: 'Kontakt',
   contactBody: 'Eine Frage, eine Korrektur oder eine Idee zur Verbesserung der App? Schreib uns und nenne den Ort, die Station und dein Telefon.',
   contactCta: 'E-Mail schreiben',
-  shareText: 'Xolo: dein Audioguide für die Hosentasche für Museen und archäologische Stätten in Mexiko.',
+  shareText: 'Xolotli: dein Audioguide für die Hosentasche für Museen und archäologische Stätten in Mexiko.',
 };
 
 const pt: AvisoText = {
@@ -159,7 +159,7 @@ const pt: AvisoText = {
   share: 'Compartilhar o app',
   shared: 'Link copiado',
   close: 'Fechar',
-  tagline: 'Xolo · O caminho da história',
+  tagline: 'Xolotli · Seu companheiro de viagem pelo México',
   privacyTitle: PRIVACY.pt.title,
   privacyIntro: PRIVACY.pt.intro,
   privacyBlocks: PRIVACY.pt.blocks as [string, string][],
@@ -169,12 +169,12 @@ const pt: AvisoText = {
     'Este guia foi feito por um chilango (como chamamos quem nasce na Cidade do México), nascido a uma pedrada do Anjo da Independência, decidido a mostrar com orgulho tudo o que o meu belo país tem a oferecer.',
     'Minha maravilhosa esposa me ajudou, e nossa cachorrinha e nossa gatinha nos fazem companhia. Sou apaixonado por todos os tacos e molhos, e viajante do México e do mundo: entendo o que a gente quer ver e aprender sem gastar muito.',
     'Obrigado por apoiar o meu pequeno projeto. Se você quiser sugerir uma mudança ou um lugar novo, relatar uma falha, agradecer ou só dar um oi (ou me xingar), escreva para contacto@xolotli.com. Todo retorno é bem-vindo.',
-    'Espero que você goste. Obrigado! Xolo, o cachorro xoloitzcuintle do logotipo, é o seu companheiro de caminho.',
+    'Espero que você goste. Obrigado! E o Xolo, o cachorro do logotipo? É um xoloitzcuintle. Segundo a tradição mexica, esses cães acompanhavam as almas na travessia do rio a caminho do Mictlán. Quem melhor para guiar você pelo México?',
   ],
   contactTitle: 'Contato',
   contactBody: 'Uma dúvida, um dado a corrigir ou uma ideia para melhorar o app? Escreva e conte qual local e qual parada você viu, e em que celular.',
   contactCta: 'Escrever um e-mail',
-  shareText: 'Xolo: seu audioguia de bolso para museus e zonas arqueológicas do México.',
+  shareText: 'Xolotli: seu audioguia de bolso para museus e zonas arqueológicas do México.',
 };
 
 const it: AvisoText = {
@@ -184,7 +184,7 @@ const it: AvisoText = {
   share: 'Condividi l’app',
   shared: 'Link copiato',
   close: 'Chiudi',
-  tagline: 'Xolo · Il cammino della storia',
+  tagline: 'Xolotli · Il tuo compagno di viaggio in Messico',
   privacyTitle: PRIVACY.it.title,
   privacyIntro: PRIVACY.it.intro,
   privacyBlocks: PRIVACY.it.blocks as [string, string][],
@@ -194,12 +194,12 @@ const it: AvisoText = {
     'Questa guida l’ha fatta un chilango (così si chiamano gli abitanti di Città del Messico), nato a un tiro di schioppo dall’Angelo dell’Indipendenza, deciso a mostrare con orgoglio tutto ciò che il mio bel paese ha da offrire.',
     'Mi ha aiutato mia moglie, meravigliosa, e ci fanno compagnia la nostra cagnolina e la nostra gattina. Sono un amante incondizionato di tutti i tacos e le salse, e viaggiatore del Messico e del mondo: so cosa si vuole vedere e imparare senza spendere troppo.',
     'Grazie per sostenere il mio piccolo progetto. Se vuoi suggerire una modifica o un nuovo sito, segnalare un problema, ringraziare o solo salutare (o mandarmi a quel paese), scrivimi a contacto@xolotli.com. Ogni commento è benvenuto.',
-    'Spero che ti piaccia. Grazie! Xolo, il cane xoloitzcuintle del logo, è il tuo compagno di viaggio.',
+    'Spero che ti piaccia. Grazie! E Xolo, il cane del logo? È uno xoloitzcuintle. Secondo la tradizione mexica, questi cani accompagnavano le anime nell’attraversare il fiume verso il Mictlán. Chi meglio di lui per guidarti in Messico?',
   ],
   contactTitle: 'Contatto',
   contactBody: 'Un dubbio, un dato da correggere o un’idea per migliorare l’app? Scrivici e raccontaci quale sito e quale tappa hai visto, e con quale telefono.',
   contactCta: 'Scrivi un’e-mail',
-  shareText: 'Xolo: la tua audioguida tascabile per i musei e le zone archeologiche del Messico.',
+  shareText: 'Xolotli: la tua audioguida tascabile per i musei e le zone archeologiche del Messico.',
 };
 
 const TEXTS: Partial<Record<SupportedLanguage, AvisoText>> = { es, en, fr, pl, de, pt, it };
