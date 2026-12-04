@@ -25224,6 +25224,24 @@
           "provider": "azure"
         }
       },
+      "teo_de_camino": {
+        "corto": {
+          "hash": "2760051f08a62d69",
+          "file": "es/teo_de_camino_corto.mp3",
+          "remote": false,
+          "seconds": 231,
+          "bytes": 1387008,
+          "provider": "azure"
+        },
+        "largo": {
+          "hash": "3e47dde25ed62bcc",
+          "file": "es/teo_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 601,
+          "bytes": 3605904,
+          "provider": "azure"
+        }
+      },
       "tmc_01_recinto_bajo_plaza": {
         "corto": {
           "hash": "348879c6d6bb2302",
