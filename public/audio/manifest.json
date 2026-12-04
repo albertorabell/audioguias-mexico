@@ -19950,6 +19950,24 @@
           "provider": "azure"
         }
       },
+      "chi_de_camino": {
+        "corto": {
+          "hash": "cb45679e4c71b5cc",
+          "file": "es/chi_de_camino_corto.mp3",
+          "remote": false,
+          "seconds": 170,
+          "bytes": 1021824,
+          "provider": "azure"
+        },
+        "largo": {
+          "hash": "d4d89471b17d7c99",
+          "file": "es/chi_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 464,
+          "bytes": 2785680,
+          "provider": "azure"
+        }
+      },
       "chz_01_dos_cerros_un_valle": {
         "corto": {
           "hash": "503b079ef83df945",
