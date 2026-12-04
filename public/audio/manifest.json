@@ -26339,6 +26339,24 @@
           "bytes": 688752,
           "provider": "azure"
         }
+      },
+      "xoc_de_camino": {
+        "corto": {
+          "hash": "aaf36b5642c2e5d3",
+          "file": "es/xoc_de_camino_corto.mp3",
+          "remote": false,
+          "seconds": 183,
+          "bytes": 1095552,
+          "provider": "azure"
+        },
+        "largo": {
+          "hash": "181383c738d13ee7",
+          "file": "es/xoc_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 437,
+          "bytes": 2623104,
+          "provider": "azure"
+        }
       }
     },
     "fr": {
