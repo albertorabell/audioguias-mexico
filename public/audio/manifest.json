@@ -8803,6 +8803,24 @@
           "bytes": 789264,
           "provider": "azure"
         }
+      },
+      "xoc_de_camino": {
+        "corto": {
+          "hash": "013959bec4d5ec4b",
+          "file": "de/xoc_de_camino_corto.mp3",
+          "remote": false,
+          "seconds": 208,
+          "bytes": 1249200,
+          "provider": "azure"
+        },
+        "largo": {
+          "hash": "d1c44bfc57ec2947",
+          "file": "de/xoc_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 508,
+          "bytes": 3049776,
+          "provider": "azure"
+        }
       }
     },
     "en": {
@@ -35260,6 +35278,14 @@
           "seconds": 188,
           "bytes": 1129968,
           "provider": "azure"
+        },
+        "largo": {
+          "hash": "8b8ab417336fd24c",
+          "file": "fr/xoc_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 453,
+          "bytes": 2718288,
+          "provider": "azure"
         }
       }
     },
@@ -44063,6 +44089,24 @@
           "remote": true,
           "seconds": 123,
           "bytes": 736992,
+          "provider": "azure"
+        }
+      },
+      "xoc_de_camino": {
+        "corto": {
+          "hash": "a7b437bd79608d5f",
+          "file": "it/xoc_de_camino_corto.mp3",
+          "remote": false,
+          "seconds": 199,
+          "bytes": 1191600,
+          "provider": "azure"
+        },
+        "largo": {
+          "hash": "31201a87e9a16cff",
+          "file": "it/xoc_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 480,
+          "bytes": 2878992,
           "provider": "azure"
         }
       }
@@ -52869,6 +52913,24 @@
           "bytes": 790848,
           "provider": "azure"
         }
+      },
+      "xoc_de_camino": {
+        "corto": {
+          "hash": "c63b3735349533da",
+          "file": "pl/xoc_de_camino_corto.mp3",
+          "remote": false,
+          "seconds": 202,
+          "bytes": 1209600,
+          "provider": "azure"
+        },
+        "largo": {
+          "hash": "cea45e8150d28829",
+          "file": "pl/xoc_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 487,
+          "bytes": 2924064,
+          "provider": "azure"
+        }
       }
     },
     "pt": {
@@ -61671,6 +61733,24 @@
           "remote": true,
           "seconds": 121,
           "bytes": 723744,
+          "provider": "azure"
+        }
+      },
+      "xoc_de_camino": {
+        "corto": {
+          "hash": "7613a4f2afb709c5",
+          "file": "pt/xoc_de_camino_corto.mp3",
+          "remote": false,
+          "seconds": 195,
+          "bytes": 1167408,
+          "provider": "azure"
+        },
+        "largo": {
+          "hash": "b70bec91f25e34da",
+          "file": "pt/xoc_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 466,
+          "bytes": 2796624,
           "provider": "azure"
         }
       }
