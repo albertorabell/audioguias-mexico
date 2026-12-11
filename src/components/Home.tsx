@@ -243,13 +243,13 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, isLoading = fal
                 <button
                   type="button"
                   onClick={() => onSelectSite(teo)}
-                  className="relative mb-3 block w-full min-h-[13rem] overflow-hidden rounded-[20px] text-left text-white active:scale-[0.99] transition-transform"
+                  className="relative mb-3 block w-full h-[13rem] overflow-hidden rounded-[20px] text-left text-white active:scale-[0.99] transition-transform"
                 >
-                  {teo.cover_image && teo.cover_piece_id && (
-                    <PieceImage filename={teo.cover_image} pieceId={teo.cover_piece_id} alt="" className="absolute inset-0 w-full h-full object-cover" />
+                  {teo.cover_image && (
+                    <img src={getAssetUrl(`images/pieces/${teo.cover_image}`)} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover" draggable={false} />
                   )}
                   <span className="absolute inset-0 bg-gradient-to-b from-black/0 to-black/80" aria-hidden="true" />
-                  <span className="relative flex flex-col justify-end h-full min-h-[13rem] p-4">
+                  <span className="relative flex flex-col justify-end h-full p-4">
                     <span className="text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-white/85">{t.caminoEtiqueta}</span>
                     <span className="mt-1 font-serif text-[1.5rem] leading-tight font-medium">{t.caminoTitulo}</span>
                     <span className="mt-1 text-ui text-white/90">{t.caminoTexto}</span>
