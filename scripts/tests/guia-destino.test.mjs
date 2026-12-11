@@ -111,3 +111,46 @@ test('guías de destino reales: cada idioma tiene cabecera completa, título cor
     }
   }
 });
+
+test('glosario: [[término]] se vuelve una ventanita con su definición y el glosario no se muestra', () => {
+  const texto = `## Desayuno
+
+Un [[atole]] con [[Tamales|tamal]] y un [[Atole]] más.
+
+| Plato | Qué es |
+|---|---|
+| Uno | [[atole]] |
+
+## @glosario
+
+- atole: Bebida caliente de maíz.
+- tamal = Tamal verde: Masa de maíz cocida al vapor.
+`;
+  const { html, indice, usados } = mdEnHtml(texto);
+  assert.deepEqual(indice.map((h) => h.id), ['desayuno']);
+  assert.doesNotMatch(html, /glosario/);
+  assert.equal((html.match(/class="term"/g) || []).length, 4);
+  assert.match(html, /<button type="button" class="term-btn" aria-expanded="false" aria-describedby="def-1">atole<\/button><span class="term-def" role="tooltip" id="def-1"><strong>Atole<\/strong>Bebida caliente de maíz.<\/span>/);
+  assert.match(html, />Tamales<\/button><span class="term-def" role="tooltip" id="def-2"><strong>Tamal verde<\/strong>/);
+  assert.deepEqual([...usados].sort(), ['atole', 'tamal']);
+  assert.throws(() => mdEnHtml('Un [[pulque]].\n\n## @glosario\n\n- atole: Bebida.'), /pulque/);
+  assert.throws(() => mdEnHtml('Hola.\n\n## @glosario\n\n- atole: Uno.\n- Atole: Dos.'), /repetido/);
+  // En los títulos el término queda como texto
+  const t = mdEnHtml('## El [[atole]]\n\nHola.\n\n## @glosario\n\n- atole: Bebida.');
+  assert.match(t.html, /<h2 id="el-atole">El atole<\/h2>/);
+});
+
+test('glosario: la página carga el script de las ventanitas solo si hay términos', () => {
+  const base = '---\nslug: g\ntitulo: T\ndescripcion: D\nh1: H\n---\n';
+  const con = armarGuiaDestino({ lang: 'es', versiones: { es: leerGuiaDestino(`${base}Un [[atole]].\n\n## @glosario\n\n- atole: Bebida.`) }, enlaceGuia: () => null });
+  const sin = armarGuiaDestino({ lang: 'es', versiones: { es: leerGuiaDestino(`${base}Sin términos.`) }, enlaceGuia: () => null });
+  assert.match(con.html, /<script src="\/guias-terminos.js" defer><\/script>/);
+  assert.doesNotMatch(sin.html, /guias-terminos/);
+});
+
+test('página agrupada: enlaza varias guías del mismo destino, cada una con su resumen', () => {
+  const entradas = [{ nombre: 'A', url: '/guias/a/', lead: '' }, { nombre: 'B', url: '/guias/b/', lead: '' }];
+  const r = armarHub({ hub: HUBS.cdmx, lang: 'es', entradas, guias: [{ nombre: 'Práctica', url: '/guias/p/' }, { nombre: 'Comer', url: '/guias/c/', resumen: 'qué se come.' }] });
+  assert.match(r.html, /<strong>Práctica<\/strong><\/a>: aeropuerto/);
+  assert.match(r.html, /<strong>Comer<\/strong><\/a>: qué se come\./);
+});

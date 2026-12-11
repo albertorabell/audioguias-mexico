@@ -186,7 +186,7 @@ if (fs.existsSync(DESTINOS_DIR)) {
       const f = path.join(DESTINOS_DIR, d, `${l}.md`);
       if (fs.existsSync(f)) versiones[l] = leerGuiaDestino(fs.readFileSync(f, 'utf-8'));
     }
-    if (versiones.es) destinos[d] = versiones;
+    if (versiones.es) destinos[d] = Object.assign(versiones, { destino: versiones.es.meta.destino || d });
   }
 }
 const nombreEnIdioma = (o, l) => (l === 'es' ? o.sitio.name : o.sitio[`name_${l}`]) || o.sitio.name;
@@ -201,8 +201,10 @@ for (const hub of Object.values(HUBS)) {
   const idiomas = idiomasHub(hub);
   const g = [];
   for (const lang of idiomas) {
-    const guiaDestino = hub.destino && destinos[hub.destino]?.[lang] ? { nombre: destinos[hub.destino][lang].meta.h1, url: direccionDestino(destinos[hub.destino][lang].meta, lang) } : null;
-    const r = armarHub({ hub, lang, idiomas, entradas: entradasHub(hub, lang), guia: guiaDestino });
+    const guias = Object.values(destinos)
+      .filter((v) => v.destino === hub.destino && v[lang])
+      .map((v) => ({ nombre: v[lang].meta.h1, url: direccionDestino(v[lang].meta, lang), resumen: v[lang].meta.enlace || '' }));
+    const r = armarHub({ hub, lang, idiomas, entradas: entradasHub(hub, lang), guias });
     if (!r) continue;
     escribir(direccionHub(hub, lang), r.html);
     pedirOg(r.url, hub.h1[lang] || hub.h1.es, OG_LEMA[lang], hechas.find((o) => hub.sitios.includes(o.id) && o.portada)?.portada);
@@ -212,8 +214,8 @@ for (const hub of Object.values(HUBS)) {
   if (g.length) grupos.push(g);
 }
 
-for (const [d, versiones] of Object.entries(destinos)) {
-  const hub = Object.values(HUBS).find((h) => h.destino === d);
+for (const versiones of Object.values(destinos)) {
+  const hub = Object.values(HUBS).find((h) => h.destino === versiones.destino);
   const g = [];
   for (const lang of IDIOMAS.filter((l) => versiones[l])) {
     const hubLink = hub && idiomasHub(hub).includes(lang) ? { nombre: hub.h1[lang], url: direccionHub(hub, lang) } : null;
