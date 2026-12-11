@@ -2414,6 +2414,24 @@
           "provider": "azure"
         }
       },
+      "chi_de_camino": {
+        "corto": {
+          "hash": "38247f94fcb6afcf",
+          "file": "de/chi_de_camino_corto.mp3",
+          "remote": false,
+          "seconds": 199,
+          "bytes": 1196640,
+          "provider": "azure"
+        },
+        "largo": {
+          "hash": "c41c931ccd362732",
+          "file": "de/chi_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 535,
+          "bytes": 3208176,
+          "provider": "azure"
+        }
+      },
       "chz_01_dos_cerros_un_valle": {
         "corto": {
           "hash": "f7c7c4b895be251f",
@@ -28852,6 +28870,14 @@
           "seconds": 180,
           "bytes": 1082880,
           "provider": "azure"
+        },
+        "largo": {
+          "hash": "e1810b97c066c489",
+          "file": "fr/chi_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 484,
+          "bytes": 2906640,
+          "provider": "azure"
         }
       },
       "chz_01_dos_cerros_un_valle": {
@@ -37650,6 +37676,24 @@
           "provider": "azure"
         }
       },
+      "chi_de_camino": {
+        "corto": {
+          "hash": "16f6b91e4cf104f0",
+          "file": "it/chi_de_camino_corto.mp3",
+          "remote": false,
+          "seconds": 190,
+          "bytes": 1137744,
+          "provider": "azure"
+        },
+        "largo": {
+          "hash": "c5f57c28d7dd6625",
+          "file": "it/chi_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 511,
+          "bytes": 3067344,
+          "provider": "azure"
+        }
+      },
       "chz_01_dos_cerros_un_valle": {
         "corto": {
           "hash": "50eb1039b96b7213",
@@ -46436,6 +46480,24 @@
           "provider": "azure"
         }
       },
+      "chi_de_camino": {
+        "corto": {
+          "hash": "3502c7d266945cdf",
+          "file": "pl/chi_de_camino_corto.mp3",
+          "remote": false,
+          "seconds": 188,
+          "bytes": 1126080,
+          "provider": "azure"
+        },
+        "largo": {
+          "hash": "46d0cc864bfba1d8",
+          "file": "pl/chi_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 516,
+          "bytes": 3097728,
+          "provider": "azure"
+        }
+      },
       "chz_01_dos_cerros_un_valle": {
         "corto": {
           "hash": "af46b50bcc106089",
@@ -55219,6 +55281,24 @@
           "remote": true,
           "seconds": 152,
           "bytes": 914544,
+          "provider": "azure"
+        }
+      },
+      "chi_de_camino": {
+        "corto": {
+          "hash": "232effda592ae09c",
+          "file": "pt/chi_de_camino_corto.mp3",
+          "remote": false,
+          "seconds": 180,
+          "bytes": 1080000,
+          "provider": "azure"
+        },
+        "largo": {
+          "hash": "70090be89ee18231",
+          "file": "pt/chi_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 489,
+          "bytes": 2931120,
           "provider": "azure"
         }
       },
