@@ -485,11 +485,17 @@ th{color:var(--ink2);font-weight:600}
 nav.indice{font:.9375rem system-ui,sans-serif;border:1px solid var(--linea);border-radius:12px;padding:.75rem 1rem;margin:1.5rem 0}
 nav.indice ol{margin:.25rem 0 0}
 nav.indice li{margin:.2rem 0}
+.term{position:relative;display:inline}
+.term-btn{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:help;text-decoration:underline dotted var(--acento);text-decoration-thickness:2px;text-underline-offset:3px}
+.term-def{display:none;position:absolute;left:0;top:calc(100% + .35rem);z-index:20;width:max-content;max-width:min(20rem,85vw);background:#2b2620;color:#fff;font:.9375rem/1.45 system-ui,sans-serif;padding:.65rem .8rem;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.25);text-align:left;white-space:normal}
+.term-def strong{display:block;margin-bottom:.15rem}
+.term:hover .term-def,.term.abierto .term-def,.term-btn:focus-visible+.term-def{display:block}
+@media (hover:none){.term:hover .term-def{display:none}.term.abierto .term-def{display:block}}
 footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--linea);font:.9375rem system-ui,sans-serif;color:var(--ink2)}
 </style>`;
 
 /** Cascarón común de todas las páginas: cabecera, datos para Google, estilos y pie. */
-function plantilla({ lang, titulo, descripcion, url, hreflang, portada, jsonld, selector, cuerpo, pie, muestra = false }) {
+function plantilla({ lang, titulo, descripcion, url, hreflang, portada, jsonld, selector, cuerpo, pie, muestra = false, terminos = false }) {
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -527,7 +533,7 @@ ${cuerpo}
 </main>
 <footer data-nosnippet><p><a href="/">Xolotli</a>: ${esc(pie)}</p></footer>
 </div>
-${muestra ? '<script src="/guias-muestra.js" defer></script>\n' : ''}</body>
+${muestra ? '<script src="/guias-muestra.js" defer></script>\n' : ''}${terminos ? '<script src="/guias-terminos.js" defer></script>\n' : ''}</body>
 </html>
 `;
 }
@@ -1094,7 +1100,7 @@ export function detalleDeSitio({ sitio, manifiesto = {}, piezas = [], cfg, lang 
  * detalle = lo que devuelve detalleDeSitio (si falta, la entrada sale solo con nombre y resumen, como antes).
  * idiomas = idiomas en que sale esta página (para hreflang). Si hay menos de 2 entradas no se arma (devuelve null).
  */
-export function armarHub({ hub, lang, idiomas = [lang], entradas = [], guia = null }) {
+export function armarHub({ hub, lang, idiomas = [lang], entradas = [], guia = null, guias = guia ? [guia] : [] }) {
   if (entradas.length < 2) return null;
   const url = `${DOMINIO}${direccionHub(hub, lang)}`;
   const titulo = hub.titulo[lang];
@@ -1142,7 +1148,7 @@ export function armarHub({ hub, lang, idiomas = [lang], entradas = [], guia = nu
 <p>${esc(hub.intro[lang])}</p>
 <h2>${esc(HUB_ETIQUETAS.guias[lang])}</h2>
 ${entradas.map(ficha).join('\n')}
-${hub.editorial?.[lang] || guia ? `<h2>${esc(HUB_ETIQUETAS.planear[lang])}</h2>\n${hub.editorial?.[lang] ? `${textoEnHtml(hub.editorial[lang])}\n` : ''}${guia ? `<p><a href="${esc(guia.url)}"><strong>${esc(guia.nombre)}</strong></a>: ${esc(HUB_ETIQUETAS.guiaPractica[lang])}</p>\n` : ''}` : ''}${preguntas.length ? `<h2>${esc(HUB_ETIQUETAS.faq[lang])}</h2>\n<dl class="faq">${preguntas.map(([q, a]) => `<dt><strong>${esc(q)}</strong></dt><dd>${esc(a)}</dd>`).join('')}</dl>` : ''}
+${hub.editorial?.[lang] || guias.length ? `<h2>${esc(HUB_ETIQUETAS.planear[lang])}</h2>\n${hub.editorial?.[lang] ? `${textoEnHtml(hub.editorial[lang])}\n` : ''}${guias.map((g) => `<p><a href="${esc(g.url)}"><strong>${esc(g.nombre)}</strong></a>: ${esc(g.resumen || HUB_ETIQUETAS.guiaPractica[lang])}</p>\n`).join('')}` : ''}${preguntas.length ? `<h2>${esc(HUB_ETIQUETAS.faq[lang])}</h2>\n<dl class="faq">${preguntas.map(([q, a]) => `<dt><strong>${esc(q)}</strong></dt><dd>${esc(a)}</dd>`).join('')}</dl>` : ''}
 <p class="cta"><a class="boton" href="/">${esc(HUB_ETIQUETAS.todas[lang])}</a></p>`;
   const html = plantilla({ lang, titulo, descripcion, url, hreflang, portada: '', jsonld, selector, cuerpo, pie: T[lang].pie });
   return { html, url, titulo, descripcion };
@@ -1408,22 +1414,58 @@ export function leerGuiaDestino(texto) {
   return { meta, cuerpo: m[2].trim() };
 }
 
-/** Texto en línea: escapa y luego aplica **negritas**, \* literal, [enlaces](https://…) y {{guia:ID}}. */
-function enLinea(texto, enlaceGuia) {
+/** Texto en línea: escapa y luego aplica **negritas**, \* literal, [enlaces](https://…), {{guia:ID}} y [[término]] o [[texto|término]]. */
+function enLinea(texto, ctx = {}) {
+  const { enlaceGuia, glosario, sinTerminos } = ctx;
   const marcas = [];
   const guardar = (html) => `\u0000${marcas.push(html) - 1}\u0000`;
   let t = String(texto).replace(/\{\{guia:([A-Z_]+)\}\}/g, (_, id) => {
     const g = enlaceGuia ? enlaceGuia(id) : null;
     return guardar(g ? (g.url ? `<a href="${esc(g.url)}">${esc(g.nombre)}</a>` : esc(g.nombre)) : '');
   });
+  t = t.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, visible, clave) => {
+    const txt = visible.trim();
+    if (sinTerminos) return guardar(esc(txt));
+    const k = claveTermino(clave || txt);
+    const d = glosario?.get(k);
+    if (!d) throw new Error(`término sin definición en el glosario: «${clave || txt}»`);
+    ctx.usados?.add(k);
+    const id = `def-${(ctx.n = (ctx.n || 0) + 1)}`;
+    return guardar(`<span class="term"><button type="button" class="term-btn" aria-expanded="false" aria-describedby="${id}">${esc(txt)}</button><span class="term-def" role="tooltip" id="${id}"><strong>${esc(d.nombre)}</strong>${esc(d.texto)}</span></span>`);
+  });
   t = t.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g, (_, txt, url) => guardar(`<a href="${esc(url)}">${esc(txt)}</a>`));
   t = esc(t).replace(/\\\*/g, '&#42;').replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   return t.replace(/\u0000(\d+)\u0000/g, (_, n) => marcas[Number(n)]);
 }
 
+/** Clave de un término del glosario: minúsculas y sin acentos, para que «Atole» y «atole» sean el mismo. */
+export const claveTermino = (x) => String(x).trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+/**
+ * Separa el glosario del cuerpo. El glosario va al final, bajo «## @glosario», una línea por término:
+ * «- clave: definición» o «- clave = Nombre visible: definición». No se muestra como sección; alimenta las ventanitas.
+ */
+export function separarGlosario(md) {
+  const texto = String(md).replace(/\r\n/g, '\n');
+  const m = texto.match(/\n?##\s+@glosario\s*\n([\s\S]*)$/);
+  const glosario = new Map();
+  if (!m) return { cuerpo: texto, glosario };
+  for (const linea of m[1].split('\n')) {
+    const g = linea.match(/^\s*-\s+([^:=]+?)(?:\s*=\s*([^:]+?))?\s*:\s+(.+)$/);
+    if (!g) continue;
+    const k = claveTermino(g[1]);
+    if (glosario.has(k)) throw new Error(`término repetido en el glosario: «${g[1]}»`);
+    glosario.set(k, { nombre: (g[2] || g[1]).trim().replace(/^./, (c) => c.toUpperCase()), texto: g[3].trim() });
+  }
+  return { cuerpo: texto.slice(0, m.index), glosario };
+}
+
 /** Markdown sencillo a HTML. Devuelve { html, indice: [{ id, texto }] } con los títulos «## ». */
 export function mdEnHtml(md, { enlaceGuia } = {}) {
-  const lineas = String(md).replace(/\r\n/g, '\n').split('\n');
+  const { cuerpo, glosario } = separarGlosario(md);
+  const ctx = { enlaceGuia, glosario, usados: new Set() };
+  const ctxTitulo = { ...ctx, sinTerminos: true };
+  const lineas = cuerpo.split('\n');
   const out = [];
   const indice = [];
   const usados = new Set();
@@ -1437,32 +1479,32 @@ export function mdEnHtml(md, { enlaceGuia } = {}) {
       const nivel = m[1].length;
       const texto = m[2].trim();
       if (nivel === 2) {
-        let id = slugificar(texto) || `seccion-${indice.length + 1}`;
+        let id = slugificar(texto.replace(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g, '$1')) || `seccion-${indice.length + 1}`;
         while (usados.has(id)) id += '-2';
         usados.add(id);
-        indice.push({ id, texto });
-        out.push(`<h2 id="${id}">${enLinea(texto, enlaceGuia)}</h2>`);
-      } else out.push(`<h3>${enLinea(texto, enlaceGuia)}</h3>`);
+        indice.push({ id, texto: texto.replace(/\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g, '$1') });
+        out.push(`<h2 id="${id}">${enLinea(texto, ctxTitulo)}</h2>`);
+      } else out.push(`<h3>${enLinea(texto, ctxTitulo)}</h3>`);
       i++;
     } else if (/^\s*\|/.test(l)) {
       const filas = [];
       while (i < lineas.length && /^\s*\|/.test(lineas[i])) filas.push(lineas[i++]);
       const cab = celdas(filas[0]);
       const datos = filas.slice(1).filter((f) => !/^\s*\|?\s*:?-{3,}/.test(f)).map(celdas);
-      out.push(`<div class="tabla"><table>\n<thead><tr>${cab.map((c) => `<th scope="col">${enLinea(c, enlaceGuia)}</th>`).join('')}</tr></thead>\n<tbody>\n${datos.map((f) => `<tr>${cab.map((_, j) => `<td>${enLinea(f[j] || '', enlaceGuia)}</td>`).join('')}</tr>`).join('\n')}\n</tbody></table></div>`);
+      out.push(`<div class="tabla"><table>\n<thead><tr>${cab.map((c) => `<th scope="col">${enLinea(c, ctx)}</th>`).join('')}</tr></thead>\n<tbody>\n${datos.map((f) => `<tr>${cab.map((_, j) => `<td>${enLinea(f[j] || '', ctx)}</td>`).join('')}</tr>`).join('\n')}\n</tbody></table></div>`);
     } else if (/^\s*(-|\d+\.)\s+/.test(l)) {
       const ordenada = /^\s*\d+\./.test(l);
       const items = [];
       while (i < lineas.length && /^\s*(-|\d+\.)\s+/.test(lineas[i])) items.push(lineas[i++].replace(/^\s*(-|\d+\.)\s+/, ''));
       const tag = ordenada ? 'ol' : 'ul';
-      out.push(`<${tag}>\n${items.map((it) => `<li>${enLinea(it, enlaceGuia)}</li>`).join('\n')}\n</${tag}>`);
+      out.push(`<${tag}>\n${items.map((it) => `<li>${enLinea(it, ctx)}</li>`).join('\n')}\n</${tag}>`);
     } else {
       const parrafo = [];
       while (i < lineas.length && lineas[i].trim() && !/^(#{2,3}\s|\s*\||\s*(-|\d+\.)\s+)/.test(lineas[i])) parrafo.push(lineas[i++].trim());
-      out.push(`<p>${enLinea(parrafo.join(' '), enlaceGuia)}</p>`);
+      out.push(`<p>${enLinea(parrafo.join(' '), ctx)}</p>`);
     }
   }
-  return { html: out.join('\n'), indice };
+  return { html: out.join('\n'), indice, glosario, usados: ctx.usados };
 }
 
 const DESTINO_ETIQUETAS = {
@@ -1510,5 +1552,5 @@ export function armarGuiaDestino({ lang, versiones, enlaceGuia, hub = null }) {
   const cuerpoHtml = `<h1>${esc(meta.h1)}</h1>
 ${meta.lead ? `<p class="lead">${esc(meta.lead)}</p>\n` : ''}${meta.revisado ? `<p class="nota">${esc(meta.revisado)}</p>\n` : ''}${indice.length > 2 ? `<nav class="indice" aria-label="${esc(DESTINO_ETIQUETAS.indice[lang])}"><strong>${esc(DESTINO_ETIQUETAS.indice[lang])}</strong>\n<ol>${indice.map((h) => `<li><a href="#${h.id}">${esc(h.texto)}</a></li>`).join('')}</ol></nav>\n` : ''}${html}
 ${hub ? `<p class="nota"><a href="${esc(hub.url)}">${esc(hub.nombre)}</a></p>\n` : ''}<p class="cta"><a class="boton" href="${lang === 'es' ? '/' : `/${lang}/`}">${esc(HUB_ETIQUETAS.todas[lang])}</a></p>`;
-  return { html: plantilla({ lang, titulo: meta.titulo, descripcion, url, hreflang, portada: '', jsonld, selector, cuerpo: cuerpoHtml, pie: T[lang].pie }), url, titulo: meta.titulo, descripcion, idiomas };
+  return { html: plantilla({ lang, titulo: meta.titulo, descripcion, url, hreflang, portada: '', jsonld, selector, cuerpo: cuerpoHtml, pie: T[lang].pie, terminos: html.includes('class="term"') }), url, titulo: meta.titulo, descripcion, idiomas };
 }
