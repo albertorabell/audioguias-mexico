@@ -16456,6 +16456,24 @@
           "provider": "azure"
         }
       },
+      "teo_de_camino": {
+        "corto": {
+          "hash": "98eeb9d1d2586146",
+          "file": "en/teo_de_camino_corto.mp3",
+          "remote": false,
+          "seconds": 246,
+          "bytes": 1476144,
+          "provider": "azure"
+        },
+        "largo": {
+          "hash": "6647bfb440817988",
+          "file": "en/teo_de_camino_largo.mp3",
+          "remote": false,
+          "seconds": 642,
+          "bytes": 3850272,
+          "provider": "azure"
+        }
+      },
       "tmc_01_recinto_bajo_plaza": {
         "corto": {
           "hash": "94e9575c2650feb6",
@@ -34043,6 +34061,16 @@
           "remote": true,
           "seconds": 105,
           "bytes": 632880,
+          "provider": "azure"
+        }
+      },
+      "teo_de_camino": {
+        "corto": {
+          "hash": "021584326f91e984",
+          "file": "fr/teo_de_camino_corto.mp3",
+          "remote": false,
+          "seconds": 238,
+          "bytes": 1430496,
           "provider": "azure"
         }
       },
