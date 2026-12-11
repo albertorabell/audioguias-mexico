@@ -18,6 +18,8 @@ export function resumir(conteos, dias) {
       if (e === 'audio_play') audioPorTipo[k === 'voz' ? 'voz' : 'mp3'] += n;
     }
   }
+  const fallosTipo = {};
+  const fallosPantalla = {};
   const porOrigen = {};
   const porAliado = {};
   const primerAudio = {};
@@ -29,6 +31,10 @@ export function resumir(conteos, dias) {
       const [e, s, p, , , k] = clave.split('|');
       if (e === 'app_open' && k) porOrigen[k] = (porOrigen[k] || 0) + n;
       if (e === 'ally_visit' && k) porAliado[k] = (porAliado[k] || 0) + n;
+      if (e === 'app_error') {
+        fallosTipo[k || '(sin tipo, antes del 10-dic)'] = (fallosTipo[k || '(sin tipo, antes del 10-dic)'] || 0) + n;
+        if (p) fallosPantalla[p] = (fallosPantalla[p] || 0) + n;
+      }
       if (e === 'first_audio' && k) primerAudio[k] = (primerAudio[k] || 0) + n;
       if (e === 'guide_sample') {
         const clave = [s, p].filter(Boolean).join(' / ') || '(sin dato)';
@@ -76,6 +82,12 @@ export function resumir(conteos, dias) {
     '',
     '## Botón «Escuchar 30 s» de las guías (toques, por sitio / pieza)',
     ...lista(muestraGuias),
+    '',
+    '## Fallos de la app (tipo)',
+    ...lista(fallosTipo),
+    '',
+    '## Fallos de la app (pantalla donde pasó)',
+    ...lista(fallosPantalla),
     '',
     '## Aliados y QR (etiqueta del enlace)',
     ...lista(porAliado),

@@ -2,7 +2,8 @@ import React, { ReactNode } from 'react';
 import { AlertTriangle, Home } from 'lucide-react';
 import { getStrings } from '../i18n';
 import { getCurrentLanguage } from '../i18n/runtime';
-import { track } from '../utils/analytics';
+import { track, lastScreen } from '../utils/analytics';
+import { tipoDeError } from '../utils/tipoDeError';
 
 interface ErrorBoundaryProps {
   children: ReactNode;
@@ -26,7 +27,21 @@ export class ErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBoun
 
   public componentDidCatch(error: Error, errorInfo: React.ErrorInfo) {
     console.error('ErrorBoundary caught an error:', error, errorInfo);
-    track('app_error'); // solo un conteo anónimo: sin mensaje, sin pila, sin datos de la persona
+    // Conteo anónimo: el tipo de fallo (k) y la pantalla donde pasó (p). Nunca el mensaje, la pila ni datos de la persona.
+    const tipo = tipoDeError(error);
+    track('app_error', { k: tipo, p: lastScreen() || undefined });
+    // Tras publicar una versión nueva, un teléfono con la versión vieja guardada pide pedazos que ya no existen.
+    // Se recarga una sola vez por sesión para que tome la versión nueva; si vuelve a fallar se muestra la pantalla de error.
+    if (tipo === 'carga_codigo' && typeof window !== 'undefined') {
+      try {
+        if (!sessionStorage.getItem('xolo_recarga_por_fallo')) {
+          sessionStorage.setItem('xolo_recarga_por_fallo', '1');
+          window.setTimeout(() => window.location.reload(), 300);
+        }
+      } catch {
+        /* sin almacenamiento: se queda la pantalla de error */
+      }
+    }
   }
 
   public handleGoHome = () => {
