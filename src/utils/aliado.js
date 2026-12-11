@@ -11,11 +11,29 @@ export function slugDeRuta(pathname) {
   return SLUG_RE.test(slug) ? slug : '';
 }
 
+/** Aviso dentro de la app de que llegó (o cambió) el aliado guardado: la portada lo escucha para mostrar su bienvenida. */
+export const EVENTO_ALIADO = 'xolo-aliado';
+
+/** Saludo, sitios recomendados y logo (todo opcional) tal como vienen del servidor. */
+function extras(a) {
+  const e = {};
+  if (typeof a?.saludo === 'string' && a.saludo) e.saludo = a.saludo.slice(0, 200);
+  if (typeof a?.saludo_en === 'string' && a.saludo_en) e.saludo_en = a.saludo_en.slice(0, 200);
+  if (Array.isArray(a?.sitios)) e.sitios = a.sitios.filter((x) => typeof x === 'string').slice(0, 4);
+  if (typeof a?.logo === 'string' && /^(https:\/\/|\/aliados\/)/.test(a.logo)) e.logo = a.logo;
+  return e;
+}
+
 export function guardarAliado(a) {
   try {
-    localStorage.setItem(KEY, JSON.stringify({ slug: a.slug, nombre: a.nombre, percentOff: a.percentOff, at: Date.now() }));
+    localStorage.setItem(KEY, JSON.stringify({ slug: a.slug, nombre: a.nombre, percentOff: a.percentOff, ...extras(a), at: Date.now() }));
   } catch {
     /* sin almacenamiento: no pasa nada */
+  }
+  try {
+    window.dispatchEvent(new Event(EVENTO_ALIADO));
+  } catch {
+    /* fuera del navegador */
   }
 }
 
@@ -26,7 +44,7 @@ export function aliadoGuardado() {
       if (v) localStorage.removeItem(KEY);
       return null;
     }
-    return { slug: v.slug, nombre: String(v.nombre || v.slug), percentOff: Number(v.percentOff) || 0 };
+    return { slug: v.slug, nombre: String(v.nombre || v.slug), percentOff: Number(v.percentOff) || 0, ...extras(v) };
   } catch {
     return null;
   }
@@ -38,4 +56,29 @@ export function olvidarAliado() {
   } catch {
     /* nada */
   }
+}
+
+const CERRADA = 'xolo_aliado_cerrado';
+
+/** La persona cerró la bienvenida de este aliado: no se vuelve a mostrar (el descuento sigue guardado). */
+export function bienvenidaCerrada(slug) {
+  try {
+    return localStorage.getItem(CERRADA) === slug;
+  } catch {
+    return false;
+  }
+}
+
+export function cerrarBienvenida(slug) {
+  try {
+    localStorage.setItem(CERRADA, slug);
+  } catch {
+    /* sin almacenamiento: se cierra solo por esta vez */
+  }
+}
+
+/** Ids de sitio de la app (en mayúsculas) en el orden que puso el aliado, sin los que no existen. */
+export function sitiosDelAliado(aliado, idsDisponibles) {
+  const hay = new Set((idsDisponibles || []).map((x) => String(x).toUpperCase()));
+  return (aliado?.sitios || []).map((x) => String(x).toUpperCase()).filter((x, i, arr) => hay.has(x) && arr.indexOf(x) === i);
 }

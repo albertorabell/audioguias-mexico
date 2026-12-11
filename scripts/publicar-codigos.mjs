@@ -1,6 +1,7 @@
 // Publica los códigos de acceso de la hoja CODIGOS (CONTROL) en el servidor de pagos.
 // Uso:  PAGOS_API_URL=... CODES_KEY=... GOOGLE_SERVICE_ACCOUNT_JSON=... node scripts/publicar-codigos.mjs
-// También publica la hoja ALIADOS (hoteles, Airbnb, tours): slug, nombre, descuento (%), comision (%), activo (NO lo apaga), nota.
+// También publica la hoja ALIADOS (hoteles, Airbnb, tours): slug, nombre, descuento (%), comision (%), activo (NO lo apaga), nota,
+// y opcionales: bienvenida, bienvenida_en, sitios, logo y correo (avisos de venta y resumen mensual). Ver docs/ALIADOS.md.
 // Columnas de CODIGOS: codigo, sitio (id del sitio, o «todos»), horas (vacío = las del pase), usos (vacío = sin límite),
 // vence (AAAA-MM-DD, vacío = no vence), activo (NO apaga el código), nota (solo para ti).
 import { leerPestana } from './google-sheets-lib.mjs';
@@ -53,9 +54,44 @@ export function leerAliados(filas) {
     if (!(off >= 0 && off <= 90)) { avisos.push(`Fila ${i + 2}: el descuento de ${slug} debe estar entre 0 y 90.`); return; }
     if (!(com >= 0 && com <= 50)) { avisos.push(`Fila ${i + 2}: la comisión de ${slug} debe estar entre 0 y 50.`); return; }
     vistos.add(slug);
-    aliados.push({ slug, nombre: o.nombre || slug, off, com, active: !/^(no|n)$/i.test(o.activo) });
+    aliados.push({ slug, nombre: o.nombre || slug, off, com, active: !/^(no|n)$/i.test(o.activo), ...extrasAliado(o, slug, i + 2, avisos) });
   });
   return { aliados, avisos };
+}
+
+/**
+ * Columnas opcionales de ALIADOS: su página de bienvenida (xolotli.com/h/<slug>) y su correo de avisos:
+ * bienvenida (español), bienvenida_en (inglés; los demás idiomas la usan), sitios (ids de CONTROL separados por coma,
+ * máximo 4, se muestran primero), correo (aviso de cada venta y resumen del mes) y logo (archivo dentro de public/aliados/, por ejemplo casa-pepe.png, o una dirección https).
+ * Lo vacío no se manda; lo mal escrito se avisa y se ignora sin tirar la fila.
+ */
+export function extrasAliado(o, slug, fila, avisos) {
+  const extra = {};
+  for (const [col, clave] of [['bienvenida', 'saludo'], ['bienvenida_en', 'saludo_en']]) {
+    const v = String(o[col] || '').replace(/\s+/g, ' ').trim();
+    if (!v) continue;
+    if (v.length > 200) avisos.push(`Fila ${fila}: la ${col} de ${slug} pasa de 200 letras; se recortó.`);
+    extra[clave] = v.slice(0, 200);
+  }
+  if (o.sitios) {
+    const ids = String(o.sitios).toLowerCase().split(/[\s,;]+/).filter(Boolean);
+    const buenos = [...new Set(ids.filter((s) => /^[a-z0-9_]{2,40}$/.test(s)))];
+    if (buenos.length !== ids.length) avisos.push(`Fila ${fila}: en «sitios» de ${slug} hay ids que no se entienden (usa los de CONTROL, como mna o teotihuacan).`);
+    if (buenos.length > 4) avisos.push(`Fila ${fila}: ${slug} tiene más de 4 sitios; se usan los primeros 4.`);
+    if (buenos.length) extra.sitios = buenos.slice(0, 4);
+  }
+  if (o.correo) {
+    const c = String(o.correo).trim().toLowerCase();
+    if (/^[^\s@<>"]{1,64}@[^\s@<>"]{1,200}\.[^\s@<>"]{2,20}$/.test(c)) extra.correo = c;
+    else avisos.push(`Fila ${fila}: el correo de ${slug} no parece un correo; no se le mandarán avisos de venta.`);
+  }
+  if (o.logo) {
+    const v = String(o.logo).trim();
+    if (/^https:\/\/[^\s"'<>]{4,300}$/i.test(v)) extra.logo = v;
+    else if (/^[a-z0-9_-]{2,60}\.(png|jpe?g|webp|svg)$/i.test(v)) extra.logo = `/aliados/${v.toLowerCase()}`;
+    else avisos.push(`Fila ${fila}: el logo de ${slug} debe ser un archivo de public/aliados (ejemplo casa-pepe.png) o una dirección https; se ignoró.`);
+  }
+  return extra;
 }
 
 async function main() {

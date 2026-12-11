@@ -962,6 +962,19 @@ test('aliados: se publican, /aliado no muestra la comisión y el checkout aplica
   assert.deepEqual(await r.json(), { saved: 1, removed: 1, rejected: [] });
 });
 
+test('aliados: la página de bienvenida trae saludo, sitios y logo limpios, nunca la comisión', async () => {
+  env.CODES_KEY = 'clave-de-codigos';
+  const auth = { Authorization: 'Bearer clave-de-codigos' };
+  await call('/admin/aliados', { headers: auth, body: { aliados: [
+    { slug: 'casa-pepe', nombre: 'Casa Pepe', off: 15, com: 10, saludo: '  Hola   huésped ', saludo_en: 'Hi guest', sitios: ['MNA', 'teotihuacan', 'mal id', 'mna', 'a1', 'b2', 'c3'], logo: '/aliados/casa-pepe.png' },
+    { slug: 'raro', nombre: 'Raro', off: 15, com: 10, logo: 'javascript:alert(1)', sitios: 'mna' },
+  ] } });
+  let r = await call('/aliado?slug=casa-pepe', { method: 'GET' });
+  assert.deepEqual(await r.json(), { slug: 'casa-pepe', nombre: 'Casa Pepe', percentOff: 15, saludo: 'Hola huésped', saludo_en: 'Hi guest', sitios: ['mna', 'teotihuacan', 'a1', 'b2'], logo: '/aliados/casa-pepe.png' });
+  r = await call('/aliado?slug=raro', { method: 'GET' });
+  assert.deepEqual(await r.json(), { slug: 'raro', nombre: 'Raro', percentOff: 15 });
+});
+
 test('aliados: la compra con enlace de hotel suma ventas y comisión en el reporte', async () => {
   env.CODES_KEY = 'clave-de-codigos';
   env.STATS_KEY = 'clave-de-stats';
@@ -1026,4 +1039,97 @@ test('/analitica: pide la clave, avisa si no está configurada y resume lo que d
   } finally {
     globalThis.fetch = previo;
   }
+});
+
+test('aliados: cada venta avisa al hotel por correo con lo del mes, sin datos del comprador; sin correo no se manda nada', async () => {
+  env.CODES_KEY = 'clave-de-codigos';
+  env.RESEND_API_KEY = 're_x';
+  env.RECOVERY_FROM = 'Xolotli <pases@xolotli.com>';
+  env.ALIADOS_COPIA = 'alberto@correo.mx';
+  await call('/admin/aliados', { headers: { Authorization: 'Bearer clave-de-codigos' }, body: { aliados: [
+    { slug: 'presidente', nombre: 'Hotel Presidente', off: 15, com: 10, correo: 'Ventas@Presidente.mx' },
+    { slug: 'sincorreo', nombre: 'Sin correo', off: 15, com: 10, correo: 'no es correo' },
+  ] } });
+  assert.equal(JSON.parse(await env.PASES.get('al:presidente')).correo, 'ventas@presidente.mx');
+  assert.equal(JSON.parse(await env.PASES.get('al:sincorreo')).correo, undefined);
+  // el correo del hotel nunca sale en público
+  assert.equal((await (await call('/aliado?slug=presidente', { method: 'GET' })).json()).correo, undefined);
+
+  const sent = [];
+  const prev = globalThis.fetch;
+  globalThis.fetch = async (url, init = {}) => {
+    if (String(url) === 'https://api.resend.com/emails') { sent.push(JSON.parse(init.body)); return new Response('{}', { status: 200 }); }
+    return prev(url, init);
+  };
+  const now = Math.floor(Date.now() / 1000);
+  stripeSessions.cs_test_ALIADO1111111 = { id: 'cs_test_ALIADO1111111', payment_status: 'paid', created: now, currency: 'mxn', amount_total: 12665, customer_details: { email: 'turista@correo.com' }, metadata: { site_id: 'mna', aliado: 'presidente' } };
+  stripeSessions.cs_test_ALIADO2222222 = { id: 'cs_test_ALIADO2222222', payment_status: 'paid', created: now, currency: 'mxn', amount_total: 8500, metadata: { site_id: 'mna', aliado: 'presidente' } };
+  stripeSessions.cs_test_ALIADO3333333 = { id: 'cs_test_ALIADO3333333', payment_status: 'paid', created: now, currency: 'mxn', amount_total: 8500, metadata: { site_id: 'mna', aliado: 'sincorreo' } };
+  assert.equal((await call('/redeem', { body: { sessionId: 'cs_test_ALIADO1111111', deviceId: DEV1 } })).status, 200);
+  assert.equal(sent.length, 1);
+  assert.deepEqual(sent[0].to, ['ventas@presidente.mx']);
+  assert.deepEqual(sent[0].bcc, ['alberto@correo.mx']);
+  assert.ok(sent[0].text.includes('$126.65 MXN'));
+  assert.ok(sent[0].text.includes('Tu comisión (10 %): $12.67 MXN'));
+  assert.ok(sent[0].text.includes('1 venta y $12.67 MXN de comisión'));
+  assert.ok(!sent[0].text.includes('turista@correo.com'));
+  // la segunda venta del mes lleva el acumulado
+  await call('/redeem', { body: { sessionId: 'cs_test_ALIADO2222222', deviceId: DEV1 } });
+  assert.equal(sent.length, 2);
+  assert.ok(sent[1].text.includes('2 ventas y $21.17 MXN de comisión'));
+  // canjear otra vez la misma compra no repite el aviso; un aliado sin correo no recibe nada
+  await call('/redeem', { body: { sessionId: 'cs_test_ALIADO2222222', deviceId: DEV1 } });
+  await call('/redeem', { body: { sessionId: 'cs_test_ALIADO3333333', deviceId: DEV1 } });
+  assert.equal(sent.length, 2);
+  // si Resend falla, la compra sigue funcionando
+  globalThis.fetch = async (url, init = {}) => (String(url) === 'https://api.resend.com/emails' ? new Response('{}', { status: 500 }) : prev(url, init));
+  stripeSessions.cs_test_ALIADO4444444 = { id: 'cs_test_ALIADO4444444', payment_status: 'paid', created: now, currency: 'mxn', amount_total: 8500, metadata: { site_id: 'mna', aliado: 'presidente' } };
+  assert.equal((await call('/redeem', { body: { sessionId: 'cs_test_ALIADO4444444', deviceId: DEV1 } })).status, 200);
+});
+
+test('aliados: resumen del mes (ver, mandar una sola vez, tarea del día 1)', async () => {
+  env.CODES_KEY = 'clave-de-codigos';
+  env.STATS_KEY = 'clave-de-stats';
+  env.RESEND_API_KEY = 're_x';
+  env.RECOVERY_FROM = 'Xolotli <pases@xolotli.com>';
+  env.ALIADOS_COPIA = 'alberto@correo.mx';
+  await call('/admin/aliados', { headers: { Authorization: 'Bearer clave-de-codigos' }, body: { aliados: [
+    { slug: 'presidente', nombre: 'Hotel Presidente', off: 15, com: 10, correo: 'ventas@presidente.mx' },
+    { slug: 'quieto', nombre: 'Sin ventas', off: 15, com: 10, correo: 'q@q.mx' },
+  ] } });
+  // dos ventas en noviembre (hora de México), una en diciembre
+  const nov = Date.UTC(2026, 10, 15, 18);
+  await env.PASES.put('as:presidente:aaaaaaaaaaaa', JSON.stringify({ at: nov, site: 'mna', cur: 'mxn', cents: 14900, com: 10 }));
+  await env.PASES.put('as:presidente:bbbbbbbbbbbb', JSON.stringify({ at: nov + 86400000, site: 'mna', cur: 'usd', cents: 1000, com: 10 }));
+  await env.PASES.put('as:presidente:cccccccccccc', JSON.stringify({ at: Date.UTC(2026, 11, 1, 7), site: 'mna', cur: 'mxn', cents: 14900, com: 10 }));
+  const sent = [];
+  const prev = globalThis.fetch;
+  globalThis.fetch = async (url, init = {}) => {
+    if (String(url) === 'https://api.resend.com/emails') { sent.push(JSON.parse(init.body)); return new Response('{}', { status: 200 }); }
+    if (String(url).includes('precios')) return new Response('{}', { status: 404 });
+    return prev(url, init);
+  };
+  const auth = { Authorization: 'Bearer clave-de-stats' };
+  assert.equal((await call('/admin/aliados/resumen', { body: { mes: '2026-11' } })).status, 401);
+  // ver sin mandar
+  let r = await (await call('/admin/aliados/resumen', { headers: auth, body: { mes: '2026-11' } })).json();
+  assert.equal(r.aliados.length, 1);
+  assert.deepEqual(r.aliados[0], { slug: 'presidente', nombre: 'Hotel Presidente', correo: 'ventas@presidente.mx', n: 2, venta: { mxn: 14900, usd: 1000 }, comision: { mxn: 1490, usd: 100 }, enviado: false });
+  assert.equal(sent.length, 0);
+  // la tarea programada del 1 de diciembre manda noviembre: al hotel y el resumen interno
+  await worker.scheduled({ scheduledTime: Date.UTC(2026, 11, 1, 15) }, env, { waitUntil: async (p) => p });
+  await new Promise((res) => setTimeout(res, 20));
+  assert.equal(sent.length, 2);
+  assert.deepEqual(sent[0].to, ['ventas@presidente.mx']);
+  assert.ok(sent[0].subject.startsWith('Resumen de noviembre de 2026'));
+  assert.ok(sent[0].text.includes('Comisión a pagarte: $14.90 MXN + US$1.00'));
+  assert.deepEqual(sent[1].to, ['alberto@correo.mx']);
+  assert.ok(sent[1].text.includes('Hotel Presidente (presidente): 2 ventas'));
+  // no se repite
+  await worker.scheduled({ scheduledTime: Date.UTC(2026, 11, 1, 15) }, env, { waitUntil: async (p) => p });
+  await new Promise((res) => setTimeout(res, 20));
+  assert.equal(sent.length, 2);
+  // otro día del mes la tarea no hace nada
+  await worker.scheduled({ scheduledTime: Date.UTC(2026, 11, 2, 15) }, env, null);
+  assert.equal(sent.length, 2);
 });
