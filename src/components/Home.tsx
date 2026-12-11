@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo } from 'react';
-import { MapPin } from 'lucide-react';
+import { MapPin, Play, BookOpen, Headphones } from 'lucide-react';
 import { SiteSummary, PieceData } from '../types';
 import { useLanguage } from '../utils/LanguageContext';
 import { localizeSite } from '../i18n/content';
@@ -14,6 +14,19 @@ import { LanguageMenu, ThemeButton } from './ui/HeaderControls';
 import { TextSizeControl } from './ui/TextSizeControl';
 import { PieceImage } from './PieceImage';
 import { getAssetUrl } from '../utils/urlHelper';
+import guiasPortada from '../config/guias-portada.json';
+
+interface GuiaPortada {
+  carpeta: string;
+  color: string;
+  titulo: Record<string, string>;
+  detalle: Record<string, string>;
+  url: Record<string, string>;
+}
+
+/** Guías de lectura por región (src/config/guias-portada.json). Un idioma sin versión usa la inglesa. */
+const guiasDe = (region: string): GuiaPortada[] => ((guiasPortada as unknown as Record<string, GuiaPortada[]>)[region] || []);
+const enIdioma = (m: Record<string, string>, l: string) => m[l] || m.en || m.es;
 
 interface HomeProps {
   sites: SiteSummary[];
@@ -138,36 +151,112 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, isLoading = fal
       </header>
 
       <main className="px-5">
-        <section className="pt-5 pb-6">
-          <h1 className="font-serif text-h1 font-medium tracking-[-0.02em] text-balance">{t.promesa}</h1>
-          <p className="mt-3 text-[1.0625rem] leading-relaxed text-ink-2 max-w-[42ch]">{t.promesaSub}</p>
-          <ul className="mt-5 space-y-2.5 max-w-[46ch]">
-            {t.beneficios.map(([titulo, texto]) => (
-              <li key={titulo} className="text-[0.9375rem] leading-snug text-ink-2">
-                <strong className="font-semibold text-ink">{titulo}.</strong> {texto}
-              </li>
-            ))}
-          </ul>
-          <div className="mt-5">
-            <MuestraBoton />
+        <section className="-mx-5 relative h-[26rem] overflow-hidden bg-raised">
+          <img
+            src={getAssetUrl('images/pieces/mna_s06_piedra_sol.webp')}
+            alt=""
+            fetchPriority="high"
+            className="absolute inset-0 w-full h-full object-cover"
+            draggable={false}
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/25 via-black/10 to-black/80" />
+          <div className="absolute inset-x-5 bottom-6 text-white">
+            <p className="text-[0.75rem] font-semibold uppercase tracking-[0.12em] text-white/85">{t.lema}</p>
+            <h1 className="mt-2 font-serif text-[2.25rem] leading-[1.05] font-medium tracking-[-0.02em] text-balance">{t.promesa}</h1>
+            <p className="mt-2.5 mb-4 text-[0.9375rem] leading-relaxed text-white/90 max-w-[40ch]">{t.promesaSub}</p>
+            <MuestraBoton claro />
           </div>
-          <ul className="mt-6 flex flex-wrap gap-1.5" aria-label={u.passBadgeTitle(PASS_DAYS, PASS_MAX_DEVICES)}>
-            {franja.map((chip) => (
-              <li key={chip} className="rounded-full border border-line bg-surface px-2.5 py-1 text-[0.8125rem] leading-tight font-semibold text-ink-2">
-                {chip}
-              </li>
-            ))}
-          </ul>
         </section>
 
-        <section id="sites-grid-section" aria-label={t.sitiosTitulo}>
+        <ul className="mt-4 flex flex-wrap gap-1.5" aria-label={u.passBadgeTitle(PASS_DAYS, PASS_MAX_DEVICES)}>
+          {franja.map((chip) => (
+            <li key={chip} className="rounded-full border border-line bg-surface px-2.5 py-1 text-[0.8125rem] leading-tight font-semibold text-ink-2">
+              {chip}
+            </li>
+          ))}
+        </ul>
+
+        {grupos.length > 1 && (
+          <nav aria-label={t.aDondeVas} className="mt-6">
+            <p className="mb-2.5 text-ui font-semibold text-ink-2">{t.aDondeVas}</p>
+            <ul className="flex flex-wrap gap-2">
+              {grupos.filter((g) => g.region).map((g, i) => (
+                <li key={g.region}>
+                  <a
+                    href={`#region-${g.region}`}
+                    className={`inline-flex items-center min-h-11 rounded-full px-4 text-ui font-semibold ${i === 0 ? 'bg-ink text-bg' : 'bg-surface border border-line text-ink'}`}
+                  >
+                    {t.region[g.region] || g.region}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+
+        <section id="sites-grid-section" aria-label={t.sitiosTitulo} className="mt-8">
           {isLoading && <div className="h-80 rounded-[20px] bg-surface animate-pulse" />}
           {gratis && datos.desde && (
-            <p className="mb-4 rounded-xl border border-jade/30 bg-jade/10 px-3.5 py-2.5 text-ui font-semibold text-jade-ink">{t.gratisAhora}</p>
+            <p className="mb-6 rounded-xl border border-jade/30 bg-jade/10 px-3.5 py-2.5 text-ui font-semibold text-jade-ink">{t.gratisAhora}</p>
           )}
-          {grupos.map((g) => (
-            <div key={g.region || 'otros'} className="mb-8">
-              {g.region && <h2 className="mb-3 text-ui font-bold text-ink-2">{t.region[g.region] || g.region}</h2>}
+          {grupos.map((g) => {
+            const guias = guiasDe(g.region);
+            const teo = g.items.find((s) => s.id === 'TEOTIHUACAN');
+            return (
+            <div key={g.region || 'otros'} id={g.region ? `region-${g.region}` : undefined} className="mb-10 scroll-mt-4">
+              {g.region && <h2 className="mb-3 font-serif text-[1.75rem] leading-tight font-medium tracking-[-0.01em]">{t.region[g.region] || g.region}</h2>}
+
+              {guias.length > 0 && (
+                <>
+                  <h3 className="mt-4 mb-2.5 flex items-center gap-2 text-[0.75rem] font-bold uppercase tracking-[0.1em] guia-tinta">
+                    <BookOpen className="w-4 h-4" strokeWidth={2} aria-hidden="true" />
+                    {t.guiasTitulo}
+                  </h3>
+                  <div className={guias.length <= 2 ? 'grid grid-cols-2 gap-2.5' : '-mx-5 px-5 flex gap-2.5 overflow-x-auto snap-x pb-1'}>
+                    {guias.map((gu) => (
+                      <a
+                        key={gu.carpeta}
+                        href={enIdioma(gu.url, currentLanguage)}
+                        className={`guia-papel relative flex flex-col justify-between gap-2 min-h-[7rem] rounded-[4px_16px_4px_4px] border pl-[1.125rem] pr-3 pt-3 pb-2.5 text-ink shadow-[0_8px_18px_-12px_rgba(80,50,10,0.45)] active:scale-[0.99] transition-transform ${guias.length > 2 ? 'snap-start shrink-0 w-[11rem]' : ''}`}
+                      >
+                        <span className="absolute left-0 inset-y-0 w-1.5 rounded-l-[4px]" style={{ background: gu.color }} aria-hidden="true" />
+                        <span className="guia-esquina absolute right-0 top-0 w-4 h-4 rounded-tr-[16px]" aria-hidden="true" />
+                        <span className="flex flex-col gap-1">
+                          <span className="text-[0.625rem] font-bold uppercase tracking-[0.12em] guia-tinta">{t.guiaEtiqueta}</span>
+                          <span className="font-serif text-[1.125rem] leading-[1.12] font-medium text-balance">{enIdioma(gu.titulo, currentLanguage)}</span>
+                        </span>
+                        <span className="flex items-center justify-between gap-2 pt-1.5 border-t border-dashed guia-pie text-[0.6875rem] text-ink-2">
+                          <span>{enIdioma(gu.detalle, currentLanguage)}</span>
+                          <span className="font-bold text-jade-ink">{t.leer} →</span>
+                        </span>
+                      </a>
+                    ))}
+                  </div>
+                  <h3 className="mt-6 mb-2.5 flex items-center gap-2 text-[0.75rem] font-bold uppercase tracking-[0.1em] text-jade-ink">
+                    <Headphones className="w-4 h-4" strokeWidth={2} aria-hidden="true" />
+                    {t.audioTitulo}
+                  </h3>
+                </>
+              )}
+
+              {teo && (
+                <button
+                  type="button"
+                  onClick={() => onSelectSite(teo)}
+                  className="relative mb-3 block w-full h-[13rem] overflow-hidden rounded-[20px] text-left text-white active:scale-[0.99] transition-transform"
+                >
+                  {teo.cover_image && (
+                    <img src={getAssetUrl(`images/pieces/${teo.cover_image}`)} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover" draggable={false} />
+                  )}
+                  <span className="absolute inset-0 bg-gradient-to-b from-black/0 to-black/80" aria-hidden="true" />
+                  <span className="relative flex flex-col justify-end h-full p-4">
+                    <span className="text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-white/85">{t.caminoEtiqueta}</span>
+                    <span className="mt-1 font-serif text-[1.5rem] leading-tight font-medium">{t.caminoTitulo}</span>
+                    <span className="mt-1 text-ui text-white/90">{t.caminoTexto}</span>
+                  </span>
+                </button>
+              )}
+
               <div className="grid gap-3">
                 {g.items.map((rawSite) => {
                   const site = localizeSite(rawSite, currentLanguage);
@@ -198,9 +287,13 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, isLoading = fal
                         {!isMain && rawSite.cover_image && rawSite.cover_piece_id && (
                           <PieceImage filename={rawSite.cover_image} pieceId={rawSite.cover_piece_id} alt="" thumb className="absolute inset-0 w-full h-full object-cover" />
                         )}
+                        <span className="absolute left-2 bottom-2 w-7 h-7 rounded-full bg-jade/95 flex items-center justify-center" aria-hidden="true">
+                          <Play className="w-3 h-3 text-white fill-white" strokeWidth={2.5} />
+                        </span>
                       </div>
                       <div className="min-w-0 flex-1 px-3.5 py-3 flex flex-col">
-                        <h3 className="font-serif text-[1.0625rem] leading-snug font-medium tracking-[-0.01em] text-balance">{site.name}</h3>
+                        <span className="text-[0.6875rem] font-bold uppercase tracking-[0.1em] text-jade-ink">{t.audioguia}</span>
+                        <h3 className="mt-0.5 font-serif text-[1.0625rem] leading-snug font-medium tracking-[-0.01em] text-balance">{site.name}</h3>
                         <p className="mt-0.5 text-cap text-ink-3 flex items-center gap-1 min-w-0">
                           <MapPin className="w-3 h-3 shrink-0" strokeWidth={2} />
                           <span className="truncate">{site.location}</span>
@@ -215,7 +308,8 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, isLoading = fal
                 })}
               </div>
             </div>
-          ))}
+            );
+          })}
         </section>
 
         {combos.length > 0 && (

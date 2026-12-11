@@ -45,11 +45,22 @@ export interface PortadaTexts {
   verParadas: string;
   ocultarParadas: string;
   region: Record<string, string>;
+  /** Portada nueva: lema sobre la foto, «¿A dónde vas?», secciones de guías y audioguías, y el audio de camino */
+  lema: string;
+  aDondeVas: string;
+  guiasTitulo: string;
+  audioTitulo: string;
+  guiaEtiqueta: string;
+  audioguia: string;
+  leer: string;
+  caminoEtiqueta: string;
+  caminoTitulo: string;
+  caminoTexto: string;
 }
 
 const es: PortadaTexts = {
-  promesa: "México tiene historias extraordinarias. Escúchalas donde ocurrieron.",
-  promesaSub: "Descubre museos, ciudades y zonas arqueológicas con audioguías que te cuentan lo que estás viendo, a tu ritmo y sin depender de un grupo.",
+  promesa: "Entiende lo que estás viendo.",
+  promesaSub: "Audioguías de museos y zonas arqueológicas, y guías para moverte y comer, en 7 idiomas y sin señal.",
   beneficios: [["Más de 400 paradas cuidadosamente documentadas", "Desde la Piedra del Sol hasta las pirámides de Teotihuacán y Chichén Itzá."], ["Tú decides el recorrido", "Elige una sala o una zona, o sigue una ruta ya armada. Pausa, salta o repite cuando quieras."], ["Funciona sin internet", "Descarga la guía antes de entrar y escúchala aunque no haya señal."], ["En 7 idiomas", "Español, inglés, francés, alemán, italiano, portugués y polaco."]],
   muestra: 'Escucha 30 segundos',
   muestraPausa: 'Pausar',
@@ -76,11 +87,21 @@ const es: PortadaTexts = {
   verParadas: "Ver paradas",
   ocultarParadas: "Ocultar paradas",
   region: { cdmx: 'Ciudad de México', edomex: 'Estado de México', morelos: 'Morelos', yucatan: 'Yucatán' },
+  lema: "Tu compañero de viaje por México",
+  aDondeVas: "¿A dónde vas?",
+  guiasTitulo: "Para leer antes de salir",
+  audioTitulo: "Para escuchar en el lugar",
+  guiaEtiqueta: "Guía · Lectura",
+  audioguia: "Audioguía",
+  leer: "Leer",
+  caminoEtiqueta: "Regalo · Audio para el camino",
+  caminoTitulo: "De camino a Teotihuacán",
+  caminoTexto: "Escúchalo en el autobús o en el Uber: llegas sabiendo qué vas a ver.",
 };
 
 const en: PortadaTexts = {
-  promesa: "Mexico has extraordinary stories. Hear them where they happened.",
-  promesaSub: "Discover museums, cities and archaeological sites with audio guides that tell you about what you are looking at, at your own pace and without depending on a group.",
+  promesa: "Understand what you are looking at.",
+  promesaSub: "Audio guides for museums and archaeological sites, plus guides to getting around and eating, in 7 languages and offline.",
   beneficios: [["More than 400 carefully researched stops", "From the Sun Stone to the pyramids of Teotihuacan and Chichen Itza."], ["You choose the route", "Pick a room or a zone, or follow a ready-made tour. Pause, skip or replay whenever you like."], ["Works without internet", "Download the guide before you go in and listen even with no signal."], ["In 7 languages", "Spanish, English, French, German, Italian, Portuguese and Polish."]],
   muestra: 'Listen for 30 seconds',
   muestraPausa: 'Pause',
@@ -107,11 +128,21 @@ const en: PortadaTexts = {
   verParadas: "See stops",
   ocultarParadas: "Hide stops",
   region: { cdmx: 'Mexico City', edomex: 'State of Mexico', morelos: 'Morelos', yucatan: 'Yucatán' },
+  lema: "Your travel companion in Mexico",
+  aDondeVas: "Where are you going?",
+  guiasTitulo: "Read before you go",
+  audioTitulo: "Listen on site",
+  guiaEtiqueta: "Guide · Read",
+  audioguia: "Audio guide",
+  leer: "Read",
+  caminoEtiqueta: "Free · Audio for the ride",
+  caminoTitulo: "On the way to Teotihuacán",
+  caminoTexto: "Listen on the bus or in your Uber and arrive knowing what you are about to see.",
 };
 
 const fr: PortadaTexts = {
-  promesa: "Le Mexique regorge d’histoires extraordinaires. Écoutez-les là où elles se sont déroulées.",
-  promesaSub: "Découvrez musées, villes et sites archéologiques avec des audioguides qui vous racontent ce que vous voyez, à votre rythme, sans dépendre d’un groupe.",
+  promesa: "Comprenez ce que vous voyez.",
+  promesaSub: "Des audioguides pour les musées et les sites archéologiques, et des guides pour se déplacer et manger, en 7 langues et hors ligne.",
   beneficios: [["Plus de 400 étapes soigneusement documentées", "De la Pierre du Soleil aux pyramides de Teotihuacan et de Chichén Itzá."], ["Vous choisissez le parcours", "Choisissez une salle ou une zone, ou suivez un parcours tout prêt. Pause, saut ou répétition à volonté."], ["Fonctionne sans internet", "Téléchargez le guide avant d’entrer et écoutez-le même sans réseau."], ["En 7 langues", "Espagnol, anglais, français, allemand, italien, portugais et polonais."]],
   muestra: 'Écouter 30 secondes',
   muestraPausa: 'Pause',
@@ -138,11 +169,21 @@ const fr: PortadaTexts = {
   verParadas: "Voir les étapes",
   ocultarParadas: "Masquer les étapes",
   region: { cdmx: 'Mexico', edomex: 'État de Mexico', morelos: 'Morelos', yucatan: 'Yucatán' },
+  lema: "Votre compagnon de voyage au Mexique",
+  aDondeVas: "Où allez-vous ?",
+  guiasTitulo: "À lire avant de partir",
+  audioTitulo: "À écouter sur place",
+  guiaEtiqueta: "Guide · Lecture",
+  audioguia: "Audioguide",
+  leer: "Lire",
+  caminoEtiqueta: "Offert · Audio pour la route",
+  caminoTitulo: "En route vers Teotihuacán",
+  caminoTexto: "Écoutez-le dans le bus ou en Uber : vous arrivez en sachant ce que vous allez voir.",
 };
 
 const pl: PortadaTexts = {
-  promesa: "Meksyk ma niezwykłe historie. Posłuchaj ich tam, gdzie się wydarzyły.",
-  promesaSub: "Odkrywaj muzea, miasta i stanowiska archeologiczne z audioprzewodnikami, które opowiadają o tym, co widzisz – w twoim tempie i bez grupy.",
+  promesa: "Zrozum, na co patrzysz.",
+  promesaSub: "Audioprzewodniki po muzeach i stanowiskach archeologicznych oraz przewodniki o poruszaniu się i jedzeniu, w 7 językach i bez internetu.",
   beneficios: [["Ponad 400 starannie opracowanych przystanków", "Od Kamienia Słońca po piramidy Teotihuacan i Chichén Itzá."], ["Ty wybierasz trasę", "Wybierz salę lub strefę albo gotową trasę. Zatrzymaj, pomiń lub powtórz, kiedy chcesz."], ["Działa bez internetu", "Pobierz przewodnik przed wejściem i słuchaj nawet bez zasięgu."], ["W 7 językach", "Hiszpański, angielski, francuski, niemiecki, włoski, portugalski i polski."]],
   muestra: 'Posłuchaj 30 sekund',
   muestraPausa: 'Pauza',
@@ -169,11 +210,21 @@ const pl: PortadaTexts = {
   verParadas: "Zobacz przystanki",
   ocultarParadas: "Ukryj przystanki",
   region: { cdmx: 'Miasto Meksyk', edomex: 'Stan Meksyk', morelos: 'Morelos', yucatan: 'Jukatan' },
+  lema: "Twój towarzysz podróży po Meksyku",
+  aDondeVas: "Dokąd jedziesz?",
+  guiasTitulo: "Do przeczytania przed wyjściem",
+  audioTitulo: "Do słuchania na miejscu",
+  guiaEtiqueta: "Przewodnik · Lektura",
+  audioguia: "Audioprzewodnik",
+  leer: "Czytaj",
+  caminoEtiqueta: "Gratis · Audio na drogę",
+  caminoTitulo: "W drodze do Teotihuacán",
+  caminoTexto: "Posłuchaj w autobusie albo w Uberze, a dotrzesz na miejsce, wiedząc, co zobaczysz.",
 };
 
 const de: PortadaTexts = {
-  promesa: "Mexiko hat außergewöhnliche Geschichten. Hör sie dort, wo sie geschehen sind.",
-  promesaSub: "Entdecke Museen, Städte und archäologische Stätten mit Audioguides, die dir erzählen, was du gerade siehst – in deinem Tempo und ohne Gruppe.",
+  promesa: "Verstehen Sie, was Sie sehen.",
+  promesaSub: "Audioguides für Museen und archäologische Stätten, dazu Guides zum Unterwegssein und Essen, in 7 Sprachen und offline.",
   beneficios: [["Mehr als 400 sorgfältig recherchierte Stationen", "Vom Sonnenstein bis zu den Pyramiden von Teotihuacan und Chichén Itzá."], ["Du bestimmst die Route", "Wähle einen Raum oder Bereich oder folge einer fertigen Tour. Pausieren, überspringen oder wiederholen, wann du willst."], ["Funktioniert ohne Internet", "Lade den Guide vor dem Eintritt herunter und hör ihn auch ohne Empfang."], ["In 7 Sprachen", "Spanisch, Englisch, Französisch, Deutsch, Italienisch, Portugiesisch und Polnisch."]],
   muestra: '30 Sekunden anhören',
   muestraPausa: 'Pause',
@@ -200,11 +251,21 @@ const de: PortadaTexts = {
   verParadas: "Stationen ansehen",
   ocultarParadas: "Stationen ausblenden",
   region: { cdmx: 'Mexiko-Stadt', edomex: 'Bundesstaat México', morelos: 'Morelos', yucatan: 'Yucatán' },
+  lema: "Dein Reisebegleiter durch Mexiko",
+  aDondeVas: "Wohin geht die Reise?",
+  guiasTitulo: "Vor dem Losgehen lesen",
+  audioTitulo: "Vor Ort anhören",
+  guiaEtiqueta: "Guide · Lesen",
+  audioguia: "Audioguide",
+  leer: "Lesen",
+  caminoEtiqueta: "Geschenk · Audio für die Fahrt",
+  caminoTitulo: "Unterwegs nach Teotihuacán",
+  caminoTexto: "Hören Sie es im Bus oder im Uber und kommen Sie an, wissend, was Sie sehen werden.",
 };
 
 const pt: PortadaTexts = {
-  promesa: "O México tem histórias extraordinárias. Ouça-as onde aconteceram.",
-  promesaSub: "Descubra museus, cidades e sítios arqueológicos com audioguias que contam o que você está vendo, no seu ritmo e sem depender de um grupo.",
+  promesa: "Entenda o que você está vendo.",
+  promesaSub: "Audioguias de museus e zonas arqueológicas, e guias para se deslocar e comer, em 7 idiomas e sem internet.",
   beneficios: [["Mais de 400 paradas cuidadosamente documentadas", "Da Pedra do Sol às pirâmides de Teotihuacán e Chichén Itzá."], ["Você escolhe o roteiro", "Escolha uma sala ou uma zona, ou siga um roteiro pronto. Pause, pule ou repita quando quiser."], ["Funciona sem internet", "Baixe o guia antes de entrar e ouça mesmo sem sinal."], ["Em 7 idiomas", "Espanhol, inglês, francês, alemão, italiano, português e polonês."]],
   muestra: 'Ouça 30 segundos',
   muestraPausa: 'Pausar',
@@ -231,11 +292,21 @@ const pt: PortadaTexts = {
   verParadas: "Ver paradas",
   ocultarParadas: "Ocultar paradas",
   region: { cdmx: 'Cidade do México', edomex: 'Estado do México', morelos: 'Morelos', yucatan: 'Iucatã' },
+  lema: "Seu companheiro de viagem pelo México",
+  aDondeVas: "Para onde você vai?",
+  guiasTitulo: "Para ler antes de sair",
+  audioTitulo: "Para ouvir no local",
+  guiaEtiqueta: "Guia · Leitura",
+  audioguia: "Audioguia",
+  leer: "Ler",
+  caminoEtiqueta: "Presente · Áudio para o caminho",
+  caminoTitulo: "A caminho de Teotihuacán",
+  caminoTexto: "Ouça no ônibus ou no Uber e chegue sabendo o que vai ver.",
 };
 
 const it: PortadaTexts = {
-  promesa: "Il Messico ha storie straordinarie. Ascoltale dove sono accadute.",
-  promesaSub: "Scopri musei, città e siti archeologici con audioguide che ti raccontano ciò che stai guardando, con i tuoi tempi e senza dipendere da un gruppo.",
+  promesa: "Capisci quello che stai guardando.",
+  promesaSub: "Audioguide per musei e siti archeologici, e guide per muoverti e mangiare, in 7 lingue e senza connessione.",
   beneficios: [["Oltre 400 tappe accuratamente documentate", "Dalla Pietra del Sole alle piramidi di Teotihuacan e Chichén Itzá."], ["Scegli tu il percorso", "Scegli una sala o una zona, o segui un percorso già pronto. Pausa, salta o ripeti quando vuoi."], ["Funziona senza internet", "Scarica la guida prima di entrare e ascoltala anche senza rete."], ["In 7 lingue", "Spagnolo, inglese, francese, tedesco, italiano, portoghese e polacco."]],
   muestra: 'Ascolta 30 secondi',
   muestraPausa: 'Pausa',
@@ -262,6 +333,16 @@ const it: PortadaTexts = {
   verParadas: "Vedi le tappe",
   ocultarParadas: "Nascondi le tappe",
   region: { cdmx: 'Città del Messico', edomex: 'Stato del Messico', morelos: 'Morelos', yucatan: 'Yucatán' },
+  lema: "Il tuo compagno di viaggio in Messico",
+  aDondeVas: "Dove vai?",
+  guiasTitulo: "Da leggere prima di uscire",
+  audioTitulo: "Da ascoltare sul posto",
+  guiaEtiqueta: "Guida · Lettura",
+  audioguia: "Audioguida",
+  leer: "Leggi",
+  caminoEtiqueta: "In regalo · Audio per il viaggio",
+  caminoTitulo: "In viaggio verso Teotihuacán",
+  caminoTexto: "Ascoltalo in autobus o in Uber: arrivi sapendo cosa vedrai.",
 };
 
 const TEXTOS: Partial<Record<SupportedLanguage, PortadaTexts>> = { es, en, fr, pl, de, pt, it };
