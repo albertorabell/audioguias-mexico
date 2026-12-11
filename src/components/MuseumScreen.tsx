@@ -41,6 +41,7 @@ import { RoutePreviewSheet } from './RoutePreviewSheet';
 import { PrepareVisit } from './PrepareVisit';
 import { RouteListRow, routeCovers } from './RouteListRow';
 import { esCaminata } from '../utils/caminata';
+import { PrimeraParada, elegirPrimeraParada } from './PrimeraParada';
 
 export interface ContinueInfo {
   eyebrow: string;
@@ -256,6 +257,13 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
   const showPass = !hasPass && site.access !== 'code' && site.access !== 'free';
   const price = passPrice(site, currentLanguage, SPEECH_LOCALE[currentLanguage]);
 
+  // «Escucha la primera parada»: la primera del recorrido principal; si es de pago y no hay pase, la primera gratis
+  const candidatasPrimera = useMemo(() => {
+    const primera = mainRoute?.stops.map((st) => pieceById.get(st.piece_id || st.id || '')).find((p) => p && !esCaminata({ piece_id: p.piece_id }));
+    return [primera, ...pieces.filter((p) => p.is_free).sort(byOrder).slice(0, 3), ...[...pieces].sort(byOrder).slice(0, 3)];
+  }, [mainRoute, pieceById, pieces]);
+  const hayPrimera = !continueInfo && !!elegirPrimeraParada(candidatasPrimera, currentLanguage, site.id);
+
   const jumpTo = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   const chip = 'shrink-0 h-10 px-3.5 rounded-full border border-line bg-surface inline-flex items-center gap-1.5 text-ui font-semibold text-ink cursor-pointer active:bg-raised whitespace-nowrap';
   const scrollToBefore = () => document.getElementById('before-visit')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -297,6 +305,7 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
                 {site.badge}
               </p>
             )}
+            {hayPrimera && <PrimeraParada candidatas={candidatasPrimera} siteId={site.id} onOpenPiece={onOpenPiece} />}
             {mainRoute && !continueInfo && (
               <div className="mt-5">
                 <button type="button" id="btn-start-tour" onClick={() => setPreviewRoute(mainRoute)} className="btn-primary w-full">
@@ -307,7 +316,7 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
                 </p>
               </div>
             )}
-            {freePieces.length > 0 && onOpenPiece && !continueInfo && (
+            {freePieces.length > 0 && onOpenPiece && !continueInfo && !hayPrimera && (
               <button
                 type="button"
                 id="btn-try-free"
