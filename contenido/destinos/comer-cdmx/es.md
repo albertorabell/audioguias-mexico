@@ -31,7 +31,7 @@ Ninguna señal garantiza nada. Si tu estómago es sensible, empieza por mercados
 
 ## En la mañana: de las siete a las once
 
-- **[[Tamales]] y [[atole]].** Se venden en puestos de esquina y afuera de las estaciones del Metro, desde muy temprano. Los más comunes son el [[tamal verde]], el [[tamal rojo]], el [[tamal de rajas]] y el [[tamal de dulce]]. Con el tamal se toma un atole o un [[champurrado]].
+- **[[Tamales]] y [[atole]].** Se venden en puestos de esquina y afuera de las estaciones del Metro, desde muy temprano. Los más comunes son el [[tamal verde]], el [[tamal rojo]], el [[tamal de rajas]] y el [[tamal de dulce]]. Con el tamal se toma un [[atole]] o un [[champurrado]].
 - **La [[guajolota]].** Un tamal dentro de un pan. Es el desayuno más rápido y más chilango que hay.
 - **[[Tacos de canasta]] y [[tacos de guisado]].** Los de canasta se preparan de madrugada y se acaban antes de la tarde. Los de guisado vienen en ollas alineadas, y pides señalando la que quieres.
 - **[[Chilaquiles]].** El desayuno de fondas, mercados y cafeterías. Pregunta si los quieres verdes o rojos.

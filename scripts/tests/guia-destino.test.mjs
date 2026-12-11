@@ -108,6 +108,10 @@ test('guías de destino reales: cada idioma tiene cabecera completa, título cor
       const guias = [...v.cuerpo.matchAll(/\{\{guia:([A-Z_]+)\}\}/g)].map((m) => m[1]).join(',');
       const guiasEs = [...versiones.es.cuerpo.matchAll(/\{\{guia:([A-Z_]+)\}\}/g)].map((m) => m[1]).join(',');
       assert.equal(guias, guiasEs, `${d}/${l}: enlaces a audioguías distintos del español`);
+      const r = mdEnHtml(v.cuerpo);
+      const rEs = mdEnHtml(versiones.es.cuerpo);
+      assert.equal(r.glosario.size, rEs.glosario.size, `${d}/${l}: el glosario no tiene los mismos términos que el español`);
+      assert.deepEqual([...r.glosario.keys()].filter((k) => !r.usados.has(k)), [], `${d}/${l}: términos del glosario que no se usan`);
     }
   }
 });
