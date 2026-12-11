@@ -381,3 +381,35 @@ html.sin-copia img {
 
 /* Texto de lectura de la obra: con A+ por encima de 150 % crece solo esto (el resto de la app se queda en 150 %) */
 #piece-text { zoom: var(--lectura, 1); }
+
+/* Portada: tarjetas de guía de lectura, con aspecto de cuaderno (papel con renglones y esquina doblada).
+   Color propio de las guías (tinta de cuaderno), distinto del oro, que es solo del pase. */
+:root {
+  --c-guia-tinta: #e6b980;
+  --c-guia-linea: rgba(230, 185, 128, 0.35);
+}
+.sun {
+  --c-guia-tinta: #8a4f0c;
+  --c-guia-linea: rgba(146, 86, 10, 0.3);
+}
+.guia-papel {
+  background-color: var(--c-surface);
+  background-image: repeating-linear-gradient(0deg, rgba(254, 247, 237, 0.05) 0 1px, transparent 1px 22px);
+  border-color: var(--c-guia-linea);
+}
+.sun .guia-papel {
+  background-color: #fffdf8;
+  background-image: repeating-linear-gradient(0deg, rgba(146, 86, 10, 0.06) 0 1px, transparent 1px 22px);
+}
+.guia-esquina {
+  background: linear-gradient(225deg, var(--c-bg) 50%, var(--c-raised) 50%);
+}
+.sun .guia-esquina {
+  background: linear-gradient(225deg, var(--c-bg) 50%, #eadcc4 50%);
+}
+.guia-tinta {
+  color: var(--c-guia-tinta);
+}
+.guia-pie {
+  border-color: var(--c-guia-linea);
+}

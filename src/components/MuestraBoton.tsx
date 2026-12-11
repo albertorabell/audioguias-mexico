@@ -12,7 +12,8 @@ const IDIOMAS_MUESTRA = ['es', 'en', 'fr', 'pl', 'de', 'pt', 'it'];
  * «▶ Escucha 30 segundos»: 30 s de la Piedra del Sol para probar la voz antes de elegir un sitio.
  * Nunca suena solo: empieza al tocar el botón. Se mide con los mismos eventos que las guías (sitio mna, origen k=portada).
  */
-export const MuestraBoton: React.FC = () => {
+/** `claro`: texto blanco, para ponerlo sobre una foto. */
+export const MuestraBoton: React.FC<{ claro?: boolean }> = ({ claro = false }) => {
   const { currentLanguage } = useLanguage();
   const t = portadaTexts(currentLanguage);
   const lang = IDIOMAS_MUESTRA.includes(currentLanguage) ? currentLanguage : 'es';
@@ -65,7 +66,7 @@ export const MuestraBoton: React.FC = () => {
         {sonando ? <Pause className="w-5 h-5" strokeWidth={2.25} /> : <Play className="w-5 h-5" strokeWidth={2.25} />}
         <span>{sonando ? t.muestraPausa : t.muestra}</span>
       </button>
-      <p className="mt-2 text-cap text-ink-3">{t.muestraDe}</p>
+      <p className={`mt-2 text-cap ${claro ? 'text-white/80' : 'text-ink-3'}`}>{t.muestraDe}</p>
     </div>
   );
 };
