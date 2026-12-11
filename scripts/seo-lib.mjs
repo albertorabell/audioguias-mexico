@@ -478,6 +478,13 @@ a{color:var(--acento)}
 .muestra-btn{display:inline-block;cursor:pointer;background:transparent;color:var(--acento);border:2px solid var(--acento);font:700 1rem system-ui,sans-serif;padding:.65rem 1.25rem;border-radius:999px}
 .muestra-btn[aria-pressed=true]{background:var(--acento);color:#fff}
 ul.otras{list-style:none;padding:0}
+.tabla{overflow-x:auto;margin:1rem 0}
+table{width:100%;border-collapse:collapse;font:.9375rem/1.45 system-ui,sans-serif}
+th,td{text-align:left;vertical-align:top;padding:.5rem .45rem;border-bottom:1px solid var(--linea)}
+th{color:var(--ink2);font-weight:600}
+nav.indice{font:.9375rem system-ui,sans-serif;border:1px solid var(--linea);border-radius:12px;padding:.75rem 1rem;margin:1.5rem 0}
+nav.indice ol{margin:.25rem 0 0}
+nav.indice li{margin:.2rem 0}
 footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--linea);font:.9375rem system-ui,sans-serif;color:var(--ink2)}
 </style>`;
 
@@ -971,6 +978,7 @@ export const HUBS = {
     ]),
   },
   cdmx: {
+    destino: 'cdmx',
     sitios: ['MNA', 'CHAPULTEPEC', 'CENTRO_HISTORICO', 'TEMPLO_MAYOR_CATEDRAL', 'MUSEO_FRIDA_KAHLO', 'COYOACAN', 'BASILICA_GUADALUPE'],
     slugs: por(['que-ver-en-la-ciudad-de-mexico', 'what-to-see-in-mexico-city', 'que-voir-a-mexico', 'co-zobaczyc-w-miescie-meksyk', 'sehenswuerdigkeiten-mexiko-stadt', 'o-que-ver-na-cidade-do-mexico', 'cosa-vedere-a-citta-del-messico']),
     h1: por(['Qué ver en la Ciudad de México: museos y lugares con audioguía', 'What to see in Mexico City: museums and sites with audio guides', 'Que voir à Mexico : musées et lieux avec audioguide', 'Co zobaczyć w Mieście Meksyk: muzea i miejsca z audioprzewodnikiem', 'Sehenswürdigkeiten in Mexiko-Stadt: Museen und Orte mit Audioguide', 'O que ver na Cidade do México: museus e lugares com audioguia', 'Cosa vedere a Città del Messico: musei e luoghi con audioguida']),
@@ -1042,6 +1050,7 @@ const HUB_ETIQUETAS = {
   guias: por(['Las guías', 'The guides', 'Les guides', 'Przewodniki', 'Die Guides', 'Os guias', 'Le guide']),
   planear: por(['Cómo planear tu visita', 'How to plan your visit', 'Comment organiser votre visite', 'Jak zaplanować wizytę', 'So planst du deinen Besuch', 'Como planejar sua visita', 'Come pianificare la visita']),
   faq: por(['Preguntas frecuentes', 'Frequently asked questions', 'Questions fréquentes', 'Najczęściej zadawane pytania', 'Häufige Fragen', 'Perguntas frequentes', 'Domande frequenti']),
+  guiaPractica: por(['aeropuerto, transporte, dinero, salud, seguridad, embajadas y barrios.', 'airport, transport, money, health, safety, embassies and neighbourhoods.', 'aéroport, transports, argent, santé, sécurité, ambassades et quartiers.', 'lotnisko, transport, pieniądze, zdrowie, bezpieczeństwo, ambasady i dzielnice.', 'Flughafen, Verkehr, Geld, Gesundheit, Sicherheit, Botschaften und Viertel.', 'aeroporto, transporte, dinheiro, saúde, segurança, embaixadas e bairros.', 'aeroporto, trasporti, denaro, salute, sicurezza, ambasciate e quartieri.']),
   todas: por(['Ver todas las audioguías', 'See all audio guides', 'Voir tous les audioguides', 'Zobacz wszystkie audioprzewodniki', 'Alle Audioguides ansehen', 'Ver todos os audioguias', 'Vedi tutte le audioguide']),
 };
 
@@ -1085,7 +1094,7 @@ export function detalleDeSitio({ sitio, manifiesto = {}, piezas = [], cfg, lang 
  * detalle = lo que devuelve detalleDeSitio (si falta, la entrada sale solo con nombre y resumen, como antes).
  * idiomas = idiomas en que sale esta página (para hreflang). Si hay menos de 2 entradas no se arma (devuelve null).
  */
-export function armarHub({ hub, lang, idiomas = [lang], entradas = [] }) {
+export function armarHub({ hub, lang, idiomas = [lang], entradas = [], guia = null }) {
   if (entradas.length < 2) return null;
   const url = `${DOMINIO}${direccionHub(hub, lang)}`;
   const titulo = hub.titulo[lang];
@@ -1133,7 +1142,7 @@ export function armarHub({ hub, lang, idiomas = [lang], entradas = [] }) {
 <p>${esc(hub.intro[lang])}</p>
 <h2>${esc(HUB_ETIQUETAS.guias[lang])}</h2>
 ${entradas.map(ficha).join('\n')}
-${hub.editorial?.[lang] ? `<h2>${esc(HUB_ETIQUETAS.planear[lang])}</h2>\n${textoEnHtml(hub.editorial[lang])}\n` : ''}${preguntas.length ? `<h2>${esc(HUB_ETIQUETAS.faq[lang])}</h2>\n<dl class="faq">${preguntas.map(([q, a]) => `<dt><strong>${esc(q)}</strong></dt><dd>${esc(a)}</dd>`).join('')}</dl>` : ''}
+${hub.editorial?.[lang] || guia ? `<h2>${esc(HUB_ETIQUETAS.planear[lang])}</h2>\n${hub.editorial?.[lang] ? `${textoEnHtml(hub.editorial[lang])}\n` : ''}${guia ? `<p><a href="${esc(guia.url)}"><strong>${esc(guia.nombre)}</strong></a>: ${esc(HUB_ETIQUETAS.guiaPractica[lang])}</p>\n` : ''}` : ''}${preguntas.length ? `<h2>${esc(HUB_ETIQUETAS.faq[lang])}</h2>\n<dl class="faq">${preguntas.map(([q, a]) => `<dt><strong>${esc(q)}</strong></dt><dd>${esc(a)}</dd>`).join('')}</dl>` : ''}
 <p class="cta"><a class="boton" href="/">${esc(HUB_ETIQUETAS.todas[lang])}</a></p>`;
   const html = plantilla({ lang, titulo, descripcion, url, hreflang, portada: '', jsonld, selector, cuerpo, pie: T[lang].pie });
   return { html, url, titulo, descripcion };
@@ -1379,4 +1388,127 @@ export function armarPortadaIdioma({ lang, sitios = [], hubs = [], idiomas = IDI
   }).replace(/</g, '\\u003c');
   const html = plantilla({ lang, titulo: t.titulo, descripcion: t.desc, url, hreflang: hreflangPortadas(idiomas), portada, jsonld, selector, cuerpo: contenidoPortada({ lang, sitios, hubs, idiomas }), pie: T[lang].pie });
   return { html, url, titulo: t.titulo, descripcion: t.desc };
+}
+
+// ───────────── Guías de destino (páginas editoriales: contenido/destinos/<destino>/<idioma>.md) ─────────────
+// Formato: cabecera entre «---» con slug, titulo, descripcion, h1, lead y revisado; luego un Markdown sencillo:
+// «## » y «### » títulos, párrafos, listas «- » y «1. », tablas con «|», **negritas**, [texto](https://…) y
+// {{guia:SITIO}}, que se vuelve un enlace a la audioguía de ese sitio en el mismo idioma (o su nombre, sin enlace, si no existe).
+
+/** Separa la cabecera (clave: valor) del cuerpo. */
+export function leerGuiaDestino(texto) {
+  const m = String(texto).replace(/\r\n/g, '\n').match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  if (!m) throw new Error('guía de destino sin cabecera «---»');
+  const meta = {};
+  for (const linea of m[1].split('\n')) {
+    const i = linea.indexOf(':');
+    if (i > 0) meta[linea.slice(0, i).trim()] = linea.slice(i + 1).trim();
+  }
+  for (const k of ['slug', 'titulo', 'descripcion', 'h1']) if (!meta[k]) throw new Error(`guía de destino sin «${k}»`);
+  return { meta, cuerpo: m[2].trim() };
+}
+
+/** Texto en línea: escapa y luego aplica **negritas**, \* literal, [enlaces](https://…) y {{guia:ID}}. */
+function enLinea(texto, enlaceGuia) {
+  const marcas = [];
+  const guardar = (html) => `\u0000${marcas.push(html) - 1}\u0000`;
+  let t = String(texto).replace(/\{\{guia:([A-Z_]+)\}\}/g, (_, id) => {
+    const g = enlaceGuia ? enlaceGuia(id) : null;
+    return guardar(g ? (g.url ? `<a href="${esc(g.url)}">${esc(g.nombre)}</a>` : esc(g.nombre)) : '');
+  });
+  t = t.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g, (_, txt, url) => guardar(`<a href="${esc(url)}">${esc(txt)}</a>`));
+  t = esc(t).replace(/\\\*/g, '&#42;').replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  return t.replace(/\u0000(\d+)\u0000/g, (_, n) => marcas[Number(n)]);
+}
+
+/** Markdown sencillo a HTML. Devuelve { html, indice: [{ id, texto }] } con los títulos «## ». */
+export function mdEnHtml(md, { enlaceGuia } = {}) {
+  const lineas = String(md).replace(/\r\n/g, '\n').split('\n');
+  const out = [];
+  const indice = [];
+  const usados = new Set();
+  let i = 0;
+  const celdas = (l) => l.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+  while (i < lineas.length) {
+    const l = lineas[i];
+    if (!l.trim()) { i++; continue; }
+    let m;
+    if ((m = l.match(/^(#{2,3})\s+(.+)$/))) {
+      const nivel = m[1].length;
+      const texto = m[2].trim();
+      if (nivel === 2) {
+        let id = slugificar(texto) || `seccion-${indice.length + 1}`;
+        while (usados.has(id)) id += '-2';
+        usados.add(id);
+        indice.push({ id, texto });
+        out.push(`<h2 id="${id}">${enLinea(texto, enlaceGuia)}</h2>`);
+      } else out.push(`<h3>${enLinea(texto, enlaceGuia)}</h3>`);
+      i++;
+    } else if (/^\s*\|/.test(l)) {
+      const filas = [];
+      while (i < lineas.length && /^\s*\|/.test(lineas[i])) filas.push(lineas[i++]);
+      const cab = celdas(filas[0]);
+      const datos = filas.slice(1).filter((f) => !/^\s*\|?\s*:?-{3,}/.test(f)).map(celdas);
+      out.push(`<div class="tabla"><table>\n<thead><tr>${cab.map((c) => `<th scope="col">${enLinea(c, enlaceGuia)}</th>`).join('')}</tr></thead>\n<tbody>\n${datos.map((f) => `<tr>${cab.map((_, j) => `<td>${enLinea(f[j] || '', enlaceGuia)}</td>`).join('')}</tr>`).join('\n')}\n</tbody></table></div>`);
+    } else if (/^\s*(-|\d+\.)\s+/.test(l)) {
+      const ordenada = /^\s*\d+\./.test(l);
+      const items = [];
+      while (i < lineas.length && /^\s*(-|\d+\.)\s+/.test(lineas[i])) items.push(lineas[i++].replace(/^\s*(-|\d+\.)\s+/, ''));
+      const tag = ordenada ? 'ol' : 'ul';
+      out.push(`<${tag}>\n${items.map((it) => `<li>${enLinea(it, enlaceGuia)}</li>`).join('\n')}\n</${tag}>`);
+    } else {
+      const parrafo = [];
+      while (i < lineas.length && lineas[i].trim() && !/^(#{2,3}\s|\s*\||\s*(-|\d+\.)\s+)/.test(lineas[i])) parrafo.push(lineas[i++].trim());
+      out.push(`<p>${enLinea(parrafo.join(' '), enlaceGuia)}</p>`);
+    }
+  }
+  return { html: out.join('\n'), indice };
+}
+
+const DESTINO_ETIQUETAS = {
+  indice: por(['En esta guía', 'In this guide', 'Dans ce guide', 'W tym przewodniku', 'In diesem Guide', 'Neste guia', 'In questa guida']),
+  inicio: por(['Inicio', 'Home', 'Accueil', 'Strona główna', 'Startseite', 'Início', 'Home']),
+};
+
+/** Dirección de una guía de destino en un idioma. */
+export const direccionDestino = (meta, lang) => `${RUTA[lang]}${meta.slug}/`;
+
+/**
+ * Página de una guía de destino. versiones = { lang: { meta, cuerpo } } (todas las que existen, para hreflang).
+ * enlaceGuia(id) → { nombre, url } de una audioguía en este idioma. hub = { nombre, url } de la página agrupada de la ciudad (opcional).
+ */
+export function armarGuiaDestino({ lang, versiones, enlaceGuia, hub = null }) {
+  const { meta, cuerpo } = versiones[lang];
+  const url = `${DOMINIO}${direccionDestino(meta, lang)}`;
+  const idiomas = L.filter((l) => versiones[l]);
+  const alternativas = idiomas.map((l) => ({ l, href: `${DOMINIO}${direccionDestino(versiones[l].meta, l)}` }));
+  const hreflang = [...alternativas.map((a) => `<link rel="alternate" hreflang="${a.l}" href="${a.href}">`), `<link rel="alternate" hreflang="x-default" href="${alternativas.find((a) => a.l === 'es')?.href || url}">`].join('\n');
+  const selector = idiomas.length > 1 ? `<nav class="idiomas" data-nosnippet aria-label="Idioma">${alternativas.map((a) => (a.l === lang ? `<span aria-current="true">${a.l.toUpperCase()}</span>` : `<a href="${a.href}" hreflang="${a.l}" lang="${a.l}">${a.l.toUpperCase()}</a>`)).join('')}</nav>` : '';
+  const { html, indice } = mdEnHtml(cuerpo, { enlaceGuia });
+  const descripcion = elegirCompleta([meta.descripcion]);
+  const migas = [{ name: 'Xolotli', item: `${DOMINIO}${lang === 'es' ? '/' : `/${lang}/`}` }];
+  if (hub) migas.push({ name: hub.nombre, item: `${DOMINIO}${hub.url}` });
+  migas.push({ name: meta.h1, item: url });
+  const jsonld = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Article',
+        '@id': `${url}#guia`,
+        mainEntityOfPage: url,
+        headline: meta.titulo,
+        description: descripcion,
+        inLanguage: lang,
+        ...(meta.fecha ? { dateModified: meta.fecha } : {}),
+        author: { '@type': 'Organization', name: 'Xolotli', url: `${DOMINIO}/` },
+        publisher: { '@type': 'Organization', name: 'Xolotli', url: `${DOMINIO}/`, logo: { '@type': 'ImageObject', url: `${DOMINIO}/pwa-512x512.png` } },
+        image: `${DOMINIO}/og/${ogNombre(url)}`,
+      },
+      { '@type': 'BreadcrumbList', itemListElement: migas.map((m, i) => ({ '@type': 'ListItem', position: i + 1, ...m })) },
+    ],
+  }).replace(/</g, '\\u003c');
+  const cuerpoHtml = `<h1>${esc(meta.h1)}</h1>
+${meta.lead ? `<p class="lead">${esc(meta.lead)}</p>\n` : ''}${meta.revisado ? `<p class="nota">${esc(meta.revisado)}</p>\n` : ''}${indice.length > 2 ? `<nav class="indice" aria-label="${esc(DESTINO_ETIQUETAS.indice[lang])}"><strong>${esc(DESTINO_ETIQUETAS.indice[lang])}</strong>\n<ol>${indice.map((h) => `<li><a href="#${h.id}">${esc(h.texto)}</a></li>`).join('')}</ol></nav>\n` : ''}${html}
+${hub ? `<p class="nota"><a href="${esc(hub.url)}">${esc(hub.nombre)}</a></p>\n` : ''}<p class="cta"><a class="boton" href="${lang === 'es' ? '/' : `/${lang}/`}">${esc(HUB_ETIQUETAS.todas[lang])}</a></p>`;
+  return { html: plantilla({ lang, titulo: meta.titulo, descripcion, url, hreflang, portada: '', jsonld, selector, cuerpo: cuerpoHtml, pie: T[lang].pie }), url, titulo: meta.titulo, descripcion, idiomas };
 }

@@ -7,7 +7,7 @@ import { hacerOg, ogNombre } from './og-lib.mjs';
 import path from 'node:path';
 import { TERMS, TERMS_UPDATED } from '../src/i18n/terminos.js';
 import { PRIVACY } from '../src/i18n/privacidad.js';
-import { PAGINAS, IDIOMAS, DOMINIO, detalleDeSitio, armarPagina, armarSitemap, direccion, idiomaDisponible, armarPiezaPagina, piezaPublicable, direccionPieza, tituloDePieza, clipDe, armarLlms, armarMapaGuias, ajustes, HUBS, armarHub, direccionHub, recortar, OG_LEMA, armarPortadaEstatica, inyectarPortada, armarPortadaIdioma, hreflangPortadas, direccionPortada } from './seo-lib.mjs';
+import { PAGINAS, IDIOMAS, DOMINIO, detalleDeSitio, armarPagina, armarSitemap, direccion, idiomaDisponible, armarPiezaPagina, piezaPublicable, direccionPieza, tituloDePieza, clipDe, armarLlms, armarMapaGuias, ajustes, HUBS, armarHub, direccionHub, leerGuiaDestino, armarGuiaDestino, direccionDestino, recortar, OG_LEMA, armarPortadaEstatica, inyectarPortada, armarPortadaIdioma, hreflangPortadas, direccionPortada } from './seo-lib.mjs';
 
 const DIST = path.resolve(process.argv[2] || 'dist');
 const leer = (rel) => JSON.parse(fs.readFileSync(path.join(DIST, rel), 'utf-8'));
@@ -176,17 +176,52 @@ for (const h of hechas) {
   }
 }
 
+// Guías de destino (contenido/destinos/<destino>/<idioma>.md): se leen antes de las páginas agrupadas para enlazarlas desde ahí
+const DESTINOS_DIR = path.resolve('contenido/destinos');
+const destinos = {};
+if (fs.existsSync(DESTINOS_DIR)) {
+  for (const d of fs.readdirSync(DESTINOS_DIR)) {
+    const versiones = {};
+    for (const l of IDIOMAS) {
+      const f = path.join(DESTINOS_DIR, d, `${l}.md`);
+      if (fs.existsSync(f)) versiones[l] = leerGuiaDestino(fs.readFileSync(f, 'utf-8'));
+    }
+    if (versiones.es) destinos[d] = versiones;
+  }
+}
+const nombreEnIdioma = (o, l) => (l === 'es' ? o.sitio.name : o.sitio[`name_${l}`]) || o.sitio.name;
+const enlaceGuiaEn = (lang) => (id) => {
+  const o = hechas.find((h) => h.id === id);
+  if (!o) return null;
+  return { nombre: nombreEnIdioma(o, lang), url: o.idiomas.includes(lang) ? direccion(o.cfg.slugs[lang], lang) : '' };
+};
+
 // Páginas agrupadas por tema
 for (const hub of Object.values(HUBS)) {
   const idiomas = idiomasHub(hub);
   const g = [];
   for (const lang of idiomas) {
-    const r = armarHub({ hub, lang, idiomas, entradas: entradasHub(hub, lang) });
+    const guiaDestino = hub.destino && destinos[hub.destino]?.[lang] ? { nombre: destinos[hub.destino][lang].meta.h1, url: direccionDestino(destinos[hub.destino][lang].meta, lang) } : null;
+    const r = armarHub({ hub, lang, idiomas, entradas: entradasHub(hub, lang), guia: guiaDestino });
     if (!r) continue;
     escribir(direccionHub(hub, lang), r.html);
     pedirOg(r.url, hub.h1[lang] || hub.h1.es, OG_LEMA[lang], hechas.find((o) => hub.sitios.includes(o.id) && o.portada)?.portada);
     g.push({ lang, url: r.url });
     console.log(`SEO: ${r.url} (agrupada)`);
+  }
+  if (g.length) grupos.push(g);
+}
+
+for (const [d, versiones] of Object.entries(destinos)) {
+  const hub = Object.values(HUBS).find((h) => h.destino === d);
+  const g = [];
+  for (const lang of IDIOMAS.filter((l) => versiones[l])) {
+    const hubLink = hub && idiomasHub(hub).includes(lang) ? { nombre: hub.h1[lang], url: direccionHub(hub, lang) } : null;
+    const r = armarGuiaDestino({ lang, versiones, enlaceGuia: enlaceGuiaEn(lang), hub: hubLink });
+    escribir(direccionDestino(versiones[lang].meta, lang), r.html);
+    pedirOg(r.url, versiones[lang].meta.h1, OG_LEMA[lang], hechas.find((o) => o.portada && hub?.sitios.includes(o.id))?.portada);
+    g.push({ lang, url: r.url });
+    console.log(`SEO: ${r.url} (guía de destino)`);
   }
   if (g.length) grupos.push(g);
 }
