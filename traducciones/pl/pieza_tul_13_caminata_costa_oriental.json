@@ -1,0 +1,54 @@
+{
+  "id": "tul_13_caminata_costa_oriental",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3289d07a351900d2",
+      "texto": "Spacer: jak budowano na Wschodnim Wybrzeżu"
+    },
+    "frase_gancho": {
+      "hash": "22cae7468273d4b8",
+      "texto": "Płaskie dachy, malowane ściany i prawie ani śladu sklepienia."
+    },
+    "puente_narrativo": {
+      "hash": "696dc4c90e670078",
+      "texto": "Jesteś już na ulicy pałaców. Pierwszy z nich jest największy w Tulum."
+    },
+    "guion_corto": {
+      "hash": "bd0bd74f6fc9005b",
+      "texto": "To jest spacer. Idź ścieżką w stronę ulicy pałaców i przyglądaj się budynkom, które mijasz. Łączy je pewne podobieństwo. Są małe, mają płaskie dachy, gzymsy w górnej części i nisze nad drzwiami. Wiele z nich ma nieco pochyłe mury. W tysiąc dziewięćset dwudziestym czwartym roku archeolog Samuel Lothrop nazwał ten sposób budowania stylem Wschodniego Wybrzeża. Dawni odkrywcy uważali go za toporny, bo kamienie są źle ociosane. Ale tych kamieni nigdy nie było widać. Wszystko pokrywał stiuk i było pomalowane na kolorowo. Ponadto miasto podąża za linią wybrzeża: jego główne budynki są obrócone mniej więcej tak samo jak linia brzegowa. Gdy dojdziesz do długiego pałacu z kolumnami, włącz kolejny przystanek."
+    },
+    "guion_largo": {
+      "hash": "0d66d9cabf0a37b3",
+      "texto": "To jest spacer. Idź ścieżką na zachód, w stronę ulicy pałaców, i przyglądaj się budynkom w miarę jak idziesz.\n\nJeśli przyjeżdżasz z Chichén Itzá albo z Uxmal, Tulum może ci się wydać małe i proste. Nie ma tu ogromnych piramid ani fasad z kamienia rzeźbionego jak koronka. Ale tutaj budowano inaczej, kierując się innymi priorytetami. Ten sposób budowania nazywa się stylem Wschodniego Wybrzeża.\n\nNazwę zaproponował amerykański archeolog Samuel Lothrop w tysiąc dziewięćset dwudziestym czwartym roku, w swojej książce o Tulum. Lothrop należał do wypraw Instytucji Carnegie, które badały to wybrzeże na początku dwudziestego wieku.\n\nZwróć uwagę na cechy tego stylu. Budynki są małe, niemal w skali człowieka. Wiele z nich ma płaski dach, zrobiony z drewnianych belek pokrytych kamieniem i zaprawą. Sklepienie Majów, ten dach w kształcie trójkąta, tak typowy dla innych miast, pojawia się rzadko. W górnej części fasad biegną poziome gzymsy. Nad drzwiami są nisze, w wielu z nich widać postać Zstępującego Boga. A kilka ścian jest lekko pochylonych na zewnątrz.\n\nPrzez długi czas odkrywcy twierdzili, że te budowle są toporne. Kamienie są źle ociosane, a ściany nie są całkiem proste. Ta krytyka jednak o czymś zapomina. Tych kamieni nigdy nie było widać. Wszystko pokrywała gruba warstwa stiuku, wygładzona i pomalowana. Liczyła się powierzchnia: kolory, stiukowe reliefy i malowidła ścienne. Kamień był tylko podporą.\n\nPomyśl o tym jak o dzisiejszym domu. Nikt nie ocenia domu po cegłach, które znajdują się pod tynkiem i farbą.\n\nStyl wyjaśnia również epoka. Według Narodowego Instytutu Antropologii i Historii (INAH) ludność Tulum zaczęła rosnąć od roku tysiąc dwusetnego. Większość prac budowlanych rozpoczęła się około roku tysiąc czterechsetnego. Było to miasto, które budowało szybko, dla elity kupców i kapłanów, w świecie małych władztw.\n\nJest jeszcze jeden szczegół, który niewielu zauważa. Archeoastronomowie zmierzyli orientację głównych budynków Tulum. Prawie wszystkie są obrócone o około dwadzieścia jeden stopni, praktycznie tak samo jak linia wybrzeża. Miasta nie wytyczono według stron świata, lecz według morza. Tylko nieliczne budynki odbiegają od tej reguły i właśnie dlatego zwracają uwagę. Jeden z nich stoi przy ulicy, do której zmierzasz.\n\nOstatnia myśl. Styl Wschodniego Wybrzeża nie jest wyłączną cechą Tulum. Znajdziesz go w sąsiednich miejscach, takich jak Tancah, Xelhá, El Meco czy San Gervasio na Cozumel. Tak budowano w całym regionie, który łączyło morze.\n\nPodczas spaceru szukaj tych cech w mijanych budynkach: płaski dach, gzymsy u góry, nisza nad drzwiami, pochyłe mury. Po kilku minutach będziesz je rozpoznawać bez wysiłku.\n\nGdy staniesz przed długim pałacem z kolumnami przy wejściu, włącz kolejny przystanek."
+    },
+    "retos_observacion": {
+      "hash": "3d3d3648d9146ef4",
+      "texto": [
+        "Znajdź płaski dach",
+        "Poszukaj poziomego gzymsu w górnej części fasady",
+        "Znajdź niszę nad drzwiami"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c4bc6921fd7cdbde",
+      "texto": {
+        "Estilo": "Wschodnie Wybrzeże",
+        "Nombre propuesto por": "Samuel Lothrop, tysiąc dziewięćset dwudziesty czwarty rok",
+        "Época de mayor construcción": "około roku tysiąc czterechsetnego",
+        "Orientación de los edificios principales": "około dwudziestu jeden stopni, prawie tak samo jak wybrzeże"
+      }
+    },
+    "faq_mito": {
+      "hash": "7415458d5432d4c3",
+      "texto": {
+        "pregunta": "Dlaczego budynki w Tulum wyglądają tak prosto?",
+        "respuesta": "Ponieważ pokrywał je malowany stiuk; to, co widzimy dzisiaj, to konstrukcja, a nie wykończenie."
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "tul_17_frescos_fachada",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3f4838832fc572bf",
+      "texto": "Świątynia Fresków: kwietna góra"
+    },
+    "frase_gancho": {
+      "hash": "3900f66a366f38d6",
+      "texto": "Spójrz na fasadę: ma czerwone dłonie i twarze starców w narożnikach."
+    },
+    "puente_narrativo": {
+      "hash": "b31510d5a217df75",
+      "texto": "Zostań przed świątynią. Na następnym przystanku zajrzymy do środka, do malowideł ściennych."
+    },
+    "guion_corto": {
+      "hash": "fb0cf826a4817293",
+      "texto": "To jest Świątynia Fresków, budowla z najsłynniejszymi malowidłami w Tulum. Ma dwie kondygnacje. Na dole galeria z kolumnami otacza wewnętrzną komnatę. Na górze znajduje się mniejsza świątynia. Spójrz na narożniki parteru. Są tam wielkie twarze ze stiuku, ze zmarszczkami i wyraźnie zaznaczonymi oczami, które wielu badaczy utożsamia ze starym bogiem. Poszukaj teraz na fasadzie odcisków dłoni pomalowanych na czerwono. Ktoś oparł o mur dłoń umoczoną w farbie, całe wieki temu. Nad wejściem, w niszy, znów pojawia się Zstępujący Bóg. Według archeologa Karla Taube cała budowla przedstawia kwietną górę, raj słońca i przodków. W środku są malowidła ścienne; poznasz je na następnym przystanku."
+    },
+    "guion_largo": {
+      "hash": "56c9bb97922f1629",
+      "texto": "Ta budowla ma coś, co odróżnia ją od wszystkich innych w Tulum: dwie kondygnacje. Na dole galeria z kolumnami otacza wewnętrzną komnatę. Wyżej, na dachu pierwszej części, wznosi się mniejsza świątynia.\n\nNie zbudowano jej tak od początku. Podobnie jak Zamek, rosła etapami. Najpierw powstała wewnętrzna komnata, sanktuarium z malowidłami. Potem dodano zewnętrzną galerię z kolumnami, która ją otoczyła i chroniła. Dlatego najstarsze malowidła znalazły się w środku, lepiej osłonięte przed słońcem i solą.\n\nTeraz spójrz na narożniki parteru. Są tam wielkie twarze wymodelowane w stiuku. Mają zmarszczki, wyraźnie zaznaczone oczy i usta, które wyglądają na bezzębne. Wielu badaczy utożsamia je ze starym bogiem, być może z Itzamná, mądrym stwórcą Majów. Ich położenie w narożnikach ma sens: dzięki temu było je widać z dwóch stron ulicy.\n\nPoszukaj teraz na fasadzie czerwonych plam w kształcie dłoni. To odciski ludzkich dłoni, odbite na stiuku. Miniprzewodnik Narodowego Instytutu Antropologii i Historii (INAH) wymienia je jako jedną z cech tej świątyni. Ktoś oparł o ścianę dłoń umoczoną w czerwonej farbie, całe wieki temu.\n\nDlaczego? Nie wiemy tego na pewno. W wielu kulturach dłoń na murze jest podpisem, śladem kogoś, kto w czymś uczestniczył. Może to być ofiara, sposób dotknięcia tego, co święte, albo pozostawienie świadectwa ceremonii. To jeden z najbardziej ludzkich szczegółów w całym Tulum.\n\nNad głównym wejściem, w niszy, znów pojawia się Zstępujący Bóg. Na tym etapie rozpoznajesz go już bez wysiłku.\n\nTeraz sens całości. Archeolog Karl Taube zaproponował w dwa tysiące dziesiątym roku pomysł, za którym poszło wielu badaczy. Według niego scena namalowana w tej świątyni przedstawia kwietną górę. W myśli mezoamerykańskiej kwietna góra jest rajskim miejscem, pełnym kwiatów i wody. Wiąże się ze słońcem, ze wschodem i z przodkami. To miejsce, z którego przychodzi życie i dokąd udają się znamienici zmarli.\n\nPomyśl, gdzie leży Tulum: na wschodnim krańcu Meksyku, naprzeciw morza, nad którym wschodzi słońce. Świątynia, która maluje raj wschodu, w mieście zwanym świtem. Wszystko do siebie pasuje.\n\nTa budowla jest badana i fotografowana od dziewiętnastego wieku. Stephens i Catherwood ją rysowali. Wyprawy Instytucji Carnegie udokumentowały ją na początku dwudziestego wieku. I do dziś nie przestaje zaskakiwać tych, którzy ją badają.\n\nMalowidła, które widzisz dzisiaj, to tylko część tego, co było. Fasady również były malowane, w barwach, które słońce i sól dawno zatarły. Wyobraź sobie tę świątynię w całości, lśniącą przy głównej ulicy.\n\nPodejdź do liny i wypatruj ciemności wnętrza. Tam, na ścianach pierwotnej komnaty, są malowidła. Na następnym przystanku opowiem ci, co mówią i dlaczego pojawia się na nich bóg o psich rysach."
+    },
+    "retos_observacion": {
+      "hash": "666ca9c439ae76ae",
+      "texto": [
+        "Znajdź twarz ze stiuku w narożniku",
+        "Poszukaj czerwonego odcisku dłoni na fasadzie",
+        "Rozróżnij dolną kondygnację i świątynię na górze"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e4f38cd429772e29",
+      "texto": {
+        "Budowla": "Budowla szesnasta, Świątynia Fresków",
+        "Kondygnacje": "dwie",
+        "Cechy fasady": "maszkarony w narożnikach, odciski czerwonych dłoni i nisza z Zstępującym Bogiem",
+        "Interpretacja Karla Taube": "kwietna góra"
+      }
+    },
+    "faq_mito": {
+      "hash": "eca81aae6c12f88c",
+      "texto": {
+        "pregunta": "Czy czerwone dłonie namalowali archeolodzy albo jakiś współczesny zwiedzający?",
+        "respuesta": "Nie. To dawne odciski, które ktoś zostawił na stiuku w czasach przedhiszpańskich."
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "tul_02_caminata_selva",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d10010a9d561ba18",
+      "texto": "Spacer: miasto, którego nie widzisz"
+    },
+    "frase_gancho": {
+      "hash": "8793d021fb80a59a",
+      "texto": "Pod tą dżunglą mieszkała większość mieszkańców Zamá."
+    },
+    "puente_narrativo": {
+      "hash": "2ab1f64a14322698",
+      "texto": "Stoisz już przed murem obronnym. Zanim go przekroczysz, zwróć uwagę, jak wąskie jest przejście."
+    },
+    "guion_corto": {
+      "hash": "28a2a272c4e63793",
+      "texto": "To jest spacer. Nie musisz się zatrzymywać. Idź ścieżką w stronę muru obronnego i słuchaj. Idąc, pomyśl, że te zarośla nie zawsze były puste. Mieszkała tu większość mieszkańców Zamá: rybacy, tragarze, rolnicy, rzemieślnicy. Ich domy były zbudowane z materiałów nietrwałych, dlatego prawie nic się nie zachowało. Był nawet drugi, większy mur, który otaczał tę dzielnicę domów. Dziś cały ten teren jest obszarem chronionym. Park Narodowy Tulum istnieje od roku tysiąc dziewięćset osiemdziesiątego pierwszego. Dziś Park Jaguara obejmuje prawie trzy tysiące hektarów dżungli, namorzynów i plaży. Idź spokojnie i szukaj cienia. Gdy staniesz przed kamiennym murem, włącz kolejny przystanek."
+    },
+    "guion_largo": {
+      "hash": "79d758dae1fa1f80",
+      "texto": "To jest spacer. Nie musisz się zatrzymywać. Idź ścieżką w stronę muru obronnego i pozwól, by audio ci towarzyszyło.\n\nRozejrzyj się dookoła. Widzisz niski las tropikalny, cienkie drzewa, wapień wyłaniający się spomiędzy ziemi. Wygląda jak krajobraz bez historii. Ale nią nie jest.\n\nOkoło sześciuset lat temu mieszkała tu większość mieszkańców Zamá. Za murem obronnym stały świątynie i domy możnych. Ale ci, którzy łowili ryby, przenosili kanoe, uprawiali ziemię, tkali i gotowali, mieszkali po tej stronie. Ich domy były zrobione z drewna, liści palmy i gliny, materiałów, które nie wytrzymują wieków deszczu. Dlatego na pierwszy rzut oka prawie nie ma śladów.\n\nJest pewien fakt, który zna niewiele osób. Tulum nie miało tylko jednego muru. Oprócz tego, przez który przejdziesz, był drugi, szerszy, który otaczał tę dzielnicę domów. I jeszcze jeden, na południu. Czyli miasto chroniło się warstwami. Najpierw dzielnica, potem centrum.\n\nWyobraź sobie, jak wyglądał wtedy spacer w tym miejscu. Zapach dymu z drewna i ryb. Odgłosy ludzi przy pracy. Ścieżki, które schodziły w stronę morza, i inne, które wiodły w głąb lądu, ku miastom takim jak Cobá.\n\nCztery kilometry na północ stąd leży Tancah, starsze stanowisko, z własnymi malowidłami ściennymi. Niektórzy archeolodzy sądzą, że Tulum powstało jako osada zależna od tego miejsca. Z czasem mały sąsiad stał się najważniejszy.\n\nGdy Hiszpanie przybyli na to wybrzeże, port wciąż tętnił życiem. W ciągu kilku dziesięcioleci liczba mieszkańców gwałtownie spadła, a zarośla znów wszystko pokryły.\n\nDziś ta dżungla jest chroniona i to również część jej historii. W roku tysiąc dziewięćset osiemdziesiątym pierwszym ustanowiono Park Narodowy Tulum. Dwanaście lat później, w roku tysiąc dziewięćset dziewięćdziesiątym trzecim, ogłoszono strefę zabytków archeologicznych Tulum i Tancah. A w ostatnich latach wszystko znalazło się w obrębie Parku Jaguara, który obejmuje prawie trzy tysiące hektarów.\n\nTen park chroni dżunglę, namorzyny, wydmy i plażę. Między majem a październikiem na plażach tego wybrzeża gniazdują żółwie morskie. Dlatego czasem zamykają niektóre zejścia do morza. To nie kaprys: to pora gniazdowania.\n\nIdąc, zwróć uwagę na jedną rzecz. Wszędzie zobaczysz białą skałę, tuż przy ziemi. To ten sam wapień, z którego zbudowano miasto. Pod nim płynie woda. Na tym półwyspie prawie nie ma rzek na powierzchni. Woda wędruje pod ziemią, przez jaskinie i cenoty. Dalej zobaczysz dom zbudowany dokładnie nad jednym z nich.\n\nPraktyczna rada. Napij się wody teraz, zanim wejdziesz. Wewnątrz muru obronnego jest bardzo mało cienia, a słońce odbija się od jasnego kamienia.\n\nIdź we własnym tempie. Gdy staniesz przed kamiennym murem i jego wąskim przejściem, włącz kolejny przystanek."
+    },
+    "retos_observacion": {
+      "hash": "2de82e31066db9ec",
+      "texto": [
+        "Poszukaj wapienia wystającego z ziemi na ścieżce",
+        "Sprawdź, czy dostrzeżesz jakąś iguanę albo ptaka o długim ogonie"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea0d00e5278a50fb",
+      "texto": {
+        "Park Narodowy Tulum": "ustanowiony dwudziestego trzeciego kwietnia tysiąc dziewięćset osiemdziesiątego pierwszego roku",
+        "Strefa Zabytków Tulum-Tancah": "grudzień tysiąc dziewięćset dziewięćdziesiątego trzeciego roku",
+        "Park Jaguara": "dwa tysiące dziewięćset trzynaście hektarów"
+      }
+    },
+    "faq_mito": {
+      "hash": "e684b519ae8c6485",
+      "texto": {
+        "pregunta": "Czy wszyscy mieszkali za murem obronnym?",
+        "respuesta": "Nie. Wewnątrz mieszkała elita; większość mieszkała na zewnątrz, w domach, które się nie zachowały."
+      }
+    }
+  }
+}

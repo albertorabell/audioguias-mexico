@@ -1,0 +1,54 @@
+{
+  "id": "tul_05_templo_viento",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a5d1865af80aceac",
+      "texto": "Świątynia Wiatru"
+    },
+    "frase_gancho": {
+      "hash": "77041e879735ce51",
+      "texto": "Nie gwizdała na huragany. Jej sekret kryje się w narożnikach."
+    },
+    "puente_narrativo": {
+      "hash": "d157cdad8acaf56a",
+      "texto": "Spuść wzrok na małą plażę u stóp świątyni. Była bramą miasta w stronę morza."
+    },
+    "guion_corto": {
+      "hash": "5389b155ae097976",
+      "texto": "Mówi się, że ta świątynia gwizdała, gdy zbliżał się huragan, niczym alarm dla miasta. To piękna historia, ale żaden dowód archeologiczny jej nie potwierdza. To, co wiadomo na pewno, kryje się w jej formie. Spójrz na narożniki podstawy: nie są proste, są zaokrąglone. W Mezoameryce budowle okrągłe lub o miękkich narożnikach kojarzono z bogiem wiatru. Tutaj tym bogiem był Kukulcán, Wąż Pierzasty, w roli wiatru, który zamiata drogę deszczowi. Świątynia jest niewielka, ma kwadratowy plan i wznosi się na skale, nad zatoczką. Przed jej wejściem stoi sześć miniaturowych świątyń. Uważa się, że służyły do składania ofiar, jak małe ołtarze, przy których prosiło się o dobrą pogodę i szczęśliwą podróż."
+    },
+    "guion_largo": {
+      "hash": "e7e434f4b60b82b1",
+      "texto": "Jest pewna historia, którą powtarza się podczas wielu wycieczek. Mówi ona, że ta świątynia działała jak alarm. Kiedy zbliżał się huragan, wiatr przechodził przez jej otwory i wydawał gwizd, który ostrzegał miasto. Brzmi świetnie. Ale nie ma żadnych archeologicznych dowodów na taki mechanizm. To współczesna legenda.\n\nTo, co wiadomo na pewno, jest ciekawsze. Zacznijmy od imienia boga. Kukulcán znaczy Wąż Pierzasty w języku Majów jukatańskich. To ta sama istota, od której imienia pochodzi nazwa wielkiej piramidy w Chichén Itzá. A teraz spójrz na podstawę świątyni. Jej narożniki nie są kątami prostymi: są zaokrąglone. Narodowy Instytut Antropologii i Historii (INAH) wiąże ten budynek z Kukulcánem w jego aspekcie boga wiatru.\n\nW środkowym Meksyku ten sam bóg nazywał się Ehécatl i był jedną z postaci Quetzalcóatla, Węża Pierzastego. Jego świątynie bywały okrągłe. Pomysł był prosty: wiatr nie uderza w narożniki, tylko je omija. Budowla bez krawędzi była dla niego odpowiednim domem.\n\nW świecie Majów wiatr miał bardzo konkretną rolę. Przychodził przed deszczem. Mówiło się, że zamiata drogę chmurom, które niosą wodę. Dla miasta zależnego od deszczów i od morza wiatr znaczył wszystko: przynosił burze, poruszał czółna i zapowiadał zmianę pór roku.\n\nA teraz zobacz, gdzie stoi świątynia. Wznosi się na skale, na północnym brzegu zatoczki, małej plaży, którą zobaczysz na następnym przystanku. Stąd kontrolowano wejście czółen. Nie wygląda na przypadek, że świątynia wiatru patrzy na miejsce, w którym wsiadano na łodzie i z nich wysiadano.\n\nJest jeszcze jeden szczegół, który prawie wszyscy mijają obojętnie. Przed wejściem do świątyni stoi sześć miniaturowych świątyń. To malutkie budowle z własnymi drzwiami i dachem, zbyt małe, by mogła do nich wejść osoba. Miniprzewodnik Instytutu mówi, że prawdopodobnie służyły do składania ofiar.\n\nNiektórzy opowiadają, że były to domy aluxów, małych skrzatów z legend Majów, które opiekują się milpą i lasem. To żywe w przekonania na półwyspie i wielu osobom się podoba. Jednak wyjaśnienie archeologiczne jest inne: ołtarze na ofiary.\n\nPomyśl, kto zatrzymywał się tutaj. Kupiec gotowy do wypłynięcia w stronę Cozumel. Rodzina, która czekała na czółno, które nie przypływało. Ktoś, kto bał się pory burz. Zostawić odrobinę kopalu albo jedzenia na małym ołtarzu było sposobem, by poprosić o dobry wiatr.\n\nBudynek jest mały i prosty. To cecha tego wybrzeża: świątynie w ludzkiej skali, z wielkim znaczeniem i niewielką ilością kamienia. Później wyjaśnię ci, dlaczego budowano w ten sposób.\n\nZanim pójdziemy dalej, posłuchaj wiatru. Tu prawie nigdy nie przestaje wiać. Dla mieszkańców Zamá ten dźwięk był głosem boga."
+    },
+    "retos_observacion": {
+      "hash": "681ef18964e6d0d6",
+      "texto": [
+        "Znajdź zaokrąglone narożniki podstawy",
+        "Policz miniaturowe świątynie",
+        "Wskaż stąd zatoczkę"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f32dd079960a99cc",
+      "texto": {
+        "Budynek": "Budowla czterdzieści pięć",
+        "Plan": "kwadratowy, na podstawie o zaokrąglonych narożnikach",
+        "Powiązane bóstwo": "Kukulcán jako bóg wiatru",
+        "Miniaturowe świątynie": "sześć, przed wejściem"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7603ea140234fb6",
+      "texto": {
+        "pregunta": "Mit: świątynia gwizdała, by ostrzegać przed huraganami.",
+        "respuesta": "Rzeczywistość: nie ma archeologicznych dowodów na taki mechanizm; jej zaokrąglona forma wiąże ją z bogiem wiatru."
+      }
+    }
+  }
+}

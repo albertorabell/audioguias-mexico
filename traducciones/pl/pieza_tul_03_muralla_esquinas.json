@@ -1,0 +1,54 @@
+{
+  "id": "tul_03_muralla_esquinas",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c902557f48b31fb0",
+      "texto": "Mur i jego dwa narożniki"
+    },
+    "frase_gancho": {
+      "hash": "57d6764127dd8f4a",
+      "texto": "To przejście celowo zostało wąskie: nie każdy mógł tędy wejść."
+    },
+    "puente_narrativo": {
+      "hash": "041185b704e4e890",
+      "texto": "Jesteś już w środku. Idź w stronę północnego wybrzeża, gdzie pewien dom skrywa tajemnicę pod podłogą."
+    },
+    "guion_corto": {
+      "hash": "7973666cf0d9b758",
+      "texto": "Spójrz, jak szerokie jest przejście przed tobą. Zmieści się jedna osoba, może dwie. To nie przeoczenie, to decyzja. Mur Tulum zamyka miasto od północy, od południa i od zachodu. Czwartą stronę zamyka klif nad morzem. Jego najdłuższy bok ma około czterystu metrów. Wejść można tylko w kilku miejscach i wszystkie przejścia są wąskie. W narożnikach północno-zachodnim i południowo-zachodnim stoją dwie budowle, które Narodowy Instytut Antropologii i Historii (INAH) opisuje jako punkty obserwacyjne. Po co był ten cały mur? Są dwie odpowiedzi i prawdopodobnie obie są prawdziwe. Chronił w czasach wojny, a ponadto oddzielał władców i kapłanów od zwykłych ludzi. W środku była władza. Na zewnątrz, większość."
+    },
+    "guion_largo": {
+      "hash": "794ca9a1b52c3939",
+      "texto": "Zanim przejdziesz dalej, przyjrzyj się grubości muru i wąskiemu przejściu. Niewiele miast Majów miało mury obronne. Mur Tulum jest tak ważny, że dał miastu jego dzisiejszą nazwę, która w języku Majów oznacza mur lub ogrodzenie.\n\nMur zamyka miasto z trzech stron: od północy, od południa i od zachodu. Czwartej strony nie musiał zamykać. Jest tam klif o wysokości około dwunastu metrów, który spada prosto do Morza Karaibskiego. Dzięki temu cały teren przypomina pudełko otwarte tylko w stronę morza.\n\nNajdłuższy bok, ten, który biegnie równolegle do wybrzeża, ma około czterystu metrów według miniprzewodnika Narodowego Instytutu Antropologii i Historii. Wysokość i grubość muru zmieniają się z odcinka na odcinek. W niektórych miejscach mur jest tak szeroki, że można było chodzić po jego wierzchu.\n\nWejścia są nieliczne i wąskie. Źródła samego Instytutu nie zgadzają się co do dokładnej liczby: jedno mówi o pięciu, drugie o czterech. Ważny jest sam pomysł. Żeby wejść, trzeba było przechodzić pojedynczo, wąskimi korytarzami, które łatwo było obserwować.\n\nA teraz spójrz na narożniki. W północno-zachodnim i w południowo-zachodnim stoją na murze dwie małe budowle. Instytut opisuje je jako punkty obserwacyjne. Stamtąd widać było dżunglę i kontrolowano wejścia.\n\nPo co aż tyle muru? Pierwsza odpowiedź to wojna. Między trzynastym a piętnastym wiekiem północ półwyspu przeżywała konflikty między dominiami. W połowie piętnastego wieku upadło Mayapán, wielka stolica północy, a region uległ rozdrobnieniu. Bogate miasto portowe miało dobre powody, by się chronić.\n\nDruga odpowiedź ma związek z ludźmi. Za murem mieszkali władcy, kapłani i ci, którzy im służyli. Tam stały świątynie i pałace. Większość mieszkańców żyła na zewnątrz, w domach z drewna i liści palmowych. Mur wyznaczał granicę społeczną, być może także świętą. Przekroczyć go znaczyło wejść do przestrzeni władzy i bogów.\n\nJest jeszcze jeden szczegół, którego prawie nikt nie zna. To nie był jedyny mur. Miniprzewodnik wspomina o drugim, koncentrycznym, który otaczał strefę domów, i o jeszcze jednym na południu. Miasto broniło się warstwami, jak kamienna cebula.\n\nWyobraź sobie dzień targowy sprzed sześciuset lat. Ludzie przybywają z suszoną rybą, solą, miodem albo bawełnianymi tkaninami. Zatrzymują się przed tym przejściem. Ktoś pyta, kim są i w jakiej sprawie przychodzą. Dopiero wtedy mogą iść dalej.\n\nTa kontrola wyjaśnia też, dlaczego Tulum wygląda na tak uporządkowane. Ważne budowle ustawiono wzdłuż ulic i placów, wszystkie wewnątrz zamkniętej, dobrze wyznaczonej przestrzeni.\n\nGdy przejdziesz, spójrz na wschód. Zobaczysz w oddali morze, między budynkami. To pierwszy widok, jaki mieli ci, którzy wchodzili tędy."
+    },
+    "retos_observacion": {
+      "hash": "96f934f1f49c0753",
+      "texto": [
+        "Oblicz, ile osób naraz mieści się w przejściu",
+        "Poszukaj w narożnikach budowli obserwacyjnych",
+        "Zwróć uwagę, skąd po raz pierwszy widać morze"
+      ]
+    },
+    "especificaciones": {
+      "hash": "a6d7a4916d75c883",
+      "texto": {
+        "Boki obwarowane": "północ, południe i zachód",
+        "Najdłuższy bok": "około trzystu osiemdziesięciu metrów, według miniprzewodnika INAH",
+        "Punkty obserwacyjne": "narożniki północno-zachodni i południowo-zachodni",
+        "Inne mury": "jeden koncentryczny wokół domów i drugi na południu"
+      }
+    },
+    "faq_mito": {
+      "hash": "46d34d6ef35f1b7c",
+      "texto": {
+        "pregunta": "Mit: Wszystkie miasta Majów miały mury obronne.",
+        "respuesta": "Rzeczywistość: Nie. Niektóre, jak Tulum, Mayapán czy Ek Balam, je miały, ale większość nie."
+      }
+    }
+  }
+}

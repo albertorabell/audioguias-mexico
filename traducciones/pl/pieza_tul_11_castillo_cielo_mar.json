@@ -1,0 +1,54 @@
+{
+  "id": "tul_11_castillo_cielo_mar",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1b72197215a18a5a",
+      "texto": "Zamek: słońce i statki"
+    },
+    "frase_gancho": {
+      "hash": "4fc31926fa1cad26",
+      "texto": "Podczas dwóch zachodów słońca w roku Zamek celuje prosto w słońce."
+    },
+    "puente_narrativo": {
+      "hash": "626ada9f9477dd6a",
+      "texto": "Teraz idź na zachód od terenu, do małej świątyni, w której znaleziono najstarszą datę w Tulum."
+    },
+    "guion_corto": {
+      "hash": "ca556df5cd6f12cb",
+      "texto": "Zamek nie jest zorientowany przypadkowo. Astronomowie Ivan Šprajc i Pedro Francisco Sánchez Nava zmierzyli jego oś za pomocą instrumentów. Odkryli, że wejście do górnej świątyni wskazuje miejsce, w którym słońce zachodzi dwudziestego maja i dwudziestego czwartego lipca. Między tymi dwiema datami mija sześćdziesiąt pięć dni, a po drugiej stronie roku trzysta. To liczby, które pasują do kalendarza Majów. Najciekawsze jest to, że Zamek w Chichén Itzá, zbudowany wieki wcześniej, wyznacza te same daty. Z morza budowla służyła jako znak. W tysiąc pięćset osiemnastym roku hiszpański kapelan płynął wzdłuż tego wybrzeża. Napisał, że zobaczył osadę tak wielką jak Sewilla, z bardzo wielką wieżą."
+    },
+    "guion_largo": {
+      "hash": "7d3102f43019a2f5",
+      "texto": "Spójrz na wejście do górnej świątyni Zamku. Ma dwie zewnętrzne kolumny, a za nimi węgary drzwi wewnętrznych. Razem tworzą coś w rodzaju celownika, jak w karabinie. Ten celownik wskazuje na zachód, w stronę dżungli.\n\nKilka lat temu archeoastronom Ivan Šprajc i archeolog Pedro Francisco Sánchez Nava dokładnie zmierzyli tę oś. Ich wynik jest jasny. Jeśli podążyć za tą linią, słońce zachodzi dokładnie w dwóch dniach roku: dwudziestego maja i dwudziestego czwartego lipca. Przed świątynią, na tej samej osi, stoi nawet niewielka stela.\n\nDlaczego akurat te daty? Ponieważ dzielą rok w wyjątkowy sposób. Od dwudziestego maja do dwudziestego czwartego lipca mija sześćdziesiąt pięć dni. Od dwudziestego czwartego lipca do dwudziestego maja następnego roku mija trzysta. Sześćdziesiąt pięć to pięć razy trzynaście. Trzysta to piętnaście razy dwadzieścia. Trzynaście i dwadzieścia to podstawowe liczby rytualnego kalendarza Majów.\n\nInaczej mówiąc, budowla działała jak zegar horyzontu. Wystarczyło obserwować, gdzie zachodzi słońce, by wiedzieć, w którym momencie cyklu znajduje się wspólnota. Šprajc i inni badacze uważają, że takie daty pomagały organizować prace polowe, takie jak siew i ceremonie związane z deszczami.\n\nTu dochodzimy do najciekawszego. Zamek w Chichén Itzá, zbudowany wieki wcześniej, wyznacza zachody słońca w tych samych dniach. Dwa różne miasta, oddzielone ponad stu kilometrami i kilkoma wiekami, użyły tego samego kalendarza w swojej głównej budowli. Jeśli masz już za sobą Chichén Itzá w towarzystwie Xolotli, znasz jego bliźniaka.\n\nTeraz odwróć się w stronę morza. Z wybrzeża Zamek był najlepiej widoczną budowlą. Często opowiada się, że pełnił funkcję latarni morskiej i że nocą rozpalano ogień w jego oknach, by wskazywać drogę kanu. Możliwe, że kiedyś tak zrobiono, ale nie ma na to dowodów archeologicznych. Pewne jest natomiast, że za dnia był niezawodnym znakiem na klifie, naprzeciw przerwy w rafie.\n\nI został zauważony. W maju tysiąc pięćset osiemnastego roku wyprawa Juana de Grijalvy płynęła wzdłuż tego wybrzeża. Jego kapelan, Juan Díaz, napisał, że zobaczyli osadę tak wielką, że Sewilla nie wydawałaby się większa ani lepsza. Widać było w niej bardzo wielką wieżę. Narodowy Instytut Antropologii i Historii (INAH) twierdzi, że mogło chodzić o Tulum.\n\nW tym samym roku i w poprzednim inne hiszpańskie wyprawy dotarły już do wybrzeży półwyspu. W ciągu kilku dziesięcioleci choroby i podbój miały na zawsze odmienić to wybrzeże. Ale tamtego majowego dnia Zamá wciąż żyła.\n\nWyobraź sobie tę scenę z pokładu statku. Biały mur nad skałą, kolorowo malowane budowle i wieża wysoko nad nimi. Dla andaluzyjskich żeglarzy najbliższe, co znali, było ich własne miasto. Nie wiedzieli, że patrzą na kamienny kalendarz."
+    },
+    "retos_observacion": {
+      "hash": "2ead7d63467216df",
+      "texto": [
+        "Ustaw wzrokiem w jednej linii kolumny i drzwi górnej świątyni",
+        "Poszukaj małej steli przed osią świątyni",
+        "Sprawdź, w którą stronę zachodzi dziś słońce"
+      ]
+    },
+    "especificaciones": {
+      "hash": "590fbc9965f19a41",
+      "texto": {
+        "Zaznaczone daty": "zachody słońca dwudziestego maja i dwudziestego czwartego lipca",
+        "Odstępy": "sześćdziesiąt pięć i trzysta dni",
+        "Te same daty": "Zamek w Chichén Itzá",
+        "Europejskie świadectwo": "Juan Díaz, wyprawa Grijalvy, maj tysiąc pięćset osiemnastego roku"
+      }
+    },
+    "faq_mito": {
+      "hash": "562a8f0b2686cf43",
+      "texto": {
+        "pregunta": "Mit: Zamek był latarnią morską z ogniskami widocznymi z odległości wielu kilometrów.",
+        "respuesta": "Rzeczywistość: nie ma archeologicznych dowodów na ogień; za dnia budowla rzeczywiście była wyraźnym znakiem dla żeglarzy."
+      }
+    }
+  }
+}

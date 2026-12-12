@@ -1,0 +1,52 @@
+{
+  "id": "tul_20_tierra_de_cuevas",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c407908503588c17",
+      "texto": "Pożegnanie: kraina jaskiń"
+    },
+    "frase_gancho": {
+      "hash": "10a0d6119a18c9f3",
+      "texto": "Zanim powstało Zamá, zanim pojawili się Majowie, mieszkali tu już ludzie."
+    },
+    "puente_narrativo": {
+      "hash": "703f14e456aa220d",
+      "texto": "Jeśli chcesz iść dalej, kieruj się do Muzeum Wschodniego Wybrzeża. Jeśli nie, szczęśliwej drogi."
+    },
+    "guion_corto": {
+      "hash": "e2cce8f06d0fd075",
+      "texto": "Zwiedzanie miasta Zamá masz już za sobą. Zanim wyjdziesz, spójrz pod nogi. Pod tą skałą kryje się ogromna sieć zalanych jaskiń. Całkiem niedaleko stąd przebiega system Sac Actun, jeden z najdłuższych na świecie. W tych jaskiniach nurkowie znaleźli szczątki ludzkie sprzed ponad dziesięciu tysięcy lat. Należą do jednych z najstarszych ludzi w Ameryce. Kiedy żyli, poziom morza był znacznie niższy, a jaskinie były suche. Potem woda się podniosła i je zachowała. Tulum to więc znacznie więcej niż miasto Majów. To miejsce zamieszkane przez ludzi od ostatniej epoki lodowej. I nadal nim jest: dzisiejsi Majowie żyją w swoich wioskach, mówią swoim językiem i opiekują się tą ziemią."
+    },
+    "guion_largo": {
+      "hash": "abb6f757921a9b74",
+      "texto": "Za chwilę wyjdziesz za mury. Zanim to zrobisz, proponuję, żebyś spojrzał w dół, na kamienne podłoże, po którym stąpasz przez całą trasę.\n\nPod tą skałą wapienną płynie woda. Mnóstwo wody. Półwysep Jukatan jest podziurawiony podziemnymi rzekami i zalanymi jaskiniami. Całkiem niedaleko Tulum przebiega system Sac Actun, jeden z najdłuższych znanych na świecie systemów zalanych jaskiń. Nurkowie badają go od dziesięcioleci i wciąż znajdują nowe galerie.\n\nW tych jaskiniach jest coś więcej niż woda. Archeolodzy podwodni znaleźli bardzo stare szczątki ludzkie. Niektóre mają ponad dziesięć tysięcy lat. Pod koniec dwa tysiące dwudziestego piątego roku archeolożka Carmen Rojas Sandoval mówiła o nich na konferencji Narodowego Instytutu Antropologii i Historii (INAH). Wspomniała o pochówkach w jaskiniach i cenotach Tulum, takich jak pochówek tak zwanej Mujer de Naharon i Señora de Las Palmas.\n\nJak się tam znaleźli? Ponad dziesięć tysięcy lat temu, pod koniec ostatniej epoki lodowej, poziom morza był znacznie niższy. Te jaskinie były suche. Ludzie wchodzili do nich, być może w poszukiwaniu wody albo schronienia, a niektórzy z nich umierali lub byli tam chowani. Potem lód na świecie się roztopił, morze się podniosło i woda zalała jaskinie. Szczątki pozostały zamknięte pod wodą przez tysiące lat.\n\nJedno z najbardziej znanych odkryć znajduje się w głębokim szybie tego samego systemu, zwanym Hoyo Negro. Znaleziono tam szkielet nastolatki, którą badacze nazwali Naia. Żyła około dwunastu czy trzynastu tysięcy lat temu, a jej badania pomogły zrozumieć, jak pierwsi ludzie dotarli do Ameryki.\n\nEksplorowanie tych jaskiń jest bardzo niebezpieczne. Tylko wyspecjalizowani nurkowie, z pozwoleniami i specjalnym sprzętem, mogą wchodzić do głębokich korytarzy. To, co widzisz w cenotach otwartych dla zwiedzających, to zaledwie wejście do tamtego świata.\n\nPomyśl o skali czasu. Budowle, które właśnie obejrzałeś, mają od pięciuset do ośmiuset lat. Ludzie z jaskiń żyli dziesięć tysięcy lat wcześniej. Pomiędzy jednymi a drugimi byli łowcy, zbieracze, pierwsi rolnicy, wielkie miasta Majów z okresu Klasyk i wreszcie porty tego wybrzeża.\n\nA historia nie zatrzymała się ani na Hiszpanach, ani na Wojnie Kast. Dziś w wioskach wokół Tulum wielu ludzi mówi w domu w języku Majów jukatańskich. Uprawiają milpę, opiekują się pszczołami, przygotowują potrawy swoich dziadków i obchodzą swoje święta. Niektórzy pracują w tym samym miejscu. Jeśli usłyszysz rozmowę w języku Majów w pobliżu wyjścia, nie słyszysz martwego języka. To język żywy, który dotarł tu od czasów Zamá.\n\nDziękuję za wspólne zwiedzanie Tulum z Xolotli. Jeśli została ci jeszcze energia, Muzeum Wschodniego Wybrzeża jest o kilka minut stąd, a wstęp jest bezpłatny. Zobaczysz tam eksponaty z tego regionu i salę poświęconą właśnie jaskiniom."
+    },
+    "retos_observacion": {
+      "hash": "f948f38d7f360a9d",
+      "texto": [
+        "Poszukaj na ziemi pęknięcia albo dziury w skale wapiennej",
+        "Posłuchaj, czy ktoś w pobliżu wyjścia mówi w języku Majów"
+      ]
+    },
+    "especificaciones": {
+      "hash": "dc317646a170dec6",
+      "texto": {
+        "Pobliski system jaskiń": "Sac Actun",
+        "Najstarsze szczątki ludzkie w regionie": "ponad dziesięć tysięcy lat",
+        "Wspomniane odkrycia": "Mujer de Naharon, Señora de Las Palmas i Naia w Hoyo Negro"
+      }
+    },
+    "faq_mito": {
+      "hash": "1acf097035ca8bc7",
+      "texto": {
+        "pregunta": "Mit: Pierwszymi mieszkańcami Tulum byli Majowie.",
+        "respuesta": "Rzeczywistość: Nie. W jaskiniach tego regionu znajdują się szczątki ludzkie sprzed ponad dziesięciu tysięcy lat, na długo przed Majami."
+      }
+    }
+  }
+}
