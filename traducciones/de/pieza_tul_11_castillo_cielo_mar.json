@@ -1,0 +1,58 @@
+{
+  "id": "tul_11_castillo_cielo_mar",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "1b72197215a18a5a",
+      "texto": "El Castillo: die Sonne und die Schiffe"
+    },
+    "frase_gancho": {
+      "hash": "4fc31926fa1cad26",
+      "texto": "An zwei Abenden im Jahr zeigt El Castillo direkt auf die Sonne."
+    },
+    "puente_narrativo": {
+      "hash": "626ada9f9477dd6a",
+      "texto": "Geh jetzt zur Westseite der Anlage, zu einem kleinen Tempel, in dem das älteste Datum von Tulum gefunden wurde."
+    },
+    "guion_corto": {
+      "hash": "ca556df5cd6f12cb",
+      "texto": "El Castillo ist nicht zufällig ausgerichtet. Die Astronomen Ivan Šprajc und Pedro Francisco Sánchez Nava haben seine Achse mit Instrumenten vermessen. Sie fanden heraus, dass der Eingang des oberen Tempels auf die Stelle zeigt, an der die Sonne am zwanzigsten Mai und am vierundzwanzigsten Juli untergeht. Zwischen diesen beiden Daten liegen fünfundsechzig Tage, und auf der anderen Seite des Jahres dreihundert. Das sind Zahlen, die zum Kalender der Maya passen. Besonders bemerkenswert ist, dass El Castillo von Chichén Itzá, Jahrhunderte früher erbaut, dieselben Daten markiert. Vom Meer aus diente das Gebäude als Orientierungszeichen. Im Jahr fünfzehnhundertachtzehn segelte ein spanischer Kaplan an dieser Küste entlang. Er schrieb, er habe eine Stadt gesehen, so groß wie Sevilla, mit einem sehr großen Turm."
+    },
+    "guion_largo": {
+      "hash": "7d3102f43019a2f5",
+      "texto": "Sieh dir den Eingang des oberen Tempels von El Castillo an. Er hat zwei äußere Säulen und dahinter die Türpfosten der inneren Tür. Zusammen bilden sie eine Art Visier, wie bei einem Gewehr. Dieses Visier zeigt nach Westen, auf den Dschungel.\n\nVor einigen Jahren haben der Archäoastronom Ivan Šprajc und der Archäologe Pedro Francisco Sánchez Nava diese Achse genau vermessen. Ihr Ergebnis ist eindeutig. Folgt man dieser Linie, geht die Sonne an genau zwei Tagen im Jahr unter: am zwanzigsten Mai und am vierundzwanzigsten Juli. Vor dem Tempel, auf derselben Achse, steht sogar eine kleine Stele.\n\nWarum gerade diese Daten? Weil sie das Jahr auf besondere Weise teilen. Vom zwanzigsten Mai bis zum vierundzwanzigsten Juli vergehen fünfundsechzig Tage. Vom vierundzwanzigsten Juli bis zum zwanzigsten Mai des folgenden Jahres vergehen dreihundert. Fünfundsechzig ist fünfmal dreizehn. Dreihundert ist fünfzehnmal zwanzig. Dreizehn und zwanzig sind die Grundzahlen des rituellen Kalenders der Maya.\n\nMit anderen Worten: Das Gebäude funktionierte wie eine Horizontuhr. Es genügte zu beobachten, wo die Sonne unterging, um zu wissen, an welchem Punkt des Zyklus sich die Gemeinschaft befand. Šprajc und andere Forschende vermuten, dass solche Daten dazu dienten, die Arbeiten auf dem Feld zu organisieren, etwa die Aussaat und die Regenzeremonien.\n\nJetzt kommt das Interessanteste. El Castillo von Chichén Itzá, Jahrhunderte früher erbaut, markiert die Sonnenuntergänge an denselben Daten. Zwei verschiedene Städte, getrennt durch mehr als hundert Kilometer und durch mehrere Jahrhunderte, verwendeten in ihrem Hauptgebäude denselben Kalender. Wenn du Chichén Itzá mit Xolotli besucht hast, kennst du seinen Zwilling schon.\n\nDreh dich nun zum Meer. Von der Küste aus war El Castillo das sichtbarste Bauwerk. Oft heißt es, es habe als Leuchtturm gedient, und nachts habe man in seinen Fenstern Feuer entzündet, um die Kanus zu leiten. Möglicherweise geschah das einmal, aber es gibt keine archäologischen Belege dafür. Sicher ist dagegen, dass es tagsüber ein unverwechselbares Zeichen auf der Steilküste war, gegenüber der Öffnung im Riff.\n\nUnd es wurde gesehen. Im Mai fünfzehnhundertachtzehn segelte die Expedition von Juan de Grijalva an dieser Küste entlang. Ihr Kaplan Juan Díaz schrieb, sie hätten eine Stadt gesehen, so groß, dass Sevilla nicht größer oder besser gewirkt hätte. In ihr sei ein sehr großer Turm zu sehen gewesen. Das Nationale Institut für Anthropologie und Geschichte (INAH) sagt, es könne sich um Tulum gehandelt haben.\n\nIm selben Jahr und im Jahr davor hatten bereits andere spanische Expeditionen die Halbinsel berührt. In wenigen Jahrzehnten würden Krankheiten und Eroberung diese Küste für immer verändern. Doch an jenem Tag im Mai lebte Zamá noch.\n\nStell dir diese Szene vom Schiff aus vor. Eine weiße Mauer auf dem Felsen, bunt bemalte Gebäude und ein Turm hoch oben. Für andalusische Seeleute war das Ähnlichste, was sie kannten, ihre eigene Stadt. Sie wussten nicht, dass sie auf einen Kalender aus Stein blickten."
+    },
+    "retos_observacion": {
+      "hash": "2ead7d63467216df",
+      "texto": [
+        "Bring mit dem Blick die Säulen und die Tür des oberen Tempels in eine Linie",
+        "Suche die kleine Stele vor der Tempelachse",
+        "Finde heraus, in welcher Richtung heute die Sonne untergeht"
+      ]
+    },
+    "especificaciones": {
+      "hash": "590fbc9965f19a41",
+      "texto": {
+        "Markierte Daten": "Sonnenuntergänge am zwanzigsten Mai und am vierundzwanzigsten Juli",
+        "Zeitspannen": "fünfundsechzig und dreihundert Tage",
+        "Gleiche Daten": "El Castillo von Chichén Itzá",
+        "Europäisches Zeugnis": "Juan Díaz, Expedition von Grijalva, Mai fünfzehnhundertachtzehn"
+      }
+    },
+    "faq_mito": {
+      "hash": "562a8f0b2686cf43",
+      "texto": {
+        "pregunta": "Mythos: El Castillo war ein Leuchtturm mit Feuern, die kilometerweit zu sehen waren.",
+        "respuesta": "Realität: Es gibt keine archäologischen Belege für Feuer; tagsüber war er jedoch eine klare Landmarke für Seefahrer."
+      }
+    }
+  }
+}

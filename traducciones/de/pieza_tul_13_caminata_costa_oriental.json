@@ -1,0 +1,63 @@
+{
+  "id": "tul_13_caminata_costa_oriental",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Ostküste\" para \"Costa Oriental\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece",
+      "el glosario pide \"Herabsteigender Gott\" para \"Dios Descendente\" y no aparece",
+      "el glosario pide \"Ostküste\" para \"Costa Oriental\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "3289d07a351900d2",
+      "texto": "Spaziergang: Wie an der Ostküste gebaut wurde"
+    },
+    "frase_gancho": {
+      "hash": "22cae7468273d4b8",
+      "texto": "Flache Dächer, bemalte Wände und fast keine Gewölbe."
+    },
+    "puente_narrativo": {
+      "hash": "696dc4c90e670078",
+      "texto": "Du bist jetzt in der Straße der Paläste. Der erste ist der größte von Tulum."
+    },
+    "guion_corto": {
+      "hash": "bd0bd74f6fc9005b",
+      "texto": "Das hier ist ein Spaziergang. Folge dem Pfad zur Straße der Paläste und betrachte die Gebäude, an denen du vorbeikommst. Sie haben etwas gemeinsam. Sie sind klein, haben ein flaches Dach, Gesimse im oberen Teil und Nischen über den Türen. Bei vielen sind die Mauern leicht geneigt. Im Jahr neunzehnhundertvierundzwanzig nannte der Archäologe Samuel Lothrop diese Bauweise den Ostküstenstil. Die frühen Forscher hielten ihn für grob, weil die Steine schlecht behauen sind. Aber diese Steine waren nie zu sehen. Alles war mit Stuck überzogen und farbig bemalt. Außerdem folgt die Stadt dem Verlauf der Küste: Ihre wichtigsten Gebäude sind fast genauso gedreht wie die Uferlinie. Wenn du einen langen Palast mit Säulen erreichst, leg dort den nächsten Halt ein."
+    },
+    "guion_largo": {
+      "hash": "0d66d9cabf0a37b3",
+      "texto": "Das hier ist ein Spaziergang. Folge dem Pfad nach Westen, zur Straße der Paläste, und betrachte die Gebäude, während du weitergehst.\n\nWenn du aus Chichén Itzá oder Uxmal kommst, wirkt Tulum vielleicht klein und schlicht auf dich. Es gibt keine riesigen Pyramiden und keine Fassaden aus Stein, der wie Spitze gemeißelt ist. Aber hier baute man anders, mit anderen Prioritäten. Diese Bauweise nennt man Ostküstenstil.\n\nDen Namen schlug der US-amerikanische Archäologe Samuel Lothrop im Jahr neunzehnhundertvierundzwanzig in seinem Buch über Tulum vor. Lothrop gehörte zu den Expeditionen der Carnegie-Institution, die diese Küste Anfang des zwanzigsten Jahrhunderts erforschten.\n\nAchte auf die Merkmale. Die Gebäude sind klein, fast auf menschlichem Maßstab. Viele haben ein flaches Dach aus Holzbalken, die mit Stein und Mörtel bedeckt sind. Das Maya-Gewölbe, jenes dreieckige Dach, das in anderen Städten so typisch ist, kommt selten vor. Im oberen Teil der Fassaden verlaufen waagerechte Gesimse. Über den Türen befinden sich Nischen, viele davon mit der Figur des Herabsteigenden Gottes. Und mehrere Wände sind leicht nach außen geneigt.\n\nLange Zeit sagten die Forscher, diese Bauten seien grob. Die Steine sind schlecht behauen, und die Wände sind nicht ganz gerade. Doch diese Kritik übersieht etwas. Die Steine waren nie zu sehen. Alles war mit einer dicken Stuckschicht überzogen, geglättet und bemalt. Wichtig war die Oberfläche: die Farben, die Stuckreliefs und die Wandmalereien. Der Stein war nur der Träger.\n\nDenk dabei an ein heutiges Haus. Niemand beurteilt ein Haus nach den Ziegeln, die unter Putz und Farbe liegen.\n\nAuch die Zeit erklärt den Stil. Laut dem Nationalen Institut für Anthropologie und Geschichte (INAH) wuchs die Bevölkerung von Tulum ab dem Jahr zwölfhundert. Der größte Teil der Bauarbeiten begann um vierzehnhundert. Es war eine Stadt, die schnell baute, für eine Elite aus Händlern und Priestern, in einer Welt kleiner Herrschaftsgebiete.\n\nEs gibt noch ein Detail, das nur wenige bemerken. Archäoastronomen haben die Ausrichtung der Hauptgebäude von Tulum vermessen. Fast alle sind um etwa einundzwanzig Grad gedreht, praktisch genauso wie die Küstenlinie. Die Stadt wurde nicht nach den Himmelsrichtungen angelegt, sondern zum Meer hin. Nur wenige Gebäude weichen von dieser Regel ab, und gerade deshalb fallen sie auf. Eines davon liegt an der Straße, auf die du zugehst.\n\nNoch ein letzter Gedanke. Der Ostküstenstil ist nicht auf Tulum beschränkt. Du findest ihn in Nachbarorten wie Tancah, Xelhá, El Meco oder San Gervasio auf Cozumel. Es war die Bauweise einer ganzen Region, die das Meer verband.\n\nWährend du gehst, suche an den Gebäuden, an denen du vorbeikommst, nach diesen Merkmalen: flaches Dach, Gesimse oben, Nische über der Tür, geneigte Mauern. In wenigen Minuten erkennst du sie mühelos.\n\nWenn du vor einen langen Palast mit Säulen am Eingang kommst, leg dort den nächsten Halt ein."
+    },
+    "retos_observacion": {
+      "hash": "3d3d3648d9146ef4",
+      "texto": [
+        "Finde ein flaches Dach",
+        "Suche ein waagerechtes Gesims oben an einer Fassade",
+        "Finde eine Nische über einer Tür"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c4bc6921fd7cdbde",
+      "texto": {
+        "Stil": "Ostküste",
+        "Name vorgeschlagen von": "Samuel Lothrop, neunzehnhundertvierundzwanzig",
+        "Zeit der regsten Bautätigkeit": "um das Jahr vierzehnhundert",
+        "Ausrichtung der Hauptgebäude": "etwa einundzwanzig Grad, fast identisch mit der Küste"
+      }
+    },
+    "faq_mito": {
+      "hash": "7415458d5432d4c3",
+      "texto": {
+        "pregunta": "Warum wirken die Gebäude von Tulum so schlicht?",
+        "respuesta": "Weil sie mit bemaltem Stuck überzogen waren; was wir heute sehen, ist das Tragwerk, nicht die Oberfläche."
+      }
+    }
+  }
+}

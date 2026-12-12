@@ -1,0 +1,52 @@
+{
+  "id": "tul_00_vistazo",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "9daf61c7d37d0a81",
+      "texto": "Tulum auf einen Blick"
+    },
+    "frase_gancho": {
+      "hash": "ccaab654b2590657",
+      "texto": "Eine kleine Stadt an einem riesigen Meer: Das wirst du sehen, und zwar in dieser Reihenfolge."
+    },
+    "puente_narrativo": {
+      "hash": "4a6a9b491a965c3b",
+      "texto": "Bevor du die Mauer durchquerst, lohnt es sich zu wissen, wie diese Stadt hieß, als sie noch lebendig war."
+    },
+    "guion_corto": {
+      "hash": "ea9b339e3d944c70",
+      "texto": "Willkommen in Tulum. Bevor wir beginnen, zeichne ich dir eine Karte in den Kopf. Die Stadt ist klein, und eine Mauer umschließt sie an drei Seiten. Die vierte Seite ist das Karibische Meer. Du betrittst die Stadt im Westen, gehst zur Nordküste und folgst dem Rand der Steilküste bis zu El Castillo, dem höchsten Gebäude. Danach kehrst du durch eine Straße der Paläste zurück und verlässt die Stadt im Süden. Es gibt fast keinen Schatten, also trink Wasser, bevor du hineingehst. Kein Gebäude darf bestiegen werden, und alles ist abgesperrt. Das macht nichts: Vom Pfad aus sieht man alles. Wenn du eine Stunde Zeit hast, folge der Route „Das Unverzichtbare von Zamá“. Wenn du zwei hast, geh den gesamten Rundgang ab. Wenn du bereit bist, starte die nächste Station."
+    },
+    "guion_largo": {
+      "hash": "a10205a0eb189dee",
+      "texto": "Willkommen in Tulum. Bevor du den ersten Schritt machst, zeichne ich dir eine Karte in den Kopf, denn hier kommt es auf die Reihenfolge an.\n\nWas du durchwandern wirst, ist das Herz einer Maya-Stadt. Eine Steinmauer umschließt es im Norden, im Süden und im Westen. Die vierte Seite brauchte keine Mauer: Dort fällt eine Steilküste von etwa zwölf Metern zum Karibischen Meer ab. Das gesamte Gelände läuft man in gut eineinhalb Kilometern ab.\n\nDu betrittst es von der Dschungelseite her. Zuerst durchquerst du die Mauer durch einen schmalen Durchgang. Dann geht es zur Nordküste, wo ein Haus über einem Cenote steht und ein kleiner Tempel von einem Felsen aufs Meer blickt. Dort siehst du auch die kleine Bucht, den Strand, an dem die Kanus anlegten.\n\nDanach folgst du dem Rand der Steilküste nach Süden. Dort steht El Castillo, das höchste Gebäude von Tulum und von fast dieser ganzen Küste. Neben ihm liegt ein Tempel, dessen Mauern absichtlich geneigt sind. Über seiner Tür stürzt eine Gestalt kopfüber vom Himmel herab. Du wirst sie an mehreren Gebäuden wiederfinden. Lerne, nach ihr zu suchen.\n\nDann biegst du nach Westen ab, in eine Straße der Paläste. Dort steht der Tempel der Fresken, mit Malereien, die etwa siebenhundert Jahre alt sind. Du kommst auch an einem Ort vorbei, an dem im Jahr zweitausenddreiundzwanzig ein neuer Pfad eine Höhle mit Bestattungen freilegte. Und du verlässt die Stadt an der südwestlichen Ecke, wo ich dir die Geschichte einer Frau erzähle, die Tulum im neunzehnten Jahrhundert regierte.\n\nEinige einfache Regeln. Kein Gebäude darf bestiegen werden, und fast alles ist abgesperrt. Keine Sorge: Vom Pfad aus sieht man alles, und ich sage dir, wohin du schauen sollst. Innerhalb der Mauer gibt es fast keinen Schatten. Trink jetzt Wasser, setz deinen Hut auf und such dir Bäume, wenn du kannst.\n\nDu wirst viele Leguane sehen, die sich auf den Steinen sonnen. Sie gehören zur Landschaft. Füttere sie nicht und lass sie in Ruhe.\n\nZur Zeit. Wenn du eine Stunde hast, folge der Route „Das Unverzichtbare von Zamá“. Wenn du zwei hast, geh den gesamten Rundgang ab. Und wenn dir am Ende noch Energie bleibt, ist in wenigen Minuten das Museum der Ostküste erreichbar, der Eintritt ist frei. Montags ist es geschlossen.\n\nAchte auch auf die kleinen Details. An der Fassade des Tempels der Fresken gibt es rot gemalte Handabdrücke. An mehreren Gebäuden sind Spuren von Blau erhalten. Das sind Hinweise auf eine Stadt, die einmal farbig war. Und vor El Castillo erzähle ich dir, welche Sonnenuntergänge es markiert, von Astronomen mit Instrumenten vermessen.\n\nEin letzter Rat. Diese Stätte ist schnell gesehen, aber langsam verstanden. Viele Gebäude wirken klein und schlicht. Sie waren mit farbig bemaltem Stuck überzogen und voller Figuren. Wenn dir etwas nur wie eine graue Ruine vorkommt, stell es dir bemalt vor. Das ist die Stadt, die du durchwandern wirst.\n\nWenn du bereit bist, starte die nächste Station. Wir beginnen mit ihrem Namen, der nicht immer Tulum war."
+    },
+    "retos_observacion": {
+      "hash": "2281fd5d9321e6f4",
+      "texto": [
+        "Zähle auf dem Rundgang, wie viele kopfüber stürzende Gestalten du findest",
+        "Achte darauf, an welchen Gebäuden Reste von roter oder blauer Farbe erhalten sind"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2af8b43f3db74865",
+      "texto": {
+        "Recinto": "an drei Seiten von einer Mauer umschlossen, im Osten das Meer",
+        "Acantilado": "etwa zwölf Meter",
+        "Época de los edificios visibles": "zwölfhundertfünfzig bis fünfzehnhundertfünfzig nach Christus"
+      }
+    },
+    "faq_mito": {
+      "hash": "8abc8a3e3e122222",
+      "texto": {
+        "pregunta": "Darf man El Castillo besteigen?",
+        "respuesta": "Nein. Die gesamte Stätte ist abgesperrt, um die Gebäude und ihre Malereien zu schützen."
+      }
+    }
+  }
+}

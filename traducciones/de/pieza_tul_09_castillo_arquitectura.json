@@ -1,0 +1,65 @@
+{
+  "id": "tul_09_castillo_arquitectura",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Herabsteigender Gott\" para \"Dios Descendente\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece",
+      "el glosario pide \"Herabsteigender Gott\" para \"Dios Descendente\" y no aparece"
+    ],
+    "retos_observacion": [
+      "el glosario pide \"Herabsteigender Gott\" para \"Dios Descendente\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "0e82b4d359146dcb",
+      "texto": "El Castillo: ein Tempel über einem Palast"
+    },
+    "frase_gancho": {
+      "hash": "25dad9e72ea7a6b7",
+      "texto": "Unter dem berühmtesten Tempel von Tulum verbirgt sich ein weiteres, vollständiges Gebäude."
+    },
+    "puente_narrativo": {
+      "hash": "4d3af6ba1fd67e7a",
+      "texto": "Bleib vor El Castillo stehen. An der nächsten Station erzähle ich dir, was man in seinem Inneren an Malereien gefunden hat."
+    },
+    "guion_corto": {
+      "hash": "16782c1e0a5b5e4d",
+      "texto": "El Castillo ist das höchste Gebäude von Tulum und fast der gesamten Ostküste der Halbinsel. Es erhebt sich am Rand der Klippe, etwa zwölf Meter über dem Meer. Aber es wurde nicht in einem Zug gebaut. Zuerst gab es einen Palast mit zwei Galerien auf einer großen Plattform. Später überdeckten die Baumeister ihn mit einer höheren Plattform und setzten einen Tempel darauf. Am Ende fügten sie zwei kleine Heiligtümer hinzu, eines auf jeder Seite der Freitreppe. Sieh dir den Tempel auf dem Gipfel an. Er hat drei Eingänge, und der mittlere wird von zwei schlangenförmigen Säulen geteilt. Darüber befinden sich drei Nischen. In der mittleren erscheint wieder der Herabsteigende Gott. Was du siehst, ist die letzte Schicht einer jahrhundertelangen Geschichte."
+    },
+    "guion_largo": {
+      "hash": "7b332cd21e19a338",
+      "texto": "Dies ist das Gebäude, das auf allen Fotos zu sehen ist. Doch das Foto täuscht: Es zeigt einen Tempel auf einer Pyramide, mehr nicht. El Castillo besteht in Wirklichkeit aus mehreren Gebäuden, die ineinander verschachtelt sind.\n\nBeginnen wir mit dem, was man weiß. Das Nationale Institut für Anthropologie und Geschichte (INAH) beschreibt es als das höchste Gebäude von Tulum und fast der gesamten Ostküste. Außerhalb von Tulum kennt man an dieser Küste nur sehr wenige Pyramiden aus dieser Zeit. El Castillo erhebt sich am Rand der Klippe, etwa zwölf Meter über dem Meer. Von dort aus beherrscht es die Stadt und die Hafeneinfahrt.\n\nDie Archäologen haben seine Geschichte in Etappen rekonstruiert. Am Anfang gab es keine Pyramide. Es gab einen Palast mit doppelter Galerie, das heißt zwei lange Trakte hintereinander, auf einer großen Plattform. Es war ein Gebäude zum Wohnen, zum Empfangen oder zum Regieren, kein Tempel in der Höhe.\n\nDann kam ein großer Wandel. Die Baumeister errichteten über dem Palast eine höhere Plattform und krönten das Ganze mit einem Tempel. Der Palast blieb im Inneren zurück, wie ein verborgenes Skelett. In Mesoamerika war das üblich: Das Alte wurde nicht abgerissen, sondern überdeckt. Jede neue Schicht respektierte die vorherige und begrub sie zugleich.\n\nAm Ende kamen zwei kleine Heiligtümer hinzu, eines auf jeder Seite der Freitreppe. So entstand die Form, die du heute siehst.\n\nDenk darüber nach, was dieser Wandel bedeutet. Ein Gebäude für das Leben der Herrscher wurde zum Sockel eines Tempels. Es ist, als wäre das Haus der Macht zum Podest der Götter geworden. Das ist eine mögliche Lesart der Geschichte dieses Gebäudes: die Macht der Herrscher im Dienst des Kults.\n\nJetzt betrachte den Tempel auf dem Gipfel. Er hat zwei Räume, einen hinter dem anderen. Die Fassade hat drei Eingänge. Der mittlere wird von zwei schlangenförmigen Säulen geteilt. Der Kopf jeder Schlange lag unten, und der Körper stieg auf, um den Türsturz zu tragen. Es ist dasselbe Gestaltungsmittel, das man in Chichén Itzá sieht, am Eingang seines eigenen El Castillo und im Tempel der Krieger.\n\nÜber den Eingängen befinden sich drei Nischen. In der mittleren erscheint wieder der Herabsteigende Gott, die Gestalt, die vom Himmel herabsteigt und die du im vorherigen Tempel gesehen hast.\n\nStell dir das Gebäude bemalt vor. Die Wände waren von Stuck und Farbe bedeckt, mit Rot, Blau und Gelb. Vom Meer aus sah ein Seefahrer einen leuchtenden Fleck auf dem grauen Fels. Es war ein unverwechselbares Zeichen: Dort lag Zamá, und dort lag die Einfahrt zum Hafen.\n\nHeute kann man nicht hinaufsteigen. Das gesamte Gelände ist seit Jahren abgesperrt, um die Gebäude und die Malereien zu schützen, die sie noch bewahren. Du verpasst kaum etwas: Der beste Blickwinkel, um El Castillo zu verstehen, ist genau dieser, von vorn, wenn man sieht, wie die Freitreppe den Blick zum Tempel führt.\n\nUnd es gibt etwas, das man von hier aus nicht sieht. In den Schichten dieses Gebäudes, in einem Gang des verborgenen Palastes, fanden die Restauratoren Malereien, die seit Jahrhunderten niemand mehr gesehen hatte. Das ist die nächste Station."
+    },
+    "retos_observacion": {
+      "hash": "0c1cccc90d37586c",
+      "texto": [
+        "Suche die beiden schlangenförmigen Säulen des oberen Tempels",
+        "Finde die beiden Heiligtümer seitlich der Freitreppe",
+        "Entdecke die mittlere Nische mit dem Herabsteigenden Gott"
+      ]
+    },
+    "especificaciones": {
+      "hash": "da0dabad138e1f8a",
+      "texto": {
+        "Gebäude": "Struktur eins",
+        "Höhe der Klippe": "etwa zwölf Meter",
+        "Bauphasen": "Palast mit doppelter Galerie, Plattform mit Tempel und zwei seitliche Heiligtümer",
+        "Oberer Tempel": "zwei Räume, drei Eingänge, Schlangensäulen und drei Nischen"
+      }
+    },
+    "faq_mito": {
+      "hash": "9f176a9ce75867d3",
+      "texto": {
+        "pregunta": "Warum heißt es El Castillo?",
+        "respuesta": "Den Namen gaben ihm europäische Besucher wegen seines Aussehens; es ist nicht der Maya-Name des Gebäudes, der nicht bekannt ist."
+      }
+    }
+  }
+}

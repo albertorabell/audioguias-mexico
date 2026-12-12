@@ -1,0 +1,61 @@
+{
+  "id": "tul_03_muralla_esquinas",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "c902557f48b31fb0",
+      "texto": "Die Stadtmauer und ihre zwei Ecken"
+    },
+    "frase_gancho": {
+      "hash": "57d6764127dd8f4a",
+      "texto": "Dieses Tor wurde mit Absicht schmal gebaut: Hier kam nicht jeder hindurch."
+    },
+    "puente_narrativo": {
+      "hash": "041185b704e4e890",
+      "texto": "Jetzt bist du drinnen. Geh weiter Richtung Nordküste, wo ein Haus ein Geheimnis unter dem Boden bewahrt."
+    },
+    "guion_corto": {
+      "hash": "7973666cf0d9b758",
+      "texto": "Sieh dir an, wie breit der Durchgang vor dir ist. Eine Person passt hindurch, vielleicht zwei. Das ist kein Versehen, sondern eine bewusste Entscheidung. Die Stadtmauer von Tulum schließt die Stadt im Norden, im Süden und im Westen ab. Die vierte Seite schließt die Steilküste über dem Meer. Ihre längste Seite misst etwa vierhundert Meter. Es gibt nur wenige Eingänge, und alle sind schmal. In den Ecken im Nordwesten und im Südwesten stehen zwei Bauten, die das Nationale Institut für Anthropologie und Geschichte (INAH) als Wachposten beschreibt. Wozu diente so viel Mauer? Es gibt zwei Antworten, und wahrscheinlich stimmen beide. Sie schützte in Kriegszeiten, und sie trennte außerdem die Herrscher und Priester vom einfachen Volk. Drinnen war die Macht. Draußen die Mehrheit."
+    },
+    "guion_largo": {
+      "hash": "794ca9a1b52c3939",
+      "texto": "Bevor du hindurchgehst, achte auf die Dicke der Mauer und die Enge des Durchgangs. Nur wenige Maya-Städte besaßen Mauern. Die von Tulum ist so bedeutend, dass sie der Stadt ihren heutigen Namen gab, der in der Maya-Sprache Mauer oder Umzäunung bedeutet.\n\nDie Mauer schließt die Stadt auf drei Seiten ab: im Norden, im Süden und im Westen. Die vierte Seite brauchte sie nicht. Dort liegt die Steilküste, etwa zwölf Meter hoch, die direkt in die Karibik abfällt. So wurde der Bezirk zu einer Schachtel, die sich nur zum Meer hin öffnet.\n\nDie längste Seite, die parallel zur Küste verläuft, misst nach dem Miniführer des Nationalen Instituts für Anthropologie und Geschichte (INAH) etwa vierhundert Meter. Höhe und Dicke wechseln von Abschnitt zu Abschnitt. An manchen Stellen ist die Mauer so breit, dass man oben darauf gehen konnte.\n\nDie Zugänge sind wenige und schmal. Die Quellen des Instituts selbst stimmen in der genauen Zahl nicht überein: Eine spricht von fünf, eine andere von vier. Wichtig ist der Gedanke dahinter. Wer eintreten wollte, musste einzeln hindurch, durch Gänge, die sich leicht überwachen ließen.\n\nSchau jetzt zu den Ecken. In der im Nordwesten und in der im Südwesten stehen zwei kleine Bauten auf der Mauer. Das Institut beschreibt sie als Wachposten. Von dort aus sah man auf den Dschungel und kontrollierte die Eingänge.\n\nWozu so viel Mauer? Die erste Antwort ist der Krieg. Zwischen dem dreizehnten und dem fünfzehnten Jahrhundert gab es im Norden der Halbinsel Konflikte zwischen den Herrschaftsbereichen. Mitte des fünfzehnten Jahrhunderts fiel Mayapán, die große Hauptstadt des Nordens, und die Region zerfiel in einzelne Teile. Eine reiche Hafenstadt hatte gute Gründe, sich zu schützen.\n\nDie zweite Antwort hat mit den Menschen zu tun. Innerhalb der Mauer lebten die Herrscher, die Priester und jene, die ihnen dienten. Dort standen die Tempel und die Paläste. Der Großteil der Bevölkerung lebte draußen, in Häusern aus Holz und Palmblättern. Die Stadtmauer markierte eine soziale Grenze, vielleicht auch eine heilige. Sie zu überschreiten hieß, den Raum der Macht und der Götter zu betreten.\n\nEs gibt noch ein Detail, das fast niemand kennt. Dies war nicht die einzige Mauer. Der Miniführer erwähnt eine weitere, konzentrische, die das Wohnviertel umgab, und noch eine im Süden. Die Stadt schützte sich in Schichten, wie eine Zwiebel aus Stein.\n\nStell dir einen Markttag vor sechshundert Jahren vor. Menschen kommen mit getrocknetem Fisch, Salz, Honig oder Baumwolldecken. Sie halten vor diesem Durchgang an. Jemand fragt, wer sie sind und was sie wollen. Erst dann dürfen sie weitergehen.\n\nDiese Kontrolle erklärt auch, warum Tulum so geordnet wirkt. Die wichtigen Gebäude reihen sich entlang von Straßen und Plätzen, alle innerhalb eines geschlossenen und klar abgegrenzten Raums.\n\nWenn du hindurchgehst, schau nach Osten. Du wirst das Meer im Hintergrund sehen, zwischen den Gebäuden. Es ist der erste Anblick, den die hatten, die hier eintraten."
+    },
+    "retos_observacion": {
+      "hash": "96f934f1f49c0753",
+      "texto": [
+        "Schätze ab, wie viele Personen gleichzeitig durch den Durchgang passen",
+        "Suche in den Ecken die Wachbauten",
+        "Achte darauf, von wo aus man das Meer zum ersten Mal sieht"
+      ]
+    },
+    "especificaciones": {
+      "hash": "a6d7a4916d75c883",
+      "texto": {
+        "Ummauerte Seiten": "Norden, Süden und Westen",
+        "Längste Seite": "etwa dreihundertachtzig Meter, laut Miniführer des INAH",
+        "Wachposten": "Ecken im Nordwesten und im Südwesten",
+        "Weitere Mauern": "eine konzentrische um die Wohnhäuser und eine weitere im Süden"
+      }
+    },
+    "faq_mito": {
+      "hash": "46d34d6ef35f1b7c",
+      "texto": {
+        "pregunta": "Hatten alle Maya-Städte Mauern?",
+        "respuesta": "Nein. Einige, wie Tulum, Mayapán oder Ek Balam, hatten welche, aber die meisten nicht."
+      }
+    }
+  }
+}

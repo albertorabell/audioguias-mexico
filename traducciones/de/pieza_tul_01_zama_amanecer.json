@@ -1,0 +1,57 @@
+{
+  "id": "tul_01_zama_amanecer",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "6445d66c58041d32",
+      "texto": "Zamá, die Stadt des Tagesanbruchs"
+    },
+    "frase_gancho": {
+      "hash": "6843a9e855949c4b",
+      "texto": "Bevor sie Mauer hieß, hieß diese Stadt Tagesanbruch."
+    },
+    "puente_narrativo": {
+      "hash": "6590b94eeafe7b2d",
+      "texto": "Geh jetzt hinüber zur Mauer. Auf dem Weg erzähle ich dir, wer in diesem Dschungel lebte."
+    },
+    "guion_corto": {
+      "hash": "781a5d76ecbe12bd",
+      "texto": "Der Name Tulum bedeutet Mauer, Einfriedung oder Palisade. Es ist ein junger Name: Er wurde vergeben, als die Stadt bereits verlassen war. Die Quellen des sechzehnten Jahrhunderts nennen sie anders: Zamá, was möglicherweise Morgen oder Tagesanbruch bedeutet. Das ergibt Sinn. Von hier aus steigt die Sonne direkt aus dem Meer. Die Gebäude, die du gleich sehen wirst, wurden zwischen den Jahren zwölfhundertfünfzig und fünfzehnhundertfünfzig errichtet. Zu jener Zeit lagen die großen Maya-Städte des Dschungels schon seit Jahrhunderten leer. Zamá dagegen erlebte seine Blütezeit. Es war die größte Stadt der Provinz Ecab und ein Hafen, in dem Kanus von der ganzen Halbinsel anlegten. Hinter der Mauer lebten die Herrscher und die Priester. Die meisten Menschen wohnten draußen, mitten im Dschungel, auf dem du gerade stehst."
+    },
+    "guion_largo": {
+      "hash": "5af507f8f37456f0",
+      "texto": "Blick in die Richtung, in der das Meer liegt, auch wenn du es noch nicht siehst. Jeden Morgen geht die Sonne genau auf dieser Seite auf, direkt aus dem Wasser. Dieses Detail gab der Stadt ihren Namen.\n\nHeute nennen wir sie Tulum. Auf Maya bedeutet das Wort Mauer, Einfriedung oder Palisade. Es ist ein guter Name, denn das Erste, was du siehst, ist die Steinmauer. Aber es ist ein später Name. Laut dem Nationalen Institut für Anthropologie und Geschichte (INAH) wurde er erst gebräuchlich, als die Stadt schon verlassen war.\n\nDie spanischen Dokumente des sechzehnten Jahrhunderts nennen sie anders: Zamá. Das bedeutet möglicherweise Morgen oder Tagesanbruch. Stell es dir so vor: Wer hier lebte, benannte sich nicht nach seinen Mauern. Man benannte sich nach dem Licht, das jeden Tag vom Meer herüberkam.\n\nViele Gebäude der Stadt öffnen sich zu dieser Seite hin. Für einen Hafen an dieser Küste war der Osten der Anfang von allem. Dort begann der Tag, und von dort kamen die Kanus.\n\nNun zur Epoche. Die Gebäude, die du gleich durchstreifen wirst, wurden zwischen den Jahren zwölfhundertfünfzig und fünfzehnhundertfünfzig errichtet. Diese Zeit nennen die Archäologen Postklassik. Die Bevölkerung wuchs ab dem Jahr zwölfhundert, und der Großteil der Bauarbeiten begann um das Jahr vierzehnhundert.\n\nUm dir eine Vorstellung zu geben: Als Zamá seine Blütezeit erlebte, lagen die großen Maya-Städte des Dschungels, wie Calakmul oder Tikal, schon seit Jahrhunderten leer. Das Leben hatte sich in den Norden der Halbinsel und an die Küste verlagert. Dort hatten Städte wie Mayapán das Sagen, und an diesem Ufer der Karibik blühten Häfen wie dieser.\n\nZamá war die größte Siedlung einer Maya-Provinz namens Ecab, die einen großen Teil des Nordostens der Halbinsel beherrschte. Es war ein Hafen. Hierher kamen Kanus aus verschiedenen Orten von Yucatán, beladen mit Waren und Neuigkeiten.\n\nEs gibt Hinweise darauf, dass der Ort schon viel früher besiedelt war. Eine Stele mit einem Datum aus dem Jahr fünfhundertvierundsechzig und ein älteres Gebäude außerhalb der Mauer deuten darauf hin. Das Institut hält es für möglich, dass Tulum als abhängiges Dorf von Tancah begann, einer Stätte etwa vier Kilometer weiter nördlich. Später, in der Nähe von El Castillo, erzähle ich dir, warum diese Stele ein Rätsel ist.\n\nNoch ein Gedanke, bevor du die Mauer durchquerst. Was du sehen wirst, war nicht die ganze Stadt. Hinter der Mauer lebten die Herrscher, die Priester und ihre Diener. Die meisten Menschen wohnten draußen, in Häusern aus Holz und Palmen, die der Dschungel längst verschluckt hat.\n\nDeshalb täuscht dieser Ort. Er wirkt wie eine kleine, vollständige Stadt, dabei ist er in Wirklichkeit nur ihr Zentrum. Es war das Viertel der Tempel und der Macht, direkt am Meer.\n\nDie Spanier erreichten diese Küste im Jahr fünfzehnhundertachtzehn. Einige Jahrzehnte später lag die Stadt bereits in Ruinen. Doch das ist nicht die ganze Geschichte. Am Ende des Rundgangs erzähle ich dir, wer dreihundert Jahre später hier wieder herrschte."
+    },
+    "retos_observacion": {
+      "hash": "c714f25e0bedf325",
+      "texto": [
+        "Finde heraus, auf welcher Seite die Sonne aufgeht, und suche die Gebäude, die in diese Richtung blicken",
+        "Wenn du die Mauer siehst, zähle, wie viele Seiten sie hat"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c76b8a22fce20b11",
+      "texto": {
+        "Früherer Name": "Zamá, möglicherweise „Morgen“ oder „Tagesanbruch“",
+        "Heutiger Name": "Tulum, „Mauer“ oder „Palisade“",
+        "Epoche": "Postklassik, zwölfhundertfünfzig bis fünfzehnhundertfünfzig nach Christus",
+        "Provinz": "Ecab"
+      }
+    },
+    "faq_mito": {
+      "hash": "40e375f527b64bae",
+      "texto": {
+        "pregunta": "War Tulum eine riesige Stadt?",
+        "respuesta": "Der ummauerte Bezirk war nur das Machtzentrum; die meisten Menschen wohnten draußen, mitten im Dschungel."
+      }
+    }
+  }
+}

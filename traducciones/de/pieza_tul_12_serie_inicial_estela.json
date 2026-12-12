@@ -1,0 +1,57 @@
+{
+  "id": "tul_12_serie_inicial_estela",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Lange Zählung\" para \"Cuenta Larga\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "78ffd50c7b8c6613",
+      "texto": "Die Stele eins: ein Stein, der aus einer anderen Stadt kam"
+    },
+    "frase_gancho": {
+      "hash": "1dfd6aa924f091cb",
+      "texto": "Das älteste Datum von Tulum befindet sich in London, und vielleicht stammt es nicht einmal von hier."
+    },
+    "puente_narrativo": {
+      "hash": "a4bd3d959a183cc9",
+      "texto": "Verlass jetzt den Bezirk von El Castillo und geh in Richtung der Straße der Paläste. Unterwegs erzähle ich dir, wie man an dieser Küste gebaut hat."
+    },
+    "guion_corto": {
+      "hash": "5dca89eb206fe51c",
+      "texto": "Dieser kleine Tempel mit nur einem Raum heißt Tempel der Initialserie. Sein Name geht auf einen Stein zurück, der hier gefunden wurde: die Stele eins. In sie war ein Datum der Langen Zählung des Maya-Kalenders eingraviert. Es entspricht dem Jahr fünfhundertvierundsechzig unserer Zeitrechnung. Damit ist sie fast siebenhundert Jahre älter als die Gebäude, die du hier um dich herum siehst. Deshalb denken viele Forscher, dass die Stele nicht in Tulum entstand, sondern aus einer anderen Stadt hierher gebracht wurde, vielleicht aus Tancah oder aus Cobá. Entdeckt wurde sie im neunzehnten Jahrhundert von den Entdeckungsreisenden John Lloyd Stephens und Frederick Catherwood. Im Jahr neunzehnhundertvierundzwanzig verkaufte der Archäologe Thomas Gann sie an das Britische Museum in London. Dort befindet sie sich bis heute."
+    },
+    "guion_largo": {
+      "hash": "f6013b21e7d82177",
+      "texto": "Dieser Tempel ist klein, und man geht leicht an ihm vorbei. Ein einziger Raum, Reste von Stuck und etwas Farbe. Doch sein Name birgt eines der Rätsel von Tulum: Er heißt Tempel der Initialserie.\n\nEine Initialserie ist die vollständigste Art, ein Datum im Maya-Kalender zu schreiben. Sie zählt die Tage, die seit einem mythischen Ausgangspunkt vergangen sind, in Zyklen von zwanzig, dreihundertsechzig, siebentausendzweihundert Tagen und mehr. Die Maya der Klassik gravierten sie in ihre Stelen, um den genauen Zeitpunkt eines Ereignisses festzuhalten.\n\nNeben diesem Tempel fand man eine Stele mit einem solchen Datum. Heute nennen wir sie die Stele eins von Tulum. Sie zeigt einen stehenden Herrscher, umgeben von Hieroglyphen. Ihr Datum entspricht dem Jahr fünfhundertvierundsechzig unserer Zeitrechnung.\n\nRechne jetzt nach. Die Gebäude, die du hier um dich herum siehst, stammen aus der Zeit zwischen zwölfhundertfünfzig und fünfzehnhundertfünfzig. Die Stele ist fast siebenhundert Jahre älter als die sichtbare Stadt. Im Jahr fünfhundertvierundsechzig hatte diese Küste weder Mauern noch Tempel wie diese. Die großen Städte der Region lagen im Landesinneren, zum Beispiel Cobá.\n\nDeshalb lautet die am meisten akzeptierte Erklärung, dass die Stele nicht hier entstand. Man brachte sie von anderswo her. Die am häufigsten genannten Kandidaten sind Tancah, eine ältere Stätte etwa vier Kilometer weiter nördlich, und Cobá, die große Stadt im Landesinneren. Die Bewohner von Zamá hätten den Stein neben ihrem Tempel aufgestellt, als Reliquie der Altvorderen.\n\nDas ist gar nicht so ungewöhnlich. Viele Völker haben Gegenstände ihrer Vorfahren aufbewahrt, um sich Ansehen zu verschaffen. Ein alter Stein mit einer Schrift, die vielleicht nur noch wenige lesen konnten, war eine Art zu sagen: Wir stammen aus einer alten Linie.\n\nDie Geschichte der Stele außerhalb von Tulum ist ein anderes Abenteuer. Gefunden haben sie die Entdeckungsreisenden John Lloyd Stephens und Frederick Catherwood, die die Stätte im neunzehnten Jahrhundert besuchten. Stephens beschrieb sie in seinem Buch über Yucatán.\n\nJahrzehnte später nahm der britische Archäologe und Arzt Thomas Gann sie mit. Im Jahr neunzehnhundertvierundzwanzig verkaufte er sie an das Britische Museum in London, wo sie bis heute ist. Damals gab es die heutigen Gesetze noch nicht, die das archäologische Erbe Mexikos schützen. Auf diese Weise verließen viele Stücke das Land.\n\nIn alldem liegt etwas Poetisches. Das älteste Datum von Tulum stammt vielleicht gar nicht aus Tulum, und obendrein befindet es sich Tausende Kilometer entfernt. Und trotzdem trägt der Tempel, der sie beherbergte, weiterhin ihren Namen.\n\nHeute ist der Kontext ein anderer. Mexiko hat Tausende archäologische Objekte zurückgeholt, die das Land verlassen hatten, auch wenn die Stele eins weiterhin in London ist. Wenn du sie eines Tages besuchst, such das Schild, auf dem Tulum steht.\n\nWirf von außen einen Blick ins Innere. Stell dir die Stele aufrecht neben dem Eingang vor, mit ihrem eingemeißelten Herrscher und ihren Glyphen, den Menschen gegenüber, die zum Tempel kamen."
+    },
+    "retos_observacion": {
+      "hash": "5c72e8fcb6a34b55",
+      "texto": [
+        "Suche im Tempel nach Resten von Stuck oder Farbe",
+        "Stell dir vor, wo die Stele stand"
+      ]
+    },
+    "especificaciones": {
+      "hash": "b8b4cfa30c056c22",
+      "texto": {
+        "Gebäude": "Struktur neun, Tempel der Initialserie",
+        "Stele eins": "Datum aus dem Jahr fünfhundertvierundsechzig",
+        "Entdeckung": "Stephens und Catherwood",
+        "Heute": "Britisches Museum, London, seit neunzehnhundertvierundzwanzig"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7fb44645a0a4e92",
+      "texto": {
+        "pregunta": "Mythos: Tulum wurde im Jahr fünfhundertvierundsechzig gegründet.",
+        "respuesta": "Realität: Dieses Datum stammt von der Stele eins, die wahrscheinlich aus einer anderen Stadt hierher gebracht wurde."
+      }
+    }
+  }
+}
