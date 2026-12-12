@@ -1,0 +1,57 @@
+{
+  "id": "tul_14_casa_columnas",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "b77360cb76dadce6",
+      "texto": "A Casa das Colunas"
+    },
+    "frase_gancho": {
+      "hash": "e3161a7984da32c7",
+      "texto": "O maior palácio de Tulum tem forma de L."
+    },
+    "puente_narrativo": {
+      "hash": "f7b145fbaf4140af",
+      "texto": "Caminhe alguns passos até a Casa do Halach Uinic. Entre os dois edifícios foi encontrada uma caverna selada."
+    },
+    "guion_corto": {
+      "hash": "df77f74b139f7b3f",
+      "texto": "Este edifício comprido é a Casa das Colunas, também conhecida como o Grande Palácio. É a maior construção residencial de Tulum. Ela se ergue sobre uma base em forma de L. Sua entrada principal olha para o sul e se abre em cinco vãos, separados por quatro colunas. Essa fachada aberta deixava passar a luz e a brisa do mar, algo muito valioso neste clima. Aqui provavelmente vivia e despachava uma das famílias mais poderosas de Zamá. Um palácio maia não era apenas uma casa. Também servia para receber visitas, resolver assuntos e guardar bens. Imagine este espaço com teto de vigas, paredes pintadas e gente entrando e saindo da sombra para o sol."
+    },
+    "guion_largo": {
+      "hash": "b5234e4a15d641cd",
+      "texto": "Conte as colunas da entrada. São quatro, e elas dividem a frente do edifício em cinco vãos. É uma fachada aberta, quase como um pórtico. Por isso este edifício se chama a Casa das Colunas.\n\nTambém é conhecido como o Grande Palácio. É a maior construção residencial de Tulum. Ele se ergue sobre uma base em forma de L, e sua entrada principal olha para o sul.\n\nPor que tantas colunas? Em um edifício de teto plano, as colunas permitem abrir grandes vazios na parede sem que o teto desabe. As vigas de madeira descansam sobre elas e sobre as paredes. O resultado é um espaço amplo, cheio de luz e ventilado pela brisa do mar. Em uma costa quente e úmida, isso fazia a diferença entre um cômodo sufocante e um habitável.\n\nAgora, a palavra palácio. Quando pensamos em um palácio, imaginamos um rei em seu trono. Para os maias, um palácio era algo mais cotidiano e mais complexo. Era a casa de uma família poderosa, mas também seu escritório, sua sala de recepções e seu depósito. Ali se recebiam visitantes, se resolviam disputas, se guardavam tributos e se organizavam cerimônias.\n\nEm Tulum, os palácios se concentram ao longo de uma rua que corre de norte a sul, paralela à costa. É a rua que você está percorrendo. De um lado e do outro se alinham a Casa das Colunas, a Casa do Halach Uinic e o Templo dos Afrescos. É o bairro mais importante da cidade, depois do recinto de El Castillo.\n\nOs arqueólogos pensam que aqui viviam as famílias que controlavam o comércio do porto e os cargos religiosos. Não sabemos seus nomes. Em Tulum não há inscrições desta época que digam quem vivia em cada casa, como há em cidades do Clássico.\n\nO que temos são os objetos da vida diária que aparecem nas escavações da costa: cerâmica, lâminas de obsidiana, pesos de rede, contas de concha. Eles falam de uma elite que vivia do mar.\n\nE a arquitetura também fala. O tamanho do edifício, sua posição junto à rua principal e sua fachada aberta dizem muito. Aqui havia poder, e esse poder se mostrava. As pessoas passavam diante destas colunas todos os dias.\n\nImagine este lugar em seu melhor momento. O teto de vigas coberto de argamassa, as paredes estucadas e pintadas, esteiras no chão, panelas e cestos nos cantos. Do lado de fora, o sol do meio-dia. Do lado de dentro, sombra e brisa. Uma conversa sobre uma canoa que chegou com sal, sobre uma festa que vem aí, sobre a chuva que não acaba de cair.\n\nHá mais um detalhe que vale a pena saber. Em dois mil e vinte e três, abriu-se uma trilha nova entre este edifício e a Casa do Halach Uinic. Ao abri-la, apareceu algo que ninguém esperava. Uma caverna selada, com enterramentos. Ela fica muito perto de onde você está."
+    },
+    "retos_observacion": {
+      "hash": "ce9dea68997cad09",
+      "texto": [
+        "Conte as colunas e os vãos da entrada",
+        "Procure a dobra do L na base",
+        "Imagine onde ficava o teto de vigas"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea330cfe67f31afe",
+      "texto": {
+        "Edifício": "Estrutura vinte e um, também chamada de Grande Palácio",
+        "Base": "em forma de L",
+        "Entrada principal": "ao sul, cinco vãos e quatro colunas"
+      }
+    },
+    "faq_mito": {
+      "hash": "d66f7c5dffdd0e50",
+      "texto": {
+        "pregunta": "O rei de Tulum vivia aqui?",
+        "respuesta": "Não se sabe quem vivia aqui; era a residência de uma família da elite, mas não há inscrições que a identifiquem."
+      }
+    }
+  }
+}

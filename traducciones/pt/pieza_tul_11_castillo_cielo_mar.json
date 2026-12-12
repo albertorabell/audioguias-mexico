@@ -1,0 +1,54 @@
+{
+  "id": "tul_11_castillo_cielo_mar",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1b72197215a18a5a",
+      "texto": "El Castillo: o sol e os barcos"
+    },
+    "frase_gancho": {
+      "hash": "4fc31926fa1cad26",
+      "texto": "Duas vezes por ano, no entardecer, El Castillo aponta direto para o sol."
+    },
+    "puente_narrativo": {
+      "hash": "626ada9f9477dd6a",
+      "texto": "Agora caminhe em direção ao poente do recinto, até um pequeno templo onde foi encontrada a data mais antiga de Tulum."
+    },
+    "guion_corto": {
+      "hash": "ca556df5cd6f12cb",
+      "texto": "El Castillo não está orientado ao acaso. Os astrônomos Ivan Šprajc e Pedro Francisco Sánchez Nava mediram seu eixo com instrumentos. Descobriram que a entrada do templo superior aponta para o lugar onde o sol se põe em vinte de maio e em vinte e quatro de julho. Entre essas duas datas há sessenta e cinco dias, e, do outro lado do ano, trezentos. São números que se encaixam no calendário maia. O mais curioso é que El Castillo de Chichén Itzá, construído séculos antes, marca as mesmas datas. Visto do mar, o edifício servia de sinal. Em mil quinhentos e dezoito, um capelão espanhol navegava diante desta costa. Ele escreveu que tinha visto um povoado tão grande quanto Sevilha, com uma torre muito grande."
+    },
+    "guion_largo": {
+      "hash": "7d3102f43019a2f5",
+      "texto": "Olhe para a entrada do templo superior de El Castillo. Ela tem duas colunas externas e, atrás delas, as ombreiras da porta interior. Juntas, formam uma espécie de mira, como a de um rifle. Essa mira aponta para o poente, para a selva.\n\nHá alguns anos, o arqueoastrônomo Ivan Šprajc e o arqueólogo Pedro Francisco Sánchez Nava mediram esse eixo com precisão. O resultado é claro. Seguindo essa linha, o sol se põe exatamente em duas datas do ano: vinte de maio e vinte e quatro de julho. Diante do templo, sobre o mesmo eixo, há inclusive uma pequena estela.\n\nPor que essas datas? Porque elas dividem o ano de uma maneira especial. De vinte de maio a vinte e quatro de julho se passam sessenta e cinco dias. De vinte e quatro de julho a vinte de maio do ano seguinte se passam trezentos. Sessenta e cinco é cinco vezes treze. Trezentos é quinze vezes vinte. Treze e vinte são os números básicos do calendário ritual maia.\n\nEm outras palavras, o edifício funcionava como um relógio de horizonte. Bastava observar onde o sol se punha para saber em que momento do ciclo a comunidade se encontrava. Šprajc e outros pesquisadores propõem que esse tipo de data servia para organizar as tarefas do campo, como o plantio e as cerimônias das chuvas.\n\nAqui vem a parte mais interessante. El Castillo de Chichén Itzá, construído séculos antes, marca os poentes nas mesmas datas. Duas cidades distintas, separadas por mais de cem quilômetros e por vários séculos, usaram o mesmo calendário em seu edifício principal. Se você visitou Chichén Itzá com Xolotli, já conhece o gêmeo deste edifício.\n\nAgora vire-se para o mar. Da costa, El Castillo era a construção mais visível. Conta-se com frequência que funcionava como farol e que, à noite, acendiam fogo em suas janelas para guiar as canoas. É possível que isso tenha acontecido alguma vez, mas não há provas arqueológicas. O que é certo é que, de dia, era um sinal inconfundível sobre o penhasco, diante da abertura do recife.\n\nE foi visto. Em maio de mil quinhentos e dezoito, a expedição de Juan de Grijalva navegava por esta costa. Seu capelão, Juan Díaz, escreveu que viram um povoado tão grande que Sevilha não teria parecido maior nem melhor. Nele se via uma torre muito grande. O Instituto Nacional de Antropologia e História (INAH) diz que poderia tratar-se de Tulum.\n\nNesse mesmo ano e no anterior, outras expedições espanholas já tinham tocado a península. Em poucas décadas, as doenças e a conquista mudariam para sempre esta costa. Mas, naquele dia de maio, Zamá ainda estava viva.\n\nImagine essa cena vista do barco. Um muro branco sobre a rocha, edifícios pintados de cores e uma torre no alto. Para marinheiros andaluzes, o que mais se parecia com aquilo era a própria cidade deles. Não sabiam que estavam olhando para um calendário de pedra."
+    },
+    "retos_observacion": {
+      "hash": "2ead7d63467216df",
+      "texto": [
+        "Alinhe com o olhar as colunas e a porta do templo superior",
+        "Procure a pequena estela diante do eixo do templo",
+        "Localize para onde o sol se põe hoje"
+      ]
+    },
+    "especificaciones": {
+      "hash": "590fbc9965f19a41",
+      "texto": {
+        "Datas marcadas": "poentes de vinte de maio e de vinte e quatro de julho",
+        "Intervalos": "sessenta e cinco e trezentos dias",
+        "Mesmas datas": "El Castillo de Chichén Itzá",
+        "Testemunho europeu": "Juan Díaz, expedição de Grijalva, maio de mil quinhentos e dezoito"
+      }
+    },
+    "faq_mito": {
+      "hash": "562a8f0b2686cf43",
+      "texto": {
+        "pregunta": "Mito: El Castillo era um farol com fogueiras que se viam a quilômetros de distância.",
+        "respuesta": "Realidade: não há provas arqueológicas do fogo; de dia, porém, era sim uma marca clara para os navegantes."
+      }
+    }
+  }
+}

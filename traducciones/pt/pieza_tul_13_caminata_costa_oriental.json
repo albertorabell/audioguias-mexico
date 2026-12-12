@@ -1,0 +1,54 @@
+{
+  "id": "tul_13_caminata_costa_oriental",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3289d07a351900d2",
+      "texto": "Caminhada: como se construía na Costa Oriental"
+    },
+    "frase_gancho": {
+      "hash": "22cae7468273d4b8",
+      "texto": "Tetos planos, paredes pintadas e quase nenhuma abóbada."
+    },
+    "puente_narrativo": {
+      "hash": "696dc4c90e670078",
+      "texto": "Você já está na rua dos palácios. O primeiro é o maior de Tulum."
+    },
+    "guion_corto": {
+      "hash": "bd0bd74f6fc9005b",
+      "texto": "Esta é uma caminhada. Siga a trilha em direção à rua dos palácios e observe os edifícios ao longo do caminho. Eles têm um ar em comum. São pequenos, de teto plano, com molduras na parte alta e nichos sobre as portas. Muitos têm as paredes um pouco inclinadas. Em mil novecentos e vinte e quatro, o arqueólogo Samuel Lothrop chamou essa maneira de construir de estilo Costa Oriental. Os antigos exploradores a consideravam tosca, porque as pedras são mal cortadas. Mas essas pedras nunca foram vistas. Tudo estava coberto de estuque e pintado de cores. Além disso, a cidade segue a linha da costa: seus edifícios principais estão girados quase o mesmo tanto que o litoral. Quando chegar a um palácio comprido com colunas, faça a próxima parada."
+    },
+    "guion_largo": {
+      "hash": "0d66d9cabf0a37b3",
+      "texto": "Esta é uma caminhada. Siga a trilha em direção ao poente, rumo à rua dos palácios, e observe os edifícios enquanto avança.\n\nSe você vem de Chichén Itzá ou de Uxmal, Tulum pode lhe parecer pequena e simples. Não há pirâmides enormes nem fachadas de pedra entalhada como renda. Mas aqui se construía de outra maneira, com outras prioridades. A essa maneira se dá o nome de estilo Costa Oriental.\n\nO nome foi proposto pelo arqueólogo estadunidense Samuel Lothrop em mil novecentos e vinte e quatro, em seu livro sobre Tulum. Lothrop fazia parte das expedições da Instituição Carnegie, que estudaram esta costa no início do século vinte.\n\nRepare nas características. Os edifícios são pequenos, quase em escala humana. Muitos têm o teto plano, feito com vigas de madeira cobertas de pedra e argamassa. A abóbada maia, esse teto em forma de triângulo tão típico de outras cidades, aparece pouco. Na parte alta das fachadas correm molduras horizontais. Sobre as portas há nichos, muitos com a figura do Deus Descendente. E várias paredes são ligeiramente inclinadas para fora.\n\nDurante muito tempo, os exploradores disseram que essas construções eram toscas. As pedras são mal cortadas e as paredes não são totalmente retas. Mas essa crítica esquece algo. As pedras nunca foram vistas. Tudo estava coberto com uma camada grossa de estuque, alisada e pintada. O importante era a superfície: as cores, os relevos de estuque e as pinturas murais. A pedra era apenas o suporte.\n\nPense nisso como em uma casa de hoje. Ninguém julga uma casa pelos tijolos que ficam sob o reboco e a pintura.\n\nA época também explica o estilo. Segundo o Instituto Nacional de Antropologia e História (INAH), a população de Tulum cresceu a partir do ano 1200. A maior parte das obras começou por volta de 1400. Era uma cidade que construía rápido, para uma elite de comerciantes e sacerdotes, em um mundo de pequenos senhorios.\n\nHá outro detalhe que poucos notam. Os arqueoastrônomos mediram a orientação dos edifícios principais de Tulum. Quase todos estão girados cerca de vinte e um graus, praticamente o mesmo que a linha da costa. A cidade não foi traçada olhando para os pontos cardeais, mas para o mar. Somente alguns poucos edifícios fogem a essa regra, e por isso chamam a atenção. Um deles fica na rua para a qual você se dirige.\n\nUma última ideia. O estilo Costa Oriental não é exclusivo de Tulum. Você vai encontrá-lo em sítios vizinhos como Tancah, Xelhá, El Meco ou San Gervasio, em Cozumel. Era a maneira de construir de toda uma região unida pelo mar.\n\nEnquanto caminha, procure estas características nos edifícios por onde passa: teto plano, molduras no alto, nicho sobre a porta, paredes inclinadas. Em poucos minutos você vai reconhecê-las sem esforço.\n\nQuando chegar diante de um palácio comprido com colunas na entrada, faça a próxima parada."
+    },
+    "retos_observacion": {
+      "hash": "3d3d3648d9146ef4",
+      "texto": [
+        "Encontre um teto plano",
+        "Procure uma moldura horizontal no alto de uma fachada",
+        "Encontre um nicho sobre uma porta"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c4bc6921fd7cdbde",
+      "texto": {
+        "Estilo": "Costa Oriental",
+        "Nome proposto por": "Samuel Lothrop, mil novecentos e vinte e quatro",
+        "Época de maior construção": "por volta do ano 1400",
+        "Orientação dos edifícios principais": "cerca de vinte e um graus, quase igual à costa"
+      }
+    },
+    "faq_mito": {
+      "hash": "7415458d5432d4c3",
+      "texto": {
+        "pregunta": "Por que os edifícios de Tulum parecem tão simples?",
+        "respuesta": "Mito: Os edifícios de Tulum eram simples e rústicos. Realidade: Eles estavam cobertos de estuque pintado; o que vemos hoje é a estrutura, não o acabamento."
+      }
+    }
+  }
+}

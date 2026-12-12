@@ -1,0 +1,58 @@
+{
+  "id": "tul_17_frescos_fachada",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "3f4838832fc572bf",
+      "texto": "O Templo dos Afrescos: uma montanha florida"
+    },
+    "frase_gancho": {
+      "hash": "3900f66a366f38d6",
+      "texto": "Olhe a fachada: ela tem mãos vermelhas e rostos de anciãos nas esquinas."
+    },
+    "puente_narrativo": {
+      "hash": "b31510d5a217df75",
+      "texto": "Fique diante do templo. Na próxima parada, vamos olhar para dentro, para os murais."
+    },
+    "guion_corto": {
+      "hash": "fb0cf826a4817293",
+      "texto": "Este é o Templo dos Afrescos, o edifício com as pinturas mais famosas de Tulum. Ele tem dois andares. Embaixo, uma galeria com colunas rodeia um cômodo interior. Em cima há um templo menor. Olhe as esquinas do andar térreo. Ali há grandes rostos de estuque, com rugas e olhos marcados, que muitos identificam com um deus idoso. Agora procure na fachada algumas marcas de mãos pintadas de vermelho. Alguém apoiou a mão molhada de tinta sobre o muro, há séculos. Sobre a entrada, em um nicho, o Deus Descendente aparece de novo. Para o arqueólogo Karl Taube, todo o edifício representa uma montanha florida, o paraíso do sol e dos antepassados. Lá dentro estão os murais; você os conhecerá na próxima parada."
+    },
+    "guion_largo": {
+      "hash": "56c9bb97922f1629",
+      "texto": "Este edifício tem algo que o distingue de todos os outros de Tulum: dois andares. Embaixo, uma galeria com colunas rodeia um cômodo interior. Em cima se ergue um templo menor, sobre o teto do primeiro.\n\nEle não foi construído assim desde o início. Como El Castillo, cresceu por etapas. Primeiro foi o cômodo interior, o santuário com as pinturas. Depois acrescentaram a galeria exterior com colunas, que o envolveu e o protegeu. Por isso os murais mais antigos ficaram lá dentro, mais resguardados do sol e do sal.\n\nAgora olhe as esquinas do andar térreo. Ali há grandes rostos modelados em estuque. Têm rugas, olhos marcados e uma boca que parece não ter dentes. Muitos pesquisadores os identificam com um deus idoso, talvez Itzamná, o criador sábio dos maias. A posição deles nas esquinas faz sentido: assim eram vistos de dois lados da rua.\n\nProcure agora na fachada algumas manchas vermelhas em forma de mão. São marcas de mãos humanas, pintadas sobre o estuque. O pequeno guia do Instituto Nacional de Antropologia e História (INAH) as menciona como uma das características deste templo. Alguém apoiou a mão molhada de tinta vermelha sobre a parede, há séculos.\n\nPor quê? Não sabemos com certeza. Em muitas culturas, uma mão sobre um muro é uma assinatura, uma marca de quem participou de algo. Pode ser uma oferenda, uma maneira de tocar o sagrado ou de deixar registro de uma cerimônia. É um dos detalhes mais humanos de todo Tulum.\n\nSobre a entrada principal, em um nicho, aparece outra vez o Deus Descendente. A esta altura, você já o reconhece sem esforço.\n\nAgora, o sentido do conjunto. O arqueólogo Karl Taube propôs em dois mil e dez uma ideia que muitos seguiram. Segundo ele, a cena pintada neste templo representa uma montanha florida. No pensamento mesoamericano, a montanha florida é um lugar paradisíaco, cheio de flores e de água. Ela se associa ao sol, ao oriente e aos antepassados. É o lugar de onde vem a vida e para onde vão os mortos ilustres.\n\nPense em onde fica Tulum: no extremo oriental do México, de frente para o mar por onde nasce o sol. Um templo que pinta o paraíso do oriente, na cidade chamada amanhecer. Tudo se encaixa.\n\nEste edifício foi estudado e fotografado desde o século dezenove. Stephens e Catherwood o desenharam. As expedições da Instituição Carnegie o documentaram no início do século vinte. E ainda hoje ele continua surpreendendo quem o investiga.\n\nAs pinturas que você vê hoje são apenas uma parte do que existiu. As fachadas também eram pintadas, com cores que o sol e o sal apagaram há muito tempo. Imagine este templo completo, brilhando na rua principal.\n\nAproxime-se do cordão de isolamento e procure a escuridão do interior. Ali, nas paredes do cômodo original, estão os murais. Na próxima parada, eu conto o que eles dizem e por que aparece neles um deus com traços de cachorro."
+    },
+    "retos_observacion": {
+      "hash": "666ca9c439ae76ae",
+      "texto": [
+        "Encontre um rosto de estuque em uma esquina",
+        "Procure uma marca de mão vermelha na fachada",
+        "Distinga o andar de baixo e o templo de cima"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e4f38cd429772e29",
+      "texto": {
+        "Edifício": "Estrutura dezesseis, Templo dos Afrescos",
+        "Andares": "dois",
+        "Características da fachada": "máscaras monumentais nas esquinas, marcas de mãos vermelhas e nicho com o Deus Descendente",
+        "Interpretação de Karl Taube": "montanha florida"
+      }
+    },
+    "faq_mito": {
+      "hash": "eca81aae6c12f88c",
+      "texto": {
+        "pregunta": "As mãos vermelhas foram pintadas pelos arqueólogos ou por algum visitante moderno?",
+        "respuesta": "Não. São marcas antigas, que alguém deixou sobre o estuque em tempos pré-hispânicos."
+      }
+    }
+  }
+}

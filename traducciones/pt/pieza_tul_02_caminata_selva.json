@@ -1,0 +1,52 @@
+{
+  "id": "tul_02_caminata_selva",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d10010a9d561ba18",
+      "texto": "Caminhada: a cidade que você não vê"
+    },
+    "frase_gancho": {
+      "hash": "8793d021fb80a59a",
+      "texto": "Sob esta selva vivia a maioria das pessoas de Zamá."
+    },
+    "puente_narrativo": {
+      "hash": "2ab1f64a14322698",
+      "texto": "Você já está diante da muralha. Antes de atravessá-la, repare em como a passagem é estreita."
+    },
+    "guion_corto": {
+      "hash": "28a2a272c4e63793",
+      "texto": "Esta é uma caminhada. Você não precisa parar. Siga a trilha em direção à muralha e escute. Enquanto avança, pense que este mato nem sempre esteve vazio. Aqui vivia a maioria das pessoas de Zamá: pescadores, carregadores, agricultores, artesãos. Suas casas eram feitas de materiais que não duram, por isso quase nada restou. Houve inclusive outra muralha, maior, que cercava esta zona de casas. Hoje tudo isto é uma área protegida. O Parque Nacional Tulum existe desde mil novecentos e oitenta e um. Hoje o Parque do Jaguar abrange quase três mil hectares de selva, manguezal e praia. Caminhe com calma e procure a sombra. Quando chegar diante do muro de pedra, toque na próxima parada."
+    },
+    "guion_largo": {
+      "hash": "79d758dae1fa1f80",
+      "texto": "Esta é uma caminhada. Você não precisa parar. Siga a trilha em direção à muralha e deixe que o áudio o acompanhe.\n\nOlhe para os lados. Você vê mata baixa, árvores finas, pedra calcária que desponta entre a terra. Parece uma paisagem sem história. Não é.\n\nHá cerca de seiscentos anos, aqui vivia a maioria das pessoas de Zamá. Atrás da muralha ficavam os templos e as casas dos poderosos. Mas quem pescava, carregava as canoas, cultivava, tecia e cozinhava vivia deste lado. Suas casas eram de madeira, palma e barro, materiais que não resistem a séculos de chuva. Por isso quase não restam vestígios à primeira vista.\n\nHá um dado que pouca gente conhece. Tulum não teve uma única muralha. Além da que você vai atravessar, houve outra, mais ampla, que cercava esta zona de casas. E mais uma, ao sul. Ou seja, a cidade se protegia em camadas. Primeiro o bairro, depois o centro.\n\nImagine como seria caminhar por aqui naquela época. Cheiro de fumaça de lenha e de peixe. Barulho de gente trabalhando. Trilhas que desciam até o mar e outras que entravam terra adentro, rumo a cidades como Cobá.\n\nA cerca de quatro quilômetros ao norte fica Tancah, um sítio mais antigo, com pinturas murais próprias. Alguns arqueólogos pensam que Tulum nasceu como um povoado que dependia desse lugar. Com o tempo, o pequeno vizinho se tornou o mais importante.\n\nQuando os espanhóis chegaram a esta costa, o porto ainda estava vivo. Em poucas décadas a população despencou e o mato voltou a cobrir tudo.\n\nHoje esta selva é protegida, e isso também faz parte da história. Em mil novecentos e oitenta e um foi decretado o Parque Nacional Tulum. Doze anos depois, em mil novecentos e noventa e três, foi declarada a zona de monumentos arqueológicos de Tulum e Tancah. E, nos últimos anos, tudo ficou dentro do Parque do Jaguar, que abrange quase três mil hectares.\n\nEsse parque guarda selva, manguezal, dunas e praia. Entre maio e outubro, nas praias desta costa desovam tartarugas-marinhas. Por isso, às vezes, alguns acessos ao mar são fechados. Não é capricho: é temporada de ninhos.\n\nEnquanto caminha, preste atenção a uma coisa. Você vai ver pedra branca por todo lado, rente ao chão. É a mesma calcária com a qual a cidade foi construída. Debaixo dela corre a água. Nesta península quase não há rios na superfície. A água viaja por baixo da terra, por cavernas e cenotes. Mais adiante você vai ver uma casa construída bem em cima de um deles.\n\nUma dica prática. Beba água agora, antes de entrar. Dentro da muralha há muito pouca sombra e o sol reflete na pedra clara.\n\nSiga no seu ritmo. Quando tiver à sua frente o muro de pedra e sua passagem estreita, toque na próxima parada."
+    },
+    "retos_observacion": {
+      "hash": "2de82e31066db9ec",
+      "texto": [
+        "Procure pedra calcária que desponte do chão na trilha",
+        "Veja se encontra alguma iguana ou um pássaro de cauda longa"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea0d00e5278a50fb",
+      "texto": {
+        "Parque Nacional Tulum": "decretado em vinte e três de abril de mil novecentos e oitenta e um",
+        "Zona de Monumentos Tulum-Tancah": "dezembro de mil novecentos e noventa e três",
+        "Parque del Jaguar": "duas mil novecentas e treze hectares"
+      }
+    },
+    "faq_mito": {
+      "hash": "e684b519ae8c6485",
+      "texto": {
+        "pregunta": "Todas as pessoas viviam dentro da muralha?",
+        "respuesta": "Não. Dentro vivia a elite; a maioria vivia fora, em casas que já não se conservam."
+      }
+    }
+  }
+}

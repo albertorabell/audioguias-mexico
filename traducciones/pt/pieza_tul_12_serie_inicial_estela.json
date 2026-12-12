@@ -1,0 +1,53 @@
+{
+  "id": "tul_12_serie_inicial_estela",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "78ffd50c7b8c6613",
+      "texto": "A Estela um: uma pedra que veio de outra cidade"
+    },
+    "frase_gancho": {
+      "hash": "1dfd6aa924f091cb",
+      "texto": "A data mais antiga de Tulum está em Londres, e talvez nem seja daqui."
+    },
+    "puente_narrativo": {
+      "hash": "a4bd3d959a183cc9",
+      "texto": "Agora saia do recinto de El Castillo e caminhe em direção à rua dos palácios. No caminho, eu conto como se construía nesta costa."
+    },
+    "guion_corto": {
+      "hash": "5dca89eb206fe51c",
+      "texto": "Este templo pequeno, de um único cômodo, chama-se Templo da Série Inicial. Seu nome vem de uma pedra que foi encontrada aqui: a Estela um. Ela tinha gravada uma data na contagem longa do calendário maia. Corresponde ao ano quinhentos e sessenta e quatro da nossa era. É quase setecentos anos mais antiga que os edifícios que você vê ao redor. Por isso, muitos pesquisadores acreditam que a estela não foi feita em Tulum, mas trazida de outra cidade, talvez Tancah ou Cobá. Ela foi descoberta pelos exploradores John Lloyd Stephens e Frederick Catherwood, no século dezenove. Em mil novecentos e vinte e quatro, o arqueólogo Thomas Gann a vendeu ao Museu Britânico, em Londres. Lá continua até hoje."
+    },
+    "guion_largo": {
+      "hash": "f6013b21e7d82177",
+      "texto": "Este templo é pequeno e fácil de passar sem notar. Um único cômodo, restos de estuque e um pouco de pintura. Mas o nome dele esconde um dos mistérios de Tulum: chama-se Templo da Série Inicial.\n\nUma série inicial é a forma mais completa de escrever uma data no calendário maia. Ela conta os dias transcorridos desde um ponto de partida mítico, em ciclos de vinte, de trezentos e sessenta, de sete mil e duzentos dias e mais. Os maias do período Clássico a gravavam em suas estelas para fixar o momento exato de um acontecimento.\n\nJunto a este templo foi encontrada uma estela com uma dessas datas. Hoje a chamamos de Estela um de Tulum. Ela mostra um senhor em pé, rodeado de hieróglifos. Sua data corresponde ao ano quinhentos e sessenta e quatro da nossa era.\n\nAgora faça a conta. Os edifícios que você vê ao redor são de entre mil duzentos e cinquenta e mil quinhentos e cinquenta. A estela é quase setecentos anos mais antiga que a cidade visível. Em quinhentos e sessenta e quatro, esta costa não tinha muralhas nem templos como estes. As grandes cidades da região ficavam no interior, como Cobá.\n\nPor isso, a explicação mais aceita é que a estela não foi feita aqui. Ela foi trazida de outro lugar. Os candidatos mais mencionados são Tancah, um sítio mais antigo a cerca de quatro quilômetros ao norte, e Cobá, a grande cidade do interior. Os habitantes de Zamá teriam colocado a pedra junto ao seu templo, como uma relíquia dos antigos.\n\nNão é tão estranho. Muitos povos guardaram objetos de seus antepassados para ganhar prestígio. Uma pedra antiga, com uma escrita que talvez poucos ainda soubessem ler, era uma forma de dizer: viemos de uma linhagem antiga.\n\nA história da estela fora de Tulum é outra aventura. Ela foi encontrada pelos exploradores John Lloyd Stephens e Frederick Catherwood, que visitaram o sítio no século dezenove. Stephens a descreveu em seu livro sobre Yucatán.\n\nDécadas depois, o arqueólogo e médico britânico Thomas Gann a levou embora. Em mil novecentos e vinte e quatro, vendeu-a ao Museu Britânico de Londres, onde continua até hoje. Naquela época, não existiam as leis atuais que protegem o patrimônio arqueológico do México. Muitas peças saíram do país assim.\n\nHá algo de poético em tudo isso. A data mais antiga de Tulum talvez não seja de Tulum, e ainda por cima está a milhares de quilômetros. E, mesmo assim, o templo que a abrigou continua levando o seu nome.\n\nHoje o contexto é outro. O México recuperou milhares de objetos arqueológicos que saíram do país, embora a Estela um continue em Londres. Se algum dia você a visitar, procure a etiqueta que diz Tulum.\n\nOlhe o interior de fora. Imagine a estela em pé junto à entrada, com seu senhor entalhado e seus glifos, diante das pessoas que chegavam ao templo."
+    },
+    "retos_observacion": {
+      "hash": "5c72e8fcb6a34b55",
+      "texto": [
+        "Procure restos de estuque ou de pintura no templo",
+        "Imagine onde a estela ficava"
+      ]
+    },
+    "especificaciones": {
+      "hash": "b8b4cfa30c056c22",
+      "texto": {
+        "Edifício": "Estrutura nove, Templo da Série Inicial",
+        "Estela um": "data do ano quinhentos e sessenta e quatro",
+        "Descoberta": "Stephens e Catherwood",
+        "Hoje": "Museu Britânico, Londres, desde mil novecentos e vinte e quatro"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7fb44645a0a4e92",
+      "texto": {
+        "pregunta": "Mito: Tulum foi fundada no ano quinhentos e sessenta e quatro.",
+        "respuesta": "Realidade: essa data é da Estela um, que provavelmente foi trazida de outra cidade."
+      }
+    }
+  }
+}

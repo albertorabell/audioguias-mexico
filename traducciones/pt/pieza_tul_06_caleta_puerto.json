@@ -1,0 +1,53 @@
+{
+  "id": "tul_06_caleta_puerto",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "e0352b284e18ee26",
+      "texto": "A enseada: um porto entre corais"
+    },
+    "frase_gancho": {
+      "hash": "efaa91dce84abf69",
+      "texto": "Era aqui que chegavam as canoas que traziam o mundo a Zamá."
+    },
+    "puente_narrativo": {
+      "hash": "ef7f2080fac5a97e",
+      "texto": "Siga a borda do penhasco em direção ao sul. Enquanto você caminha, eu conto como as canoas viajavam."
+    },
+    "guion_corto": {
+      "hash": "02e3dc90183a70ef",
+      "texto": "Esta pequena praia entre dois penhascos era o porto de Zamá. É o único lugar do recinto onde a rocha se abre e deixa uma faixa de areia. Aqui as canoas podiam chegar a terra. Mas, para alcançá-la, era preciso atravessar o recife, uma barreira de coral que corre paralela a esta costa. Em frente a El Castillo há uma abertura natural nessa barreira. Quem a conhecia podia entrar sem quebrar a canoa. Por isso a cidade está onde está. O miniguia do Instituto Nacional de Antropologia e História (INAH) descreve Tulum como um porto aonde chegavam embarcações de toda a península. Hoje, nesta mesma areia, as tartarugas-marinhas vêm pôr seus ovos."
+    },
+    "guion_largo": {
+      "hash": "a4dfe50fd847e6aa",
+      "texto": "Olhe para baixo. Entre duas paredes de rocha há uma faixa de areia branca e água turquesa. É uma das vistas mais fotografadas do México. Mas, antes de ser cartão-postal, esta enseada foi um porto.\n\nObserve a forma da costa. Quase toda a borda do recinto é penhasco. Só aqui a rocha se abre e deixa uma praia protegida. É o lugar natural para tirar uma canoa da água, descarregá-la e voltar a lançá-la ao mar.\n\nChegar não era tão simples. Em frente a esta costa corre um recife de coral, uma barreira de rocha viva que quebra as ondas antes que cheguem à margem. Faz parte do Sistema Recifal Mesoamericano, que se estende para o sul por centenas de quilômetros. Para uma canoa de madeira, chocar-se contra o coral podia ser fatal.\n\nMas o recife tem aberturas. Em frente a El Castillo há uma abertura natural na barreira. Quem a conhecia podia cruzar com segurança e entrar em águas tranquilas até esta praia. Esse conhecimento valia muito. Era o segredo do porto.\n\nO miniguia do Instituto Nacional de Antropologia e História (INAH) diz que Tulum foi o assentamento mais importante da província de Ecab. Acrescenta que era um porto aonde chegavam embarcações de toda a península. Por esta areia passavam mercadorias de muito longe. Peixe, sal, mel, cera, algodão, pedras finas, talvez cacau e plumas. E também notícias, ideias e pessoas.\n\nPense no ritmo deste lugar. Canoas que chegam do norte, de Cozumel ou da costa de Yucatán. Outras que vêm do sul, da baía de Chetumal ou de mais além. Carregadores que sobem os fardos pela trilha. Gente que pechincha à beira-mar. O porto dava de comer à cidade e a punha em contato com o mundo.\n\nHoje esta praia tem outros visitantes. Entre maio e outubro, aproximadamente, as tartarugas-marinhas chegam a estas praias para pôr seus ovos. Por isso, às vezes a descida até a areia está fechada. Ela também pode ser fechada por ondas fortes ou pela chegada do sargaço, uma alga que o mar traz em algumas épocas. Se hoje estiver aberta, aproveite com calma e sem deixar lixo. Se estiver fechada, há praias públicas bem perto, dentro do mesmo Parque do Jaguar.\n\nAntes de ir embora, olhe mais uma vez para o recife. Daqui ele se distingue pela cor: onde as ondas quebram, longe da margem, está a barreira de coral. Atrás dela, a água clara da laguna. Imagine uma canoa comprida procurando a abertura, com alguém de pé na proa que conhece o caminho.\n\nEssa paisagem explica a cidade inteira. Uma muralha voltada para a selva, um templo do vento sobre a rocha e uma praia aberta ao mar. Tudo em Tulum olha para a água.\n\nNa próxima caminhada, eu conto até onde uma dessas canoas podia chegar."
+    },
+    "retos_observacion": {
+      "hash": "28cb28978edd1938",
+      "texto": [
+        "Localize onde as ondas quebram sobre o recife",
+        "Procure a abertura em frente a El Castillo",
+        "Veja se há ninhos de tartaruga marcados na areia"
+      ]
+    },
+    "especificaciones": {
+      "hash": "92d0262bac18ed44",
+      "texto": {
+        "Função": "porto da cidade",
+        "Recife": "parte do Sistema Recifal Mesoamericano",
+        "Temporada de nidificação das tartarugas": "aproximadamente de maio a outubro"
+      }
+    },
+    "faq_mito": {
+      "hash": "bd20c1b59e3fde2f",
+      "texto": {
+        "pregunta": "Sempre é possível descer até a praia?",
+        "respuesta": "Não. O acesso abre e fecha conforme as ondas, a nidificação das tartarugas e o sargaço."
+      }
+    }
+  }
+}

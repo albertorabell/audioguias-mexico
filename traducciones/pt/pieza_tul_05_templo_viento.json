@@ -1,0 +1,54 @@
+{
+  "id": "tul_05_templo_viento",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a5d1865af80aceac",
+      "texto": "O Templo do Vento"
+    },
+    "frase_gancho": {
+      "hash": "77041e879735ce51",
+      "texto": "Não assobiava com os furacões. Seu segredo está nos cantos."
+    },
+    "puente_narrativo": {
+      "hash": "d157cdad8acaf56a",
+      "texto": "Baixe o olhar para a pequena praia que fica aos pés do templo. Era a porta da cidade para o mar."
+    },
+    "guion_corto": {
+      "hash": "5389b155ae097976",
+      "texto": "Conta-se que este templo assobiava quando um furacão se aproximava, como um alarme para a cidade. É uma história bonita, mas nenhuma prova arqueológica a sustenta. O que se sabe está na sua forma. Olhe os cantos da base: não são retos, são arredondados. Na Mesoamérica, os edifícios redondos ou de cantos suaves eram associados ao deus do vento. Aqui esse deus era Kukulcán, a Serpente Emplumada, em seu papel de vento que varre o caminho da chuva. O templo é pequeno, de planta quadrada, e se ergue sobre uma rocha, acima da enseada. Diante de sua entrada há seis templos em miniatura. Acredita-se que serviam para deixar oferendas, como pequenos altares para pedir bom tempo e boa travessia."
+    },
+    "guion_largo": {
+      "hash": "e7e434f4b60b82b1",
+      "texto": "Há uma história que se repete em muitos passeios. Diz que este templo funcionava como alarme. Quando um furacão se aproximava, o vento passava por seus vãos e produzia um assobio que avisava a cidade. Soa muito bem. Mas não há nenhuma evidência arqueológica desse mecanismo. É uma lenda moderna.\n\nO que se sabe é mais interessante. Começa pelo nome do deus. Kukulcán quer dizer serpente emplumada em maia iucateque. É o mesmo ser que dá nome à grande pirâmide de Chichén Itzá. Agora olhe a base do templo. Seus cantos não são ângulos retos: são arredondados. O Instituto Nacional de Antropologia e História (INAH) associa este edifício a Kukulcán em seu aspecto de deus do vento.\n\nNo centro do México, esse mesmo deus se chamava Ehécatl, e era uma forma de Quetzalcóatl, a Serpente Emplumada. Seus templos costumavam ser redondos. A ideia era simples: o vento não bate contra os cantos, ele os contorna. Um edifício sem arestas era uma casa adequada para ele.\n\nNo mundo maia, o vento tinha um papel muito concreto. Chegava antes da chuva. Dizia-se que ele varria o caminho das nuvens que traziam a água. Para uma cidade que dependia das chuvas e do mar, o vento era tudo: trazia as tempestades, movia as canoas e anunciava as mudanças de estação.\n\nAgora olhe onde está o templo. Ele se ergue sobre uma rocha, na borda norte da enseada, a pequena praia que você vai ver na próxima parada. Daqui se dominava a entrada das canoas. Não parece coincidência que o templo do vento olhe para o lugar onde se embarcava e desembarcava.\n\nHá outro detalhe que quase todo mundo deixa passar. Diante da entrada do templo há seis templos em miniatura. São construções diminutas, com sua porta e seu teto, pequenas demais para que uma pessoa entre. A miniguia do Instituto diz que possivelmente serviam para depositar oferendas.\n\nAlgumas pessoas contam que eram casas de aluxes, os pequenos duendes das lendas maias que cuidam da roça e do mato. É uma crença viva na península, e muita gente gosta dela. Mas a explicação arqueológica é outra: altares para oferendas.\n\nPense em quem parava aqui. Um comerciante prestes a zarpar rumo a Cozumel. Uma família que esperava uma canoa que não chegava. Alguém que temia a temporada de tempestades. Deixar um pouco de copal ou de comida em um altar pequeno era uma maneira de pedir bom vento.\n\nO edifício é pequeno e simples. Essa é uma característica desta costa: templos de tamanho humano, com muito significado e pouca pedra. Mais adiante explico por que se construía assim.\n\nAntes de seguir, escute o vento. Aqui ele quase nunca deixa de soprar. Para a gente de Zamá, esse som era a voz de um deus."
+    },
+    "retos_observacion": {
+      "hash": "681ef18964e6d0d6",
+      "texto": [
+        "Encontre os cantos arredondados da base",
+        "Conte os templos em miniatura",
+        "Localize a enseada daqui"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f32dd079960a99cc",
+      "texto": {
+        "Edifício": "Estrutura quarenta e cinco",
+        "Planta": "quadrada, sobre base de cantos arredondados",
+        "Divindade associada": "Kukulcán como deus do vento",
+        "Templos em miniatura": "seis, diante da entrada"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7603ea140234fb6",
+      "texto": {
+        "pregunta": "Mito: o templo assobiava para avisar sobre os furacões.",
+        "respuesta": "Realidade: não há evidência arqueológica desse mecanismo; sua forma arredondada o associa ao deus do vento."
+      }
+    }
+  }
+}

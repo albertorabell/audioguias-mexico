@@ -1,0 +1,59 @@
+{
+  "id": "tul_20_tierra_de_cuevas",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "frase_gancho": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ],
+    "faq_mito": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "c407908503588c17",
+      "texto": "Despedida: terra de cavernas"
+    },
+    "frase_gancho": {
+      "hash": "10a0d6119a18c9f3",
+      "texto": "Antes de Zamá, antes dos maias, já havia gente aqui."
+    },
+    "puente_narrativo": {
+      "hash": "703f14e456aa220d",
+      "texto": "Se você quiser continuar, caminhe até o Museu da Costa Oriental. Se não, boa viagem."
+    },
+    "guion_corto": {
+      "hash": "e2cce8f06d0fd075",
+      "texto": "Você já percorreu a cidade de Zamá. Antes de sair, olhe para o chão. Sob esta rocha há uma enorme rede de cavernas inundadas. Bem perto daqui passa o sistema Sac Actun, um dos mais longos do mundo. Nessas cavernas, os mergulhadores encontraram restos humanos de mais de dez mil anos. Estão entre as pessoas mais antigas da América. Quando elas viveram, o nível do mar era muito mais baixo e as cavernas estavam secas. Depois a água subiu e as guardou. Assim, Tulum é muito mais do que uma cidade maia. É um lugar habitado por gente desde a última era do gelo. E continua sendo: os maias de hoje vivem em seus povoados, falam sua língua e cuidam desta terra."
+    },
+    "guion_largo": {
+      "hash": "abb6f757921a9b74",
+      "texto": "Você já está quase saindo da muralha. Antes de sair, proponho que olhe para baixo, para o chão de pedra que você pisou durante todo o percurso.\n\nSob esta rocha calcária corre água. Muita água. A Península de Yucatán é perfurada por rios subterrâneos e cavernas inundadas. Bem perto de Tulum passa o sistema Sac Actun, um dos sistemas de cavernas inundadas mais longos que se conhecem no mundo. Os mergulhadores o percorrem há décadas e continuam encontrando galerias novas.\n\nNessas cavernas há algo mais do que água. Os arqueólogos subaquáticos encontraram restos humanos muito antigos. Alguns têm mais de dez mil anos. No final de dois mil e vinte e cinco, a arqueóloga Carmen Rojas Sandoval falou deles em uma conferência do Instituto Nacional de Antropologia e História (INAH). Ela mencionou sepultamentos em cavernas e cenotes de Tulum, como o da chamada Mujer de Naharon e o da Señora de Las Palmas.\n\nComo eles chegaram ali? Há mais de dez mil anos, no fim da última era do gelo, o nível do mar era muito mais baixo. Estas cavernas estavam secas. As pessoas entravam nelas, talvez para buscar água ou abrigo, e algumas morreram ou foram enterradas ali. Depois o gelo do mundo derreteu, o mar subiu e a água inundou as cavernas. Os restos ficaram selados sob a água durante milhares de anos.\n\nUma das descobertas mais conhecidas está em um poço profundo do mesmo sistema, chamado Hoyo Negro. Ali foi encontrado o esqueleto de uma adolescente a quem os pesquisadores deram o nome de Naia. Ela viveu há cerca de doze ou treze mil anos, e seu estudo ajudou a entender como as primeiras pessoas chegaram à América.\n\nExplorar essas cavernas é muito perigoso. Somente mergulhadores especializados, com autorizações e equipamento especial, podem entrar nas passagens profundas. O que você vê nos cenotes abertos ao público é apenas a entrada desse mundo.\n\nPense na escala do tempo. Os edifícios que você acabou de ver têm entre quinhentos e oitocentos anos. As pessoas das cavernas viveram dez mil anos antes. Entre umas e outras houve caçadores, coletores, os primeiros agricultores, as grandes cidades maias do Clássico e, por fim, os portos desta costa.\n\nE a história não parou com os espanhóis nem com a Guerra de Castas. Hoje, nos povoados ao redor de Tulum, muita gente fala maia iucateque em casa. Cultiva milpa, cuida de abelhas, prepara a comida dos avós e celebra suas festas. Alguns trabalham neste mesmo sítio. Se você ouvir uma conversa em maia perto da saída, não está ouvindo uma língua morta. É uma língua viva, que chegou até aqui desde os tempos de Zamá.\n\nObrigado por percorrer Tulum com Xolotli. Se você ainda tiver energia, o Museu da Costa Oriental fica a poucos minutos daqui e a entrada é gratuita. Ali você verá peças desta região e uma sala dedicada justamente às cavernas."
+    },
+    "retos_observacion": {
+      "hash": "f948f38d7f360a9d",
+      "texto": [
+        "Procure no chão uma rachadura ou um buraco na rocha calcária",
+        "Escute se alguém fala maia perto da saída"
+      ]
+    },
+    "especificaciones": {
+      "hash": "dc317646a170dec6",
+      "texto": {
+        "Sistema de cavernas próximo": "Sac Actun",
+        "Restos humanos mais antigos da região": "mais de dez mil anos",
+        "Achados citados": "Mujer de Naharon, Señora de Las Palmas e Naia em Hoyo Negro"
+      }
+    },
+    "faq_mito": {
+      "hash": "1acf097035ca8bc7",
+      "texto": {
+        "pregunta": "Os primeiros habitantes de Tulum foram os maias?",
+        "respuesta": "Não. Nas cavernas da região há restos humanos de mais de dez mil anos, muito antes dos maias."
+      }
+    }
+  }
+}

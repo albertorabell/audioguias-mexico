@@ -1,0 +1,54 @@
+{
+  "id": "tul_08_dios_descendente",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a44ac341a433c125",
+      "texto": "O Templo do Deus Descendente"
+    },
+    "frase_gancho": {
+      "hash": "acd0f6608779042d",
+      "texto": "Seus muros não caíram: foram construídos inclinados de propósito."
+    },
+    "puente_narrativo": {
+      "hash": "bd28a9178283e7a7",
+      "texto": "Agora vire-se para o edifício mais alto de Tulum, El Castillo. Vamos começar pelo que há debaixo dele."
+    },
+    "guion_corto": {
+      "hash": "9a6bf0014ef0dfb5",
+      "texto": "Repare na porta deste pequeno templo. As paredes e o batente se abrem para cima, como se o edifício estivesse prestes a cair. Não é dano do tempo. As placas do local explicam que foi assim que ele foi construído. Agora levante o olhar para o nicho que fica sobre a porta. Ali há uma figura de cabeça, com asas, que parece cair do céu. É o chamado Deus Descendente, a imagem que mais se repete em Tulum. Ninguém sabe com certeza quem ele é. A miniguia do Instituto Nacional de Antropologia e História (INAH) propõe que poderia ser Vênus. Outros pensam no sol do entardecer, numa abelha ou no deus do milho. Dentro deste mesmo templo há um mural em que quem desce é outro deus, com asas: Kawiil."
+    },
+    "guion_largo": {
+      "hash": "6017aa6858c603f5",
+      "texto": "Antes de entrar em detalhes, faça um teste. Olhe a porta deste templo e repare nas bordas dela. Elas não são verticais. O batente se abre para cima, e os muros também se inclinam para fora.\n\nMuita gente pensa que o edifício está caindo. Não está. As placas do local explicam que essas inclinações são originais. Os construtores desta costa as usavam de propósito. Alguns especialistas acreditam que era um recurso para que os muros parecessem mais altos vistos de baixo. Outros o relacionam com a maneira de aplicar o estuque. O certo é que você vai ver isso em vários edifícios de Tulum.\n\nO templo é um único cômodo sobre uma pequena base. Ele se ergue no lado norte do recinto de El Castillo. É modesto em tamanho, mas é um dos mais famosos do sítio pelo que tem acima da porta.\n\nOlhe o nicho. Ali há uma figura de estuque de cabeça para baixo, com os braços abertos e umas asas nas laterais. Parece se lançar do céu em direção à terra. Nós a chamamos de Deus Descendente. É a imagem que mais se repete em Tulum: você vai encontrá-la em El Castillo, na Casa do Halach Uinic e no Templo dos Afrescos.\n\nQuem é ele? Essa é a pergunta que todo mundo faz, e a resposta honesta é que não se sabe com certeza. Há várias propostas.\n\nA miniguia do Instituto Nacional de Antropologia e História diz que poderia ser Vênus, o planeta que aparece e desaparece no horizonte. Outros autores veem o sol poente, que desce a cada tarde atrás da selva. Uma leitura muito popular o relaciona com as abelhas. Esta região produzia muito mel, e a figura lembra uma abelha que desce até a flor. E há quem o identifique com o deus do milho, que desce à terra quando se semeia.\n\nEssa última leitura ganhou força com dois achados. Um está em El Castillo, e eu conto a você daqui a pouco. O outro está aqui mesmo, dentro deste templo.\n\nNas paredes interiores há pinturas murais, escuras e difíceis de ver de fora. Em dois mil e vinte e um, três pesquisadores publicaram um estudo detalhado desses murais e dos do Templo dos Afrescos. São Eduardo Pérez de Heredia, Péter Bíró e Sylviane Boucher. Segundo eles, a figura que desce no mural deste templo é Kawiil, com asas. Kawiil é um deus maia do poder, da abundância e das sementes.\n\nIsso não resolve o mistério da figura de estuque, mas o enriquece. Talvez o Deus Descendente não fosse um único personagem. Talvez fosse uma ideia: algo que desce do céu para dar vida à terra. A chuva, a luz, a semente, o mel.\n\nPense assim. Uma cidade junto ao mar, cercada de selva, que dependia das chuvas, do milho e do mel. Repetir em seus edifícios uma figura que desce era uma forma de pedir que o céu continuasse descendo."
+    },
+    "retos_observacion": {
+      "hash": "2a29efa8dd29435b",
+      "texto": [
+        "Procure as bordas inclinadas da porta",
+        "Encontre as asas da figura do nicho",
+        "Conte ao longo do percurso quantos descendentes você encontra"
+      ]
+    },
+    "especificaciones": {
+      "hash": "4cc19690a6972782",
+      "texto": {
+        "Edifício": "Estrutura cinco",
+        "Planta": "um único cômodo",
+        "Muros e porta": "inclinados de origem",
+        "Imagem principal": "figura alada que desce, no nicho sobre a porta"
+      }
+    },
+    "faq_mito": {
+      "hash": "4c8a5a46baeb1c6f",
+      "texto": {
+        "pregunta": "Mito: o templo está torto porque está caindo.",
+        "respuesta": "Realidade: a inclinação dos muros e da porta é original; foi assim que ele foi construído."
+      }
+    }
+  }
+}

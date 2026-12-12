@@ -1,0 +1,57 @@
+{
+  "id": "tul_01_zama_amanecer",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "6445d66c58041d32",
+      "texto": "Zamá, a cidade do amanhecer"
+    },
+    "frase_gancho": {
+      "hash": "6843a9e855949c4b",
+      "texto": "Antes de se chamar muralha, esta cidade se chamou amanhecer."
+    },
+    "puente_narrativo": {
+      "hash": "6590b94eeafe7b2d",
+      "texto": "Agora caminhe até a muralha. No trajeto, eu conto quem vivia nesta selva."
+    },
+    "guion_corto": {
+      "hash": "781a5d76ecbe12bd",
+      "texto": "O nome Tulum quer dizer muralha, cerca ou paliçada. É um nome recente: foi dado quando a cidade já estava abandonada. As fontes do século dezesseis a chamam de outra maneira: Zamá, que possivelmente significa manhã ou amanhecer. Faz sentido. Daqui, o sol nasce direto do mar. Os edifícios que você vai ver foram erguidos entre os anos mil duzentos e cinquenta e mil quinhentos e cinquenta. Naquela época, as grandes cidades maias da selva estavam vazias havia séculos. Zamá, ao contrário, vivia seu melhor momento. Foi a maior cidade da província de Ecab e um porto aonde chegavam canoas de toda a península. Atrás da muralha viviam os governantes e os sacerdotes. A maioria das pessoas vivia do lado de fora, no meio da selva que você está pisando."
+    },
+    "guion_largo": {
+      "hash": "5af507f8f37456f0",
+      "texto": "Olhe para onde está o mar, mesmo que você ainda não o veja. Toda manhã, o sol nasce justamente desse lado, direto da água. Esse detalhe deu nome à cidade.\n\nHoje nós a chamamos de Tulum. Em maia, a palavra quer dizer muralha, cerca ou paliçada. É um bom nome, porque a primeira coisa que você vê é o muro de pedra. Mas é um nome tardio. Segundo o Instituto Nacional de Antropologia e História (INAH), ele começou a ser usado quando a cidade já estava abandonada.\n\nOs documentos espanhóis do século dezesseis a chamam de outra maneira: Zamá. Possivelmente significa manhã ou amanhecer. Pense assim. Quem vivia aqui não se nomeava pelos muros. Nomeava-se pela luz que chegava todos os dias do mar.\n\nMuitos edifícios da cidade se abrem para esse lado. Para um porto desta costa, o oriente era o princípio de tudo. Ali começava o dia e por ali chegavam as canoas.\n\nAgora, a época. Os edifícios que você vai percorrer foram erguidos entre os anos mil duzentos e cinquenta e mil quinhentos e cinquenta. É um momento que os arqueólogos chamam de Pós-clássico. A população cresceu a partir do ano mil e duzentos e a maior parte das obras começou por volta do ano mil e quatrocentos.\n\nPara você ter uma ideia, quando Zamá vivia seu melhor momento, as grandes cidades maias da selva, como Calakmul ou Tikal, estavam vazias havia séculos. A vida tinha se deslocado para o norte da península e para a costa. Ali mandavam cidades como Mayapán, e nesta margem do Caribe floresciam portos como este.\n\nZamá foi o maior assentamento de uma província maia chamada Ecab, que dominava boa parte do nordeste da península. Era um porto. Aqui chegavam canoas de vários pontos de Yucatán, carregadas de mercadorias e de notícias.\n\nHá indícios de que o lugar teve gente desde muito antes. Uma estela com uma data do ano quinhentos e sessenta e quatro e um edifício mais antigo, fora da muralha, sugerem isso. O Instituto acredita que Tulum pode ter começado como um povoado dependente de Tancah, um sítio a uns quatro quilômetros ao norte. Mais adiante, perto de El Castillo, eu conto por que essa estela é um mistério.\n\nMais uma ideia antes de atravessar. O que você vai ver não era toda a cidade. Atrás da muralha viviam os governantes, os sacerdotes e seus servidores. A maioria das pessoas vivia do lado de fora, em casas de madeira e palha de palmeira que a selva já engoliu.\n\nPor isso este lugar engana. Parece uma cidade inteira e pequena, quando na verdade é só o seu centro. Era o bairro dos templos e do poder, de frente para o mar.\n\nOs espanhóis chegaram a esta costa em mil quinhentos e dezoito. Algumas décadas depois, a cidade já estava em ruínas. Mas essa não é toda a história. No final do percurso, eu conto quem voltou a governar aqui, trezentos anos mais tarde."
+    },
+    "retos_observacion": {
+      "hash": "c714f25e0bedf325",
+      "texto": [
+        "Descubra de que lado o sol nasce e procure quais edifícios olham para lá",
+        "Quando você vir a muralha, conte quantos lados ela tem"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c76b8a22fce20b11",
+      "texto": {
+        "Nome antigo": "Zamá, possivelmente “manhã” ou “amanhecer”",
+        "Nome atual": "Tulum, “muralha” ou “paliçada”",
+        "Época": "Pós-clássico, mil duzentos e cinquenta a mil quinhentos e cinquenta depois de Cristo",
+        "Província": "Ecab"
+      }
+    },
+    "faq_mito": {
+      "hash": "40e375f527b64bae",
+      "texto": {
+        "pregunta": "Mito: Tulum era uma cidade enorme?",
+        "respuesta": "Realidade: o recinto murado era apenas o centro de poder; a maioria das pessoas vivia do lado de fora, no meio da selva."
+      }
+    }
+  }
+}
