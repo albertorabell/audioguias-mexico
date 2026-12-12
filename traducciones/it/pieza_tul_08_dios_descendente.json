@@ -1,0 +1,54 @@
+{
+  "id": "tul_08_dios_descendente",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a44ac341a433c125",
+      "texto": "Il Tempio del Dio Discendente"
+    },
+    "frase_gancho": {
+      "hash": "acd0f6608779042d",
+      "texto": "I suoi muri non sono crollati: sono stati costruiti inclinati di proposito."
+    },
+    "puente_narrativo": {
+      "hash": "bd28a9178283e7a7",
+      "texto": "Ora girati verso l’edificio più alto di Tulum, El Castillo. Cominciamo da ciò che ha sotto."
+    },
+    "guion_corto": {
+      "hash": "9a6bf0014ef0dfb5",
+      "texto": "Guarda la porta di questo piccolo tempio. Le pareti e lo stipite si allargano verso l’alto, come se l’edificio stesse per crollare. Non è un danno del tempo. I pannelli del sito spiegano che è stato costruito così. Ora alza lo sguardo verso la nicchia sopra la porta. Lì c’è una figura a testa in giù, con delle ali, che sembra cadere dal cielo. È il cosiddetto Dio Discendente, l’immagine che si ripete più spesso a Tulum. Nessuno sa con certezza chi sia. La miniguida dell’Istituto Nazionale di Antropologia e Storia (INAH) propone che potrebbe essere Venere. Altri pensano al sole del tramonto, a un’ape o al dio del mais. All’interno di questo stesso tempio c’è un murale in cui a scendere è un altro dio, con le ali: Kawiil."
+    },
+    "guion_largo": {
+      "hash": "6017aa6858c603f5",
+      "texto": "Prima di entrare nei dettagli, fai una prova. Guarda la porta di questo tempio e osserva i suoi bordi. Non sono verticali. Lo stipite si allarga verso l’alto, e anche i muri si inclinano verso l’esterno.\n\nMolte persone pensano che l’edificio stia crollando. Non è così. I pannelli del sito spiegano che queste inclinazioni sono originali. I costruttori di questa costa le usavano di proposito. Alcuni specialisti credono che fosse un espediente per far apparire i muri più alti visti dal basso. Altri lo mettono in relazione con il modo di applicare lo stucco. Di certo lo vedrai in diversi edifici di Tulum.\n\nIl tempio è una sola stanza su un piccolo basamento. Si erge sul lato nord del recinto di El Castillo. È modesto nelle dimensioni, ma è uno dei più famosi del sito per ciò che ha sopra la porta.\n\nGuarda la nicchia. Lì c’è una figura di stucco a testa in giù, con le braccia aperte e delle ali ai lati. Sembra lanciarsi dal cielo verso la terra. La chiamiamo il Dio Discendente. È l’immagine che si ripete più spesso a Tulum: la troverai a El Castillo, nella Casa dello Halach Uinic e nel Tempio degli Affreschi.\n\nChi è? È la domanda che si fanno tutti, e la risposta onesta è che non lo si sa con certezza. Ci sono diverse proposte.\n\nLa miniguida dell’Istituto Nazionale di Antropologia e Storia (INAH) dice che potrebbe essere Venere, il pianeta che appare e scompare all’orizzonte. Altri autori vedono il sole al tramonto, che ogni sera scende dietro la selva. Una lettura molto popolare lo mette in relazione con le api. Questa regione produceva molto miele, e la figura ricorda un’ape che scende sul fiore. E c’è chi lo identifica con il dio del mais, che scende sulla terra quando si semina.\n\nQuest’ultima lettura ha guadagnato forza con due ritrovamenti. Uno si trova a El Castillo, e te lo racconto tra un momento. L’altro è proprio qui, all’interno di questo tempio.\n\nSulle pareti interne ci sono dipinti murali, scuri e difficili da vedere da fuori. Nel duemilaventuno, tre ricercatori hanno pubblicato uno studio dettagliato di questi murali e di quelli del Tempio degli Affreschi. Sono Eduardo Pérez de Heredia, Péter Bíró e Sylviane Boucher. Secondo loro, la figura che scende nel murale di questo tempio è Kawiil, con le ali. Kawiil è un dio maya del potere, dell’abbondanza e dei semi.\n\nQuesto non risolve il mistero della figura di stucco, ma lo arricchisce. Forse il Dio Discendente non era un unico personaggio. Forse era un’idea: qualcosa che scende dal cielo per dare vita alla terra. La pioggia, la luce, il seme, il miele.\n\nPensalo così. Una città in riva al mare, circondata dalla selva, che dipendeva dalle piogge, dal mais e dal miele. Ripetere sui suoi edifici una figura che discende era un modo di chiedere che il cielo continuasse a scendere."
+    },
+    "retos_observacion": {
+      "hash": "2a29efa8dd29435b",
+      "texto": [
+        "Cerca i bordi inclinati della porta",
+        "Trova le ali della figura nella nicchia",
+        "Conta durante il percorso quanti discendenti trovi"
+      ]
+    },
+    "especificaciones": {
+      "hash": "4cc19690a6972782",
+      "texto": {
+        "Edificio": "Struttura cinque",
+        "Pianta": "una sola stanza",
+        "Muri e porta": "inclinati fin dall’origine",
+        "Immagine principale": "figura alata che discende, nella nicchia sopra la porta"
+      }
+    },
+    "faq_mito": {
+      "hash": "4c8a5a46baeb1c6f",
+      "texto": {
+        "pregunta": "Mito: il tempio è storto perché sta crollando.",
+        "respuesta": "Realtà: l’inclinazione dei muri e della porta è originale; è stato costruito così."
+      }
+    }
+  }
+}

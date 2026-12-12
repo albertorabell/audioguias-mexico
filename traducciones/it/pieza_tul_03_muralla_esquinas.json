@@ -1,0 +1,54 @@
+{
+  "id": "tul_03_muralla_esquinas",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c902557f48b31fb0",
+      "texto": "La muraglia e i suoi due angoli"
+    },
+    "frase_gancho": {
+      "hash": "57d6764127dd8f4a",
+      "texto": "Questa porta fu fatta stretta di proposito: di qui non passava chiunque."
+    },
+    "puente_narrativo": {
+      "hash": "041185b704e4e890",
+      "texto": "Sei già all’interno. Cammina verso la costa nord, dove una casa custodisce un segreto sotto il pavimento."
+    },
+    "guion_corto": {
+      "hash": "7973666cf0d9b758",
+      "texto": "Guarda quanto è largo il passaggio che hai davanti. Ci sta una persona, forse due. Non è una svista: è una decisione. La muraglia di Tulum chiude la città a nord, a sud e a ovest. Il quarto lato lo chiude la scogliera a picco sul mare. Il suo lato più lungo misura circa quattrocento metri. Ha pochi varchi d’ingresso, tutti stretti. Negli angoli di nord-ovest e di sud-ovest ci sono due costruzioni che l’Istituto Nazionale di Antropologia e Storia (INAH) descrive come punti di sorveglianza. A che serviva tanto muro? Ci sono due risposte e probabilmente sono vere entrambe. Proteggeva in tempo di guerra e, in più, separava i governanti e i sacerdoti dalla gente comune. All’interno c’era il potere. All’esterno, la maggioranza."
+    },
+    "guion_largo": {
+      "hash": "794ca9a1b52c3939",
+      "texto": "Prima di attraversare, osserva lo spessore del muro e quanto è stretto il passaggio. Poche città maya avevano mura. Quella di Tulum è così importante da aver dato alla città il suo nome attuale, che in maya significa muraglia o recinto.\n\nIl muro chiude la città su tre lati: il nord, il sud e l’ovest. Il quarto lato non ne aveva bisogno. Lì c’è la scogliera, alta circa dodici metri, che cade a picco sul Caribe. Così il recinto è rimasto come una scatola aperta solo verso il mare.\n\nIl lato più lungo, quello che corre parallelo alla costa, misura circa quattrocento metri secondo la miniguida dell’Istituto Nazionale di Antropologia e Storia. L’altezza e lo spessore variano da un tratto all’altro. In alcuni punti il muro è così largo che ci si poteva camminare sopra.\n\nGli accessi sono pochi e stretti. Le fonti dello stesso Istituto non concordano sul numero esatto: una parla di cinque e un’altra di quattro. L’importante è l’idea. Per entrare bisognava passare uno alla volta, lungo corridoi che si potevano sorvegliare con facilità.\n\nOra guarda verso gli angoli. In quello di nord-ovest e in quello di sud-ovest ci sono due piccole costruzioni sopra il muro. L’Istituto le descrive come punti di sorveglianza. Da lì si vedeva la selva e si controllavano gli ingressi.\n\nA che serviva tanto muro? La prima risposta è la guerra. Tra il tredicesimo e il quindicesimo secolo, il nord della penisola visse conflitti tra signorie. A metà del quindicesimo secolo cadde Mayapán, la grande capitale del nord, e la regione si frammentò. Una città portuale e ricca aveva buone ragioni per proteggersi.\n\nLa seconda risposta ha a che fare con la gente. Dentro il muro vivevano i governanti, i sacerdoti e chi era al loro servizio. Lì c’erano i templi e i palazzi. La maggior parte della popolazione viveva fuori, in case di legno e di palma. La muraglia segnava una frontiera sociale, forse anche sacra. Attraversarla significava entrare nello spazio del potere e degli dèi.\n\nC’è un altro dettaglio che quasi nessuno conosce. Questa non fu l’unica muraglia. La miniguida ne menziona un’altra, concentrica, che circondava la zona delle case, e un’altra ancora verso sud. La città si proteggeva a strati, come una cipolla di pietra.\n\nImmagina un giorno di mercato seicento anni fa. Gente che arriva con pesce secco, sale, miele o coperte di cotone. Si ferma davanti a questo passaggio. Qualcuno chiede chi è e che cosa viene a fare. Solo allora può proseguire.\n\nQuesto controllo spiega anche perché Tulum appare così ordinata. Gli edifici importanti si allineano lungo vie e piazze, tutti all’interno di uno spazio chiuso e ben definito.\n\nQuando attraverserai, guarda verso est. Vedrai il mare in fondo, tra gli edifici. È la prima vista che avevano coloro che entravano da qui."
+    },
+    "retos_observacion": {
+      "hash": "96f934f1f49c0753",
+      "texto": [
+        "Calcola quante persone ci stanno contemporaneamente nel passaggio",
+        "Cerca negli angoli le costruzioni di sorveglianza",
+        "Osserva da dove si riesce a vedere il mare per la prima volta"
+      ]
+    },
+    "especificaciones": {
+      "hash": "a6d7a4916d75c883",
+      "texto": {
+        "Lati fortificati": "nord, sud e ovest",
+        "Lato più lungo": "circa trecentoottanta metri, secondo la miniguida dell’INAH",
+        "Punti di sorveglianza": "angoli di nord-ovest e di sud-ovest",
+        "Altre mura": "una concentrica attorno alle case e un’altra a sud"
+      }
+    },
+    "faq_mito": {
+      "hash": "46d34d6ef35f1b7c",
+      "texto": {
+        "pregunta": "Tutte le città maya avevano mura?",
+        "respuesta": "No. Alcune, come Tulum, Mayapán o Ek Balam, ne avevano, ma la maggior parte no."
+      }
+    }
+  }
+}

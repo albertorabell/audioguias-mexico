@@ -1,0 +1,52 @@
+{
+  "id": "tul_20_tierra_de_cuevas",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c407908503588c17",
+      "texto": "Congedo: terra di grotte"
+    },
+    "frase_gancho": {
+      "hash": "10a0d6119a18c9f3",
+      "texto": "Prima di Zamá, prima dei Maya, qui c’era già gente."
+    },
+    "puente_narrativo": {
+      "hash": "703f14e456aa220d",
+      "texto": "Se vuoi continuare, cammina verso il Museo della Costa Orientale. Altrimenti, buon viaggio."
+    },
+    "guion_corto": {
+      "hash": "e2cce8f06d0fd075",
+      "texto": "Hai percorso la città di Zamá. Prima di uscire, guarda il suolo. Sotto questa roccia si estende un’enorme rete di grotte allagate. Molto vicino a qui passa il sistema Sac Actun, uno dei più lunghi del mondo. In quelle grotte, i subacquei hanno trovato resti umani di oltre diecimila anni fa. Appartengono aqualcuna delle persone più antiche d’America. Quando vivevano, il livello del mare era molto più basso e le grotte erano asciutte. Poi l’acqua è salita e le ha custodite. Così Tulum è molto più di una città maya. È un luogo abitato dall’uomo fin dall’ultima era glaciale. E lo è ancora: i Maya di oggi vivono nei loro villaggi, parlano la loro lingua e si prendono cura di questa terra."
+    },
+    "guion_largo": {
+      "hash": "abb6f757921a9b74",
+      "texto": "Stai quasi per uscire dalle mura. Prima di farlo, ti propongo di guardare in basso, il suolo di pietra che hai calpestato lungo tutto il percorso.\n\nSotto questa roccia calcarea scorre l’acqua. Moltissima. La Penisola dello Yucatán è perforata da fiumi sotterranei e grotte allagate. Molto vicino a Tulum passa il sistema Sac Actun, uno dei sistemi di grotte allagate più lunghi che si conoscano al mondo. I subacquei lo percorrono da decenni e continuano a trovare gallerie nuove.\n\nIn quelle grotte c’è qualcosa di più dell’acqua. Gli archeologi subacquei hanno trovato resti umani molto antichi. Alcuni hanno più di diecimila anni. Alla fine del duemilaventicinque, l’archeologa Carmen Rojas Sandoval ne ha parlato in una conferenza dell’Istituto Nazionale di Antropologia e Storia (INAH). Ha menzionato sepolture in grotte e cenote di Tulum, come quella della cosiddetta Mujer de Naharon e quella della Señora de Las Palmas.\n\nCome ci sono arrivati? Più di diecimila anni fa, alla fine dell’ultima era glaciale, il livello del mare era molto più basso. Queste grotte erano asciutte. Le persone vi entravano, forse in cerca di acqua o di rifugio, e alcune morirono o furono sepolte lì. Poi i ghiacci del mondo si sciolsero, il mare salì e l’acqua allagò le grotte. I resti rimasero sigillati sott’acqua per migliaia di anni.\n\nUno dei ritrovamenti più noti si trova in un pozzo profondo dello stesso sistema, chiamato Hoyo Negro. Lì è stato trovato lo scheletro di un’adolescente che i ricercatori chiamarono Naia. Visse circa dodici o tredicimila anni fa, e il suo studio ha aiutato a capire come le prime persone siano arrivate in America.\n\nEsplorare quelle grotte è molto pericoloso. Solo subacquei specializzati, con permessi e attrezzatura speciale, possono entrare nei passaggi profondi. Ciò che vedi nei cenote aperti al pubblico è appena l’ingresso di quel mondo.\n\nPensa alla scala del tempo. Gli edifici che hai appena visto hanno tra i cinquecento e gli ottocento anni. Le persone delle grotte vissero diecimila anni prima. Tra gli uni e gli altri ci furono cacciatori, raccoglitori, i primi agricoltori, le grandi città maya del Classico e, alla fine, i porti di questa costa.\n\nE la storia non si è fermata con gli spagnoli né con la Guerra delle Caste. Oggi, nei villaggi intorno a Tulum, molte persone parlano maya yucateco a casa. Seminano la milpa, si prendono cura delle api, preparano il cibo dei loro nonni e celebrano le proprie feste. Alcuni lavorano in questo stesso sito. Se ascolti una conversazione in maya vicino all’uscita, non stai sentendo una lingua morta. È una lingua viva, che è arrivata fin qui dai tempi di Zamá.\n\nGrazie per aver percorso Tulum con Xolotli. Se ti resta energia, il Museo della Costa Orientale è a pochi minuti e l’ingresso è gratuito. Lì vedrai pezzi di questa regione e una sala dedicata proprio alle grotte."
+    },
+    "retos_observacion": {
+      "hash": "f948f38d7f360a9d",
+      "texto": [
+        "Cerca sul suolo una crepa o un’apertura nella roccia calcarea",
+        "Ascolta se qualcuno parla maya vicino all’uscita"
+      ]
+    },
+    "especificaciones": {
+      "hash": "dc317646a170dec6",
+      "texto": {
+        "Sistema di grotte vicino": "Sac Actun",
+        "Resti umani più antichi della regione": "più di diecimila anni",
+        "Ritrovamenti citati": "Mujer de Naharon, Señora de Las Palmas e Naia a Hoyo Negro"
+      }
+    },
+    "faq_mito": {
+      "hash": "1acf097035ca8bc7",
+      "texto": {
+        "pregunta": "I primi abitanti di Tulum furono i Maya?",
+        "respuesta": "No. Nelle grotte della regione ci sono resti umani di più di diecimila anni fa, molto prima dei Maya."
+      }
+    }
+  }
+}

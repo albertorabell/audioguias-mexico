@@ -1,0 +1,54 @@
+{
+  "id": "tul_21_mureco",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "dff1ac3fd20aaf10",
+      "texto": "Il Museo della Costa Orientale"
+    },
+    "frase_gancho": {
+      "hash": "31857d0ba9af896a",
+      "texto": "Ciò che le rovine non possono insegnarti si trova a pochi minuti da qui."
+    },
+    "puente_narrativo": {
+      "hash": "30bb93c91fbde18f",
+      "texto": "Questa è la fine del percorso. Grazie per aver visitato Tulum con Xolotli."
+    },
+    "guion_corto": {
+      "hash": "be87d7ea0c34502e",
+      "texto": "Il Museo Regionale della Costa Orientale ha aperto a settembre duemilaventiquattro, all’interno del Parco del Giaguaro. È gestito dall’Istituto Nazionale di Antropologia e Storia (INAH) e l’ingresso è gratuito. Ha tre sale permanenti e una sala immersiva con schermi curvi. La prima sala parla delle grotte e dei cenote, e qui sono esposti due denti di megalodonte trovati in un cenote di Puerto Morelos. La seconda presenta la cultura maya in generale, con pezzi come un piatto con la figura di un’aragosta. La terza è dedicata ai Maya di questa costa e al loro stile di costruire. C’è anche un plastico della zona archeologica. È il miglior complemento a ciò che hai appena visto."
+    },
+    "guion_largo": {
+      "hash": "43cda6220b594e97",
+      "texto": "Se dopo il percorso ti restano le forze, questo museo è il modo migliore per concludere la giornata. Molte domande che nascono tra le rovine trovano qui una risposta.\n\nIl Museo Regionale della Costa Orientale ha aperto il sette settembre duemilaventiquattro. Si trova all’interno del Parco del Giaguaro ed è gestito dall’Istituto Nazionale di Antropologia e Storia (INAH). Ha circa milleduecento metri quadrati di esposizione e l’ingresso è gratuito. Il testo dell’esposizione è stato preparato dalla ricercatrice Karina Romero.\n\nIl percorso ha tre sale permanenti.\n\nLa prima si intitola «Le grotte: memorie sotterranee». Parla del sistema di grotte e cenote della penisola. Spiega come i popoli antichi li usavano come rifugio, come luogo per osservare il cielo e per celebrare rituali. E anche come li immaginavano: come dimora degli dèi dell’acqua e della morte. Se hai ascoltato la tappa di commiato, qui vedrai l’altra metà di quella storia.\n\nIn quella stessa sala c’è un pezzo che sorprende quasi tutti: due denti di megalodonte, il grande squalo preistorico. Furono trovati a ventotto metri di profondità, nel cenote Maravilla, a Puerto Morelos. Uno lo trovò un subacqueo nel duemiladiciannove. L’altro, grande quanto la mano di un adulto, fu recuperato dalla squadra del Grande Acquifero Maya nel duemilaventuno. Hanno un’età compresa tra ventitré e due milioni e mezzo di anni. Quando quello squalo nuotava, la penisola era sotto il mare.\n\nAll’interno di questa sala si trova anche la sala immersiva. Con schermi curvi ad alta definizione, ti porta attraverso i paesaggi di Quintana Roo, la sua flora e la sua fauna, i suoi cenote e le sue zone archeologiche.\n\nLa seconda sala si intitola «Maya, una cultura millenaria». Presenta il modo di vedere il mondo, l’organizzazione sociale e le conoscenze scientifiche dei Maya in diverse regioni ed epoche. Cerca un piatto a quattro piedi con la figura di un’aragosta, del periodo Classico recente.\n\nLa terza sala, «Maya dell’oriente peninsulare», è quella più legata a ciò che hai appena visitato. Spiega lo stile della Costa Orientale, di cui Tulum è l’esempio migliore. Qui c’è una stele con iscrizioni calendariche del Classico antico. C’è anche una replica della scalinata geroglifica di El Resbalón, nel sud di Quintana Roo, e copie di due codici maya. La sala si chiude con i Maya di oggi, la loro lingua e le loro usanze.\n\nC’è inoltre un plastico della zona archeologica di Tulum. Vale la pena cercarlo: dall’alto capisci in un colpo solo le mura, la via dei palazzi e il recinto di El Castillo.\n\nOsserva anche l’edificio. Il suo design si ispira all’architettura di questa costa: linee orizzontali e spazi a misura di corpo, come i templi che hai appena visto.\n\nIl museo continua a crescere. Nel duemilaventisei ha ricevuto cinquantatré nuovi pezzi di diverse culture mesoamericane. La maggior parte formerà una nuova sala introduttiva, che a fine anno era in preparazione."
+    },
+    "retos_observacion": {
+      "hash": "249ebdb674eacac8",
+      "texto": [
+        "Cerca nel plastico il punto da cui hai iniziato il percorso",
+        "Trova i denti di megalodonte",
+        "Cerca il piatto con l’aragosta"
+      ]
+    },
+    "especificaciones": {
+      "hash": "1b167f53c6301a9f",
+      "texto": {
+        "Apertura": "sette settembre duemilaventiquattro",
+        "Superficie": "circa milleduecento metri quadrati",
+        "Sale": "tre permanenti e una immersiva",
+        "Ingresso": "gratuito"
+      }
+    },
+    "faq_mito": {
+      "hash": "75ae889f954fa9ec",
+      "texto": {
+        "pregunta": "Il museo si trova all’interno della zona archeologica?",
+        "respuesta": "No. Si trova all’interno del Parco del Giaguaro, a pochi minuti dalle rovine."
+      }
+    }
+  }
+}

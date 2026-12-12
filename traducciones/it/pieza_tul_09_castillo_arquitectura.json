@@ -1,0 +1,54 @@
+{
+  "id": "tul_09_castillo_arquitectura",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0e82b4d359146dcb",
+      "texto": "El Castillo: un tempio sopra un palazzo"
+    },
+    "frase_gancho": {
+      "hash": "25dad9e72ea7a6b7",
+      "texto": "Sotto il tempio più famoso di Tulum si nasconde un altro edificio intero."
+    },
+    "puente_narrativo": {
+      "hash": "4d3af6ba1fd67e7a",
+      "texto": "Fermati davanti a El Castillo. Alla prossima tappa ti racconto cosa hanno trovato dipinto al suo interno."
+    },
+    "guion_corto": {
+      "hash": "16782c1e0a5b5e4d",
+      "texto": "El Castillo è l’edificio più alto di Tulum e di quasi tutta la costa orientale della penisola. Si erge sul bordo della scogliera, a circa dodici metri sul mare. Ma non fu costruito in una sola volta. Prima ci fu un palazzo a due gallerie su una grande piattaforma. Poi i costruttori lo coprirono con una piattaforma più alta e vi collocarono un tempio. Alla fine aggiunsero due piccoli santuari, uno per lato della scalinata. Guarda il tempio in cima. Ha tre ingressi, e quello centrale è diviso da due colonne a forma di serpente. Sopra l’ingresso ci sono tre nicchie. In quella centrale compare di nuovo il Dio Discendente. Quello che vedi è l’ultimo strato di una storia lunga secoli."
+    },
+    "guion_largo": {
+      "hash": "7b332cd21e19a338",
+      "texto": "Questo è l’edificio che compare in tutte le foto. Ma la foto inganna: mostra un tempio sopra una piramide e nient’altro. El Castillo è, in realtà, un insieme di più edifici racchiusi l’uno dentro l’altro.\n\nPartiamo da ciò che si sa. L’Istituto Nazionale di Antropologia e Storia (INAH) lo descrive come il più alto di Tulum e di quasi tutta la costa orientale. Fuori da Tulum, su questa costa si conoscono pochissime piramidi di questa epoca. El Castillo si erge sul bordo della scogliera, a circa dodici metri sul mare. Da lassù domina la città e l’ingresso del porto.\n\nGli archeologi hanno ricostruito la sua storia per fasi. All’inizio non c’era nessuna piramide. C’era un palazzo a doppia galleria, cioè due lunghe sale una dietro l’altra, su una grande piattaforma. Era un edificio per vivere, ricevere o governare, non un tempio in alto.\n\nPoi arrivò un grande cambiamento. I costruttori innalzarono una piattaforma più alta sopra il palazzo e coronarono l’insieme con un tempio. Il palazzo rimase all’interno, come uno scheletro nascosto. In Mesoamerica era una pratica comune: non si demoliva ciò che era vecchio, lo si copriva. Ogni nuovo strato rispettava e seppelliva quello precedente.\n\nAlla fine furono aggiunti due piccoli santuari, uno per lato della scalinata. Così si è formato l’aspetto che vedi oggi.\n\nPensa a cosa significa questo cambiamento. Un edificio per la vita dei governanti diventò la base di un tempio. È come se la casa del potere fosse diventata il piedistallo degli dèi. È un modo possibile di leggere la storia di questo edificio: il potere dei governanti al servizio del culto.\n\nOra guarda il tempio in cima. Ha due stanze, una dietro l’altra. La facciata ha tre ingressi. Quello centrale è diviso da due colonne a forma di serpente. La testa di ogni serpente stava in basso e il corpo saliva a sostenere l’architrave. È lo stesso espediente che si vede a Chichén Itzá, all’ingresso del suo stesso El Castillo e nel Tempio dei Guerrieri.\n\nSopra gli ingressi ci sono tre nicchie. In quella centrale compare di nuovo il Dio Discendente, la figura che scende dal cielo e che hai visto nel tempio precedente.\n\nImmagina l’edificio dipinto. Le pareti erano coperte di stucco e colore, con rossi, blu e gialli. Dal mare, un navigante vedeva una macchia luminosa sulla roccia grigia. Era un segnale inconfondibile: lì c’era Zamá, e lì c’era l’ingresso del porto.\n\nOggi non si può salire. L’intero recinto è transennato da anni per proteggere gli edifici e le pitture che ancora conservano. Non ti perdi quasi nulla: il punto migliore per capire El Castillo è proprio questo, di fronte, vedendo come la scalinata porta lo sguardo verso il tempio.\n\nE c’è qualcosa che da qui non si vede. All’interno degli strati di questo edificio, in un corridoio del palazzo nascosto, i restauratori hanno trovato pitture che nessuno vedeva da secoli. È la prossima tappa."
+    },
+    "retos_observacion": {
+      "hash": "0c1cccc90d37586c",
+      "texto": [
+        "Cerca le due colonne a forma di serpente del tempio superiore",
+        "Trova i due santuari ai lati della scalinata",
+        "Individua la nicchia centrale con il Dio Discendente"
+      ]
+    },
+    "especificaciones": {
+      "hash": "da0dabad138e1f8a",
+      "texto": {
+        "Edificio": "Struttura uno",
+        "Altezza della scogliera": "circa dodici metri",
+        "Fasi": "palazzo a doppia galleria, piattaforma con tempio e due santuari laterali",
+        "Tempio superiore": "due stanze, tre ingressi, colonne serpentiformi e tre nicchie"
+      }
+    },
+    "faq_mito": {
+      "hash": "9f176a9ce75867d3",
+      "texto": {
+        "pregunta": "Perché si chiama El Castillo?",
+        "respuesta": "Il nome fu dato dai visitatori europei per il suo aspetto; non è il nome maya dell’edificio, che non si conosce."
+      }
+    }
+  }
+}

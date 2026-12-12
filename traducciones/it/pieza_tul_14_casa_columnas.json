@@ -1,0 +1,53 @@
+{
+  "id": "tul_14_casa_columnas",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "b77360cb76dadce6",
+      "texto": "La Casa delle Colonne"
+    },
+    "frase_gancho": {
+      "hash": "e3161a7984da32c7",
+      "texto": "Il palazzo più grande di Tulum ha la forma di una L."
+    },
+    "puente_narrativo": {
+      "hash": "f7b145fbaf4140af",
+      "texto": "Cammina per qualche passo verso la Casa dello Halach Uinic. Tra i due edifici è stata trovata una grotta sigillata."
+    },
+    "guion_corto": {
+      "hash": "df77f74b139f7b3f",
+      "texto": "Questo lungo edificio è la Casa delle Colonne, conosciuta anche come il Grande Palazzo. È la costruzione residenziale più grande di Tulum. Si erge su un basamento a forma di L. Il suo ingresso principale guarda a sud e si apre in cinque varchi, separati da quattro colonne. Quella facciata aperta lasciava passare la luce e la brezza del mare, qualcosa di molto prezioso in questo clima. Qui probabilmente viveva e svolgeva i suoi affari una delle famiglie più potenti di Zamá. Un palazzo maya non era soltanto una casa. Serviva anche per ricevere visite, risolvere questioni e custodire beni. Immagina questo spazio con il tetto di travi, le pareti dipinte e persone che entrano e escono dall’ombra al sole."
+    },
+    "guion_largo": {
+      "hash": "b5234e4a15d641cd",
+      "texto": "Conta le colonne dell’ingresso. Sono quattro, e dividono il fronte dell’edificio in cinque varchi. È una facciata aperta, quasi come un portale. Per questo l’edificio si chiama la Casa delle Colonne.\n\nÈ conosciuto anche come il Grande Palazzo. È la costruzione residenziale più grande di Tulum. Si erge su un basamento a forma di L, e il suo ingresso principale guarda verso sud.\n\nPerché tante colonne? In un edificio con il tetto piano, le colonne permettono di aprire grandi vuoti nel muro senza che il tetto crolli. Le travi di legno poggiano su di esse e sui muri. Il risultato è uno spazio ampio, pieno di luce e ventilato dalla brezza del mare. Su una costa calda e umida, questo faceva la differenza tra una stanza soffocante e una abitabile.\n\nOra, la parola palazzo. Quando pensiamo a un palazzo, immaginiamo un re sul suo trono. Per i Maya, un palazzo era qualcosa di più quotidiano e più complesso. Era la casa di una famiglia potente, ma anche il suo ufficio, la sua sala di ricevimento e il suo magazzino. Lì si ricevevano i visitatori, si risolvevano le dispute, si conservavano i tributi e si organizzavano le cerimonie.\n\nA Tulum, i palazzi si concentrano lungo una strada che corre da nord a sud, parallela alla costa. È la strada che stai percorrendo. Da un lato e dall’altro si allineano la Casa delle Colonne, la Casa dello Halach Uinic e il Tempio degli Affreschi. È il quartiere più importante della città, dopo il recinto di El Castillo.\n\nGli archeologi pensano che qui vivessero le famiglie che controllavano il commercio del porto e le cariche religiose. Non conosciamo i loro nomi. A Tulum non ci sono iscrizioni di questa epoca che dicano chi viveva in ogni casa, come invece ce ne sono nelle città del Classico.\n\nQuello che abbiamo sono gli oggetti della vita quotidiana che compaiono negli scavi della costa: ceramica, lame di ossidiana, pesi da rete, perline di conchiglia. Parlano di un’élite che viveva del mare.\n\nE anche l’architettura parla. Le dimensioni dell’edificio, la sua posizione accanto alla strada principale e la sua facciata aperta dicono molto. Qui c’era potere, e quel potere si mostrava. La gente passava davanti a queste colonne ogni giorno.\n\nImmagina questo luogo nel suo momento migliore. Il tetto di travi coperto di malta, le pareti stuccate e dipinte, stuoie sul pavimento, pentole e ceste negli angoli. Fuori, il sole di mezzogiorno. Dentro, ombra e brezza. Una conversazione su una canoa arrivata con il sale, su una festa che si avvicina, sulla pioggia che non si decide a cadere.\n\nC’è ancora un dettaglio che vale la pena conoscere. Nel duemilaventitré è stato aperto un nuovo sentiero tra questo edificio e la Casa dello Halach Uinic. Nel farlo è venuta alla luce una cosa che nessuno si aspettava. Una grotta sigillata, con delle sepolture. È molto vicina a dove ti trovi."
+    },
+    "retos_observacion": {
+      "hash": "ce9dea68997cad09",
+      "texto": [
+        "Conta le colonne e i varchi dell’ingresso",
+        "Cerca l’angolo della L nel basamento",
+        "Immagina dove si trovava il tetto di travi"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea330cfe67f31afe",
+      "texto": {
+        "Edificio": "Struttura ventuno, chiamata anche Grande Palazzo",
+        "Basamento": "a forma di L",
+        "Ingresso principale": "a sud, cinque varchi e quattro colonne"
+      }
+    },
+    "faq_mito": {
+      "hash": "d66f7c5dffdd0e50",
+      "texto": {
+        "pregunta": "Qui viveva il re di Tulum?",
+        "respuesta": "Non si sa chi vivesse qui; era la residenza di una famiglia di élite, ma non ci sono iscrizioni che la identifichino."
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "tul_05_templo_viento",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a5d1865af80aceac",
+      "texto": "Il Tempio del Vento"
+    },
+    "frase_gancho": {
+      "hash": "77041e879735ce51",
+      "texto": "Non fischiava con gli uragani. Il suo segreto sta negli angoli."
+    },
+    "puente_narrativo": {
+      "hash": "d157cdad8acaf56a",
+      "texto": "Abbassa lo sguardo verso la piccola spiaggia ai piedi del tempio. Era la porta della città verso il mare."
+    },
+    "guion_corto": {
+      "hash": "5389b155ae097976",
+      "texto": "Si racconta che questo tempio fischiasse quando si avvicinava un uragano, come un allarme per la città. È una bella storia, ma nessuna prova archeologica la sostiene. Ciò che si sa davvero sta nella sua forma. Guarda gli angoli della base: non sono retti, sono arrotondati. In Mesoamerica, gli edifici rotondi o dagli angoli morbidi erano associati al dio del vento. Qui quel dio era Kukulcán, il Serpente piumato, nel suo ruolo di vento che spazza il cammino della pioggia. Il tempio è piccolo, a pianta quadrata, e si erge su una roccia, sopra la caletta. Davanti al suo ingresso ci sono sei templi in miniatura. Si ritiene che servissero a lasciare offerte, come piccoli altari per chiedere bel tempo e una buona traversata."
+    },
+    "guion_largo": {
+      "hash": "e7e434f4b60b82b1",
+      "texto": "C’è una storia che si ripete in molti percorsi. Dice che questo tempio funzionasse come un allarme. Quando si avvicinava un uragano, il vento passava per le sue aperture e produceva un fischio che avvisava la città. Suona benissimo. Ma non esiste alcuna prova archeologica di questo meccanismo. È una leggenda moderna.\n\nCiò che si sa davvero è più interessante. Comincia dal nome del dio. Kukulcán significa serpente piumato in Maya yucateco. È lo stesso essere che dà il nome alla grande piramide di Chichén Itzá. Ora guarda la base del tempio. I suoi angoli non sono retti: sono arrotondati. L’Istituto Nazionale di Antropologia e Storia (INAH) associa questo edificio a Kukulcán nel suo aspetto di dio del vento.\n\nNel centro del Messico, quello stesso dio si chiamava Ehécatl ed era una forma di Quetzalcóatl, il Serpente piumato. I suoi templi erano spesso rotondi. L’idea era semplice: il vento non urta contro gli angoli, li aggira. Un edificio senza spigoli era una dimora adatta a lui.\n\nNel mondo maya, il vento aveva un ruolo molto preciso. Arrivava prima della pioggia. Si diceva che spazzasse il cammino alle nuvole che portavano l’acqua. Per una città che dipendeva dalle piogge e dal mare, il vento era tutto: portava le tempeste, muoveva le canoe e annunciava i cambi di stagione.\n\nOra guarda dove si trova il tempio. Si erge su una roccia, sul bordo nord della caletta, la piccola spiaggia che vedrai alla prossima tappa. Da qui si dominava l’ingresso delle canoe. Non sembra un caso che il tempio del vento guardi verso il luogo da cui si partiva e si approdava.\n\nC’è un altro dettaglio che quasi tutti trascurano. Davanti all’ingresso del tempio ci sono sei templi in miniatura. Sono costruzioni minuscole, con la loro porta e il loro tetto, troppo piccole perché vi entri una persona. La miniguida dell’Istituto dice che forse servivano a deporre offerte.\n\nAlcune persone raccontano che fossero case degli aluxes, i piccoli folletti delle leggende maya che proteggono i campi di mais e la boscaglia. È una credenza viva nella penisola, e a molti piace. Ma la spiegazione archeologica è un’altra: altari per le offerte.\n\nPensa a chi si fermava qui. Un commerciante in procinto di salpare verso Cozumel. Una famiglia che aspettava una canoa che non arrivava. Qualcuno che temeva la stagione delle tempeste. Lasciare un po’ di copal o di cibo su un piccolo altare era un modo per chiedere buon vento.\n\nL’edificio è piccolo e semplice. È una caratteristica di questa costa: templi a misura d’uomo, con molto significato e poca pietra. Più avanti ti spiego perché si costruiva così.\n\nPrima di proseguire, ascolta il vento. Qui non smette quasi mai di soffiare. Per la gente di Zamá, quel suono era la voce di un dio."
+    },
+    "retos_observacion": {
+      "hash": "681ef18964e6d0d6",
+      "texto": [
+        "Trova gli angoli arrotondati della base",
+        "Conta i templi in miniatura",
+        "Individua da qui la caletta"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f32dd079960a99cc",
+      "texto": {
+        "Edificio": "Struttura quarantacinque",
+        "Pianta": "quadrata, su basamento dagli angoli arrotondati",
+        "Divinità associata": "Kukulcán come dio del vento",
+        "Templi in miniatura": "sei, davanti all’ingresso"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7603ea140234fb6",
+      "texto": {
+        "pregunta": "Mito: il tempio fischiava per avvisare degli uragani.",
+        "respuesta": "Realtà: non esiste alcuna prova archeologica di questo meccanismo; la sua forma arrotondata lo associa al dio del vento."
+      }
+    }
+  }
+}

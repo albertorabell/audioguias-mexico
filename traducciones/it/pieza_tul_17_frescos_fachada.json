@@ -1,0 +1,54 @@
+{
+  "id": "tul_17_frescos_fachada",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3f4838832fc572bf",
+      "texto": "Il Tempio degli Affreschi: una montagna fiorita"
+    },
+    "frase_gancho": {
+      "hash": "3900f66a366f38d6",
+      "texto": "Guarda la facciata: negli angoli ci sono mani rosse e volti di anziani."
+    },
+    "puente_narrativo": {
+      "hash": "b31510d5a217df75",
+      "texto": "Fermati davanti al tempio. Alla prossima tappa guarderemo all’interno, i murales."
+    },
+    "guion_corto": {
+      "hash": "fb0cf826a4817293",
+      "texto": "Questo è il Tempio degli Affreschi, l’edificio con le pitture più famose di Tulum. Ha due piani. Al pianterreno, una galleria con colonne circonda una stanza interna. Sopra c’è un tempio più piccolo. Guarda gli angoli del piano inferiore. Lì ci sono grandi volti di stucco, con rughe e occhi segnati, che molti identificano con un dio anziano. Ora cerca sulla facciata alcune impronte di mani dipinte di rosso. Qualcuno appoggiò la mano bagnata di pittura sul muro, secoli fa. Sopra l’ingresso, in una nicchia, ricompare il Dio Discendente. Per l’archeologo Karl Taube, l’intero edificio rappresenta una montagna fiorita, il paradiso del sole e degli antenati. All’interno ci sono i murales; li conoscerai alla prossima tappa."
+    },
+    "guion_largo": {
+      "hash": "56c9bb97922f1629",
+      "texto": "Questo edificio ha qualcosa che lo distingue da tutti gli altri di Tulum: due piani. Al pianterreno, una galleria con colonne circonda una stanza interna. Sopra si erge un tempio più piccolo, sul tetto del primo.\n\nNon fu costruito così fin dall’inizio. Come El Castillo, crebbe per fasi. Prima fu la stanza interna, il santuario con le pitture. Poi vi aggiunsero la galleria esterna con colonne, che lo avvolse e lo protesse. Per questo i murales più antichi sono rimasti all’interno, più al riparo dal sole e dal sale.\n\nOra guarda gli angoli del piano inferiore. Lì ci sono grandi volti modellati nello stucco. Hanno rughe, occhi segnati e una bocca che sembra senza denti. Molti studiosi li identificano con un dio anziano, forse Itzamná, il saggio creatore dei Maya. La loro posizione negli angoli ha un senso: così si vedevano da due lati della strada.\n\nCerca ora sulla facciata alcune macchie rosse a forma di mano. Sono impronte di mani umane, dipinte sullo stucco. La miniguida dell’Istituto Nazionale di Antropologia e Storia (INAH) le menziona come uno dei tratti caratteristici di questo tempio. Qualcuno appoggiò la mano bagnata di pittura rossa sulla parete, secoli fa.\n\nPerché? Non lo sappiamo con certezza. In molte culture, una mano su un muro è una firma, un segno di chi ha partecipato a qualcosa. Può essere un’offerta, un modo di toccare il sacro o di lasciare traccia di una cerimonia. È uno dei dettagli più umani di tutta Tulum.\n\nSopra l’ingresso principale, in una nicchia, compare di nuovo il Dio Discendente. A questo punto lo riconosci senza fatica.\n\nOra, il significato dell’insieme. L’archeologo Karl Taube propose nel duemiladieci un’idea che molti hanno seguito. Secondo lui, la scena dipinta in questo tempio rappresenta una montagna fiorita. Nel pensiero mesoamericano, la montagna fiorita è un luogo paradisiaco, pieno di fiori e di acqua. Si associa al sole, all’oriente e agli antenati. È il luogo da cui viene la vita e dove vanno i defunti illustri.\n\nPensa a dove si trova Tulum: all’estremità orientale del Messico, di fronte al mare da cui sorge il sole. Un tempio che dipinge il paradiso dell’oriente, nella città chiamata alba. Tutto torna.\n\nQuesto edificio è stato studiato e fotografato fin dall’Ottocento. Stephens e Catherwood lo disegnarono. Le spedizioni della Carnegie Institution lo documentarono all’inizio del Novecento. E ancora oggi continua a riservare sorprese a chi lo studia.\n\nLe pitture che vedi oggi sono solo una parte di ciò che c’era. Anche le facciate erano dipinte, con colori che il sole e il sale hanno cancellato da molto tempo. Immagina questo tempio completo, splendente sulla strada principale.\n\nAvvicinati al cordone e cerca l’oscurità dell’interno. Lì, sulle pareti della stanza originale, ci sono i murales. Alla prossima tappa ti racconto che cosa dicono e perché in essi compare un dio con tratti di cane."
+    },
+    "retos_observacion": {
+      "hash": "666ca9c439ae76ae",
+      "texto": [
+        "Trova un volto di stucco in un angolo",
+        "Cerca un’impronta di mano rossa sulla facciata",
+        "Distingui il piano inferiore e il tempio superiore"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e4f38cd429772e29",
+      "texto": {
+        "Edificio": "Struttura sedici, Tempio degli Affreschi",
+        "Pisos": "due",
+        "Rasgos de la fachada": "grandi maschere negli angoli, impronte di mani rosse e nicchia con il Dio Discendente",
+        "Interpretación de Karl Taube": "montagna fiorita"
+      }
+    },
+    "faq_mito": {
+      "hash": "eca81aae6c12f88c",
+      "texto": {
+        "pregunta": "Le mani rosse sono state dipinte dagli archeologi o da qualche visitatore moderno?",
+        "respuesta": "Realtà: No. Sono impronte antiche, che qualcuno lasciò sullo stucco in epoca preispanica."
+      }
+    }
+  }
+}
