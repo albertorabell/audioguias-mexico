@@ -1,0 +1,38 @@
+{
+  "id": "taco_22_el_kioskito",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "no encuentro estos números del español: 8"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "94b9d74269418311",
+      "texto": "El Kioskito"
+    },
+    "frase_gancho": {
+      "hash": "b3f2520691a98151",
+      "texto": "Des carnitas façon Michoacán en plein cœur de la Roma."
+    },
+    "guion_corto": {
+      "hash": "794b733192fa48ed",
+      "texto": "El Kioskito sert des carnitas façon Michoacán, et propose aussi des petits-déjeuners. Les carnitas sont du porc cuit lentement dans sa propre graisse, doré à l’extérieur et tendre à l’intérieur. On les commande en taco avec de l’oignon, de la coriandre et de la sauce. Commandez des tacos de carnitas et remarquez l’équilibre entre la viande et la graisse. Si vous voulez varier, essayez un plat de petit-déjeuner. C’est une bonne étape pour qui cherche des carnitas sans quitter le quartier."
+    },
+    "especificaciones": {
+      "hash": "74ec1847972157be",
+      "texto": {
+        "À commander": "carnitas façon Michoacán ; plats de petit-déjeuner",
+        "Pour qui": "tranquille, option familiale pour venir avec des enfants",
+        "Comment on mange": "restaurant avec tables",
+        "Paiement": "acceptent généralement la carte bancaire",
+        "Sans viande": "demandez pour les petits-déjeuners",
+        "Jours": "ouvert tous les jours de 9 h à 21 h ; le dimanche, fermeture à 20 h",
+        "À proximité": "audioguides du château de Chapultepec et du Musée national d’anthropologie"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "taco_02_salsas_y_como_se_come",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a422c9b97875ec6a",
+      "texto": "Les sauces et la façon de manger"
+    },
+    "frase_gancho": {
+      "hash": "904114dccedad9dd",
+      "texto": "Un taco sans sauce paraît incomplet, mais encore faut-il savoir la goûter."
+    },
+    "puente_narrativo": {
+      "hash": "7388cd34a0862f51",
+      "texto": "Vous savez maintenant commander et manger. Voyons à présent les différents types de taco, en commençant par celui de la broche."
+    },
+    "guion_corto": {
+      "hash": "2051244e57be8f56",
+      "texto": "Presque tous les stands proposent une sauce rouge et une sauce verte. La rouge contient généralement de la tomate ou des piments secs. La verte contient du tomatille et tend à être plus acide. Laquelle pique le plus dépend de chaque stand, alors goûtez une goutte du bout du taco avant de vous servir. Si elle vous plaît, nappez-le. Le citron vert se presse à la fin. Prenez-le avec les doigts, penchez-vous au-dessus de l’assiette et mangez-le vite, tant que la tortilla est chaude. Un taco juteux fait partie du jeu. Si quelque chose pique trop, mangez un peu de tortilla nature ou demandez à boire, et la prochaine fois, servez-vous-en moins."
+    },
+    "guion_largo": {
+      "hash": "9cc585bc1fdd7429",
+      "texto": "Il existe au Mexique un dicton très répété : un taco sans sauce n’est pas un taco. Il y a une part de vérité, car la sauce est la troisième pièce, avec la tortilla et la garniture cuisinée.\n\nPresque tous les stands proposent au moins une sauce rouge et une verte, dans des saucières, dans de petits récipients ou dans des molcajetes de pierre. La division de base tient à l’ingrédient principal. Les rouges contiennent généralement de la tomate ou des piments secs. Les vertes contiennent du tomatille, celui qui vient enveloppé dans sa cosse, et leur saveur tend à être plus acide. Ensuite vient tout le reste : piments frais ou secs, ail, oignon, coriandre et parfois avocat, qui rend la sauce plus crémeuse.\n\nLaquelle pique le plus dépend de chaque stand. C’est pourquoi le conseil est de goûter avant de vous servir. Posez une goutte au bout du taco, mordez et décidez. Certains mélangent la rouge et la verte dans le même taco, et d’autres ne le feraient jamais. Il existe aussi des accords classiques que beaucoup de gens apprécient, comme une sauce rouge de piments secs avec la barbacoa. Ce ne sont pas des commandements, ce sont des pistes pour commencer.\n\nLe citron vert se presse à la fin, juste avant la première bouchée.\n\nVoyons maintenant comment on mange. Avec les doigts, sans couverts. Tenez le taco avec la pulpe des doigts et trouvez la position qui ne laisse pas échapper la garniture. Penchez-vous au-dessus de l’assiette et approchez-vous du taco, et non l’inverse. Ce qui coule tombe dans l’assiette et non sur votre chemise. Un taco juteux fait partie du jeu.\n\nMangez-le vite, tant que la tortilla et la viande sont chaudes. Commandez-en peu à la fois pour qu’aucun ne refroidisse en attendant son tour.\n\nSi quelque chose pique trop, ne vous inquiétez pas. Mangez un peu de tortilla nature ou demandez à boire. Au prochain, servez-vous moins de sauce."
+    },
+    "retos_observacion": {
+      "hash": "ddb09aecc8ee261a",
+      "texto": [
+        "Goûtez une goutte de chaque sauce",
+        "Regardez si le stand possède un molcajete",
+        "Pressez le citron vert à la fin et remarquez la différence"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6654463e01af155a",
+      "texto": {
+        "Sauce rouge": "contient généralement de la tomate ou des piments secs",
+        "Sauce verte": "contient généralement du tomatille, plus acide",
+        "Sauce à l’avocat": "sauce verte à l’avocat, plus crémeuse",
+        "Pico de gallo": "tomate, oignon, piment et coriandre hachés",
+        "Molcajete": "mortier de pierre pour préparer et servir les sauces"
+      }
+    },
+    "faq_mito": {
+      "hash": "dd0a70c5259f679a",
+      "texto": {
+        "pregunta": "Mythe : La sauce verte pique toujours plus que la rouge.",
+        "respuesta": "Réalité : Cela dépend des piments de chaque stand ; c’est pourquoi il vaut mieux goûter une goutte."
+      }
+    }
+  }
+}

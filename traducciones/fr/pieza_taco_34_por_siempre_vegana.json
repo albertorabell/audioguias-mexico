@@ -1,0 +1,33 @@
+{
+  "id": "taco_34_por_siempre_vegana",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "ec4c1e9b447c0240",
+      "texto": "Por Siempre Vegana"
+    },
+    "frase_gancho": {
+      "hash": "073c76d2bc203c2f",
+      "texto": "Pastor, milanesa et chorizo, tous faits à base de plantes."
+    },
+    "guion_corto": {
+      "hash": "902f6600333ba4ea",
+      "texto": "Por Siempre Vegana est une taquería cent pour cent végane, avec l’âme d’un stand de rue. Elle a commencé comme un stand en tôle à l’angle des rues Manzanillo et Chiapas, qui reste ouvert en fin de journée. Dans son local de la rue Coahuila, il y a des tables et une broche de pastor végane, préparée à base de blé. Il y a aussi des tacos au soja et aux pleurotes, et du fromage végane si vous le souhaitez. Commandez un pastor et une milanesa de blé, et comparez-les avec ceux à la viande que vous avez déjà goûtés."
+    },
+    "especificaciones": {
+      "hash": "c764175c714d6bfa",
+      "texto": {
+        "Qué pedir": "pastor végane, milanesa de blé, tacos aux pleurotes",
+        "Para quién": "ambiance tranquille ; idéal si vous êtes végane ou végétarien",
+        "Cómo se come": "local avec tables au 169, rue Coahuila ; stand de rue à l’angle des rues Manzanillo et Chiapas",
+        "Pago": "carte de débit acceptée ; prévoyez des espèces par précaution",
+        "Sin carne": "tout est végane",
+        "Días": "le local est ouvert tous les jours ; le stand, du lundi au samedi en fin de journée"
+      }
+    }
+  }
+}

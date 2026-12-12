@@ -1,0 +1,34 @@
+{
+  "id": "taco_33_el_pescadito",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "263c461246d89676",
+      "texto": "La Pezciosa"
+    },
+    "frase_gancho": {
+      "hash": "9ac75cad6aa67c08",
+      "texto": "Tacos de poisson et de crevette façon Sonora, avec bar à sauces à volonté."
+    },
+    "guion_corto": {
+      "hash": "d56d9b9b9b44e925",
+      "texto": "La Pezciosa apporte à la Condesa les tacos de la mer façon Sonora. Le poisson et la crevette sont enrobés de pâte, c’est-à-dire frits dans une pâte légère et croustillante. Il y a aussi du marlin. Parmi les plus commandés, on trouve le piment farci, enrobé de pâte et servi dans une tortilla. Ensuite, vous terminez votre taco au bar à sauces et à légumes. C’est une adresse simple et économique, idéale si vous ne mangez ni porc ni bœuf. Commandez un taco au poisson et un au piment farci."
+    },
+    "especificaciones": {
+      "hash": "65a399e14d8c8247",
+      "texto": {
+        "À commander": "taco de poisson en pâte, piment farci, crevette, marlin, thon ; pour boire, eau d’orge",
+        "Pour qui": "tranquille, pour commencer ; idéal si vous ne mangez ni porc ni bœuf",
+        "Comment on mange": "adresse simple ; vous ajoutez vous-même les sauces et les légumes au bar",
+        "Paiement": "acceptent généralement la carte",
+        "Sans viande": "poisson et fruits de mer",
+        "Jours": "ouvert en journée, tous les jours",
+        "À proximité": "audioguides du château de Chapultepec et du Musée national d’anthropologie"
+      }
+    }
+  }
+}

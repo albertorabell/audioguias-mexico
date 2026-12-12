@@ -1,0 +1,34 @@
+{
+  "id": "taco_35_tacos_del_valle",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "cfecdd66fb422ab3",
+      "texto": "Tacos del Valle"
+    },
+    "frase_gancho": {
+      "hash": "e722ec36e35a9ef0",
+      "texto": "Des trompos du nord dans un local rétro, sur la même avenue qu’Orinoco."
+    },
+    "guion_corto": {
+      "hash": "508a183ecfd151a5",
+      "texto": "Tacos del Valle mêle une esthétique rétro à des recettes du nord du pays. Son principal attrait, ce sont les trompos de porc et de bœuf qui tournent face au feu. Outre les tacos simples, il y a des options plus garnies, comme le taco árabe ou la tijuanita. Le restaurant se trouve sur la même avenue qu’Orinoco, à quelques pas, de sorte que vous pouvez comparer deux façons de concevoir le trompo du Nord en une seule promenade. Ses sauces sont très pimentées : goûtez-les avec une goutte. Commandez un taco au porc et un au bœuf."
+    },
+    "especificaciones": {
+      "hash": "5c7988cedacb8737",
+      "texto": {
+        "Qué pedir": "trompo de porc, trompo de bœuf, taco árabe, tijuanita",
+        "Para quién": "tranquille ; attention, les sauces sont très pimentées",
+        "Cómo se come": "local à l’esthétique rétro, dans le Pasaje El Parián",
+        "Pago": "carte bancaire généralement acceptée",
+        "Sin carne": "presque tout est à base de viande",
+        "Días": "ouvert tous les jours jusqu’au petit matin",
+        "Reconocimiento": "Bib Gourmand du guide Michelin 2026"
+      }
+    }
+  }
+}

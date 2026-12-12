@@ -1,0 +1,38 @@
+{
+  "id": "taco_23_los_panchos",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "no encuentro estos números del español: 10"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "68d1e4fdbc3f589c",
+      "texto": "Los Panchos"
+    },
+    "frase_gancho": {
+      "hash": "c786a0b495b8b0ef",
+      "texto": "Carnitas michoacanes, hors du quartier."
+    },
+    "guion_corto": {
+      "hash": "2e121d8c68b1d4ac",
+      "texto": "Los Panchos est un restaurant de carnitas michoacanes installé depuis des décennies à Anzures. Il se trouve en dehors de la Roma et de la Condesa, mais il fait une bonne halte si vous passez du côté de Chapultepec. Les carnitas, c’est du porc cuit dans sa propre graisse. Ici, on les commande en maciza, en cuerito ou en buche, ou bien assorties pour goûter à tout. Le campechano mêle de la côte, du cuerito et du chicharrón. Commandez une assiette assortie et prêtez attention à chaque texture."
+    },
+    "especificaciones": {
+      "hash": "e8258c1c9c869542",
+      "texto": {
+        "Ce qu’il faut commander": "maciza, cuerito, buche, assortiment, campechano",
+        "Pour qui": "ambiance tranquille, pour manger assis",
+        "Comment on mange": "restaurant avec tables",
+        "Paiement": "carte bancaire généralement acceptée",
+        "Sans viande": "quesadillas à la fleur de courgette et aux champignons",
+        "Jours": "ouvert tous les jours de 9 h à 22 h",
+        "Près d’ici": "audioguides du château de Chapultepec et du Musée national d’anthropologie"
+      }
+    }
+  }
+}

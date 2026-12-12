@@ -2,116 +2,1086 @@
 
 Español arriba, traducción abajo. Los avisos son revisiones automáticas, no errores.
 
-## Pieza: teo_de_camino
+## Pieza: taco_01_que_es_un_taco_y_como_se_pide
 
 ### titulo
 
-**ES:** De camino a Teotihuacán
+**ES:** Qué es un taco y cómo se pide
 
-**FR:** En route vers Teotihuacán
+**FR:** Qu’est-ce qu’un taco et comment en commander
 
 ### frase_gancho
 
-**ES:** Escúchalo en el camino: lo que nadie te cuenta antes de llegar a la ciudad donde nacieron los dioses.
+**ES:** Un taco no es un platillo: es un formato en el que cabe casi todo.
 
-**FR:** Écoutez-le en chemin : ce que personne ne vous raconte avant d’arriver dans la ville où sont nés les dieux.
+**FR:** Un taco n’est pas un plat : c’est un format où presque tout peut tenir.
 
 ### puente_narrativo
 
-**ES:** Cuando llegues, empieza por la parada «Teotihuacán de un vistazo».
+**ES:** Ya sabes pedir. Ahora, la salsa y la manera de comer.
 
-**FR:** Une fois sur place, commencez par l’arrêt « Teotihuacán en un coup d’œil ».
+**FR:** Vous savez déjà commander. Place maintenant à la sauce et à la manière de manger.
 
 ### guion_corto
 
-**ES:** Mientras la ciudad se queda atrás, te propongo algo. Olvida por un rato la palabra «pirámides». Vas camino de algo mucho más grande: una ciudad entera, con calles, barrios, mercados y vecinos llegados de muy lejos. /  / En su mejor momento vivían ahí alrededor de cien mil personas. Era la ciudad más grande de su mundo, y la gente la recorría a pie, sin caballos ni ruedas. /  / Y aquí viene lo extraño. No sabemos cómo se llamaba. Sus habitantes no nos dejaron su nombre escrito en ninguna parte que podamos leer. /  / Teotihuacán es un nombre que le pusieron los mexicas muchos siglos después, cuando la ciudad ya era ruina. Suele traducirse como el lugar donde nacieron los dioses. /  / Pero los mayas, que la conocieron cuando estaba viva, parecen haberla llamado de otra manera. En sus inscripciones aparece un nombre que los epigrafistas leen como Puh. Quiere decir lugar de juncos, lugar de tules. /  / Guárdate esa palabra. Hoy vas a caminar por Puh. /  / Ahora te doy un mapa mental. La ciudad se ordena sobre una avenida larga que hoy llamamos Calzada de los Muertos. Imagínala como una línea de sur a norte, con tres grandes escenarios. /  / Al sur está la Ciudadela, una plaza hundida, enorme, cerrada por plataformas. Los españoles creyeron que era un cuartel. Al fondo está el Templo de la Serpiente Emplumada. Cuando llegues ahí te vamos a contar por qué hay más de ciento treinta personas enterradas bajo sus cimientos. Y también qué apareció en dos mil tres, cuando una lluvia abrió un agujero justo frente al templo. /  / En el centro está la Pirámide del Sol. Cuando estés en su plaza te vamos a contar por qué esta montaña hecha a mano es distinta de casi todas las pirámides de México. Y qué hay debajo de ella, a varios metros bajo tus pies. /  / Al norte, cerrando la avenida, está la Pirámide de la Luna, con el Cerro Gordo detrás. Ahí te contaremos cuántas pirámides hay en realidad dentro de esa pirámide. /  / Entre el Sol y la Luna hay un lugar que mucha gente pasa de largo: la Plaza de las Columnas. Recuérdalo. Ahí te vamos a contar qué hacían en esta ciudad unas pinturas de estilo maya, enterradas a propósito. /  / Y junto a la Plaza de la Luna está el Palacio de Quetzalpapálotl. Cuando entres, fíjate en los pilares tallados. Te vamos a contar por qué su nombre habla de mariposas, y por qué quizá no son mariposas. /  / Ahora lo práctico, para que llegues con energía. /  / Primero, las pirámides. La del Sol no se puede subir. Está cerrada al público desde hace años, y es mejor así: se cuida mejor y se ve mejor desde su plaza. La de la Luna, cuando está abierta, solo deja subir hasta su primera plataforma. Pregunta en la entrada cómo está ese día. /  / Segundo, el sol. Casi no hay sombra y estás a más de dos mil metros de altura. Lleva sombrero, protector solar y agua. Camina despacio, sobre todo al principio. /  / Tercero, el tiempo. La avenida completa son varios kilómetros. Para ver con calma lo principal, cuenta tres o cuatro horas. Si quieres los murales y los barrios, cuenta el día entero. /  / Cuarto, las puertas. Hay varias entradas y cada una te deja en un punto distinto de la avenida. Tu guía de Xolotli te propone recorridos según la puerta por la que entres y el tiempo que tengas. /  / Ya casi llegas. Antes de bajar, una última idea. /  / Lo que vas a ver hoy no es gris. Estas paredes estuvieron pintadas de rojo, de verde, de azul. En los barrios había murales con jaguares, coyotes y sacerdotes. En Tepantitla hay uno que muestra un paraíso de agua donde la gente nada y juega. Cuando llegues ahí, te contaremos qué más esconde entre sus flores. /  / Cuando estés listo, abre la guía del sitio y empieza por la primera parada. Bienvenido a Puh.
+**ES:** Un taco no es un platillo. Es un formato. Una tortilla, casi siempre de maíz, envuelve algo: carne, un guiso, un chicharrón en salsa verde. La tortilla se calienta en el comal justo antes de servir. Para pedir te bastan tres frases. Primero, cuántos y de qué, por ejemplo dos de suadero y uno de pastor. Segundo, contesta si lo quieres con todo. En el taco suele significar cebolla y cilantro. En el pastor lleva también piña. Tercero, di si prefieres una tortilla o dos. Si no hay una fila clara, saluda y di tu pedido con voz clara, mirando al taquero. Al terminar, dile cuántos comiste a quien cobra y paga. Pide pocos al principio. Tres es un buen número. En la pantalla tienes las tres frases escritas.
 
-**FR:** Alors que la ville s’éloigne derrière vous, je vous propose quelque chose. Oubliez un moment le mot « pyramides ». Vous allez vers quelque chose de bien plus vaste : une ville entière, avec ses rues, ses quartiers, ses marchés et des voisins venus de très loin. /  / À son apogée, environ cent mille personnes y vivaient. C’était la plus grande ville de son monde, et on la parcourait à pied, sans chevaux ni roues. /  / Et voici ce qui est étrange. Nous ne savons pas comment elle s’appelait. Ses habitants ne nous ont laissé son nom écrit nulle part où nous puissions le lire. /  / Teotihuacán est un nom que lui ont donné les Mexicas, de nombreux siècles plus tard, quand la ville n’était plus qu’une ruine. On le traduit généralement par le lieu où sont nés les dieux. /  / Mais les Mayas, qui l’ont connue vivante, semblent l’avoir appelée autrement. Dans leurs inscriptions apparaît un nom que les épigraphistes lisent Puh. Il signifie lieu de joncs, lieu de roseaux. /  / Gardez ce mot. Aujourd’hui, vous allez marcher dans Puh. /  / Je vous donne maintenant une carte mentale. La ville s’organise le long d’une longue avenue que nous appelons aujourd’hui l’Avenue des Morts. Imaginez-la comme une ligne du sud au nord, avec trois grandes scènes. /  / Au sud se trouve la Citadelle, une place en contrebas, immense, fermée par des plateformes. Les Espagnols ont cru que c’était une caserne. Au fond se dresse le temple du Serpent à plumes. Quand vous y serez, nous vous raconterons pourquoi plus de cent trente personnes sont enterrées sous ses fondations. Et aussi ce qui est apparu en deux mille trois, lorsqu’une pluie a ouvert un trou juste devant le temple. /  / Au centre se trouve la pyramide du Soleil. Quand vous serez sur sa place, nous vous raconterons pourquoi cette montagne faite de main d’homme est différente de presque toutes les pyramides du Mexique. Et ce qu’il y a en dessous, à plusieurs mètres sous vos pieds. /  / Au nord, fermant l’avenue, se trouve la pyramide de la Lune, avec le Cerro Gordo derrière. Là, nous vous dirons combien de pyramides il y a en réalité à l’intérieur de cette pyramide. /  / Entre le Soleil et la Lune, il y a un lieu que beaucoup de gens dépassent sans s’arrêter : la place des Colonnes. Souvenez-vous-en. Là, nous vous raconterons ce que faisaient dans cette ville des peintures de style maya, enterrées à dessein. /  / Et près de la place de la Lune se trouve le Palais de Quetzalpapálotl. Quand vous y entrerez, regardez les piliers sculptés. Nous vous raconterons pourquoi son nom parle de papillons, et pourquoi ce ne sont peut-être pas des papillons. /  / Maintenant, le côté pratique, pour que vous arriviez en forme. /  / Premièrement, les pyramides. Celle du Soleil ne se gravit pas. Elle est fermée au public depuis des années, et c’est mieux ainsi : elle est mieux protégée et se voit mieux depuis sa place. Celle de la Lune, quand elle est ouverte, ne permet de monter que jusqu’à sa première plateforme. Renseignez-vous à l’entrée pour savoir ce qu’il en est ce jour-là. /  / Deuxièmement, le soleil. Il n’y a presque pas d’ombre et vous êtes à plus de deux mille mètres d’altitude. Munissez-vous d’un chapeau, de crème solaire et d’eau. Marchez lentement, surtout au début. /  / Troisièmement, le temps. L’avenue complète fait plusieurs kilomètres. Pour voir l’essentiel sans vous presser, comptez trois ou quatre heures. Si vous voulez voir les peintures murales et les quartiers, comptez la journée entière. /  / Quatrièmement, les portes. Il y a plusieurs entrées, et chacune vous dépose à un endroit différent de l’avenue. Votre guide Xolotli vous propose des parcours selon la porte par laquelle vous entrez et le temps dont vous disposez. /  / Vous arrivez presque. Avant de descendre, une dernière idée. /  / Ce que vous allez voir aujourd’hui n’est pas gris. Ces murs étaient peints en rouge, en vert, en bleu. Dans les quartiers, il y avait des peintures murales avec des jaguars, des coyotes et des prêtres. À Tepantitla, il y en a une qui montre un paradis d’eau où les gens nagent et jouent. Quand vous y serez, nous vous dirons ce qu’elle cache encore parmi ses fleurs. /  / Quand vous serez prêt, ouvrez le guide du site et commencez par la première étape. Bienvenue à Puh.
+**FR:** Un taco n’est pas un plat. C’est un format. Une tortilla, presque toujours de maïs, enveloppe quelque chose : de la viande, un ragoût, un chicharrón en sauce verte. La tortilla est chauffée sur le comal juste avant d’être servie. Pour commander, trois phrases vous suffisent. D’abord, combien et de quoi, par exemple deux de suadero et un de pastor. Ensuite, répondez si vous le voulez avec tout. Pour un taco, cela signifie généralement oignon et coriandre. Pour le pastor, il y a aussi de l’ananas. Enfin, dites si vous préférez une tortilla ou deux. S’il n’y a pas de file claire, saluez et dites votre commande d’une voix claire, en regardant le taquero. Une fois terminé, dites à la personne qui encaisse combien vous en avez mangé. Commandez-en peu au début. Trois, c’est un bon chiffre. Sur l’écran, vous avez les trois phrases écrites.
 
 ### guion_largo
 
-**ES:** Mientras la ciudad se queda atrás, te propongo algo. Olvida por un rato la palabra «pirámides». Vas camino de algo mucho más grande: una ciudad entera, con calles, barrios, mercados y vecinos llegados de muy lejos. /  / En su mejor momento vivían ahí alrededor de cien mil personas. Era la ciudad más grande de su mundo, y la gente la recorría a pie, sin caballos ni ruedas. /  / Y aquí viene lo extraño. No sabemos cómo se llamaba. Sus habitantes no nos dejaron su nombre escrito en ninguna parte que podamos leer. /  / Teotihuacán es un nombre que le pusieron los mexicas muchos siglos después, cuando la ciudad ya era ruina. Suele traducirse como el lugar donde nacieron los dioses. /  / Pero los mayas, que la conocieron cuando estaba viva, parecen haberla llamado de otra manera. En sus inscripciones aparece un nombre que los epigrafistas leen como Puh. Quiere decir lugar de juncos, lugar de tules. /  / Guárdate esa palabra. Hoy vas a caminar por Puh. /  / Los mexicas tenían una historia para explicar por qué esta ciudad era sagrada. Te la cuento completa, porque en el sitio no hay tiempo para ella. /  / Dicen que antes de este mundo hubo otros cuatro soles, y que los cuatro se acabaron. Todo quedó a oscuras. Entonces los dioses se reunieron aquí, en Teotihuacán, y se preguntaron quién se atrevería a ser el nuevo sol. /  / Se ofreció Tecuciztécatl, un dios rico y vanidoso. Llevó ofrendas de plumas finas, de oro y de piedras preciosas. Hacía falta un segundo voluntario, y los dioses eligieron a Nanahuatzin. Era pequeño, enfermo, con el cuerpo cubierto de llagas. Sus ofrendas eran pobres: ramas, espinas y su propia sangre. /  / Encendieron una gran hoguera. Durante cuatro días, los dos ayunaron. A medianoche llegó la prueba: había que lanzarse al fuego. /  / Tecuciztécatl corrió hacia las llamas cuatro veces, y cuatro veces se detuvo. El calor le dio miedo. /  / Entonces le tocó a Nanahuatzin. No dudó. Cerró los ojos y se arrojó al fuego. Avergonzado, Tecuciztécatl saltó detrás de él. /  / Los dioses esperaron. Por el oriente salió Nanahuatzin convertido en sol. Detrás salió Tecuciztécatl, brillando igual. Para que no hubiera dos soles, uno de los dioses le lanzó un conejo a la cara y apagó su luz. Por eso, según esta historia, la luna tiene un conejo. /  / Los textos antiguos dicen que para cada uno de los dos se levantó un cerro. Hoy los llamamos Pirámide del Sol y Pirámide de la Luna. /  / Un detalle más, y este nos importa mucho en Xolotli. Algunos estudiosos piensan que Nanahuatzin, el dios humilde que se atrevió, es otra cara de Xólotl. Y Xólotl es el dios que acompaña en los caminos difíciles. Por eso nos gusta pensar que hoy vas bien acompañado. /  / Cuando bajes del autobús, mira la gran avenida. Vas a notar algo raro: no apunta exactamente al norte. Está girada, más o menos quince grados. /  / No es un error. Los arqueoastrónomos han medido que la ciudad se trazó siguiendo el sol. Desde la escalinata de la Pirámide del Sol, el sol se oculta en el horizonte en dos fechas concretas. Una es a finales de abril. La otra es el trece de agosto. /  / Entre esas fechas quedan intervalos que encajan con el calendario de doscientos sesenta días, el calendario sagrado de Mesoamérica. Dicho de otra manera, la ciudad entera era un reloj de piedra para saber cuándo sembrar y cuándo celebrar. /  / Y te dejo una coincidencia para pensar en el camino. Un trece de agosto, pero de mil quinientos veintiuno, cayó Tenochtitlan. Es solo una coincidencia. Pero es de esas que se quedan en la cabeza. /  / Ahora te doy un mapa mental. La ciudad se ordena sobre una avenida larga que hoy llamamos Calzada de los Muertos. Imagínala como una línea de sur a norte, con tres grandes escenarios. /  / Al sur está la Ciudadela, una plaza hundida, enorme, cerrada por plataformas. Los españoles creyeron que era un cuartel. Al fondo está el Templo de la Serpiente Emplumada. Cuando llegues ahí te vamos a contar por qué hay más de ciento treinta personas enterradas bajo sus cimientos. Y también qué apareció en dos mil tres, cuando una lluvia abrió un agujero justo frente al templo. /  / En el centro está la Pirámide del Sol. Cuando estés en su plaza te vamos a contar por qué esta montaña hecha a mano es distinta de casi todas las pirámides de México. Y qué hay debajo de ella, a varios metros bajo tus pies. /  / Al norte, cerrando la avenida, está la Pirámide de la Luna, con el Cerro Gordo detrás. Ahí te contaremos cuántas pirámides hay en realidad dentro de esa pirámide. /  / Entre el Sol y la Luna hay un lugar que mucha gente pasa de largo: la Plaza de las Columnas. Recuérdalo. Ahí te vamos a contar qué hacían en esta ciudad unas pinturas de estilo maya, enterradas a propósito. /  / Y junto a la Plaza de la Luna está el Palacio de Quetzalpapálotl. Cuando entres, fíjate en los pilares tallados. Te vamos a contar por qué su nombre habla de mariposas, y por qué quizá no son mariposas. /  / Ahora una historia que casi nadie cuenta en el sitio, porque ocurrió a más de mil kilómetros. /  / En la selva de Guatemala está Tikal, una de las grandes ciudades mayas. En sus monumentos quedó escrita una fecha: el dieciséis de enero del año trescientos setenta y ocho. Ese día llegó a Tikal un personaje llamado Siyaj Kak, que significa el fuego ha nacido. /  / Las inscripciones dicen que el rey de Tikal murió ese mismo día. Al año siguiente se sentó en el trono un hombre nuevo. Era hijo de un señor al que los mayas llamaban Búho Lanzadardos, y muchos especialistas creen que ese señor gobernaba aquí, en Teotihuacán. /  / Todavía se discute si fue una conquista, una alianza o algo intermedio. Lo seguro es que el prestigio de esta ciudad llegó hasta la selva. Los reyes mayas se vistieron durante siglos con símbolos de aquí, como quien presume un apellido ilustre. /  / Esa fama tenía otra cara. Si a Teotihuacán llegaba su prestigio de tan lejos, también llegaba gente. /  / A unos tres kilómetros de la avenida vivía una comunidad que vino de Oaxaca. Durante siglos siguieron enterrando a sus muertos a la manera zapoteca, en tumbas de piedra como las de su tierra. Cuando visites su barrio, te contaremos cómo los arqueólogos supieron que eran forasteros. /  / Al oriente había otro barrio con casas redondas de adobe, distintas de todas las demás. Ahí aparecieron vasijas de la costa del Golfo y de tierras mayas. Por eso se le conoce como el Barrio de los Mercaderes. /  / Y en otro barrio, el de La Ventilla, alguien pintó en el piso de un patio decenas de signos. Algunos especialistas creen que son lo más parecido a una escritura que dejó esta ciudad. /  / Imagina las lenguas que se oían en estas calles. Teotihuacán fue, a su manera, una ciudad cosmopolita. /  / Cuando los mexicas llegaron al valle, Teotihuacán llevaba siglos vacía. Y la trataron como nosotros tratamos un sitio sagrado y misterioso. /  / Venían aquí, excavaban y se llevaban objetos antiguos. Máscaras de piedra verde, figurillas, cabezas talladas. Los llevaban a Tenochtitlan y los enterraban como ofrendas en su templo más importante, el Templo Mayor. /  / A algunas máscaras les añadieron incrustaciones de concha, obsidiana y turquesa, para hacerlas suyas. Es como si alguien encontrara una reliquia y la vistiera para la fiesta. /  / Si después visitas el Templo Mayor con Xolotli, busca esas piezas. Vas a reconocer de dónde vienen. /  / Dos historias cortas antes de llegar. /  / La primera es la de la obsidiana, un vidrio volcánico negro, gris o verde. Teotihuacán controló una mina de obsidiana verde en la Sierra de las Navajas, en Hidalgo, a unos cincuenta kilómetros. Con ella se hacían navajas, puntas y adornos que viajaron por toda Mesoamérica. Cuando entres al museo del sitio, busca ese brillo verde dorado. /  / La segunda es la de un arqueólogo llamado Leopoldo Batres. A principios del siglo veinte propuso excavar y reconstruir la Pirámide del Sol. Un colega lo apodó el loco Batres. El gobierno de Porfirio Díaz le dio el visto bueno, porque quería mostrar al mundo la grandeza de México en el centenario de la Independencia. /  / En mil novecientos diez, Teotihuacán se abrió a los visitantes. Fue de las primeras zonas arqueológicas de México abiertas al público. Hoy los especialistas saben que aquella reconstrucción tuvo errores. Cuando mires la Pirámide del Sol, estarás viendo un poco de Teotihuacán y un poco de mil novecientos diez. /  / Ahora lo práctico, para que llegues con energía. /  / Primero, las pirámides. La del Sol no se puede subir. Está cerrada al público desde hace años, y es mejor así: se cuida mejor y se ve mejor desde su plaza. La de la Luna, cuando está abierta, solo deja subir hasta su primera plataforma. Pregunta en la entrada cómo está ese día. /  / Segundo, el sol. Casi no hay sombra y estás a más de dos mil metros de altura. Lleva sombrero, protector solar y agua. Camina despacio, sobre todo al principio. /  / Tercero, el tiempo. La avenida completa son varios kilómetros. Para ver con calma lo principal, cuenta tres o cuatro horas. Si quieres los murales y los barrios, cuenta el día entero. /  / Cuarto, las puertas. Hay varias entradas y cada una te deja en un punto distinto de la avenida. Tu guía de Xolotli te propone recorridos según la puerta por la que entres y el tiempo que tengas. /  / Ya casi llegas. Antes de bajar, una última idea. /  / Lo que vas a ver hoy no es gris. Estas paredes estuvieron pintadas de rojo, de verde, de azul. En los barrios había murales con jaguares, coyotes y sacerdotes. En Tepantitla hay uno que muestra un paraíso de agua donde la gente nada y juega. Cuando llegues ahí, te contaremos qué más esconde entre sus flores. /  / Cuando estés listo, abre la guía del sitio y empieza por la primera parada. Bienvenido a Puh.
+**ES:** Antes de hablar de carnes y de lugares, conviene entender qué es un taco. Es una pregunta sencilla con una respuesta bonita. Un taco no es un platillo. Es un formato. Una tortilla, casi siempre de maíz, doblada o enrollada alrededor de algo. Ese algo puede ser carne asada, un guiso de cazuela, papa con chorizo, rajas con crema o un chicharrón en salsa verde. Por eso la palabra cubre desde un bocado de dos mordidas en la calle hasta una cena de varios tiempos en un restaurante. /  / La tortilla es la mitad del asunto. La de maíz se hace con masa de maíz nixtamalizado, es decir, maíz cocido con cal y molido. Se calienta en el comal justo antes de servir. También existen tacos en tortilla de harina de trigo y en pan árabe, que verás más adelante. /  / Ahora, el pedido. La primera frase dice cuántos y de qué. Dos de suadero y uno de pastor. Si no sabes qué hay, mira lo que están cocinando o pregunta. La segunda responde a una pregunta que casi seguro escucharás: ¿con todo? En el taco suele significar cebolla y cilantro picados, lo que muchos llaman el jardín. En el pastor lleva también piña. En unos esquites o en un elote, en cambio, con todo quiere decir mayonesa, queso y chile. Si dudas, pregunta qué lleva. Si no quieres cilantro o cebolla, dilo sin pena. Es una petición muy común. /  / La tercera frase tiene que ver con la tortilla. Muchos puestos sirven los tacos con dos tortillas encimadas, la llamada doble tortilla, para que aguanten el jugo. Si prefieres una sola, pídela así. /  / Cuando hay mucha gente, muchas veces no hay una fila ordenada sino un grupo alrededor del taquero. Saluda con un buenas tardes o buenas noches y pregunta quién sigue. Cuando sea tu turno, mira al taquero y di tu pedido con voz clara. Esperar en silencio casi nunca funciona. /  / Ahora, el pago. En muchos puestos nadie apunta lo que comes. Pides, sigues pidiendo por rondas, y al terminar le dices a quien cobra cuántos comiste y qué bebiste. En otros lugares pagas primero y te dan una ficha o un boleto, que entregas al taquero. Si no estás seguro, pregunta antes de pedir. /  / Dos avisos más. En algunos lugares los tacos se venden por orden, y el número de tacos de una orden cambia de un puesto a otro. Pregunta cuántos vienen antes de pedir. Y si tienes alguna alergia o algo que no comes, dilo desde el principio. Si no comes cerdo o eres vegetariano, pregunta si lleva manteca, incluso en los tacos de frijol o de papa, porque algunos guisos y tortillas pueden llevarla. /  / Pide tres y observa cómo piden los demás. En un puesto, mirar es la mejor manera de aprender.
 
-**FR:** Alors que la ville s’éloigne derrière vous, je vous propose quelque chose. Oubliez un moment le mot « pyramides ». Vous allez vers quelque chose de bien plus vaste : une ville entière, avec ses rues, ses quartiers, ses marchés et des voisins venus de très loin. /  / À son apogée, environ cent mille personnes y vivaient. C’était la plus grande ville de son monde, et on la parcourait à pied, sans chevaux ni roues. /  / Et voici ce qui est étrange. Nous ne savons pas comment elle s’appelait. Ses habitants ne nous ont laissé son nom écrit nulle part où nous puissions le lire. /  / Teotihuacán est un nom que lui ont donné les Mexicas, de nombreux siècles plus tard, quand la ville n’était plus qu’une ruine. On le traduit généralement par le lieu où sont nés les dieux. /  / Mais les Mayas, qui l’ont connue vivante, semblent l’avoir appelée autrement. Dans leurs inscriptions apparaît un nom que les épigraphistes lisent Puh. Il signifie lieu de joncs, lieu de roseaux. /  / Gardez ce mot. Aujourd’hui, vous allez marcher dans Puh. /  / Les Mexicas avaient une histoire pour expliquer pourquoi cette ville était sacrée. Je vous la raconte en entier, car sur le site, le temps manque pour le faire. /  / On dit qu’avant ce monde, il y a eu quatre autres soleils, et que les quatre se sont éteints. Tout est resté dans l’obscurité. Alors les dieux se sont réunis ici, à Teotihuacán, et se sont demandé qui oserait devenir le nouveau soleil. /  / Tecuciztécatl s’est proposé, un dieu riche et vaniteux. Il a apporté des offrandes de plumes fines, d’or et de pierres précieuses. Il fallait un second volontaire, et les dieux ont choisi Nanahuatzin. Il était petit, malade, le corps couvert de plaies. Ses offrandes étaient pauvres : des branches, des épines et son propre sang. /  / Ils ont allumé un grand bûcher. Pendant quatre jours, les deux ont jeûné. À minuit est venue l’épreuve : il fallait se jeter dans le feu. /  / Tecuciztécatl a couru vers les flammes quatre fois, et quatre fois il s’est arrêté. La chaleur lui faisait peur. /  / Alors ce fut le tour de Nanahuatzin. Il n’a pas hésité. Il a fermé les yeux et s’est jeté dans le feu. Plein de honte, Tecuciztécatl a sauté derrière lui. /  / Les dieux ont attendu. À l’orient est apparu Nanahuatzin, devenu soleil. Derrière lui est apparu Tecuciztécatl, brillant tout autant. Pour qu’il n’y ait pas deux soleils, l’un des dieux lui a jeté un lapin au visage et a éteint sa lumière. C’est pourquoi, selon cette histoire, la lune a un lapin. /  / Les textes anciens disent que pour chacun des deux, on a élevé une colline. Aujourd’hui, nous les appelons pyramide du Soleil et pyramide de la Lune. /  / Un détail de plus, et celui-ci compte beaucoup pour nous chez Xolotli. Certains spécialistes pensent que Nanahuatzin, le dieu humble qui a osé, est un autre visage de Xólotl. Et Xólotl est le dieu qui accompagne sur les chemins difficiles. C’est pourquoi nous aimons penser qu’aujourd’hui, vous êtes bien accompagné. /  / Quand vous descendrez du bus, regardez la grande avenue. Vous allez remarquer quelque chose d’étrange : elle ne pointe pas exactement vers le nord. Elle est tournée d’environ quinze degrés. /  / Ce n’est pas une erreur. Les archéoastronomes ont mesuré que la ville a été tracée en suivant le soleil. Depuis l’escalier de la pyramide du Soleil, le soleil se couche à l’horizon à deux dates précises. L’une tombe fin avril. L’autre, le treize août. /  / Entre ces dates se trouvent des intervalles qui s’accordent avec le calendrier de deux cent soixante jours, le calendrier sacré de Mésoamérique. Autrement dit, la ville entière était une horloge de pierre pour savoir quand semer et quand célébrer. /  / Et je vous laisse une coïncidence à méditer en chemin. Un treize août, mais de l’an mille cinq cent vingt et un, Tenochtitlan est tombée. Ce n’est qu’une coïncidence. Mais c’est de celles qui restent en tête. /  / Je vous donne maintenant une carte mentale. La ville s’organise le long d’une longue avenue que nous appelons aujourd’hui l’Avenue des Morts. Imaginez-la comme une ligne du sud au nord, avec trois grandes scènes. /  / Au sud se trouve la Citadelle, une place en contrebas, immense, fermée par des plateformes. Les Espagnols ont cru que c’était une caserne. Au fond se dresse le temple du Serpent à plumes. Quand vous y serez, nous vous raconterons pourquoi plus de cent trente personnes sont enterrées sous ses fondations. Et aussi ce qui est apparu en deux mille trois, lorsqu’une pluie a ouvert un trou juste devant le temple. /  / Au centre se trouve la pyramide du Soleil. Quand vous serez sur sa place, nous vous raconterons pourquoi cette montagne faite de main d’homme est différente de presque toutes les pyramides du Mexique. Et ce qu’il y a en dessous, à plusieurs mètres sous vos pieds. /  / Au nord, fermant l’avenue, se trouve la pyramide de la Lune, avec le Cerro Gordo derrière. Là, nous vous dirons combien de pyramides il y a en réalité à l’intérieur de cette pyramide. /  / Entre le Soleil et la Lune, il y a un lieu que beaucoup de gens dépassent sans s’arrêter : la place des Colonnes. Souvenez-vous-en. Là, nous vous raconterons ce que faisaient dans cette ville des peintures de style maya, enterrées à dessein. /  / Et près de la place de la Lune se trouve le Palais de Quetzalpapálotl. Quand vous y entrerez, regardez les piliers sculptés. Nous vous raconterons pourquoi son nom parle de papillons, et pourquoi ce ne sont peut-être pas des papillons. /  / Maintenant, une histoire que presque personne ne raconte sur le site, parce qu’elle s’est déroulée à plus de mille kilomètres. /  / Dans la forêt tropicale du Guatemala se trouve Tikal, l’une des grandes villes mayas. Sur ses monuments est restée écrite une date : le seize janvier de l’an trois cent soixante-dix-huit. Ce jour-là est arrivé à Tikal un personnage nommé Siyaj Kak, ce qui signifie le feu est né. /  / Les inscriptions disent que le roi de Tikal est mort ce même jour. L’année suivante, un homme nouveau s’est assis sur le trône. Il était le fils d’un seigneur que les Mayas appelaient Hibou Lance-javelots, et beaucoup de spécialistes croient que ce seigneur gouvernait ici, à Teotihuacán. /  / On discute encore pour savoir s’il s’agissait d’une conquête, d’une alliance ou de quelque chose entre les deux. Ce qui est sûr, c’est que le prestige de cette ville est arrivé jusqu’à la forêt. Les rois mayas se sont parés pendant des siècles de symboles venus d’ici, comme on affiche un nom de famille illustre. /  / Cette renommée avait un revers. Si son prestige portait si loin, des gens y arrivaient aussi. /  / À environ trois kilomètres de l’avenue vivait une communauté venue d’Oaxaca. Pendant des siècles, ils ont continué d’enterrer leurs morts à la manière zapotèque, dans des tombes de pierre comme celles de leur terre. Quand vous visiterez leur quartier, nous vous raconterons comment les archéologues ont su qu’ils étaient des étrangers. /  / À l’orient, il y avait un autre quartier avec des maisons rondes en adobe, différentes de toutes les autres. Là sont apparus des vases de la côte du Golfe et de terres mayas. C’est pourquoi on l’appelle le quartier des Marchands. /  / Et dans un autre quartier, celui de La Ventilla, quelqu’un a peint sur le sol d’une cour des dizaines de signes. Certains spécialistes croient que c’est ce qui ressemble le plus à une écriture laissée par cette ville. /  / Imaginez les langues que l’on entendait dans ces rues. Teotihuacán a été, à sa manière, une ville cosmopolite. /  / Quand les Mexicas sont arrivés dans la vallée, Teotihuacán était vide depuis des siècles. Et ils l’ont traitée comme nous traitons un site sacré et mystérieux. /  / Ils venaient ici, fouillaient et emportaient des objets anciens. Des masques en pierre verte, des figurines, des têtes sculptées. Ils les emmenaient à Tenochtitlan et les enterraient comme offrandes dans leur temple le plus important, le Templo Mayor. /  / À certains masques, ils ont ajouté des incrustations de coquillage, d’obsidienne et de turquoise, pour se les approprier. C’est comme si quelqu’un trouvait une relique et l’habillait pour la fête. /  / Si vous visitez ensuite le Templo Mayor avec Xolotli, cherchez ces pièces. Vous reconnaîtrez d’où elles viennent. /  / Deux histoires courtes avant d’arriver. /  / La première est celle de l’obsidienne, un verre volcanique noir, gris ou vert. Teotihuacán contrôlait une mine d’obsidienne verte dans la Sierra de las Navajas, à Hidalgo, à une cinquantaine de kilomètres. On en faisait des lames, des pointes et des parures qui ont voyagé dans toute la Mésoamérique. Quand vous entrerez dans le musée du site, cherchez cet éclat vert doré. /  / La seconde est celle d’un archéologue nommé Leopoldo Batres. Au début du vingtième siècle, il a proposé de fouiller et de reconstruire la pyramide du Soleil. Un collègue l’a surnommé le fou Batres. Le gouvernement de Porfirio Díaz a donné son feu vert, car il voulait montrer au monde la grandeur du Mexique à l’occasion du centenaire de l’Indépendance. /  / En mille neuf cent dix, Teotihuacán s’est ouverte aux visiteurs. Ce fut l’une des premières zones archéologiques du Mexique ouvertes au public. Aujourd’hui, les spécialistes savent que cette reconstruction comportait des erreurs. Quand vous regarderez la pyramide du Soleil, vous verrez un peu de Teotihuacán et un peu de mille neuf cent dix. /  / Maintenant, le côté pratique, pour que vous arriviez en forme. /  / Premièrement, les pyramides. Celle du Soleil ne se gravit pas. Elle est fermée au public depuis des années, et c’est mieux ainsi : elle est mieux protégée et se voit mieux depuis sa place. Celle de la Lune, quand elle est ouverte, ne permet de monter que jusqu’à sa première plateforme. Renseignez-vous à l’entrée pour savoir ce qu’il en est ce jour-là. /  / Deuxièmement, le soleil. Il n’y a presque pas d’ombre et vous êtes à plus de deux mille mètres d’altitude. Munissez-vous d’un chapeau, de crème solaire et d’eau. Marchez lentement, surtout au début. /  / Troisièmement, le temps. L’avenue complète fait plusieurs kilomètres. Pour voir l’essentiel sans vous presser, comptez trois ou quatre heures. Si vous voulez voir les peintures murales et les quartiers, comptez la journée entière. /  / Quatrièmement, les portes. Il y a plusieurs entrées, et chacune vous dépose à un endroit différent de l’avenue. Votre guide Xolotli vous propose des parcours selon la porte par laquelle vous entrez et le temps dont vous disposez. /  / Vous arrivez presque. Avant de descendre, une dernière idée. /  / Ce que vous allez voir aujourd’hui n’est pas gris. Ces murs étaient peints en rouge, en vert, en bleu. Dans les quartiers, il y avait des peintures murales avec des jaguars, des coyotes et des prêtres. À Tepantitla, il y en a une qui montre un paradis d’eau où les gens nagent et jouent. Quand vous y serez, nous vous dirons ce qu’elle cache encore parmi ses fleurs. /  / Quand vous serez prêt, ouvrez le guide du site et commencez par la première étape. Bienvenue à Puh.
+**FR:** Avant de parler des viandes et des lieux, il convient de comprendre ce qu’est un taco. C’est une question simple, avec une belle réponse. Un taco n’est pas un plat. C’est un format. Une tortilla, presque toujours de maïs, pliée ou roulée autour de quelque chose. Ce quelque chose peut être de la viande grillée, un ragoût mijoté, des pommes de terre au chorizo, des rajas à la crème ou un chicharrón en sauce verte. C’est pourquoi le mot recouvre aussi bien un en-cas de deux bouchées dans la rue qu’un dîner de plusieurs services au restaurant. /  / La tortilla, c’est la moitié de l’affaire. Celle de maïs se fait avec une pâte de maïs nixtamalisé, c’est-à-dire du maïs cuit avec de la chaux puis moulu. Elle est chauffée sur le comal juste avant d’être servie. Il existe aussi des tacos en tortilla de farine de blé et en pain arabe, que vous verrez plus loin. /  / Passons à la commande. La première phrase dit combien et de quoi. Deux de suadero et un de pastor. Si vous ne savez pas ce qu’il y a, regardez ce qu’on est en train de cuisiner ou posez la question. La deuxième répond à une question que vous entendrez presque certainement : avec tout ? Pour un taco, cela signifie généralement oignon et coriandre hachés, ce que beaucoup appellent le jardin. Pour le pastor, il y a aussi de l’ananas. Pour des esquites ou un elote, en revanche, avec tout veut dire mayonnaise, fromage et piment. Si vous avez un doute, demandez ce que cela comprend. Si vous ne voulez pas de coriandre ou d’oignon, dites-le sans gêne. C’est une demande très courante. /  / La troisième phrase concerne la tortilla. Beaucoup d’étals servent les tacos avec deux tortillas superposées, ce qu’on appelle la double tortilla, pour qu’ils tiennent le jus. Si vous en préférez une seule, demandez-la ainsi. /  / Quand il y a beaucoup de monde, il n’y a souvent pas de file bien ordonnée, mais un groupe autour du taquero. Saluez d’un bonjour ou d’un bonsoir et demandez qui est le suivant. Quand ce sera votre tour, regardez le taquero et dites votre commande d’une voix claire. Attendre en silence ne marche presque jamais. /  / Voyons maintenant le paiement. Dans beaucoup d’étals, personne ne note ce que vous mangez. Vous commandez, vous continuez à commander par tournées, et à la fin vous dites à la personne qui encaisse combien vous en avez mangé et ce que vous avez bu. Ailleurs, vous payez d’abord et on vous donne un jeton ou un ticket, que vous remettez au taquero. Si vous n’êtes pas sûr, demandez avant de commander. /  / Deux dernières remarques. Dans certains endroits, les tacos se vendent par portion, et le nombre de tacos d’une portion change d’un étal à l’autre. Demandez combien il y en a avant de commander. Et si vous avez une allergie ou quelque chose que vous ne mangez pas, dites-le dès le début. Si vous ne mangez pas de porc ou si vous êtes végétarien, demandez s’il y a du saindoux, même dans les tacos aux haricots ou aux pommes de terre, car certains ragoûts et certaines tortillas peuvent en contenir. /  / Commandez-en trois et observez comment commandent les autres. Dans un étal, regarder est la meilleure manière d’apprendre.
+
+### retos_observacion
+
+**ES:** Observa si el puesto tiene comal, trompo, cazo u ollas / Fíjate cómo calientan la tortilla / Pide tres y decide si repites
+
+**FR:** Observez si l’étal a un comal, une broche verticale, un chaudron ou des marmites / Regardez comment on chauffe la tortilla / Commandez-en trois et décidez si vous en reprenez
 
 ### especificaciones
 
-**ES:** Para escuchar: en el camino, antes de llegar / Duración: unos 12 minutos en Inmersión y unos 5 en Exprés
+**ES:** Para pedir: «Dos de suadero y uno de pastor, por favor» · «Con todo» o «sin cebolla» · «¿Cuánto le debo?» / Taco: tortilla, casi siempre de maíz, doblada o enrollada alrededor de un relleno / Con todo: cebolla y cilantro; en pastor, también piña / Jardín: cebolla y cilantro / Doble tortilla: dos tortillas por taco / Orden: cantidad de tacos que varía según el puesto / Ficha: boleto que se canjea con el taquero en lugares de pago anticipado
 
-**FR:** À écouter: en chemin, avant d’arriver / Durée: environ 12 minutes en mode Immersion et environ 5 en mode Express
+**FR:** Pour commander: « Deux de suadero et un de pastor, s’il vous plaît » · « Avec tout » ou « sans oignon » · « Combien je vous dois ? » / Taco: tortilla, presque toujours de maïs, pliée ou roulée autour d’une garniture / Avec tout: oignon et coriandre ; pour le pastor, aussi de l’ananas / Jardin: oignon et coriandre / Double tortilla: deux tortillas par taco / Portion: quantité de tacos qui varie selon l’étal / Jeton: ticket que l’on échange auprès du taquero dans les lieux où l’on paie d’avance
 
-## Pieza: chi_de_camino
+### faq_mito
+
+**ES:** pregunta: Mito: «Con todo» significa lo mismo en todos los puestos. / respuesta: Realidad: En el taco suele ser cebolla y cilantro, con piña en el pastor, pero en esquites o elotes lleva mayonesa, queso y chile.
+
+**FR:** pregunta: Mythe : « Avec tout » signifie la même chose dans tous les étals. / respuesta: Réalité : Pour un taco, c’est généralement oignon et coriandre, avec de l’ananas pour le pastor, mais pour les esquites ou les elotes, cela comprend mayonnaise, fromage et piment.
+
+## Pieza: taco_02_salsas_y_como_se_come
 
 ### titulo
 
-**ES:** De camino a Chichén Itzá
+**ES:** Las salsas y cómo se come
 
-**FR:** En route vers Chichén Itzá
+**FR:** Les sauces et la façon de manger
 
 ### frase_gancho
 
-**ES:** Escúchalo en el camino: un asteroide, un cónsul que compró una ciudad y la serpiente que viajó mil kilómetros.
+**ES:** Un taco sin salsa se siente incompleto, pero hay que saber probarla.
 
-**FR:** Écoutez-le en chemin : un astéroïde, un consul qui a acheté une ville et le serpent qui a voyagé mille kilomètres.
+**FR:** Un taco sans sauce paraît incomplet, mais encore faut-il savoir la goûter.
 
 ### puente_narrativo
 
-**ES:** Cuando llegues, empieza por la parada «Chichén Itzá de un vistazo».
+**ES:** Con esto ya sabes pedir y comer. Ahora, los tipos de taco, empezando por el del trompo.
 
-**FR:** Une fois arrivé, commencez par l’étape « Chichén Itzá d’un coup d’œil ».
+**FR:** Vous savez maintenant commander et manger. Voyons à présent les différents types de taco, en commençant par celui de la broche.
 
 ### guion_corto
 
-**ES:** Mira por la ventana. Vas a ver monte bajo, piedra blanca y una tierra casi plana. Ahora busca un río. No vas a encontrar ninguno. /  / En el norte de la península de Yucatán casi no hay ríos en la superficie. El agua existe, y mucha, pero corre por debajo, entre la roca caliza, en ríos subterráneos y cuevas inundadas. /  / Las únicas ventanas a esa agua son los cenotes: pozos naturales donde el techo de una cueva se vino abajo. Para quien vivía aquí, un cenote era la diferencia entre la vida y la muerte. /  / Por eso la ciudad a la que vas se llama como se llama. Chichén Itzá quiere decir, en maya, en la boca del pozo de los itzáes. Una ciudad entera nombrada por su agua. /  / Te doy un mapa mental para que no te pierdas. /  / En el centro hay una gran explanada, aplanada a mano. Ahí está El Castillo, la pirámide de Kukulcán. Cuando estés frente a ella te vamos a contar cómo sus escalones guardan un calendario. También te contaremos qué hay escondido dentro de ella, y qué encontraron debajo con instrumentos de la UNAM. /  / Si te paras frente a su escalinata y aplaudes, el eco que regresa suena como el canto de un ave. Ahí te contaremos qué ave es y por qué importa. /  / Al poniente está el Gran Juego de Pelota, la cancha más grande que se conoce en Mesoamérica. Cuando estés ahí, busca los relieves de las banquetas. Te vamos a contar qué le pasa al jugador del centro de la escena. /  / Al norte, un camino blanco de piedra lleva hasta el Cenote Sagrado. Ahí te contaremos qué se arrojó a esas aguas, y qué dicen los huesos encontrados en el fondo. /  / Y al sur, lejos de la multitud, está la parte más antigua. Ahí verás El Caracol, una torre redonda con una escalera en espiral por dentro. Te contaremos qué miraban desde arriba. /  / Lo práctico, para que disfrutes. /  / Primero, no se sube a ninguna estructura. Ni a El Castillo ni a ninguna otra. Hace años que está prohibido, para cuidar los edificios y a las personas. Respeta los cordones. El sitio se ve mejor desde abajo. /  / Segundo, el calor. Aquí es húmedo y casi no hay sombra en la explanada. Lleva sombrero, protector solar y mucha agua. /  / Tercero, el tiempo. Para lo principal, cuenta unas tres horas. Si quieres llegar a la parte antigua del sur, suma una hora más. /  / Cuarto, tu guía. En Xolotli tienes recorridos según el tiempo que tengas. Empieza por la primera parada, «Chichén Itzá de un vistazo». /  / Una última imagen antes de llegar. /  / Hace más de mil años, alguien caminó por ese mismo camino blanco hacia el Cenote Sagrado. Llevaba una ofrenda en las manos y le pedía lluvia al cielo de una tierra sin ríos. /  / Hoy vas a caminar por ahí. Cuando estés listo, abre la guía del sitio. Bienvenido a la boca del pozo.
+**ES:** Casi todos los puestos tienen una salsa roja y una verde. La roja suele llevar jitomate o chiles secos. La verde lleva tomate verde y tiende a ser más ácida. Cuál pica más depende de cada puesto, así que prueba una gota en la punta del taco antes de servirte. Si te gusta, báñalo. El limón se exprime al final. Tómalo con los dedos, inclínate sobre el plato y cómelo pronto, mientras la tortilla está caliente. Un taco jugoso es parte del juego. Si algo te pica demasiado, come un poco de tortilla sola o pide algo de beber, y la próxima vez sirve menos.
 
-**FR:** Regardez par la fenêtre. Vous allez voir de la broussaille basse, de la pierre blanche et une terre presque plate. Maintenant, cherchez une rivière. Vous n’en trouverez aucune. /  / Dans le nord de la péninsule du Yucatán, il n’y a presque pas de rivières en surface. L’eau existe, et en abondance, mais elle coule en dessous, dans la roche calcaire, dans des rivières souterraines et des grottes inondées. /  / Les seules fenêtres sur cette eau sont les cénotes : des puits naturels où le plafond d’une grotte s’est effondré. Pour ceux qui vivaient ici, un cénote faisait la différence entre la vie et la mort. /  / C’est pourquoi la ville où vous allez porte le nom qu’elle porte. Chichén Itzá signifie, en maya, à la bouche du puits des Itzás. Une ville entière nommée d’après son eau. /  / Je vous donne une carte mentale pour que vous ne vous perdiez pas. /  / Au centre se trouve une grande esplanade, aplanie à la main. C’est là que se dresse le Château, la pyramide de Kukulcán. Quand vous serez devant elle, nous vous raconterons comment ses marches renferment un calendrier. Nous vous dirons aussi ce qui est caché à l’intérieur, et ce que l’on a trouvé en dessous grâce à des instruments de l’UNAM. /  / Si vous vous placez face à son escalier et que vous applaudissez, l’écho qui revient ressemble au chant d’un oiseau. C’est là que nous vous dirons de quel oiseau il s’agit et pourquoi cela compte. /  / À l’ouest se trouve le Grand Jeu de balle, le plus grand terrain que l’on connaisse en Mésoamérique. Quand vous y serez, cherchez les reliefs des banquettes. Nous allons vous raconter ce qui arrive au joueur au centre de la scène. /  / Au nord, un chemin blanc de pierre mène jusqu’au Cénote sacré. C’est là que nous vous dirons ce que l’on a jeté dans ces eaux, et ce que disent les ossements retrouvés au fond. /  / Et au sud, loin de la foule, se trouve la partie la plus ancienne. Vous y verrez l’Escargot, une tour ronde avec un escalier en spirale à l’intérieur. Nous vous dirons ce que l’on observait depuis le haut. /  / Les conseils pratiques, pour que vous en profitiez pleinement. /  / Premièrement, on ne monte sur aucune structure. Ni sur le Château ni sur aucune autre. C’est interdit depuis des années, pour protéger les édifices et les personnes. Respectez les cordons. Le site se voit mieux d’en bas. /  / Deuxièmement, la chaleur. Ici, il fait humide et il n’y a presque pas d’ombre sur l’esplanade. Prenez un chapeau, de la crème solaire et beaucoup d’eau. /  / Troisièmement, le temps. Pour l’essentiel, comptez environ trois heures. Si vous voulez atteindre la partie ancienne du sud, ajoutez une heure. /  / Quatrièmement, votre guide. Dans Xolotli, vous trouverez des parcours selon le temps dont vous disposez. Commencez par la première étape, « Chichén Itzá d’un coup d’œil ». /  / Une dernière image avant d’arriver. /  / Il y a plus de mille ans, quelqu’un a marché sur ce même chemin blanc vers le Cénote sacré. Il portait une offrande dans les mains et demandait la pluie au ciel d’une terre sans rivières. /  / Aujourd’hui, vous allez marcher là. Quand vous serez prêt, ouvrez le guide du site. Bienvenue à la bouche du puits.
+**FR:** Presque tous les stands proposent une sauce rouge et une sauce verte. La rouge contient généralement de la tomate ou des piments secs. La verte contient du tomatille et tend à être plus acide. Laquelle pique le plus dépend de chaque stand, alors goûtez une goutte du bout du taco avant de vous servir. Si elle vous plaît, nappez-le. Le citron vert se presse à la fin. Prenez-le avec les doigts, penchez-vous au-dessus de l’assiette et mangez-le vite, tant que la tortilla est chaude. Un taco juteux fait partie du jeu. Si quelque chose pique trop, mangez un peu de tortilla nature ou demandez à boire, et la prochaine fois, servez-vous-en moins.
 
 ### guion_largo
 
-**ES:** Mira por la ventana. Vas a ver monte bajo, piedra blanca y una tierra casi plana. Ahora busca un río. No vas a encontrar ninguno. /  / En el norte de la península de Yucatán casi no hay ríos en la superficie. El agua existe, y mucha, pero corre por debajo, entre la roca caliza, en ríos subterráneos y cuevas inundadas. /  / Las únicas ventanas a esa agua son los cenotes: pozos naturales donde el techo de una cueva se vino abajo. Para quien vivía aquí, un cenote era la diferencia entre la vida y la muerte. /  / Por eso la ciudad a la que vas se llama como se llama. Chichén Itzá quiere decir, en maya, en la boca del pozo de los itzáes. Una ciudad entera nombrada por su agua. /  / Ahora una historia mucho más vieja que los mayas. /  / Hace unos sesenta y seis millones de años, un asteroide cayó muy cerca de aquí, en la costa norte de Yucatán. Junto a un pueblo que hoy se llama Chicxulub dejó un cráter enorme, de unos ciento ochenta kilómetros. Ese golpe cambió el clima del planeta. Es el que se asocia con el fin de los dinosaurios. /  / El cráter quedó enterrado bajo la roca. Pero dejó una huella que todavía se ve desde el aire: un arco de cenotes que dibuja casi un círculo alrededor de su borde. Los geólogos lo llaman el anillo de cenotes. /  / Piénsalo así. La misma catástrofe que acabó con los dinosaurios ayudó a abrir estos pozos de agua. Millones de años después, esos pozos hicieron posible ciudades como la que vas a visitar. /  / Cuando llegues, vas a escuchar un nombre una y otra vez: Kukulcán. Es la Serpiente Emplumada, el mismo ser que en el centro de México se llamaba Quetzalcóatl. /  / Durante mucho tiempo se contó una historia sencilla. Que guerreros toltecas llegaron desde Tula, en el centro de México, conquistaron Chichén y trajeron su serpiente. Por eso aquí hay columnas y guerreros tan parecidos a los de Tula. /  / Hoy muchos arqueólogos lo cuentan distinto. Proponen que hubo una red de ciudades que compartían ideas, comercio y la devoción a la Serpiente Emplumada. Iba de Morelos y Puebla a la costa del Golfo y hasta Yucatán. Y algunos estudios sugieren que partes de Chichén son incluso anteriores a la gran época de Tula. /  / En esa red estaba una ciudad fortificada en un cerro de Morelos: Xochicalco. Si algún día la visitas, vas a reconocer a esta misma serpiente tallada en piedra, siglos antes y a más de mil kilómetros de aquí. /  / Chichén no vivía solo de sus dioses. Vivía también del comercio. /  / Tenía una salida al mar: un pequeño puerto en la costa norte, en una isla que hoy se llama Cerritos. Por ahí entraban y salían canoas cargadas. /  / Los arqueólogos han encontrado en Chichén objetos que vinieron de muy lejos. Turquesa del norte de México, que viajó cientos de leguas. Piezas de oro de Centroamérica. Obsidiana de las montañas del centro. /  / Piensa en eso cuando veas el Templo de los Guerreros y las Mil Columnas. Muchos creen que esos pórticos enormes, llenos de pilares, servían para reunir a mucha gente bajo techo. Mercaderes, guerreros, sacerdotes. Una ciudad abierta al mundo. /  / Te doy un mapa mental para que no te pierdas. /  / En el centro hay una gran explanada, aplanada a mano. Ahí está El Castillo, la pirámide de Kukulcán. Cuando estés frente a ella te vamos a contar cómo sus escalones guardan un calendario. También te contaremos qué hay escondido dentro de ella, y qué encontraron debajo con instrumentos de la UNAM. /  / Si te paras frente a su escalinata y aplaudes, el eco que regresa suena como el canto de un ave. Ahí te contaremos qué ave es y por qué importa. /  / Al poniente está el Gran Juego de Pelota, la cancha más grande que se conoce en Mesoamérica. Cuando estés ahí, busca los relieves de las banquetas. Te vamos a contar qué le pasa al jugador del centro de la escena. /  / Al norte, un camino blanco de piedra lleva hasta el Cenote Sagrado. Ahí te contaremos qué se arrojó a esas aguas, y qué dicen los huesos encontrados en el fondo. /  / Y al sur, lejos de la multitud, está la parte más antigua. Ahí verás El Caracol, una torre redonda con una escalera en espiral por dentro. Te contaremos qué miraban desde arriba. /  / Esta historia casi no se cuenta dentro del sitio. /  / A finales del siglo diecinueve, un estadounidense llamado Edward Thompson era cónsul de su país en Yucatán. En mil ochocientos noventa y cuatro compró la hacienda Chichén. Y con la hacienda, las ruinas. /  / Thompson estaba obsesionado con el Cenote Sagrado. Había leído que ahí se arrojaban ofrendas. Así que instaló una draga en la orilla. Entre mil novecientos cuatro y mil novecientos once sacó del fondo oro, cobre, jade, telas y huesos. /  / Miles de esas piezas salieron del país rumbo al Museo Peabody de la Universidad de Harvard. Los historiadores mexicanos lo describen hoy como uno de los grandes saqueos arqueológicos de nuestra historia. /  / Cuando estés frente al cenote, recuerda que lo que ves es solo la superficie de una historia mucho más larga. /  / En lo alto del Templo de los Guerreros hay una figura reclinada, con un plato sobre el vientre. Todo el mundo la llama Chac Mool. Pero ese nombre no es maya antiguo. /  / Lo inventó en mil ochocientos setenta y cinco un explorador excéntrico, Augustus Le Plongeon. Junto con su esposa, Alice Dixon, encontró una de estas esculturas enterrada en Chichén. Le Plongeon creía cosas muy raras, como que la civilización egipcia había nacido en Yucatán. /  / Su teoría no sobrevivió. El nombre que inventó, sí. Y aquella escultura acabó en el Museo Nacional, en la capital. /  / Si visitas el Museo Nacional de Antropología con Xolotli, vas a encontrar más figuras como esta. Ahora ya sabes de dónde viene su nombre. /  / Una idea que vale la pena llevar contigo hoy. /  / Chichén perdió su poder hace muchos siglos. Pero los mayas no desaparecieron. Siguen aquí. Muchas de las personas que vas a ver hoy, en los pueblos del camino y en la entrada del sitio, hablan maya en su casa. /  / Vas a ver artesanos vendiendo figuras talladas, bordados y jícaras. Si compras algo, compra con respeto. Y si quieres dar las gracias en maya, se dice Dios bo'otik. /  / En dos mil siete, una votación mundial eligió a Chichén Itzá como una de las nuevas siete maravillas del mundo. Desde entonces es de los sitios más visitados del país. /  / Eso tiene un precio: multitudes, sobre todo a media mañana y en los equinoccios. En marzo y septiembre llegan miles de personas a ver la serpiente de luz bajar por la escalinata de El Castillo. /  / El truco es sencillo. Llega temprano, ve primero a lo más famoso y después camina hacia el sur. Ahí encontrarás silencio. /  / Lo práctico, para que disfrutes. /  / Primero, no se sube a ninguna estructura. Ni a El Castillo ni a ninguna otra. Hace años que está prohibido, para cuidar los edificios y a las personas. Respeta los cordones. El sitio se ve mejor desde abajo. /  / Segundo, el calor. Aquí es húmedo y casi no hay sombra en la explanada. Lleva sombrero, protector solar y mucha agua. /  / Tercero, el tiempo. Para lo principal, cuenta unas tres horas. Si quieres llegar a la parte antigua del sur, suma una hora más. /  / Cuarto, tu guía. En Xolotli tienes recorridos según el tiempo que tengas. Empieza por la primera parada, «Chichén Itzá de un vistazo». /  / Una última imagen antes de llegar. /  / Hace más de mil años, alguien caminó por ese mismo camino blanco hacia el Cenote Sagrado. Llevaba una ofrenda en las manos y le pedía lluvia al cielo de una tierra sin ríos. /  / Hoy vas a caminar por ahí. Cuando estés listo, abre la guía del sitio. Bienvenido a la boca del pozo.
+**ES:** Hay un dicho muy repetido en México: un taco sin salsa no es taco. Algo de verdad tiene, porque la salsa es la tercera pieza, junto a la tortilla y el guiso. /  / Casi todos los puestos ofrecen al menos una roja y una verde, en salseras, en recipientes pequeños o en molcajetes de piedra. La división básica es por el ingrediente principal. Las rojas suelen llevar jitomate o chiles secos. Las verdes llevan tomate verde, ese que viene envuelto en cáscara, y su sabor tiende a ser más ácido. Después viene todo lo demás: chiles frescos o secos, ajo, cebolla, cilantro y a veces aguacate, que vuelve la salsa más cremosa. /  / Cuál pica más depende de cada puesto. Por eso el consejo es probar antes de servirte. Pon una gota en la punta del taco, muerde y decide. Hay quien mezcla la roja y la verde en el mismo taco, y hay quien jamás lo haría. También existen combinaciones clásicas que mucha gente disfruta, como una salsa roja de chiles secos con la barbacoa. No son mandamientos, son pistas para empezar. /  / El limón se exprime al final, justo antes del primer mordisco. /  / Ahora, cómo se come. Con los dedos, sin cubiertos. Sostén el taco con las yemas y encuentra la posición que no deje escapar el relleno. Inclínate sobre el plato y acércate al taco, no al revés. Lo que se escurra cae en el plato y no en tu camisa. Un taco jugoso es parte del juego. /  / Cómelo pronto, mientras la tortilla y la carne están calientes. Pide de poco en poco para que ninguno se enfríe esperando turno. /  / Si algo te pica demasiado, no te apures. Come un poco de tortilla sola o pide algo de beber. En la próxima, sirve menos salsa.
 
-**FR:** Regardez par la fenêtre. Vous allez voir de la broussaille basse, de la pierre blanche et une terre presque plate. Maintenant, cherchez une rivière. Vous n’en trouverez aucune. /  / Dans le nord de la péninsule du Yucatán, il n’y a presque pas de rivières en surface. L’eau existe, et en abondance, mais elle coule en dessous, dans la roche calcaire, dans des rivières souterraines et des grottes inondées. /  / Les seules fenêtres sur cette eau sont les cénotes : des puits naturels où le plafond d’une grotte s’est effondré. Pour ceux qui vivaient ici, un cénote faisait la différence entre la vie et la mort. /  / C’est pourquoi la ville où vous allez porte le nom qu’elle porte. Chichén Itzá signifie, en maya, à la bouche du puits des Itzás. Une ville entière nommée d’après son eau. /  / Voici maintenant une histoire bien plus ancienne que les Mayas. /  / Il y a environ soixante-six millions d’années, un astéroïde est tombé tout près d’ici, sur la côte nord du Yucatán. Près d’un village qui s’appelle aujourd’hui Chicxulub, il a laissé un cratère énorme, d’environ cent quatre-vingts kilomètres. Ce choc a changé le climat de la planète. C’est celui que l’on associe à la fin des dinosaures. /  / Le cratère est resté enfoui sous la roche. Mais il a laissé une trace que l’on voit encore depuis les airs : un arc de cénotes qui dessine presque un cercle autour de son bord. Les géologues l’appellent l’anneau de cénotes. /  / Imaginez-le ainsi. La même catastrophe qui a mis fin aux dinosaures a aidé à ouvrir ces puits d’eau. Des millions d’années plus tard, ces puits ont rendu possibles des villes comme celle que vous allez visiter. /  / Quand vous arriverez, vous entendrez un nom revenir sans cesse : Kukulcán. C’est le Serpent à plumes, le même être que l’on appelait Quetzalcóatl dans le centre du Mexique. /  / Pendant longtemps, on a raconté une histoire simple. Des guerriers toltèques seraient venus de Tula, dans le centre du Mexique, auraient conquis Chichén et apporté leur serpent. C’est pourquoi on trouve ici des colonnes et des guerriers si semblables à ceux de Tula. /  / Aujourd’hui, de nombreux archéologues le racontent autrement. Ils proposent qu’il y ait eu un réseau de villes qui partageaient des idées, du commerce et la dévotion au Serpent à plumes. Il allait de Morelos et de Puebla jusqu’à la côte du Golfe, et même jusqu’au Yucatán. Et certaines études suggèrent que des parties de Chichén sont même antérieures à la grande époque de Tula. /  / Dans ce réseau se trouvait une ville fortifiée sur une colline de Morelos : Xochicalco. Si vous la visitez un jour, vous reconnaîtrez ce même serpent sculpté dans la pierre, des siècles plus tôt et à plus de mille kilomètres d’ici. /  / Chichén ne vivait pas seulement de ses dieux. Elle vivait aussi du commerce. /  / Elle avait une ouverture sur la mer : un petit port sur la côte nord, sur une île qui s’appelle aujourd’hui Cerritos. Par là entraient et sortaient des pirogues chargées. /  / Les archéologues ont trouvé à Chichén des objets venus de très loin. De la turquoise du nord du Mexique, qui a voyagé des centaines de lieues. Des pièces d’or d’Amérique centrale. De l’obsidienne des montagnes du centre. /  / Pensez-y quand vous verrez le Temple des Guerriers et les Mille Colonnes. Beaucoup pensent que ces immenses portiques remplis de piliers servaient à abriter sous un toit une foule nombreuse. Marchands, guerriers, prêtres. Une ville ouverte sur le monde. /  / Je vous donne une carte mentale pour que vous ne vous perdiez pas. /  / Au centre se trouve une grande esplanade, aplanie à la main. C’est là que se dresse le Château, la pyramide de Kukulcán. Quand vous serez devant elle, nous vous raconterons comment ses marches renferment un calendrier. Nous vous dirons aussi ce qui est caché à l’intérieur, et ce que l’on a trouvé en dessous grâce à des instruments de l’UNAM. /  / Si vous vous placez face à son escalier et que vous applaudissez, l’écho qui revient ressemble au chant d’un oiseau. C’est là que nous vous dirons de quel oiseau il s’agit et pourquoi cela compte. /  / À l’ouest se trouve le Grand Jeu de balle, le plus grand terrain que l’on connaisse en Mésoamérique. Quand vous y serez, cherchez les reliefs des banquettes. Nous allons vous raconter ce qui arrive au joueur au centre de la scène. /  / Au nord, un chemin blanc de pierre mène jusqu’au Cénote sacré. C’est là que nous vous dirons ce que l’on a jeté dans ces eaux, et ce que disent les ossements retrouvés au fond. /  / Et au sud, loin de la foule, se trouve la partie la plus ancienne. Vous y verrez l’Escargot, une tour ronde avec un escalier en spirale à l’intérieur. Nous vous dirons ce que l’on observait depuis le haut. /  / Cette histoire, on ne la raconte presque pas à l’intérieur du site. /  / À la fin du dix-neuvième siècle, un Américain nommé Edward Thompson était consul de son pays au Yucatán. En mille huit cent quatre-vingt-quatorze, il a acheté le domaine de Chichén. Et avec le domaine, les ruines. /  / Thompson était obsédé par le Cénote sacré. Il avait lu que l’on y jetait des offrandes. Alors il a installé une drague sur la rive. Entre mille neuf cent quatre et mille neuf cent onze, il a sorti du fond de l’or, du cuivre, du jade, des tissus et des ossements. /  / Des milliers de ces pièces ont quitté le pays pour le musée Peabody de l’université Harvard. Les historiens mexicains le décrivent aujourd’hui comme l’un des grands pillages archéologiques de notre histoire. /  / Quand vous serez devant le cénote, souvenez-vous que ce que vous voyez n’est que la surface d’une histoire bien plus longue. /  / Au sommet du Temple des Guerriers, il y a une figure allongée, avec un plateau posé sur le ventre. Tout le monde l’appelle Chac Mool. Mais ce nom n’est pas du maya ancien. /  / Il a été inventé en mille huit cent soixante-quinze par un explorateur excentrique, Augustus Le Plongeon. Avec son épouse, Alice Dixon, il a trouvé l’une de ces sculptures enterrée à Chichén. Le Plongeon croyait des choses très étranges, comme le fait que la civilisation égyptienne était née au Yucatán. /  / Sa théorie n’a pas survécu. Le nom qu’il a inventé, si. Et cette sculpture a fini au Musée national, dans la capitale. /  / Si vous visitez le Musée national d’anthropologie avec Xolotli, vous trouverez d’autres figures comme celle-ci. Maintenant, vous savez d’où vient leur nom. /  / Une idée qui vaut la peine de vous accompagner aujourd’hui. /  / Chichén a perdu son pouvoir il y a bien des siècles. Mais les Mayas n’ont pas disparu. Ils sont toujours là. Beaucoup des personnes que vous verrez aujourd’hui, dans les villages sur la route et à l’entrée du site, parlent maya chez elles. /  / Vous verrez des artisans vendre des figures sculptées, des broderies et des calebasses. Si vous achetez quelque chose, achetez avec respect. Et si vous voulez dire merci en maya, on dit Dios bo'otik. /  / En deux mille sept, un vote mondial a élu Chichén Itzá parmi les nouvelles sept merveilles du monde. Depuis, c’est l’un des sites les plus visités du pays. /  / Cela a un prix : la foule, surtout en milieu de matinée et pendant les équinoxes. En mars et en septembre, des milliers de personnes viennent voir le serpent de lumière descendre l’escalier du Château. /  / La ruse est simple. Arrivez tôt, allez d’abord voir ce qu’il y a de plus célèbre, puis marchez vers le sud. Là, vous trouverez le silence. /  / Les conseils pratiques, pour que vous en profitiez pleinement. /  / Premièrement, on ne monte sur aucune structure. Ni sur le Château ni sur aucune autre. C’est interdit depuis des années, pour protéger les édifices et les personnes. Respectez les cordons. Le site se voit mieux d’en bas. /  / Deuxièmement, la chaleur. Ici, il fait humide et il n’y a presque pas d’ombre sur l’esplanade. Prenez un chapeau, de la crème solaire et beaucoup d’eau. /  / Troisièmement, le temps. Pour l’essentiel, comptez environ trois heures. Si vous voulez atteindre la partie ancienne du sud, ajoutez une heure. /  / Quatrièmement, votre guide. Dans Xolotli, vous trouverez des parcours selon le temps dont vous disposez. Commencez par la première étape, « Chichén Itzá d’un coup d’œil ». /  / Une dernière image avant d’arriver. /  / Il y a plus de mille ans, quelqu’un a marché sur ce même chemin blanc vers le Cénote sacré. Il portait une offrande dans les mains et demandait la pluie au ciel d’une terre sans rivières. /  / Aujourd’hui, vous allez marcher là. Quand vous serez prêt, ouvrez le guide du site. Bienvenue à la bouche du puits.
+**FR:** Il existe au Mexique un dicton très répété : un taco sans sauce n’est pas un taco. Il y a une part de vérité, car la sauce est la troisième pièce, avec la tortilla et la garniture cuisinée. /  / Presque tous les stands proposent au moins une sauce rouge et une verte, dans des saucières, dans de petits récipients ou dans des molcajetes de pierre. La division de base tient à l’ingrédient principal. Les rouges contiennent généralement de la tomate ou des piments secs. Les vertes contiennent du tomatille, celui qui vient enveloppé dans sa cosse, et leur saveur tend à être plus acide. Ensuite vient tout le reste : piments frais ou secs, ail, oignon, coriandre et parfois avocat, qui rend la sauce plus crémeuse. /  / Laquelle pique le plus dépend de chaque stand. C’est pourquoi le conseil est de goûter avant de vous servir. Posez une goutte au bout du taco, mordez et décidez. Certains mélangent la rouge et la verte dans le même taco, et d’autres ne le feraient jamais. Il existe aussi des accords classiques que beaucoup de gens apprécient, comme une sauce rouge de piments secs avec la barbacoa. Ce ne sont pas des commandements, ce sont des pistes pour commencer. /  / Le citron vert se presse à la fin, juste avant la première bouchée. /  / Voyons maintenant comment on mange. Avec les doigts, sans couverts. Tenez le taco avec la pulpe des doigts et trouvez la position qui ne laisse pas échapper la garniture. Penchez-vous au-dessus de l’assiette et approchez-vous du taco, et non l’inverse. Ce qui coule tombe dans l’assiette et non sur votre chemise. Un taco juteux fait partie du jeu. /  / Mangez-le vite, tant que la tortilla et la viande sont chaudes. Commandez-en peu à la fois pour qu’aucun ne refroidisse en attendant son tour. /  / Si quelque chose pique trop, ne vous inquiétez pas. Mangez un peu de tortilla nature ou demandez à boire. Au prochain, servez-vous moins de sauce.
+
+### retos_observacion
+
+**ES:** Prueba una gota de cada salsa / Fíjate si el puesto tiene molcajete / Exprime el limón al final y nota la diferencia
+
+**FR:** Goûtez une goutte de chaque sauce / Regardez si le stand possède un molcajete / Pressez le citron vert à la fin et remarquez la différence
 
 ### especificaciones
 
-**ES:** Para escuchar: en el camino, antes de llegar / Duración: unos 10 minutos en Inmersión y unos 4 en Exprés
+**ES:** Salsa roja: suele llevar jitomate o chiles secos / Salsa verde: suele llevar tomate verde, más ácida / Salsa de aguacate: salsa verde con aguacate, más cremosa / Pico de gallo: jitomate, cebolla, chile y cilantro picados / Molcajete: mortero de piedra para hacer y servir salsas
 
-**FR:** À écouter: en chemin, avant d’arriver / Durée: environ 10 minutes en mode Immersion et environ 4 en mode Express
+**FR:** Sauce rouge: contient généralement de la tomate ou des piments secs / Sauce verte: contient généralement du tomatille, plus acide / Sauce à l’avocat: sauce verte à l’avocat, plus crémeuse / Pico de gallo: tomate, oignon, piment et coriandre hachés / Molcajete: mortier de pierre pour préparer et servir les sauces
 
-## Pieza: xoc_de_camino
+### faq_mito
+
+**ES:** pregunta: Mito: La salsa verde siempre pica más que la roja. / respuesta: Realidad: Depende de los chiles de cada puesto; por eso conviene probar una gota.
+
+**FR:** pregunta: Mythe : La sauce verte pique toujours plus que la rouge. / respuesta: Réalité : Cela dépend des piments de chaque stand ; c’est pourquoi il vaut mieux goûter une goutte.
+
+## Pieza: taco_03_pastor_y_trompo
 
 ### titulo
 
-**ES:** De camino a Xochicalco
+**ES:** Pastor y trompo: gringas, costras y alambres
 
-**FR:** En route vers Xochicalco
+**FR:** Pastor et trompo : gringas, costras et alambres
 
 ### frase_gancho
 
-**ES:** Escúchalo en el camino: una ciudad de muchas manos y la serpiente emplumada que llegó hasta Chichén.
+**ES:** Una torre de carne que gira, una piña que cae y una tortilla de harina con queso fundido.
 
-**FR:** Écoutez-le en chemin : une ville aux nombreuses mains et le Serpent à plumes qui est arrivé jusqu’à Chichén.
+**FR:** Une tour de viande qui tourne, un ananas qui tombe et une tortilla de farine au fromage fondu.
 
 ### puente_narrativo
 
-**ES:** Cuando llegues, empieza por la parada «Qué fue Xochicalco».
+**ES:** Del trompo pasamos a la res, con palabras que no vienen en ningún restaurante.
 
-**FR:** Quand vous arriverez, commencez par l’arrêt « Ce qu’était Xochicalco ».
+**FR:** Du trompo, nous passons au bœuf, avec des mots que l’on ne trouve sur aucune carte de restaurant.
 
 ### guion_corto
 
-**ES:** Vas hacia el sur, hacia tierra caliente. Cuando pases Cuernavaca, el paisaje cambia: más sol, más verde, cerros redondos. En uno de esos cerros te espera una ciudad. /  / Su nombre es náhuatl: Xochicalco, el lugar de la casa de las flores. Es bonito, pero probablemente no es el nombre que le dieron sus habitantes. Ese, como pasa con Teotihuacán, se perdió. /  / Lo que sí sabemos es que fue una ciudad corta e intensa. Floreció más o menos entre los años seiscientos cincuenta y novecientos. Se calcula que vivían ahí entre diez y quince mil personas. Pocas, comparada con Teotihuacán. Pero en sus muros quedó escrita una de las historias más ambiciosas del México antiguo. /  / Te doy un mapa mental. La ciudad sube por terrazas, como una escalera gigante, y lo más importante queda arriba. /  / Primero vas a cruzar una plaza abierta con una estela al centro. Cuando estés ahí, te contaremos qué miraban sus habitantes en el horizonte en ciertos días del año. /  / Después vas a pasar junto a una larga fila de altares, uno tras otro. Te vamos a contar por qué parece un calendario puesto en el suelo. /  / Arriba está la Plaza Principal y en ella la Pirámide de las Serpientes Emplumadas. Es la joya de Xochicalco. Cuando la tengas enfrente, te contaremos qué hacen esas figuras sentadas entre las serpientes. Y por qué algunos investigadores creen que un relieve registra un eclipse y la corrección de un calendario. /  / Y bajo la montaña hay una cueva. Cuando entres, te contaremos por qué el sol se cuela por un tubo de piedra solo en ciertos meses del año. /  / Al final, en la Rampa de los Animales, busca las losas grabadas. Te contaremos qué criaturas hay, reales e imaginarias. /  / Ahora lo práctico. /  / Primero, aquí se camina cuesta arriba. La ciudad está en terrazas y hay rampas y escalones. Ve a tu ritmo. Respeta los cordones de los edificios. /  / Segundo, el sol. Esta es tierra caliente y casi no hay sombra. Lleva sombrero, protector solar y agua. /  / Tercero, el orden. El museo cierra antes que la zona arqueológica. Si llegas después del mediodía, entra primero al museo y después sube. /  / Cuarto, la cueva del observatorio. No siempre está abierta, y el sol solo entra por su tubo entre finales de abril y mediados de agosto. Pregunta en la entrada si se puede visitar ese día. /  / Y quinto, tu guía. En Xolotli tienes el recorrido completo de la ciudad, de abajo hacia arriba. /  / Si vienes desde Cuernavaca, quizá ya estás llegando. Lo que no alcances a escuchar, termínalo de regreso: también se disfruta de vuelta. /  / Una última imagen. Imagina esta ciudad hace mil doscientos años, encendida sobre el cerro. Sus muros estaban pintados de rojo. En sus plazas se hablaban varias lenguas. Y arriba, unos sabios observaban el cielo para ponerle orden al tiempo. /  / Cuando estés listo, abre la guía del sitio. Bienvenido a la casa de las flores.
+**ES:** El pastor es carne de cerdo adobada con chiles y achiote. Se apila en un trompo vertical y se asa frente al fuego. El taquero la corta en láminas finas directo a la tortilla y la corona con cebolla, cilantro y piña. En el norte del país al pastor le llaman trompo. Con la misma carne se hacen otras cosas. La gringa es una tortilla de harina con queso y carne. La costra es una capa de queso dorado en la plancha, que se rellena. Si es tu primera vez, empieza por un taco de pastor con todo. Después prueba una gringa y compara. En la pantalla tienes los lugares de nuestra lista donde probarlo.
 
-**FR:** Vous allez vers le sud, vers les terres chaudes. Quand vous aurez dépassé Cuernavaca, le paysage change : plus de soleil, plus de vert, des collines rondes. Sur l’une de ces collines, une ville vous attend. /  / Son nom est nahuatl : Xochicalco, le lieu de la maison des fleurs. C’est joli, mais ce n’est probablement pas le nom que lui donnaient ses habitants. Celui-là, comme pour Teotihuacán, s’est perdu. /  / Ce que nous savons, en revanche, c’est que ce fut une ville brève et intense. Elle a fleuri à peu près entre les années six cent cinquante et neuf cents. On estime qu’il y vivait entre dix et quinze mille personnes. Peu, comparé à Teotihuacán. Mais sur ses murs s’est écrite l’une des histoires les plus ambitieuses du Mexique ancien. /  / Je vous donne une carte mentale. La ville monte par terrasses, comme un escalier géant, et le plus important se trouve en haut. /  / Vous allez d’abord traverser une place ouverte avec une stèle au centre. Quand vous y serez, nous vous raconterons ce que ses habitants regardaient à l’horizon certains jours de l’année. /  / Ensuite, vous passerez le long d’une longue file d’autels, les uns après les autres. Nous vous raconterons pourquoi cela ressemble à un calendrier posé sur le sol. /  / En haut se trouve la place principale, et sur elle la pyramide des Serpents à plumes. C’est le joyau de Xochicalco. Quand vous l’aurez devant vous, nous vous raconterons ce que font ces figures assises entre les serpents. Et pourquoi certains chercheurs croient qu’un relief enregistre une éclipse et la correction d’un calendrier. /  / Et sous la montagne, il y a une grotte. Quand vous y entrerez, nous vous raconterons pourquoi le soleil se glisse par un tube de pierre seulement certains mois de l’année. /  / À la fin, sur la rampe des Animaux, cherchez les dalles gravées. Nous vous raconterons quelles créatures s’y trouvent, réelles et imaginaires. /  / Maintenant, le côté pratique. /  / Premièrement, ici on marche en montée. La ville est en terrasses, avec des rampes et des marches. Allez à votre rythme. Respectez les cordons des édifices. /  / Deuxièmement, le soleil. Ici, ce sont les terres chaudes et il n’y a presque pas d’ombre. Prenez un chapeau, de la crème solaire et de l’eau. /  / Troisièmement, l’ordre des visites. Le musée ferme avant la zone archéologique. Si vous arrivez après midi, entrez d’abord au musée, puis montez. /  / Quatrièmement, la grotte de l’observatoire. Elle n’est pas toujours ouverte, et le soleil n’entre par son tube qu’entre la fin avril et la mi-août. Demandez à l’entrée si on peut la visiter ce jour-là. /  / Et cinquièmement, votre guide. Dans Xolotli, vous avez le parcours complet de la ville, de bas en haut. /  / Si vous venez de Cuernavaca, vous êtes peut-être déjà en train d’arriver. Ce que vous n’aurez pas le temps d’écouter, terminez-le au retour : cela se savoure aussi au retour. /  / Une dernière image. Imaginez cette ville il y a mille deux cents ans, embrasée sur la colline. Ses murs étaient peints en rouge. Sur ses places, on parlait plusieurs langues. Et en haut, des sages observaient le ciel pour mettre de l’ordre dans le temps. /  / Quand vous serez prêt, ouvrez le guide du site. Bienvenue à la maison des fleurs.
+**FR:** Le pastor est du porc mariné aux piments et à l’achiote. On l’empile sur un trompo vertical et on le fait rôtir face au feu. Le préparateur de tacos le découpe en fines lamelles directement dans la tortilla et le couronne d’oignon, de coriandre et d’ananas. Dans le nord du pays, on appelle le pastor trompo. Avec la même viande, on prépare d’autres choses. La gringa est une tortilla de farine avec du fromage et de la viande. La costra est une couche de fromage doré sur la plancha, que l’on garnit. Si c’est votre première fois, commencez par un taco de pastor avec tout. Goûtez ensuite une gringa et comparez. À l’écran, vous avez les adresses de notre liste où le goûter.
 
 ### guion_largo
 
-**ES:** Vas hacia el sur, hacia tierra caliente. Cuando pases Cuernavaca, el paisaje cambia: más sol, más verde, cerros redondos. En uno de esos cerros te espera una ciudad. /  / Su nombre es náhuatl: Xochicalco, el lugar de la casa de las flores. Es bonito, pero probablemente no es el nombre que le dieron sus habitantes. Ese, como pasa con Teotihuacán, se perdió. /  / Lo que sí sabemos es que fue una ciudad corta e intensa. Floreció más o menos entre los años seiscientos cincuenta y novecientos. Se calcula que vivían ahí entre diez y quince mil personas. Pocas, comparada con Teotihuacán. Pero en sus muros quedó escrita una de las historias más ambiciosas del México antiguo. /  / Para entender Xochicalco hay que recordar qué pasaba en su tiempo. /  / Teotihuacán, la gran ciudad del valle de México, se había venido abajo. Durante siglos había sido el centro de todo: el comercio, el prestigio, las ideas. Y de pronto ese centro ya no estaba. /  / En los siglos que siguieron crecieron ciudades nuevas en distintos lugares, casi siempre en lo alto de cerros y casi siempre protegidas. Cholula y Cacaxtla en Puebla. El Tajín, cerca de la costa. Y Xochicalco, aquí. /  / Cuando llegues, mira cómo está construida. Te contaremos por qué una ciudad decide vivir en la cima de un cerro, con murallas, fosos y rampas. Y qué nos dice eso de su época. /  / Lo más raro de Xochicalco es su arte. Parece hecho por gente de muchos lugares a la vez. /  / En su edificio más famoso hay figuras sentadas con tocados al estilo maya, como las de las selvas del sureste. Hay formas que recuerdan a Teotihuacán. Hay ecos de la costa del Golfo y de Oaxaca. /  / Algunos investigadores proponen que entre sus fundadores hubo comerciantes llegados de la costa del Golfo, de la región de Campeche. Otros lo ven como una ciudad que atrajo artistas y sabios de muchas regiones. Las dos ideas se discuten todavía. /  / Lo seguro es esto: Xochicalco fue una encrucijada. Un lugar donde lo maya, lo teotihuacano y lo del Golfo se mezclaron para crear algo propio. /  / En el corazón de Xochicalco vas a ver serpientes enormes talladas en piedra, con el cuerpo cubierto de plumas. Es la Serpiente Emplumada: Quetzalcóatl para los pueblos del centro, Kukulcán para los mayas de Yucatán. /  / Muchos arqueólogos piensan que en esta época se formó una red de ciudades unidas por la devoción a la Serpiente Emplumada. Iba de Morelos y Puebla a la costa del Golfo, y hasta Yucatán. Xochicalco era uno de sus nudos. /  / Siglos después, a más de mil kilómetros, esa misma serpiente aparecería en Chichén Itzá, bajando por la escalinata de una pirámide en los equinoccios. /  / Si después viajas a Chichén con Xolotli, escucha también su audio de camino. Vas a seguir el viaje de esta serpiente de un extremo de México al otro. /  / Te doy un mapa mental. La ciudad sube por terrazas, como una escalera gigante, y lo más importante queda arriba. /  / Primero vas a cruzar una plaza abierta con una estela al centro. Cuando estés ahí, te contaremos qué miraban sus habitantes en el horizonte en ciertos días del año. /  / Después vas a pasar junto a una larga fila de altares, uno tras otro. Te vamos a contar por qué parece un calendario puesto en el suelo. /  / Arriba está la Plaza Principal y en ella la Pirámide de las Serpientes Emplumadas. Es la joya de Xochicalco. Cuando la tengas enfrente, te contaremos qué hacen esas figuras sentadas entre las serpientes. Y por qué algunos investigadores creen que un relieve registra un eclipse y la corrección de un calendario. /  / Y bajo la montaña hay una cueva. Cuando entres, te contaremos por qué el sol se cuela por un tubo de piedra solo en ciertos meses del año. /  / Al final, en la Rampa de los Animales, busca las losas grabadas. Te contaremos qué criaturas hay, reales e imaginarias. /  / Xochicalco nunca se olvidó del todo. En el siglo dieciséis, fray Bernardino de Sahagún ya la mencionaba entre los lugares antiguos cercanos a Cuernavaca. /  / Pero quien la excavó primero con método fue un personaje que quizá conoces si escuchaste nuestro audio de Teotihuacán: Leopoldo Batres. /  / Entre mil novecientos ocho y mil novecientos diez, Batres trabajó aquí y restauró la Pirámide de las Serpientes Emplumadas. Eran los mismos años en que reconstruía la Pirámide del Sol. El gobierno quería mostrarla al mundo en el centenario de la Independencia. /  / En mil novecientos diez, los sabios de un congreso internacional visitaron las dos: la Pirámide del Sol y el templo de las serpientes de Xochicalco. Tú vas a ver hoy lo que ellos vieron hace más de un siglo, con muchos años más de investigación encima. /  / Hay un detalle que casi nadie te cuenta, y está a la entrada. /  / El museo de sitio de Xochicalco se inauguró en mil novecientos noventa y seis. Se diseñó para vivir del entorno. Toma la electricidad de paneles solares y guarda el agua de lluvia en cisternas. El agua ya usada se trata y riega sus jardines. Se le llama el primer museo ecológico de México. /  / Tiene sentido. Los habitantes de Xochicalco también tuvieron que resolver el agua en lo alto de un cerro. Arriba te contaremos cómo lo hacían. /  / Dentro del museo vive una escultura conocida como el Hombre Rojo. Búscala. /  / Xochicalco no está sola en este estado. Morelos guarda capas de historia una encima de otra. /  / Mucho antes de Xochicalco, al oriente del estado, hubo otro lugar sagrado: Chalcatzingo. Ahí, en la roca de un cerro, se tallaron relieves de estilo olmeca hace más de dos mil quinientos años. Es de lo más antiguo que puedes ver en el centro de México. /  / Y mucho después, cuando Xochicalco ya era ruina, llegaron los tlahuicas, y luego los mexicas, y luego Hernán Cortés. Cortés se construyó un palacio en Cuernavaca que todavía está en pie. /  / Si te quedas unos días en Morelos, Xolotli tiene guía de Chalcatzingo y de la Cuernavaca histórica. Con Xochicalco en medio, son casi tres mil años de historia en un solo estado. /  / Ahora lo práctico. /  / Primero, aquí se camina cuesta arriba. La ciudad está en terrazas y hay rampas y escalones. Ve a tu ritmo. Respeta los cordones de los edificios. /  / Segundo, el sol. Esta es tierra caliente y casi no hay sombra. Lleva sombrero, protector solar y agua. /  / Tercero, el orden. El museo cierra antes que la zona arqueológica. Si llegas después del mediodía, entra primero al museo y después sube. /  / Cuarto, la cueva del observatorio. No siempre está abierta, y el sol solo entra por su tubo entre finales de abril y mediados de agosto. Pregunta en la entrada si se puede visitar ese día. /  / Y quinto, tu guía. En Xolotli tienes el recorrido completo de la ciudad, de abajo hacia arriba. /  / Si vienes desde Cuernavaca, quizá ya estás llegando. Lo que no alcances a escuchar, termínalo de regreso: también se disfruta de vuelta. /  / Una última imagen. Imagina esta ciudad hace mil doscientos años, encendida sobre el cerro. Sus muros estaban pintados de rojo. En sus plazas se hablaban varias lenguas. Y arriba, unos sabios observaban el cielo para ponerle orden al tiempo. /  / Cuando estés listo, abre la guía del sitio. Bienvenido a la casa de las flores.
+**ES:** Hay una imagen que se repite en muchas esquinas de la ciudad: una torre de carne que gira frente a las brasas. Es el trompo, y de él sale la familia más reconocible del taco chilango. /  / El pastor es carne de cerdo adobada con chiles y achiote. Se apila en un trompo vertical y se asa frente al fuego. El taquero la corta en láminas finas directo a la tortilla y la corona con cebolla, cilantro y piña. Mira el trompo: arriba suele llevar una piña, que el taquero corta junto con la carne. La piña divide opiniones. Hay quien dice que sin ella el pastor no es pastor, y hay quien la pide aparte. /  / En el norte del país, por ejemplo en Monterrey, al pastor le llaman trompo, y allá es común pedirlo en tortilla de harina. También existen los tacos árabes, que se asocian con la ciudad de Puebla y llevan carne de trompo en pan árabe, un pan plano parecido a la pita. A veces verás carne adobada, que se parece al pastor pero se cocina en plancha o parrilla y no en trompo. /  / Ahora, el queso. La gringa es una tortilla de harina con queso, a la que se agrega carne al pastor. Se calienta en el comal hasta que el queso se funde. Su pariente crujiente es la costra: una capa de queso dorado directamente en la plancha, que se rellena de carne. Y el alambre es carne picada en la plancha con pimiento y cebolla, cubierta de queso fundido, que se come con tortillas, muchas veces de harina. /  / Para empezar, pide un taco de pastor con todo. Después, una gringa. Y si llegas con mucha hambre, un alambre para compartir.
 
-**FR:** Vous allez vers le sud, vers les terres chaudes. Quand vous aurez dépassé Cuernavaca, le paysage change : plus de soleil, plus de vert, des collines rondes. Sur l’une de ces collines, une ville vous attend. /  / Son nom est nahuatl : Xochicalco, le lieu de la maison des fleurs. C’est joli, mais ce n’est probablement pas le nom que lui donnaient ses habitants. Celui-là, comme pour Teotihuacán, s’est perdu. /  / Ce que nous savons, en revanche, c’est que ce fut une ville brève et intense. Elle a fleuri à peu près entre les années six cent cinquante et neuf cents. On estime qu’il y vivait entre dix et quinze mille personnes. Peu, comparé à Teotihuacán. Mais sur ses murs s’est écrite l’une des histoires les plus ambitieuses du Mexique ancien. /  / Pour comprendre Xochicalco, il faut se rappeler ce qui se passait à son époque. /  / Teotihuacán, la grande ville de la vallée de Mexico, s’était effondrée. Pendant des siècles, elle avait été le centre de tout : le commerce, le prestige, les idées. Et soudain, ce centre n’était plus là. /  / Dans les siècles qui ont suivi, de nouvelles villes ont grandi en différents endroits, presque toujours au sommet de collines et presque toujours protégées. Cholula et Cacaxtla à Puebla. El Tajín, près de la côte. Et Xochicalco, ici. /  / Quand vous arriverez, regardez comment elle est construite. Nous vous raconterons pourquoi une ville décide de vivre au sommet d’une colline, avec des murailles, des fossés et des rampes. Et ce que cela nous dit de son époque. /  / Le plus étrange à Xochicalco, c’est son art. Il semble fait par des gens venus de nombreux endroits à la fois. /  / Dans son édifice le plus célèbre, il y a des figures assises avec des coiffes de style maya, comme celles des forêts du sud-est. Il y a des formes qui rappellent Teotihuacán. Il y a des échos de la côte du Golfe et de Oaxaca. /  / Certains chercheurs proposent que parmi ses fondateurs il y ait eu des commerçants venus de la côte du Golfe, de la région de Campeche. D’autres y voient une ville qui a attiré des artistes et des sages de nombreuses régions. Ces deux idées sont encore débattues. /  / Ce qui est sûr, c’est ceci : Xochicalco fut un carrefour. Un lieu où l’élément maya, l’élément teotihuacán et celui du Golfe se sont mêlés pour créer quelque chose de propre. /  / Au cœur de Xochicalco, vous verrez d’énormes serpents sculptés dans la pierre, le corps couvert de plumes. C’est le Serpent à plumes : Quetzalcóatl pour les peuples du centre, Kukulcán pour les Mayas du Yucatán. /  / Beaucoup d’archéologues pensent qu’à cette époque s’est formé un réseau de villes unies par la dévotion au Serpent à plumes. Il allait de Morelos et de Puebla jusqu’à la côte du Golfe, et même jusqu’au Yucatán. Xochicalco en était l’un des nœuds. /  / Des siècles plus tard, à plus de mille kilomètres, ce même serpent apparaîtrait à Chichén Itzá, descendant l’escalier d’une pyramide lors des équinoxes. /  / Si vous voyagez ensuite à Chichén avec Xolotli, écoutez aussi son audio de route. Vous suivrez le voyage de ce serpent d’un bout à l’autre du Mexique. /  / Je vous donne une carte mentale. La ville monte par terrasses, comme un escalier géant, et le plus important se trouve en haut. /  / Vous allez d’abord traverser une place ouverte avec une stèle au centre. Quand vous y serez, nous vous raconterons ce que ses habitants regardaient à l’horizon certains jours de l’année. /  / Ensuite, vous passerez le long d’une longue file d’autels, les uns après les autres. Nous vous raconterons pourquoi cela ressemble à un calendrier posé sur le sol. /  / En haut se trouve la place principale, et sur elle la pyramide des Serpents à plumes. C’est le joyau de Xochicalco. Quand vous l’aurez devant vous, nous vous raconterons ce que font ces figures assises entre les serpents. Et pourquoi certains chercheurs croient qu’un relief enregistre une éclipse et la correction d’un calendrier. /  / Et sous la montagne, il y a une grotte. Quand vous y entrerez, nous vous raconterons pourquoi le soleil se glisse par un tube de pierre seulement certains mois de l’année. /  / À la fin, sur la rampe des Animaux, cherchez les dalles gravées. Nous vous raconterons quelles créatures s’y trouvent, réelles et imaginaires. /  / Xochicalco n’a jamais été tout à fait oubliée. Au seizième siècle, frère Bernardino de Sahagún la mentionnait déjà parmi les lieux anciens proches de Cuernavaca. /  / Mais celui qui l’a fouillée le premier avec méthode est un personnage que vous connaissez peut-être si vous avez écouté notre audio de Teotihuacán : Leopoldo Batres. /  / Entre mille neuf cent huit et mille neuf cent dix, Batres a travaillé ici et a restauré la pyramide des Serpents à plumes. C’étaient les mêmes années où il reconstruisait la pyramide du Soleil. Le gouvernement voulait la montrer au monde lors du centenaire de l’Indépendance. /  / En mille neuf cent dix, les savants d’un congrès international ont visité les deux : la pyramide du Soleil et le temple des serpents de Xochicalco. Vous allez voir aujourd’hui ce qu’ils ont vu il y a plus d’un siècle, avec bien des années de recherche en plus. /  / Il y a un détail que presque personne ne vous raconte, et il se trouve à l’entrée. /  / Le musée de site de Xochicalco a été inauguré en mille neuf cent quatre-vingt-seize. Il a été conçu pour vivre de son environnement. Il tire son électricité de panneaux solaires et conserve l’eau de pluie dans des citernes. L’eau déjà utilisée est traitée et arrose ses jardins. On l’appelle le premier musée écologique du Mexique. /  / C’est logique. Les habitants de Xochicalco ont eux aussi dû résoudre le problème de l’eau au sommet d’une colline. Là-haut, nous vous raconterons comment ils faisaient. /  / À l’intérieur du musée se trouve une sculpture connue sous le nom d’Homme rouge. Cherchez-la. /  / Xochicalco n’est pas seule dans cet État. Morelos garde des couches d’histoire les unes sur les autres. /  / Bien avant Xochicalco, à l’est de l’État, il y eut un autre lieu sacré : Chalcatzingo. Là, dans la roche d’une colline, on a taillé des reliefs de style olmèque il y a plus de deux mille cinq cents ans. C’est l’un des plus anciens vestiges que vous puissiez voir dans le centre du Mexique. /  / Et bien après, quand Xochicalco était déjà en ruine, sont arrivés les Tlahuicas, puis les Mexicas, puis Hernán Cortés. Cortés s’est fait construire à Cuernavaca un palais qui est toujours debout. /  / Si vous restez quelques jours à Morelos, Xolotli propose un guide de Chalcatzingo et de Cuernavaca historique. Avec Xochicalco au milieu, cela fait presque trois mille ans d’histoire dans un seul État. /  / Maintenant, le côté pratique. /  / Premièrement, ici on marche en montée. La ville est en terrasses, avec des rampes et des marches. Allez à votre rythme. Respectez les cordons des édifices. /  / Deuxièmement, le soleil. Ici, ce sont les terres chaudes et il n’y a presque pas d’ombre. Prenez un chapeau, de la crème solaire et de l’eau. /  / Troisièmement, l’ordre des visites. Le musée ferme avant la zone archéologique. Si vous arrivez après midi, entrez d’abord au musée, puis montez. /  / Quatrièmement, la grotte de l’observatoire. Elle n’est pas toujours ouverte, et le soleil n’entre par son tube qu’entre la fin avril et la mi-août. Demandez à l’entrée si on peut la visiter ce jour-là. /  / Et cinquièmement, votre guide. Dans Xolotli, vous avez le parcours complet de la ville, de bas en haut. /  / Si vous venez de Cuernavaca, vous êtes peut-être déjà en train d’arriver. Ce que vous n’aurez pas le temps d’écouter, terminez-le au retour : cela se savoure aussi au retour. /  / Une dernière image. Imaginez cette ville il y a mille deux cents ans, embrasée sur la colline. Ses murs étaient peints en rouge. Sur ses places, on parlait plusieurs langues. Et en haut, des sages observaient le ciel pour mettre de l’ordre dans le temps. /  / Quand vous serez prêt, ouvrez le guide du site. Bienvenue à la maison des fleurs.
+**FR:** Il y a une image qui se répète à de nombreux coins de rue de la ville : une tour de viande qui tourne face aux braises. C’est le trompo, et c’est de lui que vient la famille la plus reconnaissable du taco de Mexico. /  / Le pastor est du porc mariné aux piments et à l’achiote. On l’empile sur un trompo vertical et on le fait rôtir face au feu. Le préparateur de tacos le découpe en fines lamelles directement dans la tortilla et le couronne d’oignon, de coriandre et d’ananas. Regardez le trompo : en haut, il porte généralement un ananas, que le préparateur de tacos découpe avec la viande. L’ananas divise les opinions. Certains disent que sans lui, le pastor n’est pas du pastor, et d’autres le demandent à part. /  / Dans le nord du pays, par exemple à Monterrey, on appelle le pastor trompo, et là-bas, il est courant de le commander dans une tortilla de farine. Il existe aussi les tacos arabes, que l’on associe à la ville de Puebla et qui contiennent de la viande de trompo dans du pain arabe, un pain plat semblable à la pita. Parfois, vous verrez de la viande marinée, qui ressemble au pastor mais se cuit sur la plancha ou au gril, et non sur un trompo. /  / Maintenant, le fromage. La gringa est une tortilla de farine avec du fromage, à laquelle on ajoute de la viande al pastor. On la chauffe sur le comal jusqu’à ce que le fromage fonde. Sa cousine croustillante est la costra : une couche de fromage doré directement sur la plancha, que l’on garnit de viande. Et l’alambre est de la viande hachée sur la plancha avec du poivron et de l’oignon, nappée de fromage fondu, que l’on mange avec des tortillas, souvent de farine. /  / Pour commencer, commandez un taco de pastor avec tout. Ensuite, une gringa. Et si vous arrivez avec une grosse faim, un alambre à partager.
+
+### retos_observacion
+
+**ES:** Mira cómo corta el taquero la carne / Busca la piña en lo alto del trompo / Pide un pastor y una gringa y compara
+
+**FR:** Regardez comment le préparateur de tacos découpe la viande / Cherchez l’ananas tout en haut du trompo / Commandez un pastor et une gringa et comparez
 
 ### especificaciones
 
-**ES:** Para escuchar: en el camino, antes de llegar / Duración: unos 9 minutos en Inmersión y unos 4 en Exprés
+**ES:** Pastor: cerdo adobado con chiles y achiote, asado en trompo, con cebolla, cilantro y piña / Trompo: en el norte del país, el pastor / Adobada: cerdo marinado, a la plancha o parrilla / Taco árabe: carne de trompo en pan árabe / Gringa: tortilla de harina con queso y carne al pastor / Costra: queso dorado en plancha, relleno de carne / Alambre: carne con pimiento, cebolla y queso fundido / Dónde probarlo (nuestra lista): El Vilsito (pastor, gringa, torta); Taquería Orinoco (trompo estilo norteño, gringa, costras); Taquería Los Parados (pastor, además de parrilla); Taquería El Paisa (pastor como segunda opción); Tacos del Valle (trompos de cerdo y de res); Por Siempre Vegana (pastor vegano)
 
-**FR:** Pour écouter: en chemin, avant d’arriver / Durée: environ 9 minutes en mode Immersion et environ 4 en mode Express
+**FR:** Pastor: porc mariné aux piments et à l’achiote, rôti sur un trompo, avec oignon, coriandre et ananas / Trompo: dans le nord du pays, le pastor / Viande marinée: porc mariné, à la plancha ou au gril / Taco arabe: viande de trompo dans du pain arabe / Gringa: tortilla de farine avec fromage et viande al pastor / Costra: fromage doré sur la plancha, garni de viande / Alambre: viande avec poivron, oignon et fromage fondu / Où le goûter (notre liste): El Vilsito (pastor, gringa, sandwich mexicain) ; Taquería Orinoco (trompo à la façon du nord, gringa, costras) ; Taquería Los Parados (pastor, ainsi que du gril) ; Taquería El Paisa (pastor en deuxième choix) ; Tacos del Valle (trompos de porc et de bœuf) ; Por Siempre Vegana (pastor végan)
+
+### faq_mito
+
+**ES:** pregunta: Mito: «Gringa» significa que el taco es de otro país. / respuesta: Realidad: Es una tortilla de harina con queso y carne al pastor, calentada hasta que el queso se funde.
+
+**FR:** pregunta: Mythe : « Gringa » signifie que le taco vient d’un autre pays. / respuesta: Réalité : C’est une tortilla de farine avec du fromage et de la viande al pastor, chauffée jusqu’à ce que le fromage fonde.
+
+## Pieza: taco_04_res_suadero_bistec_cabeza_tripa
+
+### titulo
+
+**ES:** Res: suadero, bistec, cabeza, tripa y campechano
+
+**FR:** Bœuf : suadero, bistec, cabeza, tripa et campechano
+
+### frase_gancho
+
+**ES:** Palabras que no vienen en ningún restaurante: el diccionario de la res.
+
+**FR:** Des mots qui ne figurent dans aucun restaurant : le dictionnaire du bœuf.
+
+### puente_narrativo
+
+**ES:** Hasta aquí, tacos de tarde y de noche. Ahora los de la mañana.
+
+**FR:** Jusqu’ici, des tacos de l’après-midi et du soir. Voici maintenant ceux du matin.
+
+### guion_corto
+
+**ES:** En un puesto de res se aprovecha casi todo el animal. El suadero es la carne grasa pegada a la parte interior de la piel, de la zona baja entre el pecho y la panza. Se cuece despacio en manteca, y por eso queda suave y con bordes dorados. El bistec son rebanadas delgadas a la plancha. La costilla es parecida, pero lleva hueso. La cabeza se cuece al vapor y da lengua, cachete y maciza. La tripa es intestino de res. Y un campechano mezcla más de una carne. Pide uno solo de cada cosa y pregunta qué lleva. En la pantalla tienes los lugares de nuestra lista donde probarlo.
+
+**FR:** Dans une échoppe de bœuf, on utilise presque tout l’animal. Le suadero est la viande grasse collée à la face intérieure de la peau, dans la partie basse entre la poitrine et le ventre. Il cuit lentement dans le saindoux, et c’est pourquoi il est tendre, avec des bords dorés. Le bistec, ce sont de fines tranches cuites à la plancha. La costilla est semblable, mais elle contient un os. La cabeza cuit à la vapeur et donne la langue, le cachete et la maciza. La tripa est de l’intestin de bœuf. Et un campechano mélange plus d’une viande. Commandez-en un seul de chaque et demandez ce qu’il contient. Sur l’écran, vous avez les adresses de notre liste où le goûter.
+
+### guion_largo
+
+**ES:** Abre el menú de un puesto de res y verás nombres que no salen en ningún restaurante. En México se aprovecha casi todo el animal, y los tacos son el mejor ejemplo. Esta parada es un diccionario hablado. /  / El suadero es el más famoso. Según el Diccionario enciclopédico de la Gastronomía Mexicana, es la carne grasa pegada a la parte interior de la piel de la res. Sale de la zona baja, entre el pecho y la panza. Se cuece despacio en manteca, y por eso queda suave, con bordes dorados. Los taqueros del suadero usan un cazo cóncavo llamado choricera. En el fondo se confitan las carnes y en la parte alta se calientan las tortillas. Algunos prenden su fuego desde las ocho de la mañana, para que haya suadero a la hora del almuerzo. /  / El bistec es res en rebanadas delgadas, a la plancha. La costilla es parecida, pero lleva hueso. La cabeza es una familia entera. Se cuece al vapor, y verás al taquero levantar un plástico sobre el comal para dejar salir el vapor. De ahí salen la lengua, que es la que más se pide, el cachete, que es la mejilla, y la maciza, que es la carne compacta de la cabeza. /  / La tripa es intestino de res. Mucha gente la pide bien doradita, para que quede crujiente. El campechano significa mezclado: un taco con más de una carne. La combinación más común junta suadero con longaniza, y a veces chicharrón. Cada puesto tiene su versión, así que pregunta cuál es la de la casa. /  / Y hay palabras más misteriosas. Los machitos son intestino de res relleno con otras vísceras. Se repite que están hechos de pene de toro, y eso es falso. La nana es el útero. El bofe son los pulmones. Si es tu primera vez con vísceras, pide un solo taco y pruébalo antes de seguir.
+
+**FR:** Ouvrez le menu d’une échoppe de bœuf et vous verrez des noms qui ne figurent dans aucun restaurant. Au Mexique, on utilise presque tout l’animal, et les tacos en sont le meilleur exemple. Cet arrêt est un dictionnaire parlé. /  / Le suadero est le plus célèbre. Selon le Dictionnaire encyclopédique de la gastronomie mexicaine, c’est la viande grasse collée à la face intérieure de la peau du bœuf. Elle provient de la partie basse, entre la poitrine et le ventre. Elle cuit lentement dans le saindoux, et c’est pourquoi elle est tendre, avec des bords dorés. Les vendeurs de tacos de suadero utilisent un chaudron concave appelé choricera. Au fond, les viandes confisent, et sur le haut on réchauffe les tortillas. Certains allument leur feu dès huit heures du matin, pour qu’il y ait du suadero à l’heure du déjeuner. /  / Le bistec, c’est du bœuf en fines tranches, cuit à la plancha. La costilla est semblable, mais elle contient un os. La cabeza est toute une famille. Elle cuit à la vapeur, et vous verrez le vendeur soulever un plastique au-dessus du comal pour laisser échapper la vapeur. On en tire la langue, qui est la plus demandée, le cachete, qui est la joue, et la maciza, qui est la viande compacte de la tête. /  / La tripa est de l’intestin de bœuf. Beaucoup de gens la demandent bien dorée, pour qu’elle soit croustillante. Le campechano signifie mélangé : un taco avec plus d’une viande. La combinaison la plus courante réunit du suadero avec de la longaniza, et parfois du chicharrón. Chaque échoppe a sa version, alors demandez laquelle est celle de la maison. /  / Et il y a des mots plus mystérieux. Les machitos sont de l’intestin de bœuf farci avec d’autres abats. On répète qu’ils sont faits de pénis de taureau, et c’est faux. La nana est l’utérus. Le bofe, ce sont les poumons. Si c’est votre première fois avec des abats, commandez un seul taco et goûtez-le avant de continuer.
+
+### retos_observacion
+
+**ES:** Busca un cazo cóncavo para el suadero / Pregunta qué partes de la cabeza hay hoy / Encuentra en el menú una palabra de esta lista
+
+**FR:** Cherchez un chaudron concave pour le suadero / Demandez quelles parties de la tête il y a aujourd’hui / Trouvez sur le menu un mot de cette liste
+
+### especificaciones
+
+**ES:** Suadero: carne grasa de res pegada a la parte interior de la piel, de la zona baja entre pecho y panza / Bistec: res en rebanadas delgadas, a la plancha / Costilla: como el bistec, con hueso / Cabeza: lengua, cachete, maciza; se cuece al vapor / Tripa: intestino de res / Campechano: mezcla de carnes en un taco / Machitos: intestino de res relleno de otras vísceras / Nana: útero / Bofe: pulmones / Choricera: cazo cóncavo del taquero de suadero / Dónde probarlo (nuestra lista): Los Cocuyos (suadero, cabeza, campechano); Taquería El Paisa (suadero); Taquería Los Parados (bistec, costilla al carbón); Taquería El Gran Abanico (costilla de res); Taquería El Jarocho (campechano con frijoles y chicharrón prensado); Taquería El Califa de León (gaonera: filete de res fino con sal y limón); La 89 (birria y carne asada)
+
+**FR:** Suadero: viande grasse de bœuf collée à la face intérieure de la peau, dans la partie basse entre la poitrine et le ventre / Bistec: bœuf en fines tranches, cuit à la plancha / Costilla: comme le bistec, avec un os / Cabeza: langue, cachete, maciza ; cuite à la vapeur / Tripa: intestin de bœuf / Campechano: mélange de viandes dans un taco / Machitos: intestin de bœuf farci avec d’autres abats / Nana: utérus / Bofe: poumons / Choricera: chaudron concave du vendeur de tacos de suadero / Où le goûter (notre liste): Los Cocuyos (suadero, cabeza, campechano) ; Taquería El Paisa (suadero) ; Taquería Los Parados (bistec, costilla au charbon) ; Taquería El Gran Abanico (costilla de bœuf) ; Taquería El Jarocho (campechano avec haricots et chicharrón pressé) ; Taquería El Califa de León (gaonera : fin filet de bœuf au sel et au citron vert) ; La 89 (birria et viande grillée)
+
+### faq_mito
+
+**ES:** pregunta: Mito: Los machitos son de pene de toro. / respuesta: Realidad: Son intestino de res relleno de otras vísceras.
+
+**FR:** pregunta: Mythe : Les machitos sont faits de pénis de taureau. / respuesta: Réalité : C’est de l’intestin de bœuf farci avec d’autres abats.
+
+## Pieza: taco_05_la_manana_canasta_y_guisados
+
+### titulo
+
+**ES:** La mañana: canasta y guisados
+
+**FR:** Le matin : panier et ragoûts
+
+### frase_gancho
+
+**ES:** Antes de que salga el pastor, la ciudad desayuna tacos que se hicieron de madrugada.
+
+**FR:** Avant que le pastor ne sorte, la ville petit-déjeune de tacos préparés à l’aube.
+
+### puente_narrativo
+
+**ES:** De los guisos pasamos a las ollas grandes: el cazo y el hoyo.
+
+**FR:** Des ragoûts, nous passons aux grandes marmites : le chaudron et la fosse.
+
+### guion_corto
+
+**ES:** Los tacos de canasta son tortillas de maíz rellenas de guisos sencillos, como papa, frijol, chicharrón prensado o adobo. Se bañan en aceite, a menudo teñido con chile guajillo. Luego se guardan en una canasta cubierta con tela, para que se mantengan calientes y suaves. Por eso también se les llama sudados. Suelen venderse por la mañana y se acaban hacia la tarde. El taco de guisado es distinto: es un guiso de cazuela servido en tortilla, y ves varias ollas alineadas, cada una con un guiso. Señala la que te interese. En la pantalla tienes los lugares de nuestra lista donde probarlo.
+
+**FR:** Les tacos de panier sont des tortillas de maïs garnies de préparations mijotées simples, comme la pomme de terre, les haricots, la couenne de porc frite pressée ou l’adobo. On les baigne dans de l’huile, souvent teintée au piment guajillo. Ensuite, on les range dans un panier recouvert d’un tissu, pour qu’ils restent chauds et moelleux. C’est pourquoi on les appelle aussi tacos suants. On les vend généralement le matin, et il n’en reste plus vers l’après-midi. Le taco de ragoût est différent : c’est un plat mijoté en cocotte servi dans une tortilla, et vous voyez plusieurs marmites alignées, chacune avec sa préparation. Montrez celle qui vous intéresse. À l’écran, vous avez les adresses de notre liste où le goûter.
+
+### guion_largo
+
+**ES:** La mañana taquera no se parece a la noche. No hay trompo girando ni humo de carbón. Hay canastas cubiertas con tela y ollas de guisos humeantes. Son los tacos de camino al trabajo y de desayuno rápido. /  / Empecemos con la canasta. Son tortillas de maíz rellenas de guisos sencillos. Los rellenos tradicionales son papa, frijol, chicharrón prensado y adobo. Después de rellenarse, los tacos se acomodan en una canasta, se bañan con aceite o manteca, a menudo teñido con chile guajillo, y se tapan con tela. Ese baño explica el color anaranjado de algunas tortillas. El vapor atrapado los mantiene blandos, y por eso se llaman también tacos sudados. Se asocian con el estado de Tlaxcala, y muchos de sus vendedores los reparten en bicicleta por las calles de la ciudad. Suelen aparecer por la mañana y se acaban hacia la tarde. Si llegas tarde, la canasta puede estar vacía. /  / Cada relleno tiene su carácter. El de papa es suave. El de frijol es cremoso. El de chicharrón prensado es más intenso. Y el de adobo lleva carne en una salsa de chile. Se acompañan con salsa, chiles en vinagre y, en algunos lugares, guacamole. /  / Pasemos a los guisados. Un guisado es un platillo cocido en cazuela, que se sirve dentro de una tortilla. Son los puestos con varias ollas alineadas, cada una con un guiso distinto. Algunos de los más comunes son el chicharrón en salsa verde, la papa con chorizo, las rajas con crema, la tinga de pollo, el picadillo y el pollo con mole. La gracia es la variedad. Con dos o tres tacos pruebas guisos completamente distintos, y para pedirlos solo señalas la olla. Los guisos cambian de un día a otro, porque dependen de lo que cocinó el puesto esa mañana.
+
+**FR:** Le matin des tacos ne ressemble pas à la nuit. Il n’y a ni broche qui tourne ni fumée de charbon. Il y a des paniers recouverts d’un tissu et des marmites de ragoûts fumants. Ce sont les tacos que l’on avale en allant travailler, le petit-déjeuner pris sur le pouce. /  / Commençons par le panier. Ce sont des tortillas de maïs garnies de préparations mijotées simples. Les garnitures traditionnelles sont la pomme de terre, les haricots, la couenne de porc frite pressée et l’adobo. Une fois garnis, les tacos sont rangés dans un panier, baignés d’huile ou de saindoux, souvent teintés au piment guajillo, puis recouverts d’un tissu. Ce bain explique la couleur orangée de certaines tortillas. La vapeur prisonnière les garde moelleux, et c’est pourquoi on les appelle aussi tacos suants. On les associe à l’État de Tlaxcala, et beaucoup de leurs vendeurs les livrent à vélo dans les rues de la ville. Ils apparaissent généralement le matin et il n’en reste plus vers l’après-midi. Si vous arrivez tard, le panier peut être vide. /  / Chaque garniture a son caractère. Celle à la pomme de terre est douce. Celle aux haricots est onctueuse. Celle à la couenne pressée est plus intense. Et celle à l’adobo contient de la viande dans une sauce au piment. On les accompagne de sauce, de piments au vinaigre et, par endroits, de guacamole. /  / Passons aux ragoûts. Un ragoût est un plat cuit en cocotte, que l’on sert dans une tortilla. Ce sont les stands avec plusieurs marmites alignées, chacune contenant une préparation différente. Parmi les plus courants, on trouve la couenne en sauce verte, la pomme de terre au chorizo, les lanières de piment à la crème, la tinga de poulet, le picadillo et le poulet au mole. Le charme, c’est la variété. Avec deux ou trois tacos, vous goûtez des préparations complètement différentes, et pour les commander, il suffit de montrer la marmite. Les ragoûts changent d’un jour à l’autre, car ils dépendent de ce que le stand a cuisiné ce matin-là.
+
+### retos_observacion
+
+**ES:** Busca una canasta cubierta con tela / Cuenta cuántos guisos distintos hay / Prueba uno de papa y uno de chicharrón y compara
+
+**FR:** Cherchez un panier recouvert d’un tissu / Comptez combien de ragoûts différents il y a / Goûtez-en un à la pomme de terre et un à la couenne de porc, puis comparez
+
+### especificaciones
+
+**ES:** Taco de canasta: tortilla rellena de guiso, bañada en aceite y cubierta para que se mantenga caliente y suave / Rellenos tradicionales: papa, frijol, chicharrón prensado, adobo / También llamados: tacos sudados / Taco de guisado: guiso de cazuela servido en tortilla / Guisos comunes: chicharrón en salsa verde, papa con chorizo, rajas con crema, tinga, picadillo, pollo con mole / Dónde probarlo (nuestra lista): Tacos de Canasta Los Especiales (canasta); Tacos Hola El Güero (guisados en cazuela); Taquería El Jarocho (guisados)
+
+**FR:** Taco de panier: tortilla garnie d’un plat mijoté, baignée d’huile et recouverte pour rester chaude et moelleuse / Garnitures traditionnelles: pomme de terre, haricots, couenne de porc frite pressée, adobo / Aussi appelés: tacos suants / Taco de ragoût: plat mijoté en cocotte servi dans une tortilla / Ragoûts courants: couenne en sauce verte, pomme de terre au chorizo, lanières de piment à la crème, tinga, picadillo, poulet au mole / Où le goûter (notre liste): Tacos de Canasta Los Especiales (panier) ; Tacos Hola El Güero (plats mijotés en cocotte) ; Taquería El Jarocho (ragoûts)
+
+### faq_mito
+
+**ES:** pregunta: Mito: Los tacos de canasta son tacos fríos. / respuesta: Realidad: La canasta se cubre para conservar el calor y la humedad, y por eso se les llama sudados.
+
+**FR:** pregunta: Mythe : Les tacos de panier sont des tacos froids. / respuesta: Réalité : Le panier est recouvert pour conserver la chaleur et l’humidité, et c’est pourquoi on les appelle suants.
+
+## Pieza: taco_06_carnitas_y_barbacoa
+
+### titulo
+
+**ES:** El cazo y el hoyo: carnitas y barbacoa
+
+**FR:** Le chaudron et la fosse : carnitas et barbacoa
+
+### frase_gancho
+
+**ES:** Hay tacos que no se hacen, se esperan.
+
+**FR:** Il y a des tacos qu’on ne prépare pas, on les attend.
+
+### puente_narrativo
+
+**ES:** Los tacos clásicos ya los conoces. Falta ver lo que se sale del molde.
+
+**FR:** Les tacos classiques, vous les connaissez déjà. Il reste à découvrir ceux qui sortent du moule.
+
+### guion_corto
+
+**ES:** La barbacoa y las carnitas necesitan horas de cocción, y por eso tienen su propio calendario. La barbacoa es carne de borrego, a veces de chivo, envuelta en pencas de maguey y cocida en un horno de tierra. Se acompaña con consomé, el caldo de su cocción. Es un platillo de fin de semana, sobre todo por la mañana. Las carnitas son cerdo cocido lentamente en su propia grasa, dorado por fuera y tierno por dentro. Se sirven con cebolla, cilantro y salsa. La barbacoa se cuece al vapor y las carnitas sumergidas en grasa. En la pantalla tienes los lugares de nuestra lista donde probarlo.
+
+**FR:** La barbacoa et les carnitas demandent des heures de cuisson, et c’est pourquoi elles ont leur propre calendrier. La barbacoa est de la viande de mouton, parfois de chèvre, enveloppée dans des feuilles de maguey et cuite dans un four en terre. Elle s’accompagne de consommé, le bouillon de sa cuisson. C’est un plat du week-end, surtout le matin. Les carnitas sont du porc cuit lentement dans sa propre graisse, doré à l’extérieur et tendre à l’intérieur. On les sert avec de l’oignon, de la coriandre et de la sauce. La barbacoa cuit à la vapeur et les carnitas, immergées dans la graisse. Sur l’écran, vous avez les adresses de notre liste où les goûter.
+
+### guion_largo
+
+**ES:** Hay tacos que se hacen al momento y hay tacos que se esperan. Estos son los segundos. La barbacoa y las carnitas necesitan horas de cocción, y por eso tienen su propio calendario. /  / Empecemos con la barbacoa. Se le llama así a la carne de borrego, a veces de chivo, envuelta en pencas de maguey y cocida en un horno de tierra. La tradición pide cavar un hoyo, encender leña y poner piedras calientes en el fondo. Sobre el fuego se coloca una olla con agua, garbanzos y otros ingredientes, que recibe los jugos de la carne. La carne se envuelve en pencas, se tapa el hoyo y se deja cocer durante muchas horas. Cuando se abre, está tan suave que casi se separa sola del hueso. /  / Esa olla es el origen del consomé, el caldo que acompaña la barbacoa. Se sirve caliente, con garbanzo, cebolla, cilantro y limón. Muchos lo consideran la antesala del taco, y se bebe antes o junto con los tacos. Y el calendario: la barbacoa es un platillo de fin de semana, sobre todo de sábado y domingo por la mañana. Hay lugares que solo abren esos días, así que conviene confirmar antes de ir. /  / Pasemos al cazo. Las carnitas son cerdo cocido lentamente en su propia grasa, en un cazo grande. Quedan tiernas por dentro y doradas por fuera. Las más conocidas son al estilo Michoacán. Se sirven en tacos con cebolla, cilantro y salsa. /  / La diferencia es la cocción. La barbacoa se cuece al vapor, bajo tierra, envuelta en maguey. Las carnitas se cuecen sumergidas en grasa. Las dos requieren paciencia.
+
+**FR:** Il y a des tacos qui se préparent à la minute et des tacos qui s’attendent. Ceux-ci sont les seconds. La barbacoa et les carnitas demandent des heures de cuisson, et c’est pourquoi elles ont leur propre calendrier. /  / Commençons par la barbacoa. On appelle ainsi la viande de mouton, parfois de chèvre, enveloppée dans des feuilles de maguey et cuite dans un four en terre. La tradition veut que l’on creuse une fosse, que l’on allume du bois et que l’on dépose des pierres chaudes au fond. Au-dessus du feu, on place une marmite remplie d’eau, de pois chiches et d’autres ingrédients, qui recueille les jus de la viande. La viande est enveloppée dans les feuilles, on recouvre la fosse et on laisse cuire pendant de longues heures. Quand on l’ouvre, elle est si tendre qu’elle se détache presque toute seule de l’os. /  / Cette marmite est à l’origine du consommé, le bouillon qui accompagne la barbacoa. Il se sert chaud, avec des pois chiches, de l’oignon, de la coriandre et du citron vert. Beaucoup le considèrent comme l’antichambre du taco, et on le boit avant les tacos ou en même temps. Et le calendrier : la barbacoa est un plat du week-end, surtout le samedi et le dimanche matin. Certains établissements n’ouvrent que ces jours-là, il convient donc de confirmer avant d’y aller. /  / Passons au chaudron. Les carnitas sont du porc cuit lentement dans sa propre graisse, dans un grand chaudron. Elles sont tendres à l’intérieur et dorées à l’extérieur. Les plus connues sont celles du style Michoacán. On les sert en tacos avec de l’oignon, de la coriandre et de la sauce. /  / La différence tient à la cuisson. La barbacoa cuit à la vapeur, sous terre, enveloppée de maguey. Les carnitas cuisent immergées dans la graisse. Toutes deux exigent de la patience.
+
+### retos_observacion
+
+**ES:** Pregunta si la barbacoa es de hoyo / Prueba el consomé antes del taco / Fíjate si las tortillas son hechas a mano
+
+**FR:** Demandez si la barbacoa est cuite dans une fosse / Goûtez le consommé avant le taco / Regardez si les tortillas sont faites à la main
+
+### especificaciones
+
+**ES:** Barbacoa: borrego, a veces chivo, envuelto en pencas de maguey y cocido en horno de tierra / Consomé: caldo de la cocción, con garbanzo, cebolla, cilantro y limón / Carnitas: cerdo cocido lentamente en su grasa / Estilo Michoacán: variedad muy conocida de carnitas / Dónde probarlo (nuestra lista): Barbacoa: El Hidalguense (barbacoa de hoyo; fin de semana); Barbacoa Gonzalitos (de res, estilo del norte: es otra tradición, no sustituye a la de borrego). Carnitas: Taquería El Gran Abanico; El Kioskito (estilo Michoacán); Los Panchos (carnitas, fuera del barrio; opcional)
+
+**FR:** Barbacoa: mouton, parfois chèvre, enveloppé dans des feuilles de maguey et cuit dans un four en terre / Consommé: bouillon de cuisson, avec des pois chiches, de l’oignon, de la coriandre et du citron vert / Carnitas: porc cuit lentement dans sa graisse / Style Michoacán: variété très connue de carnitas / Où les goûter (notre liste): Barbacoa : El Hidalguense (barbacoa de fosse ; week-end) ; Barbacoa Gonzalitos (de bœuf, style du nord : c’est une autre tradition, elle ne remplace pas celle de mouton). Carnitas : Taquería El Gran Abanico ; El Kioskito (style Michoacán) ; Los Panchos (carnitas, hors du quartier ; facultatif)
+
+### faq_mito
+
+**ES:** pregunta: Mito: La barbacoa se hace a la parrilla. / respuesta: Realidad: Tradicionalmente se cuece envuelta en maguey, en un horno de tierra, durante muchas horas.
+
+**FR:** pregunta: Mythe : La barbacoa se prépare au gril. / respuesta: Réalité : Traditionnellement, elle cuit enveloppée de maguey, dans un four en terre, pendant de longues heures.
+
+## Pieza: taco_07_fuera_del_molde
+
+### titulo
+
+**ES:** Fuera del molde: el norte, el maíz y los tacos de autor
+
+**FR:** Hors du moule : le nord, le maïs et les tacos d’auteur
+
+### frase_gancho
+
+**ES:** El taco se reinventa sin dejar de ser taco.
+
+**FR:** Le taco se réinvente sans cesser d’être un taco.
+
+### puente_narrativo
+
+**ES:** Ya tienes el mapa de los tipos. Ahora, entra por la taquería.
+
+**FR:** Vous avez maintenant la carte des types. À présent, entrez dans la taquería.
+
+### guion_corto
+
+**ES:** Más allá de los clásicos hay un taco que se reinventa. Del norte llega la taquería regiomontana, con pocas carnes bien trabajadas: trompo, res y chicharrón, en tortilla de maíz o de harina, y las costras. Otra corriente pone el maíz al centro. Se trata de usar maíz criollo y nixtamalizarlo con cuidado, porque la tortilla ya no es el fondo sino la estrella. Y hay tacos de autor, donde un cocinero piensa cada pieza como en un restaurante. Todos siguen siendo tacos. Lo que cambia es el cuidado que se pone en cada pieza. Pide uno de cada familia y compara con calma. En la pantalla tienes los lugares de nuestra lista donde probarlo.
+
+**FR:** Au-delà des classiques, il existe un taco qui se réinvente. Du nord arrive la taquería à la manière de Monterrey, avec peu de viandes, mais bien travaillées : la viande à la broche, le bœuf et la couenne de porc frite, dans une tortilla de maïs ou de farine, et les croûtes. Un autre courant place le maïs au centre. Il s’agit d’utiliser du maïs créole et de le nixtamaliser avec soin, car la tortilla n’est plus le fond, elle est la vedette. Et il y a les tacos d’auteur, où un cuisinier conçoit chaque pièce comme dans un restaurant. Tous restent des tacos. Ce qui change, c’est le soin apporté à chaque pièce. Commandez-en un de chaque famille et comparez tranquillement. Sur l’écran, vous avez les adresses de notre liste où les goûter.
+
+### guion_largo
+
+**ES:** Cuando ya conoces los clásicos, aparece otra pregunta: ¿qué más se puede hacer con una tortilla? La respuesta es mucho, y en la ciudad hay tres corrientes que vale la pena distinguir. /  / La primera viene del norte. Hay taquerías de estilo regiomontano con pocas proteínas bien trabajadas: trompo, res y chicharrón. Se piden en tortilla de maíz, de harina o en tostada, y también en costras. Hay tacos sueltos y combinaciones como la gringa, la campechana y la norteña. Otras casas del norte trabajan la carne asada al carbón con estilo chilango. /  / La segunda corriente pone el maíz en el centro. Hay lugares que empezaron como molino y tortillería, y que recuperan el maíz criollo, el maíz de las variedades locales que durante años perdió terreno frente a la tortilla industrial. Nixtamalizan con cuidado, hacen sus tortillas a mano y construyen el taco a partir de ellas. La tortilla deja de ser el fondo y se vuelve la estrella. /  / La tercera es la de los tacos de autor. Algunos mezclan técnicas de otras cocinas, como los tacos de inspiración asiática. Otros ahúman las carnes. Otros llevan el taco a un menú de varios tiempos, con reservación, y hay un lugar cuyo nombre refiere al código postal de la colonia donde está. La guía Michelin ha reconocido en la ciudad desde puestos de barrio hasta taquerías con estrella. /  / Ninguna de estas corrientes sustituye a las otras. Conviven en la misma ciudad, y conocerlas ayuda a elegir según el antojo.
+
+**FR:** Quand vous connaissez déjà les classiques, une autre question apparaît : que peut-on faire d’autre avec une tortilla ? La réponse, c’est beaucoup de choses, et dans la ville il y a trois courants qui méritent d’être distingués. /  / Le premier vient du nord. Il y a des taquerías de style Monterrey, avec peu de protéines, mais bien travaillées : la viande à la broche, le bœuf et la couenne de porc frite. On les commande dans une tortilla de maïs, de farine ou sur une tostada, et aussi en croûtes. Il y a des tacos à l’unité et des combinaisons comme la gringa, la campechana et la norteña. D’autres maisons du nord travaillent la viande grillée au charbon de bois à la manière de Mexico. /  / Le deuxième courant place le maïs au centre. Certains lieux ont commencé comme moulin et fabrique de tortillas, et remettent à l’honneur le maïs créole, le maïs des variétés locales qui, pendant des années, a perdu du terrain face à la tortilla industrielle. Ils nixtamalisent avec soin, font leurs tortillas à la main et construisent le taco à partir d’elles. La tortilla cesse d’être le fond et devient la vedette. /  / Le troisième est celui des tacos d’auteur. Certains mêlent les techniques d’autres cuisines, comme les tacos d’inspiration asiatique. D’autres fument les viandes. D’autres encore portent le taco dans un menu en plusieurs services, sur réservation, et il y a même un lieu dont le nom renvoie au code postal du quartier où il se trouve. Le guide Michelin a distingué dans la ville aussi bien des étals de quartier que des taquerías étoilées. /  / Aucun de ces courants ne remplace les autres. Ils cohabitent dans la même ville, et les connaître aide à choisir selon l’envie.
+
+### retos_observacion
+
+**ES:** Compara una tortilla de maíz con una de harina / Pregunta qué maíz usan / Pide un taco que no hayas probado en tu vida
+
+**FR:** Comparez une tortilla de maïs avec une tortilla de farine / Demandez quel maïs ils utilisent / Commandez un taco que vous n’avez jamais goûté de votre vie
+
+### especificaciones
+
+**ES:** Estilo regiomontano: trompo, res y chicharrón, en tortilla de maíz, harina o tostada, y costras / Maíz criollo: variedades locales de maíz / Nixtamal: maíz cocido con cal y molido / Taco de autor: taco pensado como plato de restaurante / Dónde probarlo (nuestra lista): Taquería Orinoco (estilo regiomontano); Tacos Los Alexis (carne asada al carbón con estilo chilango); Maizajo (maíz criollo); Cariñito Tacos (inspiración asiática); Tizne Tacomotora (tacos ahumados); El Parnita (combinaciones creativas); La Once Mil (Roma y matriz); Ricos Tacos Toluca (embutidos estilo Toluca); La 89 (birria y quesabirria); La Pezciosa (tacos de pescado y camarón estilo Sonora); Por Siempre Vegana (tacos cien por ciento veganos)
+
+**FR:** Style de Monterrey: viande à la broche, bœuf et couenne de porc frite, dans une tortilla de maïs, de farine ou sur une tostada, et croûtes / Maïs créole: variétés locales de maïs / Nixtamal: maïs cuit avec de la chaux et moulu / Taco d’auteur: taco conçu comme un plat de restaurant / Où le goûter (notre liste): Taquería Orinoco (style Monterrey) ; Tacos Los Alexis (viande grillée au charbon de bois à la manière de Mexico) ; Maizajo (maïs créole) ; Cariñito Tacos (inspiration asiatique) ; Tizne Tacomotora (tacos fumés) ; El Parnita (combinaisons créatives) ; La Once Mil (Roma et maison mère) ; Ricos Tacos Toluca (charcuteries façon Toluca) ; La 89 (birria et quesabirria) ; La Pezciosa (tacos de poisson et de crevette façon Sonora) ; Por Siempre Vegana (tacos cent pour cent végans)
+
+### faq_mito
+
+**ES:** pregunta: Mito: Un taco de autor ya no es un taco. / respuesta: Realidad: Sigue siendo una tortilla que envuelve algo; cambia el cuidado que se pone en cada pieza.
+
+**FR:** pregunta: Mythe : Un taco d’auteur n’est plus un taco. / respuesta: Réalité : Il reste une tortilla qui enveloppe quelque chose ; ce qui change, c’est le soin apporté à chaque pièce.
+
+## Pieza: taco_10_los_alexis
+
+### titulo
+
+**ES:** Tacos Los Alexis
+
+**FR:** Tacos Los Alexis
+
+### frase_gancho
+
+**ES:** Cocina norteña al carbón con acento chilango.
+
+**FR:** Une cuisine du nord du Mexique au charbon de bois, avec l’accent de Mexico.
+
+### guion_corto
+
+**ES:** Aquí la parrilla manda. Es una cocina norteña al carbón con estilo chilango, y lo que se pide es la carne asada, los volcanes y las costras. El local es pequeño y suele haber gente esperando. Lo mejor es llegar con calma, pedir pocos tacos y repetir. Si te gusta la carne con humo, este es un buen primer lugar para entender el estilo del norte dentro de la Roma.
+
+**FR:** Ici, c’est la grille qui commande. C’est une cuisine du nord du Mexique au charbon de bois, dans un style de Mexico, et ce que l’on commande, c’est la viande grillée, les volcans et les croûtes. Le local est petit et il y a souvent du monde qui attend. Le mieux est d’arriver sans se presser, de commander peu de tacos et d’en reprendre. Si vous aimez la viande fumée, c’est une bonne première adresse pour comprendre le style du nord dans le quartier de la Roma.
+
+### especificaciones
+
+**ES:** Qué pedir: carne asada, volcanes, costras / Para quién: callejero clásico / Cómo se come: local chico, suele haber espera / Pago: suelen aceptar tarjeta / Sin carne: tienen sección vegetariana, como el taco de huitlacoche / Días: cierra los lunes / Reconocimiento: Bib Gourmand de la guía Michelin 2026
+
+**FR:** À commander: viande grillée, volcans, croûtes / Pour qui: cuisine de rue classique / Comment on mange: petit local, il y a souvent de l’attente / Paiement: la carte est généralement acceptée / Sans viande: une section végétarienne est proposée, comme le taco au huitlacoche / Jours: fermé le lundi / Distinction: Bib Gourmand du guide Michelin 2026
+
+## Pieza: taco_11_hola_el_guero
+
+### titulo
+
+**ES:** Tacos Hola El Güero
+
+**FR:** Tacos Hola El Güero
+
+### frase_gancho
+
+**ES:** Un guiso distinto en cada taco.
+
+**FR:** Un plat mijoté différent dans chaque taco.
+
+### guion_corto
+
+**ES:** Esta es una parada de guisados. Cada olla trae un guiso distinto, y tú escoges con el dedo. Si vienes por primera vez, pide tres guisos distintos para comparar: uno de chicharrón, uno de papa y uno de pollo. No hace falta pensar mucho, porque la gracia es la variedad. Pide la salsa aparte y pruébala antes de servirte. Es un buen lugar para empezar el recorrido de la Condesa.
+
+**FR:** Ici, c’est une halte pour les plats mijotés. Chaque marmite contient un plat différent, et vous choisissez du doigt. Si vous venez pour la première fois, commandez trois plats différents pour comparer : un de couenne de porc, un de pommes de terre et un de poulet. Inutile de trop réfléchir, car tout le charme est dans la variété. Demandez la sauce à part et goûtez-la avant de vous servir. C’est un bon endroit pour commencer le parcours de la Condesa.
+
+### especificaciones
+
+**ES:** Qué pedir: tres guisados distintos para comparar / Para quién: tranquilo, para empezar / Cómo se come: guisados en cazuela, se pide señalando la olla / Pago: aceptan tarjeta de débito; lleva efectivo por si acaso / Sin carne: hay guisados sin carne, como rajas, quelites, coliflor o nopales; pregunta por la manteca / Días: abre todos los días desde la mañana; el domingo cierra temprano / Reconocimiento: recomendada por la guía Michelin 2026 / Cerca de aquí: audioguías del Castillo de Chapultepec y del Museo Nacional de Antropología
+
+**FR:** Quoi commander: trois plats mijotés différents pour comparer / Pour qui: tranquille, pour commencer / Comment se mange: plats mijotés en casserole ; on commande en désignant la marmite / Paiement: carte de débit acceptée ; prévoyez des espèces au cas où / Sans viande: il y a des plats sans viande, comme les lanières de piment, les herbes sauvages comestibles, le chou-fleur ou les feuilles de cactus ; renseignez-vous sur le saindoux / Jours: ouvert tous les jours dès le matin ; le dimanche, ferme tôt / Distinction: recommandée par le guide Michelin 2026 / À proximité: audioguides du château de Chapultepec et du Musée national d’anthropologie
+
+## Pieza: taco_12_el_jarocho
+
+### titulo
+
+**ES:** Taquería El Jarocho
+
+**FR:** Taquería El Jarocho
+
+### frase_gancho
+
+**ES:** El campechano con frijoles y chicharrón prensado.
+
+**FR:** Le campechano aux haricots et au chicharrón pressé.
+
+### guion_corto
+
+**ES:** El Jarocho es de guisados, y su taco más pedido es el campechano. Lleva frijoles y chicharrón prensado encima. Ya sabes que campechano quiere decir mezclado, así que aquí es una buena oportunidad de probar un taco de varias texturas. Es una taquería familiar de la colonia. Pide uno de campechano y otro de algún guiso del día para comparar. Mira qué ollas hay ese día y deja que el taquero te recomiende.
+
+**FR:** El Jarocho est une adresse de plats mijotés, et son taco le plus commandé est le campechano. Il est garni de haricots et de chicharrón pressé par-dessus. Vous savez déjà que campechano veut dire mélangé, alors voici une belle occasion de goûter un taco aux textures variées. C’est une taquería familiale du quartier. Commandez un campechano et un autre taco avec un plat mijoté du jour pour comparer. Regardez quelles marmites il y a ce jour-là et laissez le taquero vous conseiller.
+
+### especificaciones
+
+**ES:** Qué pedir: campechano con frijoles y chicharrón prensado; guisados del día / Para quién: callejero clásico / Cómo se come: taquería familiar de la colonia / Pago: suelen aceptar tarjeta / Sin carne: pregunta qué guisados hay ese día / Días: abre todos los días desde la mañana / Reconocimiento: Bib Gourmand de la guía Michelin 2026
+
+**FR:** Qué pedir: campechano aux haricots et au chicharrón pressé ; plats mijotés du jour / Para quién: classique de la rue / Cómo se come: taquería familiale du quartier / Pago: elle accepte généralement la carte / Sin carne: demandez quels plats mijotés sont proposés ce jour-là / Días: ouvre tous les jours dès le matin / Reconocimiento: Bib Gourmand du guide Michelin 2026
+
+## Pieza: taco_13_maizajo
+
+### titulo
+
+**ES:** Maizajo
+
+**FR:** Maizajo
+
+### frase_gancho
+
+**ES:** Aquí la tortilla es la estrella.
+
+**FR:** Ici, la tortilla est la vedette.
+
+### guion_corto
+
+**ES:** Maizajo empezó como molino y tortillería, y todo gira alrededor del maíz criollo. Nixtamalizan con cuidado y hacen las tortillas a mano. Abajo está la barra de tacos, donde se come de pie, y arriba hay mesas. Los tacos cambian con el tiempo, así que pregunta qué tienen hoy, y pide uno para fijarte en la tortilla antes que en el relleno. Fíjate en el aroma, en el grosor y en cómo se rompe. Es un buen lugar para entender por qué la tortilla importa.
+
+**FR:** Maizajo a commencé comme moulin et fabrique de tortillas, et tout tourne autour du maïs créole. On y nixtamalise le maïs avec soin et on façonne les tortillas à la main. En bas se trouve le comptoir à tacos, où l’on mange debout, et en haut il y a des tables. Les tacos changent au fil du temps, alors demandez ce qu’ils ont aujourd’hui, et commandez-en un pour observer la tortilla avant la garniture. Soyez attentif à l’arôme, à l’épaisseur et à la façon dont elle se rompt. C’est un bon endroit pour comprendre pourquoi la tortilla compte autant.
+
+### especificaciones
+
+**ES:** Qué pedir: el taco del día, para probar la tortilla; suadero o longaniza; tamal de boda / Para quién: curioso, para entender el maíz / Cómo se come: barra de pie abajo y mesas arriba; a la hora de comida suele haber espera / Pago: suelen aceptar tarjeta / Sin carne: pregunta qué hay ese día / Días: abre todos los días; el domingo cierra más temprano / Reconocimiento: recomendado por la guía Michelin 2026 / Cerca de aquí: audioguías del Castillo de Chapultepec y del Museo Nacional de Antropología
+
+**FR:** À commander: le taco du jour, pour goûter la tortilla ; du bœuf ou de la saucisse ; tamale de mariage / Pour qui: curieux, pour comprendre le maïs / Comment on mange: comptoir debout en bas et tables en haut ; à l’heure du déjeuner, il y a souvent de l’attente / Paiement: carte généralement acceptée / Sans viande: demandez ce qu’il y a ce jour-là / Jours: ouvert tous les jours ; le dimanche, ferme plus tôt / Distinction: recommandé par le Guide Michelin 2026 / À proximité: audioguides du château de Chapultepec et du Musée national d’anthropologie
+
+## Pieza: taco_14_carinito
+
+### titulo
+
+**ES:** Cariñito Tacos
+
+**FR:** Cariñito Tacos
+
+### frase_gancho
+
+**ES:** Recetas del sudeste asiático sobre hoja de maíz.
+
+**FR:** Des recettes d’Asie du Sud-Est servies sur une feuille de maïs.
+
+### guion_corto
+
+**ES:** Aquí el taco se mezcla con ideas del sudeste asiático. La carta es corta y gira alrededor del cerdo. El cantonés lleva tocino de cerdo confitado con salsa hoisin y encurtidos. El siu yuk lleva cerdo asado de piel crujiente, otra salsa y más encurtidos. Los dos van en tortilla de harina y se sirven sobre hojas de maíz secas, en lugar de plato. Pide uno de cada uno y compara. Está en la misma cuadra que Tizne, así que puedes probar las dos.
+
+**FR:** Ici, le taco se mêle à des idées venues d’Asie du Sud-Est. La carte est courte et tourne autour du porc. Le cantonais est garni de poitrine de porc confite, de sauce hoisin et de pickles. Le siu yuk est garni de porc rôti à la peau croustillante, d’une autre sauce et de davantage de pickles. Les deux sont servis dans une tortilla de blé et déposés sur des feuilles de maïs séchées, en guise d’assiette. Commandez-en un de chaque et comparez. L’adresse se trouve dans le même pâté de maisons que Tizne, vous pouvez donc goûter les deux.
+
+### especificaciones
+
+**ES:** Qué pedir: cantonés, siu yuk / Para quién: curioso, sabores del sudeste asiático / Cómo se come: carta corta, casi todo de cerdo; misma cuadra que Tizne / Pago: suelen aceptar tarjeta / Sin carne: taco de berenjena / Días: abre todos los días / Reconocimiento: recomendado por la guía Michelin 2026
+
+**FR:** Quoi commander: cantonais, siu yuk / Pour qui: curieux, saveurs d’Asie du Sud-Est / Comment on le mange: carte courte, presque tout au porc ; même pâté de maisons que Tizne / Paiement: carte bancaire généralement acceptée / Sans viande: taco à l’aubergine / Jours: ouvert tous les jours / Distinction: recommandé par le guide Michelin 2026
+
+## Pieza: taco_15_tizne
+
+### titulo
+
+**ES:** Tizne Tacomotora
+
+**FR:** Tizne Tacomotora
+
+### frase_gancho
+
+**ES:** Tacos pasados por humo de leña en plena Roma.
+
+**FR:** Des tacos passés à la fumée de bois en plein cœur de Roma.
+
+### guion_corto
+
+**ES:** Tizne trabaja los tacos ahumados. La carne pasa por el humo de leña y llega en tacos de pecho de res, de costilla estilo coreano o de panza de cerdo. Hay una opción sin carne, el shawarma de setas. Para cerrar hay un taco de helado. Está en la misma cuadra que Cariñito, en el número veintisiete B, no el veintisiete. Pide uno de pecho de res y uno de costilla, y pregunta qué más hay ese día.
+
+**FR:** Tizne travaille les tacos fumés. La viande passe par la fumée de bois et arrive en tacos de poitrine de bœuf, de travers de porc à la coréenne ou de poitrine de porc. Il y a une option sans viande, le shawarma de pleurotes. Pour finir, il y a un taco de glace. L’adresse se trouve dans le même pâté de maisons que Cariñito, au numéro vingt-sept B, et non au vingt-sept. Commandez un taco de poitrine de bœuf et un de travers de porc, et demandez ce qu’il y a d’autre ce jour-là.
+
+### especificaciones
+
+**ES:** Qué pedir: pecho de res ahumado, costilla estilo coreano, panza de cerdo / Para quién: curioso, tacos ahumados / Cómo se come: misma cuadra que Cariñito; el número es 27-B / Pago: suelen aceptar tarjeta / Sin carne: shawarma de setas / Días: abre todos los días
+
+**FR:** Quoi commander: poitrine de bœuf fumée, travers de porc à la coréenne, poitrine de porc / Pour qui: curieux, tacos fumés / Comment on le mange: même pâté de maisons que Cariñito ; le numéro est le 27-B / Paiement: carte généralement acceptée / Sans viande: shawarma de pleurotes / Jours: ouvert tous les jours
+
+## Pieza: taco_16_los_parados
+
+### titulo
+
+**ES:** Taquería Los Parados
+
+**FR:** Taquería Los Parados
+
+### frase_gancho
+
+**ES:** Sin sillas, con carbón.
+
+**FR:** Sans chaises, au charbon.
+
+### guion_corto
+
+**ES:** Aquí no hay sillas. Hay repisas de metal a la altura del mostrador y carne a las brasas. Es una taquería abierta desde mil novecientos sesenta y cinco. Todo se cocina al momento. Pide el bistec, que sale con un ligero humo de la parrilla, la costilla, delgada y bien hecha, y el pastor, que también es una buena apuesta. Come de pie, a un lado, y reparte la salsa con calma.
+
+**FR:** Ici, il n’y a pas de chaises. Il y a des tablettes en métal à hauteur du comptoir et de la viande cuite à la braise. C’est une taquería ouverte depuis mille neuf cent soixante-cinq. Tout est cuisiné à la minute. Commandez le bistec, qui arrive avec une légère fumée du gril, la côte, fine et bien cuite, et le pastor, qui est aussi un bon choix. Mangez debout, sur le côté, et répartissez la sauce sans vous presser.
+
+### especificaciones
+
+**ES:** Qué pedir: bistec, costilla, pastor / Para quién: callejero clásico / Cómo se come: de pie, en repisas junto al mostrador / Pago: suelen aceptar tarjeta / Sin carne: casi todo es carne / Días: abre todos los días hasta la madrugada / Reconocimiento: recomendada por la guía Michelin 2026
+
+**FR:** Quoi commander: bistec, côte, pastor / Pour qui: classique de la rue / Comment on mange: debout, sur des tablettes près du comptoir / Paiement: carte généralement acceptée / Sans viande: presque tout est à base de viande / Jours: ouverte tous les jours jusqu’au petit matin / Distinction: recommandée par le guide Michelin 2026
+
+## Pieza: taco_17_orinoco
+
+### titulo
+
+**ES:** Taquería Orinoco
+
+**FR:** Taquería Orinoco
+
+### frase_gancho
+
+**ES:** Un taco de Monterrey en plena Roma.
+
+**FR:** Un taco de Monterrey en plein cœur de la Roma.
+
+### guion_corto
+
+**ES:** Orinoco trajo a la ciudad el estilo regiomontano. Su propuesta se limita a tres proteínas: trompo, res y chicharrón norteño. El trompo es el nombre que en Monterrey se le da al pastor. Los tacos se piden en tortilla de maíz, de harina o en tostada, y también en costra. Prueba el de chicharrón norteño, que es el que más se comenta, y el de trompo para comparar con el pastor chilango. Las salsas de la casa merecen una gota antes de servirte. Hay varias sucursales, esta es la de la avenida.
+
+**FR:** Orinoco a apporté dans la ville le style de Monterrey. Sa proposition se limite à trois viandes : trompo, bœuf et chicharrón du Nord. Le trompo est le nom que l’on donne au pastor à Monterrey. Les tacos se commandent en tortilla de maïs, en tortilla de farine ou en galette croustillante, et aussi en croûte. Goûtez celui au chicharrón du Nord, dont on parle le plus, et celui au trompo pour le comparer avec le pastor de Mexico. Les sauces de la maison méritent une goutte avant de vous servir. Il y a plusieurs adresses, celle-ci est celle de l’avenue.
+
+### especificaciones
+
+**ES:** Qué pedir: trompo, chicharrón norteño, res, costras / Para quién: tranquilo, para empezar; salsas más suaves que el promedio / Cómo se come: local cómodo, con mesas / Pago: suelen aceptar tarjeta / Sin carne: casi todo es carne / Días: abre todos los días hasta la madrugada
+
+**FR:** À commander: trompo, chicharrón du Nord, bœuf, croûtes / Pour qui: tranquille, pour débuter ; sauces plus douces que la moyenne / Comment on mange: local confortable, avec des tables / Paiement: acceptent généralement la carte / Sans viande: presque tout contient de la viande / Jours: ouvert tous les jours jusqu’au petit matin
+
+## Pieza: taco_18_el_parnita
+
+### titulo
+
+**ES:** El Parnita
+
+**FR:** El Parnita
+
+### frase_gancho
+
+**ES:** Antojería de barrio para comer tacos con calma.
+
+**FR:** Une antojería de quartier pour déguster des tacos sans se presser.
+
+### guion_corto
+
+**ES:** El Parnita es una antojería de la Roma, de ambiente animado, donde la gente se sienta a comer sin prisa. Su taco más conocido es el viajero, de lomo y pierna de cerdo, con cebolla morada o aguacate. Otro que se pide mucho es el carmelita, de camarón empanizado con lechuga y salsa costeña. Pide uno de cada uno y pregunta por las sugerencias del día.
+
+**FR:** El Parnita est une antojería de la Roma, à l’ambiance animée, où l’on s’assoit pour manger sans hâte. Son taco le plus connu est le viajero, garni de longe et de jambon de porc, avec de l’oignon rouge ou de l’avocat. Un autre est très souvent commandé : le carmelita, aux crevettes panées, avec de la laitue et une sauce costeña. Commandez-en un de chaque et demandez les suggestions du jour.
+
+### especificaciones
+
+**ES:** Qué pedir: taco viajero, taco carmelita, sugerencias del día / Para quién: tranquilo, para comer sentado / Cómo se come: antojería con mesas / Pago: suelen aceptar tarjeta / Sin carne: el carmelita es de camarón / Días: abre todos los días; el domingo cierra temprano / Ojo con la entrada: comparte el número 84 con Expendio de Maíz y Páramo; busca la de El Parnita
+
+**FR:** Qué pedir: taco viajero, taco carmelita, suggestions du jour / Para quién: tranquille, pour manger assis / Cómo se come: antojería avec des tables / Pago: la carte bancaire est généralement acceptée / Sin carne: le carmelita est aux crevettes / Días: ouvert tous les jours ; le dimanche, il ferme tôt / Ojo con la entrada: partage le numéro 84 avec Expendio de Maíz et Páramo ; cherchez l’entrée d’El Parnita
+
+## Pieza: taco_19_la_once_mil_roma
+
+### titulo
+
+**ES:** La Once Mil (Roma)
+
+**FR:** La Once Mil (Roma)
+
+### frase_gancho
+
+**ES:** Tacos de alta cocina con estrella en la matriz.
+
+**FR:** Des tacos de haute cuisine avec une étoile au siège historique.
+
+### guion_corto
+
+**ES:** La Once Mil lleva el taco a otro nivel de cuidado. Su nombre refiere al código postal de la colonia Lomas, donde está la matriz, la única taquería con estrella Michelin de la ciudad según la guía. Esta sucursal de la Roma permite probar su propuesta sin ir tan lejos. Es un lugar de precio más alto que un puesto. Pide el taco de la casa y compáralo con uno de puesto. La diferencia está en el detalle.
+
+**FR:** La Once Mil porte le taco à un autre niveau de soin. Son nom renvoie au code postal du quartier de Lomas, où se trouve le siège, la seule taquería étoilée au Guide Michelin de la ville selon le guide. Cette succursale de la Roma permet de goûter sa proposition sans aller aussi loin. C’est un endroit plus cher qu’un stand de rue. Commandez le taco de la maison et comparez-le avec celui d’un stand. La différence se niche dans le détail.
+
+### especificaciones
+
+**ES:** Qué pedir: el taco de la casa / Para quién: curioso, taco de lujo / Cómo se come: en fin de semana la espera puede ser larga / Pago: suelen aceptar tarjeta / Sin carne: pregunta si hay opción ese día / Días: abre todos los días / Reconocimiento: la estrella Michelin 2026 es de la matriz, en Lomas de Chapultepec; esta es la sucursal de la Roma
+
+**FR:** À commander: le taco de la maison / Pour qui: curieux, taco de luxe / Comment se déguste: le week-end, l’attente peut être longue / Paiement: la carte bancaire est généralement acceptée / Sans viande: demandez s’il y a une option ce jour-là / Jours: ouvert tous les jours / Distinction: l’étoile Michelin 2026 revient au siège, à Lomas de Chapultepec ; ceci est la succursale de la Roma
+
+## Pieza: taco_20_el_hidalguense
+
+### titulo
+
+**ES:** El Hidalguense
+
+**FR:** El Hidalguense
+
+### frase_gancho
+
+**ES:** Barbacoa de hoyo, con la tradición de Hidalgo.
+
+**FR:** Barbacoa de hoyo, avec la tradition de Hidalgo.
+
+### guion_corto
+
+**ES:** El Hidalguense es el lugar de la barbacoa de hoyo al estilo Hidalgo. La carne de borrego se cuece envuelta en pencas de maguey, en un horno de tierra, durante muchas horas. Se come con consomé y tortillas calientes. Pregunta antes de ir qué días tienen barbacoa. Pide la barbacoa y deja que te recomienden el consomé. No es un taco de paso: es una comida de sobremesa.
+
+**FR:** El Hidalguense est l’adresse de la barbacoa de hoyo à la façon de Hidalgo. La viande de mouton cuit enveloppée dans des feuilles de maguey, dans un four en terre, pendant de longues heures. On la mange avec du bouillon et des tortillas chaudes. Renseignez-vous avant d’y aller sur les jours où ils servent la barbacoa. Commandez la barbacoa et laissez-vous conseiller pour le bouillon. Ce n’est pas un taco avalé en passant : c’est un repas où l’on s’attarde à table.
+
+### especificaciones
+
+**ES:** Qué pedir: barbacoa de hoyo con consomé / Para quién: callejero clásico, de sobremesa / Cómo se come: comida con calma, no taco de paso / Pago: suelen aceptar tarjeta / Sin carne: no / Días: solo de viernes a domingo; llega temprano, se acaba
+
+**FR:** À commander: barbacoa de hoyo avec bouillon / Pour qui: classique de la cuisine de rue, pour s’attarder à table / Comment la manger: un repas tranquille, pas un taco avalé en passant / Paiement: carte généralement acceptée / Sans viande: non / Jours: uniquement du vendredi au dimanche ; arrivez tôt, il n’y en a plus ensuite
+
+## Pieza: taco_21_barbacoa_gonzalitos
+
+### titulo
+
+**ES:** Barbacoa Gonzalitos
+
+**FR:** Barbacoa Gonzalitos
+
+### frase_gancho
+
+**ES:** Otra barbacoa: la de res del norte.
+
+**FR:** Une autre barbacoa : celle de bœuf du Nord.
+
+### guion_corto
+
+**ES:** Gonzalitos hace barbacoa de res al estilo regiomontano, que no es la de borrego de Hidalgo. Se parece más a la tradición del norte. Puedes pedirla en tortilla de maíz o de harina, y hay quien la pide dorada. Es una buena comparación si ya probaste la de hoyo: la carne es otra y el sabor también. Pregunta qué tienen ese día y pide un taco de cada textura.
+
+**FR:** Gonzalitos prépare une barbacoa de bœuf à la façon de Monterrey, qui n’est pas celle de mouton de Hidalgo. Elle se rapproche davantage de la tradition du Nord. Vous pouvez la commander dans une tortilla de maïs ou de farine, et certains la demandent dorée. C’est une bonne comparaison si vous avez déjà goûté celle cuite en fosse : la viande est différente, et le goût aussi. Demandez ce qu’ils ont ce jour-là et commandez un taco de chaque texture.
+
+### especificaciones
+
+**ES:** Qué pedir: barbacoa de res, en tortilla de maíz o de harina / Para quién: curioso, para comparar con la barbacoa de borrego / Cómo se come: es barbacoa de res al estilo del norte; no sustituye a la de borrego de El Hidalguense / Pago: suelen aceptar tarjeta / Sin carne: no / Días: cierra los lunes / Reconocimiento: recomendada por la guía Michelin 2026
+
+**FR:** Qué pedir: barbacoa de bœuf, dans une tortilla de maïs ou de farine / Para quién: pour les curieux, afin de comparer avec la barbacoa de mouton / Cómo se come: c’est une barbacoa de bœuf à la façon du Nord ; elle ne remplace pas celle de mouton de El Hidalguense / Pago: la carte bancaire est généralement acceptée / Sin carne: non / Días: fermé le lundi / Reconocimiento: recommandée par le guide Michelin 2026
+
+## Pieza: taco_22_el_kioskito
+
+### titulo
+
+**ES:** El Kioskito
+
+**FR:** El Kioskito
+
+### frase_gancho
+
+**ES:** Carnitas estilo Michoacán en plena Roma.
+
+**FR:** Des carnitas façon Michoacán en plein cœur de la Roma.
+
+### guion_corto
+
+**ES:** El Kioskito sirve carnitas estilo Michoacán, y también ofrece desayunos. Las carnitas son cerdo cocido lentamente en su propia grasa, doradas por fuera y tiernas por dentro. Se piden en taco con cebolla, cilantro y salsa. Pide tacos de carnitas y fíjate en el equilibrio entre carne y grasa. Si quieres variar, prueba un platillo de desayuno. Es una buena parada para quien busca carnitas sin salir de la colonia.
+
+**FR:** El Kioskito sert des carnitas façon Michoacán, et propose aussi des petits-déjeuners. Les carnitas sont du porc cuit lentement dans sa propre graisse, doré à l’extérieur et tendre à l’intérieur. On les commande en taco avec de l’oignon, de la coriandre et de la sauce. Commandez des tacos de carnitas et remarquez l’équilibre entre la viande et la graisse. Si vous voulez varier, essayez un plat de petit-déjeuner. C’est une bonne étape pour qui cherche des carnitas sans quitter le quartier.
+
+### especificaciones
+
+**ES:** Qué pedir: carnitas estilo Michoacán; platillos de desayuno / Para quién: tranquilo, opción familiar para ir con niños / Cómo se come: restaurante con mesas / Pago: suelen aceptar tarjeta / Sin carne: pregunta en los desayunos / Días: abre todos los días de 9 am a 9 pm; el domingo cierra a las 8 pm / Cerca de aquí: audioguías del Castillo de Chapultepec y del Museo Nacional de Antropología
+
+**FR:** À commander: carnitas façon Michoacán ; plats de petit-déjeuner / Pour qui: tranquille, option familiale pour venir avec des enfants / Comment on mange: restaurant avec tables / Paiement: acceptent généralement la carte bancaire / Sans viande: demandez pour les petits-déjeuners / Jours: ouvert tous les jours de 9 h à 21 h ; le dimanche, fermeture à 20 h / À proximité: audioguides du château de Chapultepec et du Musée national d’anthropologie
+
+> Aviso: no encuentro estos números del español: 8
+
+## Pieza: taco_23_los_panchos
+
+### titulo
+
+**ES:** Los Panchos
+
+**FR:** Los Panchos
+
+### frase_gancho
+
+**ES:** Carnitas michoacanas, fuera del barrio.
+
+**FR:** Carnitas michoacanes, hors du quartier.
+
+### guion_corto
+
+**ES:** Los Panchos es un restaurante de carnitas michoacanas con décadas en Anzures. Queda fuera de la Roma y la Condesa, pero sirve como parada si vas por el rumbo de Chapultepec. Las carnitas son cerdo cocido en su propia grasa. Aquí se piden de maciza, de cuerito o de buche, o surtidas para probar de todo. El campechano mezcla costilla con cuerito y chicharrón. Pide una surtida y fíjate en cada textura.
+
+**FR:** Los Panchos est un restaurant de carnitas michoacanes installé depuis des décennies à Anzures. Il se trouve en dehors de la Roma et de la Condesa, mais il fait une bonne halte si vous passez du côté de Chapultepec. Les carnitas, c’est du porc cuit dans sa propre graisse. Ici, on les commande en maciza, en cuerito ou en buche, ou bien assorties pour goûter à tout. Le campechano mêle de la côte, du cuerito et du chicharrón. Commandez une assiette assortie et prêtez attention à chaque texture.
+
+### especificaciones
+
+**ES:** Qué pedir: maciza, cuerito, buche, surtida, campechano / Para quién: tranquilo, para comer sentado / Cómo se come: restaurante con mesas / Pago: suelen aceptar tarjeta / Sin carne: quesadillas de flor de calabaza y de hongos / Días: abre todos los días de 9 am a 10 pm / Cerca de aquí: audioguías del Castillo de Chapultepec y del Museo Nacional de Antropología
+
+**FR:** Ce qu’il faut commander: maciza, cuerito, buche, assortiment, campechano / Pour qui: ambiance tranquille, pour manger assis / Comment on mange: restaurant avec tables / Paiement: carte bancaire généralement acceptée / Sans viande: quesadillas à la fleur de courgette et aux champignons / Jours: ouvert tous les jours de 9 h à 22 h / Près d’ici: audioguides du château de Chapultepec et du Musée national d’anthropologie
+
+> Aviso: no encuentro estos números del español: 10
+
+## Pieza: taco_24_el_califa_de_leon
+
+### titulo
+
+**ES:** Taquería El Califa de León
+
+**FR:** Taquería El Califa de León
+
+### frase_gancho
+
+**ES:** La primera taquería con estrella Michelin.
+
+**FR:** La première taquería à avoir décroché une étoile Michelin.
+
+### guion_corto
+
+**ES:** El Califa de León fue la primera taquería en recibir una estrella de la guía Michelin. En dos mil veintiséis la perdió, pero la guía lo sigue recomendando. Su taco más conocido es la gaonera, un filete de res cortado fino, sellado al momento y sazonado solo con sal y limón. Hay espacio para pocas personas de pie en la barra, así que puede haber espera. Si es tu primera vez, pide la gaonera y un taco más para compararla. Comérlos aquí es entender por qué la gente cruza la ciudad por un taco.
+
+**FR:** El Califa de León a été la première taquería à recevoir une étoile du guide Michelin. En deux mille vingt-six, elle l’a perdue, mais le guide continue de la recommander. Son taco le plus célèbre est la gaonera, un filet de bœuf coupé fin, saisi à la minute et assaisonné seulement de sel et de citron vert. Il y a de la place pour peu de personnes debout au comptoir, aussi il peut y avoir de l’attente. Si c’est votre première fois, commandez la gaonera et un autre taco pour la comparer. Les déguster ici, c’est comprendre pourquoi les gens traversent la ville pour un taco.
+
+### especificaciones
+
+**ES:** Qué pedir: gaonera; chuleta y costilla / Para quién: callejero clásico / Cómo se come: de pie en la barra; suele haber fila / Pago: solo efectivo / Sin carne: no / Días: abre todos los días hasta la madrugada / Reconocimiento: perdió la estrella en 2026; sigue recomendada por la guía Michelin
+
+**FR:** Qué pedir: gaonera ; côtelette et travers / Para quién: classique de la street food / Cómo se come: debout au comptoir ; il y a souvent la queue / Pago: espèces uniquement / Sin carne: non / Días: ouvert tous les jours jusque tard dans la nuit / Reconocimiento: a perdu son étoile en 2026 ; toujours recommandée par le guide Michelin
+
+## Pieza: taco_25_los_cocuyos
+
+### titulo
+
+**ES:** Los Cocuyos
+
+**FR:** Los Cocuyos
+
+### frase_gancho
+
+**ES:** El suadero del Centro.
+
+**FR:** Le suadero du Centre.
+
+### guion_corto
+
+**ES:** Los Cocuyos está en el Centro y es una de las taquerías más reconocidas de la ciudad. Aquí lo que se pide es el suadero, la cabeza y el campechano, que mezcla carnes. Es un lugar chico, de puesto, donde se come de pie o en la banqueta. Si es tu primera vez, pide uno de suadero y uno de cabeza, y toma tu tiempo con la salsa. Puedes combinarlo con una caminata por el Centro.
+
+**FR:** Los Cocuyos se trouve dans le Centre et c’est l’une des taquerías les plus réputées de la ville. Ici, on commande le suadero, la tête et le campechano, qui mélange plusieurs viandes. C’est un petit endroit, un simple stand, où l’on mange debout ou sur le trottoir. Si c’est votre première fois, commandez un taco de suadero et un de tête, et prenez votre temps avec la sauce. Vous pouvez le combiner avec une promenade dans le Centre.
+
+### especificaciones
+
+**ES:** Qué pedir: suadero, cabeza, campechano / Para quién: aventurero: puesto de calle y vísceras / Cómo se come: de pie o en la banqueta / Pago: suelen aceptar tarjeta, pero lleva efectivo por si acaso / Sin carne: no / Días: abre las veinticuatro horas, todos los días / Reconocimiento: Bib Gourmand de la guía Michelin 2026 / Cerca de aquí: audioguías del Centro Histórico y de Templo Mayor y Catedral
+
+**FR:** Qué pedir: suadero, tête, campechano / Para quién: aventuriers : stand de rue et abats / Cómo se come: debout ou sur le trottoir / Pago: la carte est généralement acceptée, mais prenez des espèces au cas où / Sin carne: non / Días: ouvert vingt-quatre heures sur vingt-quatre, tous les jours / Reconocimiento: Bib Gourmand du guide Michelin 2026 / Cerca de aquí: audioguides du Centre historique et du Templo Mayor et de la Cathédrale
+
+## Pieza: taco_26_los_especiales
+
+### titulo
+
+**ES:** Tacos de Canasta Los Especiales
+
+**FR:** Tacos de canasta Los Especiales
+
+### frase_gancho
+
+**ES:** Canasta en una calle peatonal.
+
+**FR:** Un panier dans une rue piétonne.
+
+### guion_corto
+
+**ES:** Los Especiales es una parada de tacos de canasta en el Centro. Son tortillas rellenas de guisos sencillos, bañadas en aceite y guardadas en una canasta cubierta. Se pagan primero y se canjean por fichas. Pide de papa, de frijol y de chicharrón, y compáralos. Se sirven con chiles en vinagre y guacamole. Es una buena forma de empezar un recorrido por el Centro.
+
+**FR:** Los Especiales est un stand de tacos de canasta dans le Centre. Ce sont des tortillas garnies de préparations mijotées toutes simples, trempées dans l’huile et conservées dans un panier couvert. On paie d’abord, puis on échange son ticket contre des jetons. Commandez-en à la pomme de terre, aux haricots et au chicharrón, et comparez-les. Ils se servent avec des piments au vinaigre et du guacamole. C’est une très bonne façon de commencer une promenade dans le Centre.
+
+### especificaciones
+
+**ES:** Qué pedir: tacos de canasta de papa, frijol y chicharrón; chiles en vinagre / Para quién: callejero clásico, de mañana / Cómo se come: se paga primero en caja y te dan fichas / Pago: solo efectivo / Sin carne: de papa y de frijol; pregunta por la manteca / Días: abre todos los días; los tacos se acaban hacia la noche / Reconocimiento: recomendada por la guía Michelin 2026 / Cerca de aquí: audioguías del Centro Histórico y de Templo Mayor y Catedral
+
+**FR:** Qué pedir: tacos de canasta à la pomme de terre, aux haricots et au chicharrón ; piments au vinaigre / Para quién: classique de la cuisine de rue, le matin / Cómo se come: on paie d’abord à la caisse et on vous remet des jetons / Pago: espèces uniquement / Sin carne: à la pomme de terre et aux haricots ; renseignez-vous sur la graisse de porc / Días: ouvert tous les jours ; les tacos sont épuisés vers le soir / Reconocimiento: recommandée par le guide Michelin 2026 / Cerca de aquí: audioguides du Centre historique et du Templo Mayor et de la Cathédrale
+
+## Pieza: taco_27_ricos_tacos_toluca
+
+### titulo
+
+**ES:** Ricos Tacos Toluca
+
+**FR:** Ricos Tacos Toluca
+
+### frase_gancho
+
+**ES:** Chorizo verde, obispo y embutidos al estilo de Toluca.
+
+**FR:** Chorizo vert, obispo et charcuteries à la façon de Toluca.
+
+### guion_corto
+
+**ES:** Ricos Tacos Toluca trabaja los embutidos al estilo de Toluca. Hay chorizo verde, chorizo rojo, longaniza, obispo, cecina y queso de puerco. El obispo es una longaniza gruesa de cerdo, ligeramente dorada. Los tacos llevan papas fritas y cebollitas asadas, con salsas. Es un local chico, con pocos bancos, y muchos comen de pie. Pide uno de chorizo verde y uno de obispo, y prueba la salsa poco a poco. Queda cerca del mercado de San Juan.
+
+**FR:** Ricos Tacos Toluca travaille les charcuteries à la façon de Toluca. Il y a du chorizo vert, du chorizo rouge, de la longaniza, de l’obispo, de la cecina et du fromage de porc. L’obispo est une grosse longaniza de porc, légèrement dorée. Les tacos sont garnis de pommes de terre frites et de petits oignons grillés, avec des sauces. C’est un petit local, avec peu de tabourets, et beaucoup de gens mangent debout. Commandez un taco au chorizo vert et un à l’obispo, et goûtez la sauce petit à petit. L’adresse se trouve près du marché de San Juan.
+
+### especificaciones
+
+**ES:** Qué pedir: chorizo verde, obispo, cecina, chorizo rojo / Para quién: callejero clásico / Cómo se come: local chico, pocos bancos, muchos comen de pie / Pago: aceptan tarjeta de débito; lleva efectivo por si acaso / Sin carne: no / Días: abre de día; cierra los domingos / Reconocimiento: recomendado por la guía Michelin 2026 / Cerca de aquí: audioguías del Centro Histórico y de Templo Mayor y Catedral
+
+**FR:** Qué pedir: chorizo vert, obispo, cecina, chorizo rouge / Para quién: classique de la cuisine de rue / Cómo se come: petit local, peu de tabourets, beaucoup de gens mangent debout / Pago: carte de débit acceptée ; emportez des espèces par précaution / Sin carne: non / Días: ouvert en journée ; fermé le dimanche / Reconocimiento: recommandé par le guide Michelin 2026 / Cerca de aquí: audioguides du Centre historique et du Templo Mayor et de la Cathédrale
+
+## Pieza: taco_28_el_gran_abanico
+
+### titulo
+
+**ES:** Taquería El Gran Abanico
+
+**FR:** Taquería El Gran Abanico
+
+### frase_gancho
+
+**ES:** Carnitas sobre doble tortilla.
+
+**FR:** Des carnitas sur une double tortilla.
+
+### guion_corto
+
+**ES:** El Gran Abanico es una taquería de barrio. Lo que se pide son las carnitas, apiladas sobre una doble tortilla de maíz suave, con salsa roja y verde. También hay costilla de res, tierna y con hueso. Las porciones son generosas y la fila avanza rápido. Pide una carnita surtida y una costilla, y toma tiempo para elegir la salsa. Es una parada con ambiente de barrio.
+
+**FR:** El Gran Abanico est une taquería de quartier. Ce que l’on commande, ce sont les carnitas, empilées sur une double tortilla de maïs moelleuse, avec de la sauce rouge et de la verte. Il y a aussi de la côte de bœuf, tendre et avec l’os. Les portions sont généreuses et la file avance vite. Commandez une assiette de carnitas assorties et une côte, et prenez le temps de choisir votre sauce. C’est une halte à l’ambiance de quartier.
+
+### especificaciones
+
+**ES:** Qué pedir: carnitas surtidas, costilla de res / Para quién: callejero clásico / Cómo se come: taquería de barrio, la fila avanza rápido / Pago: solo efectivo / Sin carne: no / Días: abre de día y cierra temprano / Reconocimiento: recomendada por la guía Michelin 2026
+
+**FR:** Qué pedir: carnitas assorties, côte de bœuf / Para quién: street food Classique / Cómo se come: taquería de quartier, la file avance vite / Pago: espèces uniquement / Sin carne: non / Días: ouvre en journée et ferme tôt / Reconocimiento: recommandée par le guide Michelin 2026
+
+## Pieza: taco_29_el_paisa
+
+### titulo
+
+**ES:** Taquería El Paisa
+
+**FR:** Taquería El Paisa
+
+### frase_gancho
+
+**ES:** Un puesto de lámina en una esquina.
+
+**FR:** Un stand en tôle à un coin de rue.
+
+### guion_corto
+
+**ES:** El Paisa es un puesto de lámina en una esquina de San Rafael que funciona como una máquina bien aceitada. Todos vienen por el suadero, y el pastor también vale la pena. Los tacos son pequeños, así que lo normal es pedir tres o cuatro por persona. Aquí primero se paga y después se disfruta. La gente come donde puede: en la banqueta, recargada en un muro o sobre el cofre de un coche.
+
+**FR:** El Paisa est un stand en tôle, à un coin de rue de San Rafael, qui fonctionne comme une machine bien huilée. Tout le monde vient pour le suadero, et le pastor mérite lui aussi le détour. Les tacos sont petits, alors le plus courant est d’en commander trois ou quatre par personne. Ici, on paie d’abord et on se régale ensuite. Les gens mangent où ils peuvent : sur le trottoir, adossés à un mur ou sur le capot d’une voiture.
+
+### especificaciones
+
+**ES:** Qué pedir: suadero, pastor / Para quién: aventurero: puesto de calle / Cómo se come: se paga primero; se come de pie o en la banqueta / Pago: mejor lleva efectivo / Sin carne: no / Días: entre semana solo abre en la noche; sábado y domingo desde la mañana / Reconocimiento: recomendada por la guía Michelin 2026
+
+**FR:** À commander: suadero, pastor / Pour qui: aventurier : stand de rue / Comment on mange: on paie d’abord ; on mange debout ou sur le trottoir / Paiement: mieux vaut prévoir des espèces / Sans viande: non / Jours: en semaine, ouvert uniquement le soir ; le samedi et le dimanche, dès le matin / Distinction: recommandée par le guide Michelin 2026
+
+## Pieza: taco_30_el_vilsito
+
+### titulo
+
+**ES:** El Vilsito
+
+**FR:** El Vilsito
+
+### frase_gancho
+
+**ES:** Taller mecánico de día, taquería de noche.
+
+**FR:** Garage le jour, taquería la nuit.
+
+### guion_corto
+
+**ES:** El Vilsito es una taquería que comparte local con un taller mecánico. Lo que se pide es el pastor, en taco, en gringa o en torta. El trompo gira a la vista y puedes ver cómo cae la piña. No esperes un lugar cómodo: el atractivo son los tacos y el servicio rápido. Pide dos de pastor y una gringa, y compáralos. Es una de las paradas más reconocidas para entender el pastor.
+
+**FR:** El Vilsito est une taquería qui partage son local avec un garage. Ce que l’on commande, c’est le pastor, en taco, en gringa ou en torta. Le trompo tourne à la vue de tous et vous pouvez voir tomber l’ananas. Ne vous attendez pas à un endroit confortable : l’attrait, ce sont les tacos et le service rapide. Commandez deux pastor et une gringa, et comparez-les. C’est l’une des adresses les plus réputées pour comprendre le pastor.
+
+### especificaciones
+
+**ES:** Qué pedir: pastor en taco, gringa o torta / Para quién: callejero clásico / Cómo se come: de pie; de día el local es un taller mecánico / Pago: suelen aceptar tarjeta / Sin carne: no / Días: abre todos los días; el ambiente del trompo es de noche / Reconocimiento: Bib Gourmand de la guía Michelin 2026
+
+**FR:** Qué pedir: pastor en taco, gringa ou torta / Para quién: classique de la cuisine de rue / Cómo se come: debout ; en journée, le local est un garage / Pago: la carte bancaire est généralement acceptée / Sin carne: non / Días: ouvert tous les jours ; l’ambiance du trompo est celle de la nuit / Reconocimiento: Bib Gourmand du guide Michelin 2026
+
+## Pieza: taco_32_la_89
+
+### titulo
+
+**ES:** La 89
+
+**FR:** La 89
+
+### frase_gancho
+
+**ES:** Birria, quesabirria y carne asada, todo hecho al momento.
+
+**FR:** Birria, quesabirria et carne asada, tout préparé à la minute.
+
+### guion_corto
+
+**ES:** La 89 es un local sencillo y muy iluminado de la Roma, con bancos de plástico y mesas de metal. Aquí se viene por la birria y por la carne asada. La birria es carne guisada despacio en un caldo de chiles secos. La quesabirria la lleva en una tortilla dorada con queso fundido, y se acompaña con el consomé, el caldo de la birria, para mojar cada mordida. Todo se prepara al momento. Pide una quesabirria con su consomé y un taco de asada para comparar. Las tortas también tienen fama.
+
+**FR:** La 89 est un local simple et très lumineux de la Roma, avec des tabourets en plastique et des tables en métal. On y vient pour la birria et pour la carne asada. La birria est une viande mijotée lentement dans un bouillon de piments secs. La quesabirria la sert dans une tortilla dorée au fromage fondu, et elle s’accompagne du consomé, le bouillon de la birria, pour tremper chaque bouchée. Tout est préparé à la minute. Commandez une quesabirria avec son consomé et un taco de asada pour comparer. Les tortas ont aussi bonne réputation.
+
+### especificaciones
+
+**ES:** Qué pedir: quesabirria con consomé, taco de carne asada, torta / Para quién: tranquilo, para empezar / Cómo se come: local sencillo, con bancos y mesas / Pago: suelen aceptar tarjeta / Sin carne: no / Días: abre todos los días, también los lunes / Reconocimiento: Bib Gourmand de la guía Michelin 2026
+
+**FR:** Qué pedir: quesabirria avec consomé, taco de carne asada, torta / Para quién: tranquille, pour débuter / Cómo se come: local simple, avec des tabourets et des tables / Pago: la carte bancaire est généralement acceptée / Sin carne: non / Días: ouvert tous les jours, y compris le lundi / Reconocimiento: Bib Gourmand du guide Michelin 2026
+
+## Pieza: taco_33_el_pescadito
+
+### titulo
+
+**ES:** La Pezciosa
+
+**FR:** La Pezciosa
+
+### frase_gancho
+
+**ES:** Tacos de pescado y camarón al estilo de Sonora, con barra libre de salsas.
+
+**FR:** Tacos de poisson et de crevette façon Sonora, avec bar à sauces à volonté.
+
+### guion_corto
+
+**ES:** La Pezciosa trae a la Condesa los tacos de mar al estilo de Sonora. El pescado y el camarón se capean, es decir, se fríen cubiertos de una masa ligera y crujiente. También hay marlín. De los más pedidos es el chile relleno, capeado y dentro de una tortilla. Después tú terminas tu taco en la barra de salsas y verduras. Es un local sencillo y económico, ideal si no comes cerdo ni res. Pide uno de pescado y uno de chile relleno.
+
+**FR:** La Pezciosa apporte à la Condesa les tacos de la mer façon Sonora. Le poisson et la crevette sont enrobés de pâte, c’est-à-dire frits dans une pâte légère et croustillante. Il y a aussi du marlin. Parmi les plus commandés, on trouve le piment farci, enrobé de pâte et servi dans une tortilla. Ensuite, vous terminez votre taco au bar à sauces et à légumes. C’est une adresse simple et économique, idéale si vous ne mangez ni porc ni bœuf. Commandez un taco au poisson et un au piment farci.
+
+### especificaciones
+
+**ES:** Qué pedir: taco de pescado capeado, chile relleno, camarón, marlín, atún; para beber, agua de cebada / Para quién: tranquilo, para empezar; ideal si no comes cerdo ni res / Cómo se come: local sencillo; tú pones las salsas y verduras en la barra / Pago: suelen aceptar tarjeta / Sin carne: pescado y mariscos / Días: abre de día, todos los días / Cerca de aquí: audioguías del Castillo de Chapultepec y del Museo Nacional de Antropología
+
+**FR:** À commander: taco de poisson en pâte, piment farci, crevette, marlin, thon ; pour boire, eau d’orge / Pour qui: tranquille, pour commencer ; idéal si vous ne mangez ni porc ni bœuf / Comment on mange: adresse simple ; vous ajoutez vous-même les sauces et les légumes au bar / Paiement: acceptent généralement la carte / Sans viande: poisson et fruits de mer / Jours: ouvert en journée, tous les jours / À proximité: audioguides du château de Chapultepec et du Musée national d’anthropologie
+
+## Pieza: taco_34_por_siempre_vegana
+
+### titulo
+
+**ES:** Por Siempre Vegana
+
+**FR:** Por Siempre Vegana
+
+### frase_gancho
+
+**ES:** Pastor, milanesa y chorizo, todos hechos de plantas.
+
+**FR:** Pastor, milanesa et chorizo, tous faits à base de plantes.
+
+### guion_corto
+
+**ES:** Por Siempre Vegana es una taquería cien por ciento vegana, con alma de puesto callejero. Empezó como un puesto de lámina en la esquina de Manzanillo y Chiapas, que sigue abierto por las tardes. En su local de la calle Coahuila hay mesas y un trompo de pastor vegano, hecho a base de trigo. También hay tacos de soya y de setas, y queso vegano si lo quieres. Pide un pastor y una milanesa de trigo, y compáralos con los de carne que ya probaste.
+
+**FR:** Por Siempre Vegana est une taquería cent pour cent végane, avec l’âme d’un stand de rue. Elle a commencé comme un stand en tôle à l’angle des rues Manzanillo et Chiapas, qui reste ouvert en fin de journée. Dans son local de la rue Coahuila, il y a des tables et une broche de pastor végane, préparée à base de blé. Il y a aussi des tacos au soja et aux pleurotes, et du fromage végane si vous le souhaitez. Commandez un pastor et une milanesa de blé, et comparez-les avec ceux à la viande que vous avez déjà goûtés.
+
+### especificaciones
+
+**ES:** Qué pedir: pastor vegano, milanesa de trigo, tacos de setas / Para quién: tranquilo; ideal si eres vegano o vegetariano / Cómo se come: local con mesas en Coahuila 169; puesto de calle en Manzanillo esquina con Chiapas / Pago: aceptan tarjeta de débito; lleva efectivo por si acaso / Sin carne: todo es vegano / Días: el local abre todos los días; el puesto, de lunes a sábado por la tarde
+
+**FR:** Qué pedir: pastor végane, milanesa de blé, tacos aux pleurotes / Para quién: ambiance tranquille ; idéal si vous êtes végane ou végétarien / Cómo se come: local avec tables au 169, rue Coahuila ; stand de rue à l’angle des rues Manzanillo et Chiapas / Pago: carte de débit acceptée ; prévoyez des espèces par précaution / Sin carne: tout est végane / Días: le local est ouvert tous les jours ; le stand, du lundi au samedi en fin de journée
+
+## Pieza: taco_35_tacos_del_valle
+
+### titulo
+
+**ES:** Tacos del Valle
+
+**FR:** Tacos del Valle
+
+### frase_gancho
+
+**ES:** Trompos del norte en un local retro, en la misma avenida que Orinoco.
+
+**FR:** Des trompos du nord dans un local rétro, sur la même avenue qu’Orinoco.
+
+### guion_corto
+
+**ES:** Tacos del Valle mezcla una estética retro con recetas del norte del país. Su atractivo son los trompos de cerdo y de res que giran frente al fuego. Además de los tacos sencillos hay opciones más cargadas, como el taco árabe o la tijuanita. Queda en la misma avenida que Orinoco, a pocos pasos, así que puedes comparar dos maneras de entender el trompo norteño en una sola caminata. Sus salsas pican mucho: pruébalas con una gota. Pide uno de cerdo y uno de res.
+
+**FR:** Tacos del Valle mêle une esthétique rétro à des recettes du nord du pays. Son principal attrait, ce sont les trompos de porc et de bœuf qui tournent face au feu. Outre les tacos simples, il y a des options plus garnies, comme le taco árabe ou la tijuanita. Le restaurant se trouve sur la même avenue qu’Orinoco, à quelques pas, de sorte que vous pouvez comparer deux façons de concevoir le trompo du Nord en une seule promenade. Ses sauces sont très pimentées : goûtez-les avec une goutte. Commandez un taco au porc et un au bœuf.
+
+### especificaciones
+
+**ES:** Qué pedir: trompo de cerdo, trompo de res, taco árabe, tijuanita / Para quién: tranquilo; ojo, las salsas pican mucho / Cómo se come: local de estética retro, en el Pasaje El Parián / Pago: suelen aceptar tarjeta / Sin carne: casi todo es carne / Días: abre todos los días hasta la madrugada / Reconocimiento: Bib Gourmand de la guía Michelin 2026
+
+**FR:** Qué pedir: trompo de porc, trompo de bœuf, taco árabe, tijuanita / Para quién: tranquille ; attention, les sauces sont très pimentées / Cómo se come: local à l’esthétique rétro, dans le Pasaje El Parián / Pago: carte bancaire généralement acceptée / Sin carne: presque tout est à base de viande / Días: ouvert tous les jours jusqu’au petit matin / Reconocimiento: Bib Gourmand du guide Michelin 2026
+
+## Sala: tac-a-aprende
+
+### nombre_oficial
+
+**ES:** Aprende a pedir y a comer
+
+**FR:** Apprenez à commander et à manger
+
+### frase_gancho
+
+**ES:** Antes de elegir una taquería, conviene saber pedir un taco y cómo se come.
+
+**FR:** Avant de choisir une taquería, mieux vaut savoir comment commander un taco et comment le manger.
+
+### introduccion_narrativa
+
+**ES:** Dos paradas para empezar con el pie derecho: qué es un taco, cómo se pide, cómo se paga, cómo se usan las salsas y cómo se come.
+
+**FR:** Deux étapes pour partir du bon pied : ce qu’est un taco, comment le commander, comment le payer, comment utiliser les sauces et comment le manger.
+
+## Sala: tac-b-tipos
+
+### nombre_oficial
+
+**ES:** Por tipo de taco
+
+**FR:** Par type de taco
+
+### frase_gancho
+
+**ES:** Pastor, res, canasta, carnitas, barbacoa y tacos de autor: el mapa de los tipos de taco.
+
+**FR:** Pastor, bœuf, panier, carnitas, barbacoa et tacos d’auteur : la carte des types de tacos.
+
+### introduccion_narrativa
+
+**ES:** Cinco paradas para entender las grandes familias del taco. Cada una explica de qué se trata y cierra con los lugares de nuestra lista donde probarlo.
+
+**FR:** Cinq étapes pour comprendre les grandes familles du taco. Chacune explique de quoi il s’agit et se termine par les adresses de notre liste où le goûter.
+
+## Sala: tac-c-roma-condesa
+
+### nombre_oficial
+
+**ES:** Roma, Condesa y alrededores
+
+**FR:** Roma, Condesa et alentours
+
+### frase_gancho
+
+**ES:** Del taco norteño al de autor, casi todo cabe en unas cuantas calles.
+
+**FR:** Du taco du Nord au taco d’auteur, presque tout tient en quelques rues.
+
+### introduccion_narrativa
+
+**ES:** Las taquerías de la Roma, la Condesa, el Hipódromo y Anzures que están en nuestra lista. Cada parada es una ficha breve con lo que se pide y cómo se come.
+
+**FR:** Les taquerías de la Roma, de la Condesa, de l’Hipódromo et d’Anzures qui figurent sur notre liste. Chaque étape est une fiche brève qui indique ce que l’on commande et comment on le mange.
+
+## Sala: tac-d-clasicos-centro
+
+### nombre_oficial
+
+**ES:** Clásicos: Centro, San Rafael, Tránsito y Narvarte
+
+**FR:** Les classiques : Centre, San Rafael, Tránsito et Narvarte
+
+### frase_gancho
+
+**ES:** Las taquerías de siempre, del Centro Histórico a la Narvarte.
+
+**FR:** Les taquerías de toujours, du Centre historique à la Narvarte.
+
+### introduccion_narrativa
+
+**ES:** Las taquerías más conocidas de la lista fuera de la Roma: el Centro, San Rafael, Tránsito y la Narvarte, con suadero, canasta, carnitas, pastor y tacos de degustación.
+
+**FR:** Les taquerías les plus connues de la liste en dehors de la Roma : le Centre, San Rafael, Tránsito et la Narvarte, avec du suadero, des tacos de canasta, des carnitas, du pastor et des tacos dégustation.

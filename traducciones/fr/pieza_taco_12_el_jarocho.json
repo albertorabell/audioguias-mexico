@@ -1,0 +1,34 @@
+{
+  "id": "taco_12_el_jarocho",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6d9817c393fd6fba",
+      "texto": "Taquería El Jarocho"
+    },
+    "frase_gancho": {
+      "hash": "56da37315f5e76a8",
+      "texto": "Le campechano aux haricots et au chicharrón pressé."
+    },
+    "guion_corto": {
+      "hash": "bfda32a69059207a",
+      "texto": "El Jarocho est une adresse de plats mijotés, et son taco le plus commandé est le campechano. Il est garni de haricots et de chicharrón pressé par-dessus. Vous savez déjà que campechano veut dire mélangé, alors voici une belle occasion de goûter un taco aux textures variées. C’est une taquería familiale du quartier. Commandez un campechano et un autre taco avec un plat mijoté du jour pour comparer. Regardez quelles marmites il y a ce jour-là et laissez le taquero vous conseiller."
+    },
+    "especificaciones": {
+      "hash": "a08b074703f31b90",
+      "texto": {
+        "Qué pedir": "campechano aux haricots et au chicharrón pressé ; plats mijotés du jour",
+        "Para quién": "classique de la rue",
+        "Cómo se come": "taquería familiale du quartier",
+        "Pago": "elle accepte généralement la carte",
+        "Sin carne": "demandez quels plats mijotés sont proposés ce jour-là",
+        "Días": "ouvre tous les jours dès le matin",
+        "Reconocimiento": "Bib Gourmand du guide Michelin 2026"
+      }
+    }
+  }
+}

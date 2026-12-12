@@ -1,0 +1,33 @@
+{
+  "id": "taco_15_tizne",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d9ab0a2f5b00c722",
+      "texto": "Tizne Tacomotora"
+    },
+    "frase_gancho": {
+      "hash": "e3ce75786da4026d",
+      "texto": "Des tacos passés à la fumée de bois en plein cœur de Roma."
+    },
+    "guion_corto": {
+      "hash": "4f9a996810bebe5d",
+      "texto": "Tizne travaille les tacos fumés. La viande passe par la fumée de bois et arrive en tacos de poitrine de bœuf, de travers de porc à la coréenne ou de poitrine de porc. Il y a une option sans viande, le shawarma de pleurotes. Pour finir, il y a un taco de glace. L’adresse se trouve dans le même pâté de maisons que Cariñito, au numéro vingt-sept B, et non au vingt-sept. Commandez un taco de poitrine de bœuf et un de travers de porc, et demandez ce qu’il y a d’autre ce jour-là."
+    },
+    "especificaciones": {
+      "hash": "b50f45871381fa44",
+      "texto": {
+        "Quoi commander": "poitrine de bœuf fumée, travers de porc à la coréenne, poitrine de porc",
+        "Pour qui": "curieux, tacos fumés",
+        "Comment on le mange": "même pâté de maisons que Cariñito ; le numéro est le 27-B",
+        "Paiement": "carte généralement acceptée",
+        "Sans viande": "shawarma de pleurotes",
+        "Jours": "ouvert tous les jours"
+      }
+    }
+  }
+}
