@@ -1,0 +1,34 @@
+{
+  "id": "taco_16_los_parados",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c4ac5f1a8312d907",
+      "texto": "Taquería Los Parados"
+    },
+    "frase_gancho": {
+      "hash": "da8c52831f771570",
+      "texto": "Senza sedie, con la brace."
+    },
+    "guion_corto": {
+      "hash": "abc2b7d18196c151",
+      "texto": "Qui non ci sono sedie. Ci sono mensole di metallo all’altezza del bancone e carne alla brace. È una taquería aperta dal millenovecentosessantacinque. Tutto viene cucinato al momento. Ordina il bistec, che arriva con un leggero profumo di fumo della griglia, la costilla, sottile e ben cotta, e il pastor, che è anch’esso una buona scommessa. Mangia in piedi, un po’ in disparte, e distribuisci la salsa con calma."
+    },
+    "especificaciones": {
+      "hash": "c2959524af79ee8d",
+      "texto": {
+        "Cosa ordinare": "bistec, costilla, pastor",
+        "Per chi": "classico da strada",
+        "Come si mangia": "in piedi, sulle mensole accanto al bancone",
+        "Pagamento": "di solito accettano la carta",
+        "Senza carne": "quasi tutto è carne",
+        "Giorni": "aperta tutti i giorni fino a notte fonda",
+        "Riconoscimento": "consigliata dalla guida Michelin 2026"
+      }
+    }
+  }
+}

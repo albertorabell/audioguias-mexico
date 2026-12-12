@@ -1,0 +1,34 @@
+{
+  "id": "taco_18_el_parnita",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "94f70547e7f7f567",
+      "texto": "El Parnita"
+    },
+    "frase_gancho": {
+      "hash": "39d5ae04dd1000e9",
+      "texto": "Un’antojería di quartiere per mangiare tacos con calma."
+    },
+    "guion_corto": {
+      "hash": "31b7954ae9320fbb",
+      "texto": "El Parnita è un’antojería della Roma, dall’atmosfera vivace, dove la gente si siede a mangiare senza fretta. Il suo taco più conosciuto è il viajero, di lonza e coscia di maiale, con cipolla rossa o avocado. Un altro molto richiesto è il carmelita, di gambero impanato con lattuga e salsa costeña. Ordinane uno di ciascuno e chiedi dei suggerimenti del giorno."
+    },
+    "especificaciones": {
+      "hash": "bfb3fcd08c5da276",
+      "texto": {
+        "Cosa ordinare": "taco viajero, taco carmelita, suggerimenti del giorno",
+        "Per chi": "tranquillo, per mangiare seduti",
+        "Come si mangia": "antojería con tavoli",
+        "Pagamento": "di solito accettano la carta",
+        "Senza carne": "il carmelita è di gambero",
+        "Giorni": "apre tutti i giorni; la domenica chiude presto",
+        "Attenzione all’ingresso": "condivide il numero 84 con Expendio de Maíz e Páramo; cerca quello di El Parnita"
+      }
+    }
+  }
+}

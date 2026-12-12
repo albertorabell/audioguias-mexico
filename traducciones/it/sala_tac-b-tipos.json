@@ -1,0 +1,22 @@
+{
+  "id": "tac-b-tipos",
+  "tipo": "sala",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "nombre_oficial": {
+      "hash": "1dfc22c7c2a3a307",
+      "texto": "Per tipo di taco"
+    },
+    "frase_gancho": {
+      "hash": "565654429197b363",
+      "texto": "Al pastor, di manzo, de canasta, carnitas, barbacoa e tacos d’autore: la mappa dei tipi di taco."
+    },
+    "introduccion_narrativa": {
+      "hash": "c841220df4f4342c",
+      "texto": "Cinque tappe per capire le grandi famiglie del taco. Ognuna spiega di cosa si tratta e si chiude con i locali della nostra lista dove assaggiarlo."
+    }
+  }
+}

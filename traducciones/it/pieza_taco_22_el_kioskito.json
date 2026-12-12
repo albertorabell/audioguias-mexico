@@ -1,0 +1,38 @@
+{
+  "id": "taco_22_el_kioskito",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "no encuentro estos números del español: 8"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "94b9d74269418311",
+      "texto": "El Kioskito"
+    },
+    "frase_gancho": {
+      "hash": "b3f2520691a98151",
+      "texto": "Carnitas in stile Michoacán nel cuore della Roma."
+    },
+    "guion_corto": {
+      "hash": "794b733192fa48ed",
+      "texto": "El Kioskito serve carnitas in stile Michoacán e propone anche colazioni. Le carnitas sono carne di maiale cotta lentamente nel suo stesso grasso, dorata fuori e tenera dentro. Si ordinano in taco, con cipolla, coriandolo e salsa. Ordina dei tacos di carnitas e fai attenzione all’equilibrio tra carne e grasso. Se vuoi variare, assaggia un piatto della colazione. È una buona tappa per chi cerca carnitas senza uscire dalla colonia."
+    },
+    "especificaciones": {
+      "hash": "74ec1847972157be",
+      "texto": {
+        "Cosa ordinare": "carnitas in stile Michoacán; piatti della colazione",
+        "Per chi": "tranquillo, un’opzione familiare per andarci con i bambini",
+        "Come si mangia": "ristorante con tavoli",
+        "Pagamento": "di solito accettano la carta",
+        "Senza carne": "chiedi per le colazioni",
+        "Giorni": "apre tutti i giorni dalle 9:00 alle 21:00; la domenica chiude alle 20:00",
+        "Nelle vicinanze": "audioguide del Castello di Chapultepec e del Museo Nazionale di Antropologia"
+      }
+    }
+  }
+}

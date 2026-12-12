@@ -1,0 +1,35 @@
+{
+  "id": "taco_26_los_especiales",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d9199f948caa85f7",
+      "texto": "Tacos de Canasta Los Especiales"
+    },
+    "frase_gancho": {
+      "hash": "964804c6fcf415eb",
+      "texto": "Un cesto in una via pedonale."
+    },
+    "guion_corto": {
+      "hash": "701cf01266d05972",
+      "texto": "Los Especiales è un banchetto di tacos de canasta nel Centro. Sono tortillas farcite con semplici preparazioni in umido, bagnate nell’olio e conservate in un cesto coperto. Si paga prima e si scambia lo scontrino con dei gettoni. Ordina quelli di patata, di fagioli e di chicharrón, e confrontali. Si servono con peperoncini sott’aceto e guacamole. È un buon modo per iniziare un giro del Centro."
+    },
+    "especificaciones": {
+      "hash": "b5f4837c8e3244d0",
+      "texto": {
+        "Cosa ordinare": "tacos de canasta di patata, fagioli e chicharrón; peperoncini sott’aceto",
+        "Per chi": "classico da strada, per la mattina",
+        "Come si mangia": "si paga prima alla cassa e ti danno dei gettoni",
+        "Pagamento": "solo contanti",
+        "Senza carne": "di patata e di fagioli; chiedi del lardo",
+        "Giorni": "aperto tutti i giorni; i tacos finiscono verso sera",
+        "Riconoscimento": "consigliato dalla guida Michelin 2026",
+        "Qui vicino": "audioguide del Centro Storico e del Templo Mayor e della Cattedrale"
+      }
+    }
+  }
+}

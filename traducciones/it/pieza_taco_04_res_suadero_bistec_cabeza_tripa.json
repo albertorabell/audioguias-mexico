@@ -1,0 +1,61 @@
+{
+  "id": "taco_04_res_suadero_bistec_cabeza_tripa",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "61a1eec066481a93",
+      "texto": "Manzo: suadero, bistec, cabeza, tripa e campechano"
+    },
+    "frase_gancho": {
+      "hash": "8a1844df0d4eac49",
+      "texto": "Parole che non compaiono in nessun ristorante: il dizionario del manzo."
+    },
+    "puente_narrativo": {
+      "hash": "516777f9f829dbed",
+      "texto": "Fin qui, tacos del pomeriggio e della notte. Ora quelli del mattino."
+    },
+    "guion_corto": {
+      "hash": "a6959d6a0e80caba",
+      "texto": "In una bancarella di manzo si sfrutta quasi tutto l’animale. Il suadero è la carne grassa attaccata alla parte interna della pelle, nella zona bassa tra il petto e la pancia. Si cuoce lentamente nello strutto, e per questo resta morbido e con i bordi dorati. Il bistec è fatto di fette sottili cotte sulla piastra. La costilla è simile, ma ha l’osso. La cabeza si cuoce al vapore e dà lingua, cachete e maciza. La tripa è intestino di manzo. E un campechano mescola più di una carne. Ordinane uno solo di ciascuna e chiedi che cosa contiene. Sullo schermo trovi i locali della nostra lista dove assaggiarlo."
+    },
+    "guion_largo": {
+      "hash": "089ce1051c9e3b26",
+      "texto": "Apri il menu di una bancarella di manzo e vedrai nomi che non compaiono in nessun ristorante. In Messico si sfrutta quasi tutto l’animale, e i tacos ne sono il miglior esempio. Questa tappa è un dizionario parlato.\n\nIl suadero è il più famoso. Secondo il Dizionario enciclopedico della gastronomia messicana, è la carne grassa attaccata alla parte interna della pelle del manzo. Viene dalla zona bassa, tra il petto e la pancia. Si cuoce lentamente nello strutto, e per questo resta morbida, con i bordi dorati. I cuochi del suadero usano un calderone concavo chiamato choricera. Sul fondo si confittano le carni e nella parte alta si scaldano le tortillas. Alcuni accendono il fuoco già dalle otto del mattino, perché ci sia suadero all’ora del pranzo.\n\nIl bistec è manzo in fette sottili, cotto sulla piastra. La costilla è simile, ma ha l’osso. La cabeza è un’intera famiglia. Si cuoce al vapore, e vedrai il cuoco sollevare una plastica sopra il comal per lasciare uscire il vapore. Da lì vengono la lingua, che è la più richiesta, il cachete, che è la guancia, e la maciza, che è la carne compatta della testa.\n\nLa tripa è intestino di manzo. Molti la chiedono ben dorata, perché resti croccante. Il campechano significa mescolato: un taco con più di una carne. La combinazione più comune unisce suadero e longaniza, e a volte cotenna fritta. Ogni bancarella ha la sua versione, quindi chiedi qual è quella della casa.\n\nE ci sono parole ancora più misteriose. I machitos sono intestino di manzo ripieno di altre interiora. Si ripete che siano fatti di pene di toro, ed è falso. La nana è l’utero. Il bofe sono i polmoni. Se è la tua prima volta con le interiora, ordina un solo taco e assaggialo prima di continuare."
+    },
+    "retos_observacion": {
+      "hash": "540e3dedf56e3f35",
+      "texto": [
+        "Cerca un calderone concavo per il suadero",
+        "Chiedi quali parti della cabeza ci sono oggi",
+        "Trova nel menu una parola di questo elenco"
+      ]
+    },
+    "especificaciones": {
+      "hash": "fb22ef005f29f50d",
+      "texto": {
+        "Suadero": "carne grassa di manzo attaccata alla parte interna della pelle, della zona bassa tra petto e pancia",
+        "Bistec": "manzo in fette sottili, cotto sulla piastra",
+        "Costilla": "come il bistec, con l’osso",
+        "Cabeza": "lingua, cachete, maciza; si cuoce al vapore",
+        "Tripa": "intestino di manzo",
+        "Campechano": "mescolanza di carni in un taco",
+        "Machitos": "intestino di manzo ripieno di altre interiora",
+        "Nana": "utero",
+        "Bofe": "polmoni",
+        "Choricera": "calderone concavo del cuoco di suadero",
+        "Dove provarlo (la nostra lista)": "Los Cocuyos (suadero, cabeza, campechano); Taquería El Paisa (suadero); Taquería Los Parados (bistec, costilla alla brace); Taquería El Gran Abanico (costilla di manzo); Taquería El Jarocho (campechano con fagioli e cotenna fritta pressata); Taquería El Califa de León (gaonera: filetto di manzo sottile con sale e lime); La 89 (birria e carne alla griglia)"
+      }
+    },
+    "faq_mito": {
+      "hash": "c6575fbf559712a0",
+      "texto": {
+        "pregunta": "Mito: I machitos sono fatti di pene di toro.",
+        "respuesta": "Realtà: Sono intestino di manzo ripieno di altre interiora."
+      }
+    }
+  }
+}

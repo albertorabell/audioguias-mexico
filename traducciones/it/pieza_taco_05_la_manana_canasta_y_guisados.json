@@ -1,0 +1,56 @@
+{
+  "id": "taco_05_la_manana_canasta_y_guisados",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c9d44cc027a32f09",
+      "texto": "La mattina: il cesto e gli stufati"
+    },
+    "frase_gancho": {
+      "hash": "e008b5285784415a",
+      "texto": "Prima che arrivino i tacos al pastor, la città fa colazione con tacos preparati all’alba."
+    },
+    "puente_narrativo": {
+      "hash": "1e0bfbf02d1f146a",
+      "texto": "Dagli stufati passiamo alle grandi pentole: il paiolo e la buca."
+    },
+    "guion_corto": {
+      "hash": "44d93170de011cc2",
+      "texto": "I tacos al cesto sono tortillas di mais farcite con stufati semplici, come patate, fagioli, ciccioli pressati o adobo. Vengono bagnati nell’olio, spesso colorato con peperoncino guajillo. Poi si ripongono in un cesto coperto con un panno, perché restino caldi e morbidi. Per questo si chiamano anche sudati. Di solito si vendono la mattina e finiscono verso il pomeriggio. Il taco di stufato è diverso: è un piatto cotto in casseruola e servito nella tortilla, e vedi diverse pentole allineate, ciascuna con il suo stufato. Indica quella che ti interessa. Sullo schermo trovi i locali della nostra lista dove assaggiarlo."
+    },
+    "guion_largo": {
+      "hash": "ac29ce4c6b994a55",
+      "texto": "La mattina dei tacos non somiglia alla notte. Non c’è lo spiedo che gira né il fumo del carbone. Ci sono cesti coperti con un panno e pentole di stufati fumanti. Sono i tacos che si mangiano andando al lavoro e per una colazione veloce.\n\nCominciamo dal cesto. Sono tortillas di mais farcite con stufati semplici. I ripieni tradizionali sono patate, fagioli, ciccioli pressati e adobo. Dopo essere stati farciti, i tacos si sistemano in un cesto, si bagnano con olio o strutto, spesso colorato con peperoncino guajillo, e si coprono con un panno. Quel bagno spiega il colore arancione di alcune tortillas. Il vapore intrappolato li mantiene morbidi, e per questo si chiamano anche tacos sudati. Si associano allo stato di Tlaxcala, e molti dei loro venditori li distribuiscono in bicicletta per le strade della città. Di solito compaiono la mattina e finiscono verso il pomeriggio. Se arrivi tardi, il cesto può essere vuoto.\n\nOgni ripieno ha il suo carattere. Quello di patate è delicato. Quello di fagioli è cremoso. Quello di ciccioli pressati è più intenso. E quello di adobo contiene carne in una salsa di peperoncino. Si accompagnano con salsa, peperoncini sott’aceto e, in alcuni locali, guacamole.\n\nPassiamo agli stufati. Uno stufato è un piatto cotto in casseruola, che si serve dentro una tortilla. Sono i banchetti con varie pentole allineate, ciascuna con uno stufato diverso. Alcuni dei più comuni sono i ciccioli in salsa verde, le patate con chorizo, le strisce di peperone poblano con panna, la tinga di pollo, il picadillo e il pollo con mole. Il bello è la varietà. Con due o tre tacos assaggi stufati completamente diversi, e per ordinarli ti basta indicare la pentola. Gli stufati cambiano da un giorno all’altro, perché dipendono da ciò che il banchetto ha cucinato quella mattina."
+    },
+    "retos_observacion": {
+      "hash": "b20cf82aa4f16426",
+      "texto": [
+        "Cerca un cesto coperto con un panno",
+        "Conta quanti stufati diversi ci sono",
+        "Assaggia un taco di patate e uno di ciccioli e confrontali"
+      ]
+    },
+    "especificaciones": {
+      "hash": "8e826b73138189e2",
+      "texto": {
+        "Taco al cesto": "tortilla farcita con uno stufato, bagnata nell’olio e coperta perché resti calda e morbida",
+        "Ripieni tradizionali": "patate, fagioli, ciccioli pressati, adobo",
+        "Chiamati anche": "tacos sudati",
+        "Taco di stufato": "piatto cotto in casseruola e servito nella tortilla",
+        "Stufati comuni": "ciccioli in salsa verde, patate con chorizo, strisce di peperone poblano con panna, tinga, picadillo, pollo con mole",
+        "Dove assaggiarlo (la nostra lista)": "Tacos de Canasta Los Especiales (tacos al cesto); Tacos Hola El Güero (stufati in casseruola); Taquería El Jarocho (stufati)"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7d7e0ed3bed4e90",
+      "texto": {
+        "pregunta": "Mito: I tacos al cesto sono tacos freddi.",
+        "respuesta": "Realtà: Il cesto si copre per conservare il calore e l’umidità, e per questo si chiamano sudati."
+      }
+    }
+  }
+}
