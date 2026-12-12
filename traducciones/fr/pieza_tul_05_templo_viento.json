@@ -1,0 +1,54 @@
+{
+  "id": "tul_05_templo_viento",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a5d1865af80aceac",
+      "texto": "Le Temple du Vent"
+    },
+    "frase_gancho": {
+      "hash": "77041e879735ce51",
+      "texto": "Il ne sifflait pas à l’approche des ouragans. Son secret se cache dans les angles."
+    },
+    "puente_narrativo": {
+      "hash": "d157cdad8acaf56a",
+      "texto": "Baissez le regard vers la petite plage qui se trouve au pied du temple. C’était la porte de la ville vers la mer."
+    },
+    "guion_corto": {
+      "hash": "5389b155ae097976",
+      "texto": "On raconte que ce temple sifflait quand un ouragan approchait, comme une alarme pour la ville. C’est une belle histoire, mais aucune preuve archéologique ne l’appuie. Ce que l’on sait vraiment tient à sa forme. Regardez les angles de la base : ils ne sont pas droits, ils sont arrondis. En Mésoamérique, les édifices ronds ou aux angles adoucis étaient associés au dieu du vent. Ici, ce dieu était Kukulcán, le Serpent à plumes, dans son rôle de vent qui balaie le chemin de la pluie. Le temple est petit, de plan carré, et il s’élève sur un rocher, au-dessus de la crique. Face à son entrée se trouvent six temples miniatures. On pense qu’ils servaient à déposer des offrandes, comme de petits autels pour demander le beau temps et une bonne traversée."
+    },
+    "guion_largo": {
+      "hash": "e7e434f4b60b82b1",
+      "texto": "Il existe une histoire que l’on répète dans bien des visites. Elle dit que ce temple fonctionnait comme une alarme. Quand un ouragan approchait, le vent passait par ses ouvertures et produisait un sifflement qui avertissait la ville. Cela sonne très bien. Mais il n’existe aucune preuve archéologique de ce mécanisme. C’est une légende moderne.\n\nCe que l’on sait vraiment est plus intéressant. Cela commence par le nom du dieu. Kukulcán veut dire Serpent à plumes en maya yucatèque. C’est le même être qui donne son nom à la grande pyramide de Chichén Itzá. Maintenant, regardez la base du temple. Ses angles ne sont pas des angles droits : ils sont arrondis. L’Institut national d’anthropologie et d’histoire (INAH) associe cet édifice à Kukulcán dans son aspect de dieu du vent.\n\nDans le centre du Mexique, ce même dieu s’appelait Ehécatl, et il était une forme de Quetzalcóatl, le Serpent à plumes. Ses temples étaient souvent ronds. L’idée était simple : le vent ne se heurte pas aux angles, il les contourne. Un édifice sans arêtes était une demeure qui lui convenait.\n\nDans le monde maya, le vent jouait un rôle très précis. Il arrivait avant la pluie. On disait qu’il balayait le chemin des nuages qui apportaient l’eau. Pour une ville qui dépendait des pluies et de la mer, le vent était tout : il amenait les tempêtes, il faisait avancer les pirogues et il annonçait le changement de saison.\n\nMaintenant, regardez où se trouve le temple. Il s’élève sur un rocher, au bord nord de la crique, la petite plage que vous verrez à la prochaine étape. D’ici, on dominait l’entrée des pirogues. Il ne semble pas dû au hasard que le Temple du Vent regarde vers l’endroit où l’on embarquait et débarquait.\n\nIl y a un autre détail que presque tout le monde oublie. Face à l’entrée du temple se trouvent six temples miniatures. Ce sont de minuscules constructions, avec leur porte et leur toit, trop petites pour qu’une personne y entre. Le mini-guide de l’Institut dit qu’elles servaient peut-être à déposer des offrandes.\n\nCertaines personnes racontent que c’étaient des maisons d’aluxes, les petits lutins des légendes mayas qui veillent sur les champs de maïs et sur la forêt. C’est une croyance bien vivante dans la péninsule, et beaucoup de gens l’aiment. Mais l’explication archéologique est autre : des autels pour les offrandes.\n\nImaginez qui s’arrêtait ici. Un marchand sur le point de partir pour Cozumel. Une famille qui attendait une pirogue qui n’arrivait pas. Quelqu’un qui redoutait la saison des tempêtes. Laisser un peu de copal ou de nourriture sur un petit autel était une manière de demander un bon vent.\n\nL’édifice est petit et simple. C’est une caractéristique de cette côte : des temples à taille humaine, riches de sens et avares de pierre. Plus loin, je vous expliquerai pourquoi on construisait ainsi.\n\nAvant de poursuivre, écoutez le vent. Ici, il ne cesse presque jamais de souffler. Pour les gens de Zamá, ce son était la voix d’un dieu."
+    },
+    "retos_observacion": {
+      "hash": "681ef18964e6d0d6",
+      "texto": [
+        "Trouvez les angles arrondis de la base",
+        "Comptez les temples miniatures",
+        "Repérez la crique depuis ici"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f32dd079960a99cc",
+      "texto": {
+        "Bâtiment": "Structure quarante-cinq",
+        "Plan": "carré, sur un soubassement aux angles arrondis",
+        "Divinité associée": "Kukulcán en tant que dieu du vent",
+        "Temples miniatures": "six, face à l’entrée"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7603ea140234fb6",
+      "texto": {
+        "pregunta": "Mythe : le temple sifflait pour prévenir des ouragans.",
+        "respuesta": "Réalité : il n’existe aucune preuve archéologique de ce mécanisme ; sa forme arrondie l’associe au dieu du vent."
+      }
+    }
+  }
+}

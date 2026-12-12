@@ -1,0 +1,54 @@
+{
+  "id": "tul_18_frescos_murales",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4a8470d08aeaad0a",
+      "texto": "Les peintures murales : maïs, miel et Xólotl"
+    },
+    "frase_gancho": {
+      "hash": "7958ff4455a962ec",
+      "texto": "Voici Xólotl, le dieu chien qui donne son nom à ce guide."
+    },
+    "puente_narrativo": {
+      "hash": "8244087fb6e7c8b7",
+      "texto": "Lorsque vous aurez terminé, suivez le sentier vers l’angle sud-ouest de la muraille."
+    },
+    "guion_corto": {
+      "hash": "02e912b3dae081c7",
+      "texto": "Penchez-vous vers l’intérieur du temple, depuis le cordon. Ces parois sombres abritent des peintures vieilles d’environ sept cents ans. Une étude publiée en deux mille vingt et un les date entre mille deux cent cinquante et mille trois cent cinquante. Les scènes s’organisent en bandes. En bas, l’eau du monde souterrain, avec un poisson et une raie. En haut, des dieux avec des offrandes de maïs. Celui qui apparaît le plus souvent est Kawiil, un dieu du pouvoir et de l’abondance. Les auteurs proposent d’y voir une fête d’automne : le moment où l’on plie la milpa, où le balché fleurit et où l’on récolte le miel. Et ils ont trouvé ce que personne n’avait encore vu ici : Quetzalcóatl et Xólotl, le dieu chien. C’est de lui que vient le nom de ce guide. Si elles paraissent sombres, ce n’est pas seulement le temps : c’est un vernis vieux d’un siècle."
+    },
+    "guion_largo": {
+      "hash": "7ae248e05bdd2581",
+      "texto": "Approchez-vous du cordon et regardez vers l’intérieur du temple, vers la partie basse. Laissez vos yeux s’habituer à l’ombre. Peu à peu, vous allez distinguer des lignes noires et des taches de bleu sur le stuc. Ce sont des peintures murales, parmi les mieux conservées de cette époque dans le monde maya.\n\nD’abord, pourquoi elles paraissent si sombres. Ce n’est pas seulement le temps qui passe. Au début du vingtième siècle, une expédition américaine de l’Institution Carnegie a verni ces peintures pour les protéger. Elle l’a fait en mille neuf cent seize, en mille neuf cent dix-huit et en mille neuf cent vingt-deux. Avec les années, ce vernis a noirci et a recouvert les figures. En mille neuf cent trente-huit, l’archéologue Miguel Ángel Fernández l’a retiré et a retouché certaines parties. Depuis les années quatre-vingt, l’Institut national d’anthropologie et d’histoire (INAH) prend soin de ces peintures avec des techniques modernes.\n\nMaintenant, ce qui est peint. Les scènes s’organisent en bandes, comme les étages d’un bâtiment. Dans la partie basse, des bandes en forme de gueules encadrent un monde d’eau. Un poisson et une raie y nagent, des animaux de cette même mer. C’est le monde souterrain aquatique, le lieu situé sous toutes choses.\n\nEn haut apparaissent les dieux. Pour les comprendre, je vous parle d’une étude publiée en deux mille vingt et un par Eduardo Pérez de Heredia, Péter Bíró et Sylviane Boucher. Ils ont examiné avec soin chaque figure de ce temple et du Temple du Dieu descendant.\n\nSelon ce travail, les peintures ont été réalisées entre mille deux cent cinquante et mille trois cent cinquante, quand Zamá était à son apogée. Le dieu qui revient le plus souvent est Kawiil, un dieu du pouvoir et de l’abondance. Il apparaît quatre fois dans ce temple. On y voit aussi Chahk, le dieu de la pluie, et le Dieu du Maïs, que Kawiil tient parfois comme une petite figure.\n\nEt voici ce que nous aimons le plus. Les auteurs ont identifié, pour la première fois à Tulum, deux dieux que nous associons d’ordinaire au centre du Mexique. L’un est Quetzalcóatl, le Serpent à plumes. L’autre est son jumeau, Xólotl. C’est le dieu aux traits de chien qui accompagne le soleil et les âmes dans leur traversée du monde souterrain. C’est du nom de Xólotl que vient celui de ce guide. Si vous vous êtes déjà demandé pourquoi un chien vous accompagne dans ce parcours, voilà la réponse.\n\nMaintenant, le sens de l’ensemble. Les auteurs ont remarqué des offrandes de maïs sous différentes formes, de grandes jarres pour les liquides, ainsi que des fleurs et des fruits qu’ils identifient à l’arbre du balché. Le balché fleurit en septembre et en octobre. C’est la même période où les paysans plient la tige du maïs pour que l’épi finisse de sécher. C’est aussi le moment où l’on offre aux dieux les premiers fruits de la récolte. Et en octobre, on recueille le miel d’une fleur appelée tajonal, qui sert à faire fermenter la boisson de balché.\n\nLeur proposition est que ce mur montre une grande fête d’automne. Une présentation publique des prémices aux dieux, avec du maïs, du miel et une boisson sacrée.\n\nAvant de partir, regardez encore le bleu. C’est le fameux bleu maya, une couleur qui a résisté à des siècles d’humidité et de soleil au bord de la mer. Imaginez ces parois fraîchement peintes, avec ce bleu éclatant, et les habitants de Zamá entrant ici avec leurs épis et leur miel."
+    },
+    "retos_observacion": {
+      "hash": "efececa8caa483df",
+      "texto": [
+        "Cherchez une tache de bleu à l’intérieur",
+        "Essayez de distinguer des lignes qui forment une figure au bras tendu",
+        "Cherchez sur la façade les empreintes de mains rouges"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ca5ec21256baab1a",
+      "texto": {
+        "Édifice": "Structure seize, Temple des Fresques",
+        "Date proposée des peintures murales": "de mille deux cent cinquante à mille trois cent cinquante après Jésus-Christ",
+        "Style": "codex",
+        "Divinités identifiées en deux mille vingt et un": "Kawiil, Chahk, Dieu du Maïs, Quetzalcóatl, Xólotl, Ehécatl"
+      }
+    },
+    "faq_mito": {
+      "hash": "153e79f0dd3806e5",
+      "texto": {
+        "pregunta": "Mythe : les peintures murales sont sombres parce qu’elles ont été peintes ainsi.",
+        "respuesta": "Réalité : elles ont été vernies par l’Institution Carnegie entre mille neuf cent seize et mille neuf cent vingt-deux, et le vernis a noirci avec le temps."
+      }
+    }
+  }
+}

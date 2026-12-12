@@ -1,0 +1,54 @@
+{
+  "id": "tul_17_frescos_fachada",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3f4838832fc572bf",
+      "texto": "Le Temple des Fresques : une montagne fleurie"
+    },
+    "frase_gancho": {
+      "hash": "3900f66a366f38d6",
+      "texto": "Regardez la façade : elle porte des mains rouges et, aux angles, des visages de vieillards."
+    },
+    "puente_narrativo": {
+      "hash": "b31510d5a217df75",
+      "texto": "Restez devant le temple. À la prochaine étape, nous regarderons à l’intérieur, vers les peintures murales."
+    },
+    "guion_corto": {
+      "hash": "fb0cf826a4817293",
+      "texto": "Voici le Temple des Fresques, l’édifice qui abrite les peintures les plus célèbres de Tulum. Il compte deux niveaux. En bas, une galerie à colonnes entoure une pièce intérieure. En haut se trouve un temple plus petit. Regardez les angles du rez-de-chaussée. Il y a là de grands visages en stuc, avec des rides et des yeux marqués, que beaucoup identifient à un dieu âgé. Cherchez maintenant sur la façade des empreintes de mains peintes en rouge. Quelqu’un a appuyé sur le mur sa main mouillée de peinture, il y a des siècles. Au-dessus de l’entrée, dans une niche, le Dieu descendant apparaît de nouveau. Pour l’archéologue Karl Taube, tout l’édifice représente une montagne fleurie, le paradis du soleil et des ancêtres. À l’intérieur se trouvent les peintures murales ; vous les découvrirez à la prochaine étape."
+    },
+    "guion_largo": {
+      "hash": "56c9bb97922f1629",
+      "texto": "Cet édifice possède une particularité qui le distingue de tous les autres de Tulum : deux niveaux. En bas, une galerie à colonnes entoure une pièce intérieure. En haut s’élève un temple plus petit, sur le toit du premier.\n\nIl n’a pas été construit ainsi dès le départ. Comme El Castillo, il s’est développé par étapes. D’abord, il y eut la pièce intérieure, le sanctuaire orné de peintures. Ensuite, on lui a ajouté la galerie extérieure à colonnes, qui l’a enveloppé et protégé. C’est pourquoi les peintures murales les plus anciennes sont restées à l’intérieur, mieux à l’abri du soleil et du sel.\n\nRegardez maintenant les angles du rez-de-chaussée. Il y a là de grands visages modelés dans le stuc. Ils ont des rides, des yeux marqués et une bouche qui semble sans dents. Beaucoup de chercheurs les identifient à un dieu âgé, peut-être Itzamná, le sage créateur des Mayas. Leur position aux angles s’explique : ainsi, on les voyait depuis deux côtés de la rue.\n\nCherchez maintenant sur la façade des taches rouges en forme de main. Ce sont des empreintes de mains humaines, peintes sur le stuc. Le mini-guide de l’Institut national d’anthropologie et d’histoire (INAH) les mentionne parmi les traits de ce temple. Quelqu’un a appuyé sa main mouillée de peinture rouge sur le mur, il y a des siècles.\n\nPourquoi ? Nous ne le savons pas avec certitude. Dans de nombreuses cultures, une main sur un mur est une signature, la marque de celui qui a participé à quelque chose. Cela peut être une offrande, une manière de toucher au sacré ou de laisser la trace d’une cérémonie. C’est l’un des détails les plus humains de tout Tulum.\n\nAu-dessus de l’entrée principale, dans une niche, apparaît une fois de plus le Dieu descendant. À ce stade, vous le reconnaissez sans effort.\n\nVoyons maintenant le sens de l’ensemble. L’archéologue Karl Taube a proposé en deux mille dix une idée que beaucoup ont suivie. Selon lui, la scène peinte dans ce temple représente une montagne fleurie. Dans la pensée mésoaméricaine, la montagne fleurie est un lieu paradisiaque, plein de fleurs et d’eau. Elle est associée au soleil, à l’orient et aux ancêtres. C’est le lieu d’où vient la vie et où vont les morts illustres.\n\nPensez à l’endroit où se trouve Tulum : à l’extrême est du Mexique, face à la mer d’où se lève le soleil. Un temple qui peint le paradis de l’orient, dans la ville appelée aube. Tout concorde.\n\nCet édifice est étudié et photographié depuis le dix-neuvième siècle. Stephens et Catherwood l’ont dessiné. Les expéditions de la Carnegie Institution l’ont documenté au début du vingtième siècle. Et aujourd’hui encore, il continue de surprendre ceux qui l’étudient.\n\nLes peintures que vous voyez aujourd’hui ne sont qu’une partie de ce qui existait. Les façades étaient elles aussi peintes, de couleurs que le soleil et le sel ont effacées depuis longtemps. Imaginez ce temple dans son intégralité, resplendissant sur la rue principale.\n\nApprochez-vous du cordon et cherchez l’obscurité de l’intérieur. C’est là, sur les parois de la pièce d’origine, que se trouvent les peintures murales. À la prochaine étape, je vous raconterai ce qu’elles disent et pourquoi un dieu aux traits de chien y apparaît."
+    },
+    "retos_observacion": {
+      "hash": "666ca9c439ae76ae",
+      "texto": [
+        "Trouvez un visage en stuc à un angle",
+        "Cherchez une empreinte de main rouge sur la façade",
+        "Distinguez l’étage du bas et le temple du haut"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e4f38cd429772e29",
+      "texto": {
+        "Édifice": "Structure seize, Temple des Fresques",
+        "Étages": "deux",
+        "Traits de la façade": "masques aux angles, empreintes de mains rouges et niche avec le Dieu descendant",
+        "Interprétation de Karl Taube": "montagne fleurie"
+      }
+    },
+    "faq_mito": {
+      "hash": "ad8e2bede67849f2",
+      "texto": {
+        "pregunta": "Les mains rouges sont-elles celles des archéologues ?",
+        "respuesta": "Non. Ce sont des empreintes anciennes, peintes sur le stuc à l’époque préhispanique."
+      }
+    }
+  }
+}

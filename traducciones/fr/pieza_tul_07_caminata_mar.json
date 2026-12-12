@@ -1,0 +1,52 @@
+{
+  "id": "tul_07_caminata_mar",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "46ae92df67ac6b01",
+      "texto": "Promenade : la mer était le chemin"
+    },
+    "frase_gancho": {
+      "hash": "51ffadcdc6006565",
+      "texto": "Pour Zamá, la grande route, c’était la mer des Caraïbes."
+    },
+    "puente_narrativo": {
+      "hash": "bbdde678d052a2aa",
+      "texto": "Vous avez maintenant devant vous l’enceinte du Château. Commencez par le petit temple situé sur son côté nord."
+    },
+    "guion_corto": {
+      "hash": "cdcbdbcd540df14f",
+      "texto": "Ceci est une promenade. Suivez le sentier le long de la falaise et écoutez. Pour les habitants de Zamá, la mer n’était pas une frontière : c’était la grande route. Les pirogues longeaient la côte de la péninsule, chargées de coton, de sel, de miel et d’autres produits. En mille cinq cent deux, lors de son quatrième voyage, Christophe Colomb croisa l’une d’elles près des îles du Honduras. Selon le récit de son fils, elle était aussi longue qu’une galère et transportait des marchandises. Par cette côte passaient aussi des pèlerins en route vers Cozumel, où l’on vénérait Ixchel, une déesse liée à la lune et aux accouchements. Tulum était une étape de ce réseau. Quand vous verrez le Château de près, lancez l’arrêt suivant."
+    },
+    "guion_largo": {
+      "hash": "29940f166bf59c80",
+      "texto": "Ceci est une promenade. Suivez le sentier le long de la falaise, à votre rythme, et laissez l’audio vous accompagner.\n\nRegardez la mer à votre gauche. Pour nous, c’est un paysage. Pour les habitants de Zamá, c’était le chemin principal. Se déplacer par la terre dans la péninsule était lent : la forêt, la chaleur, peu de sources d’eau. Par la mer, en revanche, une pirogue pouvait transporter une lourde charge et avancer sans répit, en suivant la côte.\n\nUn témoignage européen le montre très bien. Il date de mille cinq cent deux, pendant le quatrième voyage de Christophe Colomb. Près de l’île de Guanaja, au large de la côte du Honduras, ses navires croisèrent une grande pirogue maya. Son fils, Hernando Colón, la décrivit des années plus tard. Il dit qu’elle était aussi longue qu’une galère et qu’elle portait en son milieu un auvent de feuilles de palmier. Les chroniqueurs parlent d’une vingtaine-cinq hommes, sans compter les femmes et les enfants. Elle était chargée d’étoffes de coton, de haches de cuivre, de cacao et d’autres marchandises. Ce fut l’une des premières rencontres entre Européens et Mayas. Et elle eut lieu en mer, en pleine route commerciale.\n\nTulum se trouvait au centre de cette route. Vers le nord, la côte menait à Cozumel et aux ports du Yucatán. Vers le sud, à la baie de Chetumal et à l’Amérique centrale. Vers l’ouest, par la terre, des chemins conduisaient à des cités de l’intérieur comme Cobá.\n\nCozumel mérite qu’on s’y arrête un instant. Selon les chroniqueurs du seizième siècle, l’île était un centre de pèlerinage. On y vénérait Ixchel, une déesse associée à la lune, au tissage et aux accouchements. Des gens de bien des régions traversaient le canal en pirogue pour lui apporter des offrandes. L’Institut national d’anthropologie et d’histoire (INAH) le rappelle lui-même dans son musée de Tulum : on voyageait sur cette mer pour commercer, pour nouer des alliances et pour rendre un culte aux dieux.\n\nImaginez le mouvement. Des pirogues chargées de sel venu des salines du nord. D’autres, de miel et de cire, très précieux. Du coton et des étoffes tissées. Du poisson séché. Et, au retour, des choses qui n’existaient pas ici : de l’obsidienne des montagnes, du jade, du cacao du sud. Tulum vivait de recevoir, de stocker et de réexpédier.\n\nLe long de cette côte, il y a d’autres sites de la même époque, tous face à la mer ou tout près : Tancah, Xelhá, Xcaret, El Meco. Beaucoup ont le même style de construction que celui que vous allez voir ici. C’était un réseau de ports, chacun avec son temple, son embarcadère et ses habitants.\n\nCe réseau survécut jusqu’à l’arrivée des Européens. Pendant des siècles, personne sur cette côte n’eut besoin d’un chemin de terre pour aller loin. Les navires espagnols aperçurent cette côte pour la première fois en mille cinq cent dix-huit. Devant le Château, je vous raconte ce que l’un d’eux a écrit.\n\nContinuez à marcher tranquillement. Quand vous aurez le Château devant vous, avec son escalier, lancez l’arrêt suivant."
+    },
+    "retos_observacion": {
+      "hash": "4fc8a410c1b4e287",
+      "texto": [
+        "Comptez combien de bateaux vous voyez aujourd’hui à l’horizon",
+        "Cherchez la ligne blanche du récif"
+      ]
+    },
+    "especificaciones": {
+      "hash": "cbe7e4c33460eeac",
+      "texto": {
+        "Rencontre de Colomb avec une pirogue maya": "année mille cinq cent deux, près des îles de la Baie, Honduras",
+        "Destination de pèlerinage": "Cozumel, déesse Ixchel",
+        "Sites voisins": "Tancah, Xelhá, Xcaret, El Meco"
+      }
+    },
+    "faq_mito": {
+      "hash": "28c3121cb734f1e5",
+      "texto": {
+        "pregunta": "Les Mayas naviguaient-ils en haute mer ?",
+        "respuesta": "Ils naviguaient surtout en longeant la côte et traversaient de courts canaux, comme celui de Cozumel."
+      }
+    }
+  }
+}

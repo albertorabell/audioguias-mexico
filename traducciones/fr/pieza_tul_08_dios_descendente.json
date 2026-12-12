@@ -1,0 +1,54 @@
+{
+  "id": "tul_08_dios_descendente",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a44ac341a433c125",
+      "texto": "Le Temple du Dieu descendant"
+    },
+    "frase_gancho": {
+      "hash": "acd0f6608779042d",
+      "texto": "Ses murs ne se sont pas effondrés : on les a construits inclinés, exprès."
+    },
+    "puente_narrativo": {
+      "hash": "bd28a9178283e7a7",
+      "texto": "Tournez-vous maintenant vers le plus haut édifice de Tulum, le Château. Commençons par ce qu’il y a en dessous."
+    },
+    "guion_corto": {
+      "hash": "9a6bf0014ef0dfb5",
+      "texto": "Regardez bien la porte de ce petit temple. Les murs et le chambranle s’évasent vers le haut, comme si l’édifice était sur le point de tomber. Ce n’est pas l’usure du temps. Les panneaux du site expliquent qu’il a été construit ainsi. Levez maintenant les yeux vers la niche située au-dessus de la porte. Il y a là une figure la tête en bas, avec des ailes, qui semble tomber du ciel. C’est ce que l’on appelle le Dieu descendant, l’image qui revient le plus souvent à Tulum. Personne ne sait avec certitude qui il est. Le mini-guide de l’Institut national d’anthropologie et d’histoire (INAH) avance qu’il pourrait s’agir de Vénus. D’autres pensent au soleil couchant, à une abeille ou au Dieu du Maïs. À l’intérieur de ce même temple, il y a un mural où celui qui descend est un autre dieu, ailé : Kawiil."
+    },
+    "guion_largo": {
+      "hash": "6017aa6858c603f5",
+      "texto": "Avant d’entrer dans les détails, faites un test. Regardez la porte de ce temple et observez ses bords. Ils ne sont pas verticaux. Le chambranle s’évase vers le haut, et les murs aussi s’inclinent vers l’extérieur.\n\nBeaucoup de gens pensent que l’édifice est en train de s’effondrer. Ce n’est pas le cas. Les panneaux du site expliquent que ces inclinaisons sont d’origine. Les bâtisseurs de cette côte les employaient à dessein. Certains spécialistes croient que c’était un procédé pour que les murs paraissent plus hauts vus d’en bas. D’autres le relient à la manière de poser le stuc. Ce qui est sûr, c’est que vous allez le voir dans plusieurs édifices de Tulum.\n\nLe temple est une seule pièce, élevée sur un petit soubassement. Il se dresse du côté nord de l’enceinte du Château. Il est modeste par sa taille, mais c’est l’un des plus célèbres du site à cause de ce qu’il porte au-dessus de sa porte.\n\nRegardez la niche. Il y a là une figure en stuc la tête en bas, les bras ouverts et des ailes de chaque côté. Elle semble se lancer du ciel vers la terre. Nous l’appelons le Dieu descendant. C’est l’image qui revient le plus souvent à Tulum : vous la trouverez au Château, dans la Maison du Halach Uinic et dans le Temple des Fresques.\n\nQui est-il ? C’est la question que tout le monde pose, et la réponse honnête est qu’on ne le sait pas avec certitude. Il existe plusieurs hypothèses.\n\nLe mini-guide de l’Institut national d’anthropologie et d’histoire dit qu’il pourrait s’agir de Vénus, la planète qui apparaît et disparaît à l’horizon. D’autres auteurs y voient le soleil couchant, qui descend chaque soir derrière la forêt. Une lecture très populaire le rapproche des abeilles. Cette région produisait beaucoup de miel, et la figure rappelle une abeille qui descend vers la fleur. Et certains l’identifient au Dieu du Maïs, qui descend sur la terre au moment des semailles.\n\nCette dernière lecture a gagné en force grâce à deux découvertes. L’une se trouve au Château, et je vous en parle dans un instant. L’autre est ici même, à l’intérieur de ce temple.\n\nSur les parois intérieures, il y a des peintures murales, sombres et difficiles à voir depuis l’extérieur. En deux mille vingt et un, trois chercheurs ont publié une étude détaillée de ces peintures et de celles du Temple des Fresques. Ce sont Eduardo Pérez de Heredia, Péter Bíró et Sylviane Boucher. Selon eux, la figure qui descend dans le mural de ce temple est Kawiil, avec des ailes. Kawiil est un dieu maya du pouvoir, de l’abondance et des semences.\n\nCela ne résout pas le mystère de la figure en stuc, mais cela l’enrichit. Peut-être que le Dieu descendant n’était pas un seul personnage. Peut-être était-ce une idée : quelque chose qui descend du ciel pour donner la vie à la terre. La pluie, la lumière, la graine, le miel.\n\nPensez-y ainsi. Une cité au bord de la mer, entourée de forêt, qui dépendait des pluies, du maïs et du miel. Répéter sur ses édifices une figure qui descend était une manière de demander que le ciel continue de descendre."
+    },
+    "retos_observacion": {
+      "hash": "2a29efa8dd29435b",
+      "texto": [
+        "Cherchez les bords inclinés de la porte",
+        "Repérez les ailes de la figure de la niche",
+        "Comptez, au fil de la visite, combien de figures descendantes vous trouvez"
+      ]
+    },
+    "especificaciones": {
+      "hash": "4cc19690a6972782",
+      "texto": {
+        "Bâtiment": "Structure cinq",
+        "Plan": "une seule pièce",
+        "Murs et porte": "inclinés d’origine",
+        "Image principale": "figure ailée qui descend, dans la niche au-dessus de la porte"
+      }
+    },
+    "faq_mito": {
+      "hash": "4c8a5a46baeb1c6f",
+      "texto": {
+        "pregunta": "Mythe : le temple est de travers parce qu’il est en train de s’effondrer.",
+        "respuesta": "Réalité : l’inclinaison des murs et de la porte est d’origine ; c’est ainsi qu’il a été construit."
+      }
+    }
+  }
+}

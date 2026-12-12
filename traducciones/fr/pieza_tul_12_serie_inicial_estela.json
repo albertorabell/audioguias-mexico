@@ -1,0 +1,53 @@
+{
+  "id": "tul_12_serie_inicial_estela",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "78ffd50c7b8c6613",
+      "texto": "La Stèle un : une pierre venue d’une autre cité"
+    },
+    "frase_gancho": {
+      "hash": "1dfd6aa924f091cb",
+      "texto": "La date la plus ancienne de Tulum se trouve à Londres, et elle n’est peut-être même pas d’ici."
+    },
+    "puente_narrativo": {
+      "hash": "a4bd3d959a183cc9",
+      "texto": "Quittez maintenant l’enceinte du Château et marchez vers la rue des palais. En chemin, je vous raconte comment on construisait sur cette côte."
+    },
+    "guion_corto": {
+      "hash": "5dca89eb206fe51c",
+      "texto": "Ce petit temple, d’une seule pièce, s’appelle le Temple de la Série initiale. Son nom vient d’une pierre découverte ici : la Stèle un. Elle portait gravée une date du Compte long du calendrier maya. Cette date correspond à l’année cinq cent soixante-quatre de notre ère. Elle est presque sept cents ans plus ancienne que les édifices que vous voyez autour de vous. C’est pourquoi de nombreux chercheurs pensent que la stèle n’a pas été réalisée à Tulum, mais qu’on l’a apportée d’une autre cité, peut-être Tancah ou Cobá. Elle a été découverte par les explorateurs John Lloyd Stephens et Frederick Catherwood au dix-neuvième siècle. En mille neuf cent vingt-quatre, l’archéologue Thomas Gann l’a vendue au British Museum, à Londres. Elle s’y trouve toujours aujourd’hui."
+    },
+    "guion_largo": {
+      "hash": "f6013b21e7d82177",
+      "texto": "Ce temple est petit, et il est facile de passer devant sans le voir. Une seule pièce, des restes de stuc et un peu de peinture. Mais son nom cache l’un des mystères de Tulum : il s’appelle le Temple de la Série initiale.\n\nUne série initiale est la manière la plus complète d’écrire une date dans le calendrier maya. Elle compte les jours écoulés depuis un point de départ mythique, en cycles de vingt, de trois cent soixante, de sept mille deux cents jours et davantage. Les Mayas de la période Classique la gravaient sur leurs stèles pour fixer le moment exact d’un événement.\n\nÀ côté de ce temple, on a trouvé une stèle portant l’une de ces dates. Aujourd’hui, nous l’appelons la Stèle un de Tulum. Elle montre un seigneur debout, entouré de hiéroglyphes. Sa date correspond à l’année cinq cent soixante-quatre de notre ère.\n\nFaites maintenant le calcul. Les édifices que vous voyez autour de vous datent d’entre mille deux cent cinquante et mille cinq cent cinquante. La stèle est presque sept cents ans plus ancienne que la cité visible. En cinq cent soixante-quatre, cette côte n’avait ni remparts ni temples comme ceux-ci. Les grandes cités de la région se trouvaient à l’intérieur des terres, comme Cobá.\n\nC’est pourquoi l’explication la plus largement admise est que la stèle n’a pas été réalisée ici. On l’a apportée d’ailleurs. Les candidats les plus souvent cités sont Tancah, un site plus ancien situé à environ quatre kilomètres au nord, et Cobá, la grande cité de l’intérieur. Les habitants de Zamá auraient placé la pierre près de leur temple, comme une relique des anciens.\n\nCe n’est pas si étrange. De nombreux peuples ont conservé des objets de leurs ancêtres pour se donner du prestige. Une pierre ancienne, couverte d’une écriture que peu de gens savaient peut-être encore lire, était une manière de dire : nous venons d’un vieux lignage.\n\nL’histoire de la stèle hors de Tulum est une autre aventure. Elle a été trouvée par les explorateurs John Lloyd Stephens et Frederick Catherwood, qui ont visité le site au dix-neuvième siècle. Stephens l’a décrite dans son livre sur Yucatán.\n\nDes décennies plus tard, l’archéologue et médecin britannique Thomas Gann l’a emportée. En mille neuf cent vingt-quatre, il l’a vendue au British Museum de Londres, où elle se trouve toujours aujourd’hui. À cette époque, les lois actuelles qui protègent le patrimoine archéologique du Mexique n’existaient pas. De nombreuses pièces ont quitté le pays de cette manière.\n\nIl y a quelque chose de poétique dans tout cela. La date la plus ancienne de Tulum n’est peut-être pas de Tulum, et elle se trouve de surcroît à des milliers de kilomètres. Et pourtant, le temple qui l’a abritée porte toujours son nom.\n\nAujourd’hui, le contexte est différent. Le Mexique a récupéré des milliers d’objets archéologiques sortis du pays, même si la Stèle un reste à Londres. Si vous allez un jour lui rendre visite, cherchez la fiche qui indique Tulum.\n\nRegardez l’intérieur depuis l’extérieur. Imaginez la stèle debout près de l’entrée, avec son seigneur sculpté et ses glyphes, face aux gens qui arrivaient au temple."
+    },
+    "retos_observacion": {
+      "hash": "5c72e8fcb6a34b55",
+      "texto": [
+        "Cherchez des restes de stuc ou de peinture dans le temple",
+        "Imaginez où se dressait la stèle"
+      ]
+    },
+    "especificaciones": {
+      "hash": "b8b4cfa30c056c22",
+      "texto": {
+        "Édifice": "Structure neuf, Temple de la Série initiale",
+        "Stèle un": "date de l’année cinq cent soixante-quatre",
+        "Découverte": "Stephens et Catherwood",
+        "Aujourd’hui": "British Museum, Londres, depuis mille neuf cent vingt-quatre"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7fb44645a0a4e92",
+      "texto": {
+        "pregunta": "Mythe : Tulum a été fondée en l’an cinq cent soixante-quatre.",
+        "respuesta": "Réalité : cette date est celle de la Stèle un, qui a probablement été apportée d’une autre cité."
+      }
+    }
+  }
+}

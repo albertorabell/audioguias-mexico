@@ -1,0 +1,52 @@
+{
+  "id": "tul_00_vistazo",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "9daf61c7d37d0a81",
+      "texto": "Tulum en un coup d’œil"
+    },
+    "frase_gancho": {
+      "hash": "ccaab654b2590657",
+      "texto": "Une petite ville face à une immense mer : voici ce que vous allez voir, et dans quel ordre."
+    },
+    "puente_narrativo": {
+      "hash": "4a6a9b491a965c3b",
+      "texto": "Avant de franchir la muraille, il vaut la peine de savoir comment s’appelait cette ville lorsqu’elle était vivante."
+    },
+    "guion_corto": {
+      "hash": "ea9b339e3d944c70",
+      "texto": "Bienvenue à Tulum. Avant de commencer, je vous laisse une carte en tête. La ville est petite et une muraille l’enferme sur trois côtés. Le quatrième côté, c’est la mer des Caraïbes. Vous allez entrer par l’ouest, marcher vers la côte nord et suivre le bord de la falaise jusqu’au Château, le plus haut édifice. Ensuite, vous reviendrez par une rue de palais et vous sortirez par le sud. Il n’y a presque pas d’ombre, alors buvez de l’eau avant d’entrer. Aucun édifice ne se gravit et tout est protégé par des cordons. Peu importe : depuis le sentier, on voit tout. Si vous avez une heure, suivez l’itinéraire « L’essentiel de Zamá ». Si vous en avez deux, faites le parcours complet. Quand vous serez prêt, lancez l’arrêt suivant."
+    },
+    "guion_largo": {
+      "hash": "a10205a0eb189dee",
+      "texto": "Bienvenue à Tulum. Avant de faire le premier pas, je vous laisse une carte en tête, car ici l’ordre est important.\n\nCe que vous allez parcourir, c’est le cœur d’une ville maya. Une muraille de pierre l’enferme au nord, au sud et à l’ouest. Le quatrième côté n’avait pas besoin de mur : c’est une falaise d’environ douze mètres qui tombe dans la mer des Caraïbes. On parcourt toute l’enceinte en un peu plus d’un kilomètre et demi.\n\nVous allez entrer par le côté de la jungle. Vous franchirez d’abord la muraille par un passage étroit. Puis vous irez vers la côte nord, où une maison se dresse au-dessus d’un cénote et où un petit temple regarde la mer depuis un rocher. Vous y verrez aussi la crique, la plage où arrivaient les pirogues.\n\nEnsuite, vous suivrez le bord de la falaise vers le sud. C’est là que se trouve le Château, le plus haut édifice de Tulum et de presque toute cette côte. À côté, il y a un temple dont les murs sont volontairement inclinés. Au sommet de sa porte, une figure tombe du ciel, la tête en bas. Vous la verrez répétée sur plusieurs édifices. Apprenez à la repérer.\n\nPuis vous tournerez vers l’ouest, par une rue de palais. C’est là que se trouve le Temple des Fresques, avec des peintures vieilles d’environ sept cents ans. Vous passerez aussi par un endroit où, en deux mille vingt-trois, un nouveau sentier a mis au jour une grotte contenant des sépultures. Et vous sortirez par l’angle sud-ouest, où je vous raconterai l’histoire d’une femme qui gouverna Tulum au dix-neuvième siècle.\n\nQuelques règles simples. Aucun édifice ne se gravit et presque tout est protégé par des cordons. Ne vous inquiétez pas : depuis le sentier, on voit tout, et je vous dirai où regarder. Il n’y a presque pas d’ombre à l’intérieur de la muraille. Buvez de l’eau maintenant, mettez votre chapeau et cherchez les arbres quand vous le pourrez.\n\nVous verrez beaucoup d’iguanes qui se prélassent au soleil sur les pierres. Elles font partie du paysage. Ne les nourrissez pas et laissez-les tranquilles.\n\nÀ propos du temps. Si vous avez une heure, suivez l’itinéraire « L’essentiel de Zamá ». Si vous en avez deux, faites le parcours complet. Et s’il vous reste de l’énergie à la fin, à quelques minutes d’ici se trouve le Musée de la Côte orientale, dont l’entrée est gratuite. Il est fermé le lundi.\n\nPrêtez aussi attention aux petits détails. Sur la façade du Temple des Fresques, il y a des empreintes de mains peintes en rouge. Sur plusieurs édifices, il reste des taches de bleu. Ce sont des indices d’une ville qui était pleine de couleurs. Et face au Château, je vous dirai quels couchers de soleil il marque, mesurés par des astronomes avec des instruments.\n\nUn dernier conseil. Ce site se voit vite, mais se comprend lentement. Beaucoup d’édifices paraissent petits et simples. Ils étaient couverts de stuc peint de couleurs et pleins de figures. Quand quelque chose vous semblera n’être qu’une ruine grise, imaginez-le peint. Voilà la ville que vous allez parcourir.\n\nQuand vous serez prêt, lancez l’arrêt suivant. Nous commençons par son nom, qui n’a pas toujours été Tulum."
+    },
+    "retos_observacion": {
+      "hash": "2281fd5d9321e6f4",
+      "texto": [
+        "Comptez, au fil du parcours, combien de figures à tête en bas vous trouvez",
+        "Repérez les édifices qui conservent des traces de peinture rouge ou bleue"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2af8b43f3db74865",
+      "texto": {
+        "Enceinte": "trois côtés fortifiés par une muraille et la mer à l’est",
+        "Falaise": "environ douze mètres",
+        "Époque des édifices visibles": "de mille deux cent cinquante à mille cinq cent cinquante après Jésus-Christ"
+      }
+    },
+    "faq_mito": {
+      "hash": "8abc8a3e3e122222",
+      "texto": {
+        "pregunta": "Peut-on monter au Château ?",
+        "respuesta": "Non. Tout le site est protégé par des cordons pour préserver les édifices et leurs peintures."
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "tul_10_castillo_mural_escondido",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6fd562ac2ed437cd",
+      "texto": "El Castillo : le Dieu du Maïs caché"
+    },
+    "frase_gancho": {
+      "hash": "d59bb67012e3a27c",
+      "texto": "Dans un couloir que personne ne voit, El Castillo garde un dieu qui tombe vers l’eau."
+    },
+    "puente_narrativo": {
+      "hash": "07d062b5ebe3365d",
+      "texto": "Restez devant El Castillo. Nous allons maintenant lever les yeux vers le ciel que ses bâtisseurs observaient."
+    },
+    "guion_corto": {
+      "hash": "6c61845d40ef28e7",
+      "texto": "Ce que vous allez entendre s’est passé à l’intérieur de cet édifice et ne peut pas se voir d’ici. Entre deux mille neuf et deux mille onze, une équipe de restaurateurs de l’Institut national d’anthropologie et d’histoire (INAH) travaillait dans El Castillo. Dans un couloir voûté de l’ancien palais, celui qui est resté enterré sous la pyramide, ils ont découvert des peintures murales. L’une d’elles montre le Dieu descendant représenté comme Dieu du Maïs. De sa tête jaillit une végétation qui tombe vers l’eau. Au-dessus, une bande céleste est parsemée d’étoiles et de jets de pluie. Un crapaud ou une grenouille apparaît aussi, ainsi qu’un serpent. Pour beaucoup, cette découverte a aidé à comprendre la figure qui se répète à Tulum. Ce qui descend du ciel apporte la vie à la terre."
+    },
+    "guion_largo": {
+      "hash": "5da879e703c32f76",
+      "texto": "Ce que vous allez entendre ne peut pas se voir depuis le sentier. Cela se trouve à l’intérieur d’El Castillo, dans un lieu fermé au public. Mais cela change la manière de regarder tout le site.\n\nÀ l’étape précédente, je vous ai raconté qu’El Castillo avait commencé comme un palais à double galerie. Ensuite, on l’a recouvert d’une pyramide et d’un temple. Ce palais n’a pas disparu. Il est resté à l’intérieur, avec ses couloirs et ses murs.\n\nEntre deux mille neuf et deux mille onze, une équipe de conservation de l’Institut national d’anthropologie et d’histoire (INAH) travaillait dans l’édifice. La restauratrice Mónica López Portillo en faisait partie. En examinant un couloir voûté de cette sous-structure, ils ont trouvé des restes de peinture murale. Des années plus tard, López Portillo et l’épigraphiste Octavio Esparza Olguín ont publié cette découverte dans une revue spécialisée dans l’art maya.\n\nQu’est-ce qui est peint ? La figure principale est un personnage la tête en bas, dans la même posture que le Dieu descendant des niches. Mais ici, il est représenté comme Dieu du Maïs. De sa tête jaillit une végétation, comme si la plante naissait de lui. Cette végétation tombe vers le bas, vers l’eau.\n\nAutour, il y a d’autres indices. Au-dessus, on a peint une bande céleste parsemée d’étoiles, d’où s’échappent des jets de pluie. On voit aussi un crapaud ou une grenouille, des animaux qui, dans le monde maya, annoncent les pluies, et un serpent.\n\nAssemblez les pièces. Le ciel laisse tomber la pluie. Un Dieu du Maïs descend la tête en bas. La plante pousse vers l’eau. C’est une scène de fertilité, de semailles et de saison des pluies.\n\nPour beaucoup de chercheurs, cette peinture a aidé à comprendre la figure qui se répète dans tout Tulum. Si le Dieu descendant peut être un Dieu du Maïs qui descend, alors les niches de la cité ne parlaient pas d’une menace venue du ciel. Elles parlaient d’une bénédiction. Ce qui descend apporte la vie.\n\nCette lecture s’accorde avec une autre étude, publiée en deux mille vingt et un, sur les peintures murales du Temple des Fresques. Là aussi apparaissent le maïs, les offrandes de la récolte et des dieux de l’abondance. Dans la rue des palais, je vous en parlerai en détail.\n\nCette découverte contient encore une leçon. Les peintures ont survécu parce qu’elles sont restées enfermées. La pyramide qui les a recouvertes les a protégées du soleil, du sel de la mer et de la pluie pendant des siècles. Les peintures des façades, en revanche, ont presque disparu.\n\nC’est pourquoi l’intérieur d’El Castillo est fermé. Ce n’est pas par caprice. Des milliers de personnes par jour apportent humidité, chaleur et poussière. Ouvrir ces couloirs détruirait en quelques années ce que la pierre a gardé pendant des siècles.\n\nLes restaurateurs y travaillent avec des lampes froides, de fins pinceaux et beaucoup de patience. Ils nettoient les sels, fixent la couleur et documentent chaque fragment. Grâce à ce travail lent, nous savons aujourd’hui que le dieu qui descend pouvait aussi être le maïs.\n\nAlors regardez la façade d’un autre œil. Derrière cette pierre, il y a un couloir sombre où, depuis plus de cinq cents ans, un Dieu du Maïs continue de tomber vers l’eau."
+    },
+    "retos_observacion": {
+      "hash": "adc47fa2e6774cea",
+      "texto": [
+        "Imaginez où se trouverait le couloir du palais caché à l’intérieur de la pyramide",
+        "Cherchez des restes de peinture sur l’extérieur du temple supérieur"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e029926507974976",
+      "texto": {
+        "Découverte": "peintures murales dans un couloir voûté de la sous-structure",
+        "Années des travaux": "deux mille neuf à deux mille onze",
+        "Scène": "Dieu descendant représenté comme Dieu du Maïs, bande céleste avec étoiles et pluie, crapaud ou grenouille et serpent",
+        "Accès": "fermé au public"
+      }
+    },
+    "faq_mito": {
+      "hash": "802a3da503d1ecf4",
+      "texto": {
+        "pregunta": "Peut-on voir ces peintures ?",
+        "respuesta": "Non. Elles se trouvent à l’intérieur d’El Castillo, dans un couloir fermé au public afin de les conserver."
+      }
+    }
+  }
+}

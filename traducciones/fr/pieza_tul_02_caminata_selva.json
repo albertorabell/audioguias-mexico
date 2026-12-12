@@ -1,0 +1,52 @@
+{
+  "id": "tul_02_caminata_selva",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d10010a9d561ba18",
+      "texto": "Balade : la ville que vous ne voyez pas"
+    },
+    "frase_gancho": {
+      "hash": "8793d021fb80a59a",
+      "texto": "Sous cette jungle vivait la majorité des habitants de Zamá."
+    },
+    "puente_narrativo": {
+      "hash": "2ab1f64a14322698",
+      "texto": "Vous voilà devant la muraille. Avant de la franchir, observez à quel point le passage est étroit."
+    },
+    "guion_corto": {
+      "hash": "28a2a272c4e63793",
+      "texto": "Ceci est une balade. Inutile de vous arrêter. Suivez le sentier vers la muraille et écoutez. Tout en avançant, songez que cette brousse n’a pas toujours été vide. Ici vivait la majorité des habitants de Zamá : pêcheurs, porteurs, agriculteurs, artisans. Leurs maisons étaient faites de matériaux qui ne durent pas, c’est pourquoi il ne reste presque rien. Il y eut même une autre muraille, plus grande, qui entourait cette zone d’habitations. Aujourd’hui, tout cela est une aire protégée. Le parc national de Tulum existe depuis mille neuf cent quatre-vingt-un. Aujourd’hui, le Parc du Jaguar couvre près de trois mille hectares de jungle, de mangrove et de plage. Marchez sans hâte et cherchez l’ombre. Lorsque vous arriverez devant le mur de pierre, lancez l’arrêt suivant."
+    },
+    "guion_largo": {
+      "hash": "79d758dae1fa1f80",
+      "texto": "Ceci est une balade. Inutile de vous arrêter. Suivez le sentier vers la muraille et laissez l’audio vous accompagner.\n\nRegardez autour de vous. Vous voyez une jungle basse, des arbres minces, de la pierre calcaire qui affleure entre la terre. On dirait un paysage sans histoire. Il n’en est rien.\n\nIl y a environ six cents ans, c’est ici que vivait la majorité des habitants de Zamá. Derrière la muraille se trouvaient les temples et les maisons des puissants. Mais ceux qui pêchaient, déchargeaient les pirogues, cultivaient, tissaient et cuisinaient vivaient de ce côté-ci. Leurs maisons étaient faites de bois, de palme et de boue, des matériaux qui ne résistent pas à des siècles de pluie. C’est pourquoi il ne reste presque aucune trace à première vue.\n\nIl y a un détail que peu de gens connaissent. Tulum n’a pas eu une seule muraille. En plus de celle que vous allez franchir, il y en eut une autre, plus vaste, qui entourait cette zone d’habitations. Et une de plus, au sud. Autrement dit, la ville se protégeait par couches successives. D’abord le quartier, puis le centre.\n\nImaginez ce que c’était de marcher ici à cette époque. Une odeur de fumée de bois et de poisson. Le bruit de gens au travail. Des sentiers qui descendaient vers la mer et d’autres qui s’enfonçaient dans les terres, en direction de villes comme Cobá.\n\nÀ environ quatre kilomètres au nord se trouve Tancah, un site plus ancien, avec ses propres peintures murales. Certains archéologues pensent que Tulum est né comme un village qui dépendait de ce lieu. Avec le temps, le petit voisin est devenu le plus important.\n\nQuand les Espagnols sont arrivés sur cette côte, le port était encore vivant. En quelques décennies, la population s’est effondrée et la brousse a de nouveau tout recouvert.\n\nAujourd’hui, cette jungle est protégée, et cela aussi fait partie de l’histoire. En mille neuf cent quatre-vingt-un, le parc national de Tulum a été décrété. Douze ans plus tard, en mille neuf cent quatre-vingt-treize, la zone de monuments archéologiques de Tulum et de Tancah a été déclarée. Et ces dernières années, le tout a été intégré au Parc du Jaguar, qui couvre près de trois mille hectares.\n\nCe parc abrite de la jungle, de la mangrove, des dunes et des plages. Entre mai et octobre, des tortues marines viennent pondre sur les plages de cette côte. C’est pourquoi on ferme parfois certains accès à la mer. Ce n’est pas un caprice : c’est la saison des nids.\n\nTout en marchant, soyez attentif à une chose. Vous allez voir de la pierre blanche partout, à ras du sol. C’est le même calcaire que celui avec lequel la ville a été construite. En dessous, l’eau circule. Dans cette péninsule, il n’y a presque pas de rivières en surface. L’eau voyage sous terre, par des grottes et des cénotes. Plus loin, vous verrez une maison construite juste au-dessus de l’un d’eux.\n\nUn conseil pratique. Buvez de l’eau maintenant, avant d’entrer. À l’intérieur de la muraille, il y a très peu d’ombre et le soleil rebondit sur la pierre claire.\n\nAvancez à votre rythme. Lorsque vous aurez devant vous le mur de pierre et son passage étroit, lancez l’arrêt suivant."
+    },
+    "retos_observacion": {
+      "hash": "2de82e31066db9ec",
+      "texto": [
+        "Cherchez de la pierre calcaire qui affleure du sol sur le sentier",
+        "Regardez si vous apercevez un iguane ou un oiseau à longue queue"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea0d00e5278a50fb",
+      "texto": {
+        "Parc national de Tulum": "décrété le vingt-trois avril mille neuf cent quatre-vingt-un",
+        "Zone de monuments de Tulum-Tancah": "décembre mille neuf cent quatre-vingt-treize",
+        "Parc du Jaguar": "deux mille neuf cent treize hectares"
+      }
+    },
+    "faq_mito": {
+      "hash": "e684b519ae8c6485",
+      "texto": {
+        "pregunta": "Tous les habitants vivaient-ils à l’intérieur de la muraille ?",
+        "respuesta": "Non. À l’intérieur vivait l’élite ; la majorité vivait à l’extérieur, dans des maisons qui ne se sont pas conservées."
+      }
+    }
+  }
+}

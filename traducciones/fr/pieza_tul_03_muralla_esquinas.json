@@ -1,0 +1,54 @@
+{
+  "id": "tul_03_muralla_esquinas",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c902557f48b31fb0",
+      "texto": "La muraille et ses deux angles"
+    },
+    "frase_gancho": {
+      "hash": "57d6764127dd8f4a",
+      "texto": "Cette porte a été rendue étroite à dessein : ici, n’entrait pas qui voulait."
+    },
+    "puente_narrativo": {
+      "hash": "041185b704e4e890",
+      "texto": "Vous voilà à l’intérieur. Marchez vers la côte nord, où une maison garde un secret sous le sol."
+    },
+    "guion_corto": {
+      "hash": "7973666cf0d9b758",
+      "texto": "Regardez la largeur du passage qui se trouve devant vous. Il laisse passer une personne, peut-être deux. Ce n’est pas un oubli : c’est une décision. La muraille de Tulum ferme la ville au nord, au sud et à l’ouest. Le quatrième côté est fermé par la falaise qui domine la mer. Son côté le plus long mesure environ quatre cents mètres. Elle ne compte que quelques passages d’entrée, tous étroits. Dans les angles du Nord-Ouest et du sud-ouest se dressent deux constructions que l’Institut national d’anthropologie et d’histoire (INAH) décrit comme des points de surveillance. À quoi servait donc tant de mur ? Il y a deux réponses, et probablement les deux sont vraies. Elle protégeait en temps de guerre, et elle séparait aussi les gouvernants et les prêtres des gens du commun. À l’intérieur se trouvait le pouvoir. À l’extérieur, la majorité."
+    },
+    "guion_largo": {
+      "hash": "794ca9a1b52c3939",
+      "texto": "Avant de franchir ce passage, observez l’épaisseur du mur et l’étroitesse de l’entrée. Peu de villes mayas avaient des murailles. Celle de Tulum est si importante qu’elle a donné à la ville son nom actuel, qui, en maya, veut dire muraille ou enceinte.\n\nLe mur ferme la ville sur trois côtés : le nord, le sud et l’ouest. Le quatrième côté n’en avait pas besoin. Là se dresse la falaise, haute d’environ douze mètres, qui tombe à pic dans la mer des Caraïbes. Ainsi, l’enceinte ressemblait à une boîte ouverte seulement vers la mer.\n\nLe côté le plus long, celui qui court parallèlement à la côte, mesure environ quatre cents mètres selon le mini-guide de l’Institut national d’anthropologie et d’histoire. La hauteur et l’épaisseur varient d’un tronçon à l’autre. À certains endroits, le mur est si large qu’on pouvait marcher dessus.\n\nLes accès sont peu nombreux et étroits. Les sources de l’Institut lui-même ne s’accordent pas sur leur nombre exact : l’une parle de cinq, l’autre de quatre. L’essentiel, c’est l’idée. Pour entrer, il fallait passer un par un, par des couloirs faciles à surveiller.\n\nRegardez maintenant vers les angles. Dans celui du Nord-Ouest et dans celui du sud-ouest, deux petites constructions se dressent sur le mur. L’Institut les décrit comme des points de surveillance. De là, on voyait la forêt et l’on contrôlait les entrées.\n\nPourquoi tant de mur ? La première réponse, c’est la guerre. Entre le treizième et le quinzième siècle, le nord de la péninsule a connu des conflits entre seigneuries. Au milieu du quinzième siècle, Mayapán, la grande capitale du nord, est tombée, et la région s’est fragmentée. Une ville portuaire et riche avait de bonnes raisons de se protéger.\n\nLa seconde réponse concerne les gens. À l’intérieur du mur vivaient les gouvernants, les prêtres et ceux qui les servaient. C’est là que se trouvaient les temples et les palais. La majorité de la population vivait à l’extérieur, dans des maisons de bois et de palme. La muraille marquait une frontière sociale, peut-être aussi sacrée. La franchir, c’était entrer dans l’espace du pouvoir et des dieux.\n\nIl y a un autre détail que presque personne ne connaît. Ce n’était pas la seule muraille. Le mini-guide en mentionne une autre, concentrique, qui entourait la zone des maisons, et une de plus vers le sud. La ville se protégeait par couches, comme un oignon de pierre.\n\nImaginez un jour de marché il y a six cents ans. Des gens arrivent avec du poisson séché, du sel, du miel ou des couvertures de coton. Ils s’arrêtent devant ce passage. Quelqu’un demande qui ils sont et pourquoi ils viennent. Alors seulement, ils peuvent poursuivre leur chemin.\n\nCe contrôle explique aussi pourquoi Tulum paraît si ordonnée. Les édifices importants s’alignent le long de rues et de places, tous à l’intérieur d’un espace fermé et bien délimité.\n\nQuand vous franchirez le passage, regardez vers l’est. Vous verrez la mer au fond, entre les édifices. C’est la première vue qu’avaient ceux qui entraient par ici."
+    },
+    "retos_observacion": {
+      "hash": "96f934f1f49c0753",
+      "texto": [
+        "Calculez combien de personnes tiennent à la fois dans le passage",
+        "Cherchez dans les angles les constructions de surveillance",
+        "Repérez l’endroit d’où l’on aperçoit la mer pour la première fois"
+      ]
+    },
+    "especificaciones": {
+      "hash": "a6d7a4916d75c883",
+      "texto": {
+        "Côtés fortifiés": "nord, sud et ouest",
+        "Côté le plus long": "environ trois cent quatre-vingts mètres, selon le mini-guide de l’INAH",
+        "Points de surveillance": "angles Nord-Ouest et sud-ouest",
+        "Autres murailles": "une enceinte concentrique autour des maisons et une autre au sud"
+      }
+    },
+    "faq_mito": {
+      "hash": "46d34d6ef35f1b7c",
+      "texto": {
+        "pregunta": "Toutes les villes mayas avaient-elles des murailles ?",
+        "respuesta": "Non. Certaines, comme Tulum, Mayapán ou Ek Balam, en avaient, mais la plupart n’en avaient pas."
+      }
+    }
+  }
+}

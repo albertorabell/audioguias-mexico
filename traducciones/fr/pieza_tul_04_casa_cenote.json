@@ -1,0 +1,52 @@
+{
+  "id": "tul_04_casa_cenote",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "59b4ce2671e7fca0",
+      "texto": "La Maison du Cénote"
+    },
+    "frase_gancho": {
+      "hash": "69c80862ed0b8b08",
+      "texto": "Une maison construite juste au-dessus d’une eau que l’on ne voit pas."
+    },
+    "puente_narrativo": {
+      "hash": "f64fbb6b16b61384",
+      "texto": "Poursuivez maintenant vers le bord de la falaise, où un petit temple regarde la mer."
+    },
+    "guion_corto": {
+      "hash": "9571b221f3815b7e",
+      "texto": "Cette construction s’appelle la Maison du Cénote, et le nom est littéral. Elle s’élève sur l’ouverture d’un cénote, un puits naturel là où le plafond d’une grotte s’est effondré. Son eau est saumâtre : un mélange de l’eau douce qui court sous la terre et de l’eau de mer qui s’infiltre par la roche. Dans cette péninsule, il n’y a presque pas de rivières en surface. L’eau voyage par en dessous, à travers le calcaire, et les cénotes sont les seules fenêtres qui s’ouvrent sur elle. À l’intérieur de cette maison, les archéologues ont trouvé une tombe rectangulaire. L’eau, la grotte et la mort en un même lieu. Pour les Mayas, ce n’était pas un hasard : les grottes et les cénotes étaient des entrées vers le monde souterrain, le monde d’en bas."
+    },
+    "guion_largo": {
+      "hash": "d62d479ee720c372",
+      "texto": "Penchez-vous avec précaution vers la base de cette construction. En bas, sous les pierres, il y a de l’eau. Ce petit édifice a été bâti juste au-dessus d’un cénote.\n\nUn cénote est un puits naturel. Il se forme quand le plafond d’une grotte s’effondre et laisse voir l’eau qui coule en dessous. Le mot vient du maya dzonot. Dans la péninsule du Yucatán, il n’y a presque pas de rivières en surface. La pluie s’infiltre dans la roche calcaire et forme des rivières souterraines et des grottes inondées. Les cénotes sont les seules fenêtres ouvertes sur cette eau.\n\nCelui d’ici a une eau saumâtre. Vous êtes à quelques mètres de la mer, et sous la roche, l’eau douce et l’eau salée se rencontrent. L’eau douce est plus légère et flotte au-dessus de l’eau salée. Les plongeurs qui explorent les cénotes de la côte aperçoivent parfois une couche floue là où les deux se touchent.\n\nPour une cité sans rivières, avoir de l’eau à l’intérieur de la muraille était très précieux. Mais cette maison ne semble pas être seulement un puits avec un toit. C’est une construction soignée, élevée sur un soubassement, à côté du groupe des édifices principaux.\n\nVoici maintenant le détail le plus intéressant. À l’intérieur de la Maison du Cénote, les archéologues ont trouvé une tombe de forme rectangulaire. Autrement dit, ce lieu réunissait trois choses : l’eau, la grotte et les morts.\n\nPour les Mayas, cela avait du sens. Les grottes et les cénotes étaient des portes vers le monde souterrain, qui s’appelle Xibalbá en maya yucatèque. Là vivaient les dieux de la pluie et aussi ceux de la mort. Du fond de la terre jaillissait l’eau qui faisait pousser le maïs, et c’est là que se rendaient les ancêtres.\n\nCe n’est pas la seule tombe dans une grotte de Tulum. Plus loin, dans la rue des palais, vous découvrirez une grotte scellée, mise au jour en deux mille vingt-trois, avec plusieurs sépultures à l’intérieur. Et les cénotes de cette région renferment des restes humains bien plus anciens que la cité. À la fin du parcours, je vous en parle.\n\nIl y a encore une chose qui mérite réflexion. La cité a pu être fondée ici, en partie, à cause de ce cénote. Un port a besoin d’eau douce pour ses habitants et pour les équipages des pirogues. Ce puits, au bord de la mer, était une petite source de vie.\n\nÀ l’intérieur de la muraille, il existait d’autres manières de conserver l’eau et les vivres. Les archéologues ont trouvé des chultuns, des réservoirs creusés dans la roche. Deux d’entre eux, à ciel ouvert, semblent avoir recueilli l’eau de pluie. Un troisième, à l’intérieur d’un palais, gardait quelque chose de très différent. Je vous le raconte quand nous arriverons à la Maison du Halach Uinic.\n\nAujourd’hui, l’eau est toujours là, sous la pierre, comme il y a des siècles. Le cénote ne se visite pas et ne se touche pas. C’est un site protégé, et son équilibre est fragile. Un peu de crème solaire ou quelques déchets suffisent pour abîmer l’eau dont cette cité a bu."
+    },
+    "retos_observacion": {
+      "hash": "7a50690ccc9785f8",
+      "texto": [
+        "Cherchez l’ouverture ou l’affaissement sous la construction",
+        "Comparez la taille de cette maison à celle des palais que vous verrez ensuite"
+      ]
+    },
+    "especificaciones": {
+      "hash": "01ceb8501e558bb2",
+      "texto": {
+        "Bâtiment": "Structure trente-cinq",
+        "Eau": "saumâtre",
+        "Découverte": "tombe rectangulaire à l’intérieur"
+      }
+    },
+    "faq_mito": {
+      "hash": "9112db1ec1a2e068",
+      "texto": {
+        "pregunta": "Peut-on se baigner dans ce cénote ?",
+        "respuesta": "Non. Il se trouve dans la zone archéologique et c’est un site protégé."
+      }
+    }
+  }
+}

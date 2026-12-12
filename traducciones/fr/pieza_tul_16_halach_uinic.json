@@ -1,0 +1,54 @@
+{
+  "id": "tul_16_halach_uinic",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d1226434276c3264",
+      "texto": "La Maison du Halach Uinic"
+    },
+    "frase_gancho": {
+      "hash": "ff74da76a554a383",
+      "texto": "À l’intérieur de ce palais se trouvait un puits qui n’a jamais gardé d’eau."
+    },
+    "puente_narrativo": {
+      "hash": "2d87db0a0aa40894",
+      "texto": "Poursuivez la rue vers le sud. L’édifice suivant compte deux étages et abrite les peintures les plus célèbres de Tulum."
+    },
+    "guion_corto": {
+      "hash": "1de700cc469994b7",
+      "texto": "Halach uinic signifie « homme véritable » en maya yucatèque. C’était le titre du gouvernant suprême d’une province à l’époque de l’arrivée des Espagnols. Les archéologues ont donné ce nom à cet édifice, même si nous ne savons pas si l’un d’eux y a vécu. Il comporte deux galeries au centre et une latérale, et sur sa façade se trouve une niche avec une autre figure du Dieu descendant. En deux mille vingt-quatre, les archéologues ont découvert sous son sol un chultún, un réservoir creusé dans la roche. C’est le seul trouvé à l’intérieur d’un édifice à Tulum. Il n’a pas servi à garder de l’eau, mais des aliments. Plus tard, il a eu un usage rituel : au fond se trouvaient des restes qui pourraient être ceux de trois jeunes enfants, accompagnés de bois de cerf, de dents de requin et de pendentifs de coquillage."
+    },
+    "guion_largo": {
+      "hash": "0b1e90fc2b460346",
+      "texto": "Le nom de cet édifice sonne de façon solennelle : la Maison du Halach Uinic. En maya yucatèque, halach uinic signifie « homme véritable ». C’était le titre du gouvernant suprême d’une province à l’arrivée des Espagnols.\n\nIl convient de préciser quelque chose. Ce nom, ce sont les chercheurs qui l’ont donné. Nous ne savons pas si un halach uinic a vécu ici, ni comment les habitants de Zamá appelaient cet édifice. Mais ce nom dit ce que pensaient ceux qui l’ont étudié : qu’il s’agissait d’une construction de haut rang.\n\nRegardez sa forme. Il comporte deux galeries au centre, c’est-à-dire deux longues pièces l’une derrière l’autre, et une autre sur un côté. Il y a un petit sanctuaire. Et sur la façade réapparaît la niche avec le Dieu descendant, comme dans le Château et dans le temple du nord.\n\nEn deux mille vingt-quatre, cet édifice a réservé une surprise. Pendant les travaux de l’Institut national d’anthropologie et d’histoire (INAH), un chultún est apparu sous son sol. Un chultún est un réservoir creusé dans la roche, en forme de bouteille. Dans d’autres cités mayas, on s’en servait pour garder l’eau de pluie ou des aliments.\n\nCelui-ci mesure près de deux mètres et demi de diamètre et près de deux mètres et demi de profondeur. Son ouverture est petite, d’à peine cinquante centimètres. C’est le seul chultún qui ait été trouvé à l’intérieur d’un édifice à Tulum. Les deux autres que l’on connaît dans l’enceinte sont à ciel ouvert, et l’on pense qu’ils recueillaient de l’eau.\n\nCelui-ci, en revanche, n’a pas gardé d’eau. Les archéologues pensent qu’il a servi d’abord à stocker des aliments et peut-être des plantes. Ensuite, il a eu un autre usage : rituel. Au fond, ils ont trouvé des restes qui pourraient être ceux de trois enfants, accompagnés de bois de cerf, de dents de requin et de pendentifs de coquillage.\n\nCes objets parlent à la fois de la forêt tropicale et de la mer. Le cerf, de la forêt. Le requin et le coquillage, des Caraïbes. Placés auprès de jeunes enfants, au fond d’un réservoir scellé sous un palais, ils forment une offrande que nous ne comprenons pas encore tout à fait.\n\nLe chultún pourrait remonter à la première occupation du site, avant l’an mille deux cents. L’analyse des sédiments le dira. Pour l’instant, il ne se visite pas : il est sous la garde de l’Institut, qui travaille à un parcours virtuel.\n\nIl y a un dernier détail curieux. Les archéoastronomes qui ont mesuré les édifices de Tulum ont remarqué que presque tous suivent la ligne de la côte. Celui-ci est celui qui s’écarte le plus de cette règle. Son orientation a été mise en relation avec les mouvements de la Lune. Ce n’est pas certain, mais c’est un indice de plus que ce palais n’était pas un édifice quelconque.\n\nOn a observé quelque chose de similaire dans d’autres cités mayas, où des réservoirs et des grottes ont fini par devenir des lieux d’offrande. Ce qui fut d’abord utile à la vie quotidienne a fini par devenir sacré.\n\nAlors regardez cet édifice avec calme. Ce qui ressemble à une simple maison de pierre gardait, sous vos pieds, un garde-manger devenu tombe."
+    },
+    "retos_observacion": {
+      "hash": "7e034a9ec6f2e2e4",
+      "texto": [
+        "Cherchez la niche avec le Dieu descendant sur la façade",
+        "Imaginez où se trouverait l’ouverture du chultún sous le sol",
+        "Comparez l’orientation de cet édifice à celle de ses voisins"
+      ]
+    },
+    "especificaciones": {
+      "hash": "85da73a983bbaa83",
+      "texto": {
+        "Édifice": "Structure vingt-cinq",
+        "Nom": "« homme véritable », titre de gouvernant maya",
+        "Chultún": "deux virgule quarante-huit mètres de diamètre et deux virgule trente-neuf de profondeur ; ouverture de cinquante-quatre centimètres sur quarante-six",
+        "Découverte": "avril deux mille vingt-quatre"
+      }
+    },
+    "faq_mito": {
+      "hash": "0a475491c301b431",
+      "texto": {
+        "pregunta": "Le gouvernant de Tulum vivait-il ici ?",
+        "respuesta": "Ce nom a été donné par les archéologues ; on ne sait pas qui l’a habité."
+      }
+    }
+  }
+}

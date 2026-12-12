@@ -1,0 +1,54 @@
+{
+  "id": "tul_21_mureco",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "dff1ac3fd20aaf10",
+      "texto": "Le Musée de la Côte orientale"
+    },
+    "frase_gancho": {
+      "hash": "31857d0ba9af896a",
+      "texto": "Ce que les ruines ne peuvent pas vous apprendre se trouve à quelques minutes d’ici."
+    },
+    "puente_narrativo": {
+      "hash": "30bb93c91fbde18f",
+      "texto": "C’est la fin de la visite. Merci d’avoir visité Tulum avec Xolotli."
+    },
+    "guion_corto": {
+      "hash": "be87d7ea0c34502e",
+      "texto": "Le Musée régional de la Côte orientale a ouvert ses portes en septembre deux mille vingt-quatre, dans le Parc du Jaguar. Il est géré par l’Institut national d’anthropologie et d’histoire (INAH) et l’entrée est gratuite. Il compte trois salles permanentes et une salle d’immersion aux écrans incurvés. La première salle parle des grottes et des cenotes, et l’on y expose deux dents de mégalodon trouvées dans un cenote de Puerto Morelos. La deuxième présente la culture maya en général, avec des pièces comme un plat orné de la figure d’une langouste. La troisième est consacrée aux Mayas de cette côte et à leur style de construction. Il y a aussi une maquette de la zone archéologique. C’est le meilleur complément à ce que vous venez de voir."
+    },
+    "guion_largo": {
+      "hash": "43cda6220b594e97",
+      "texto": "S’il vous reste des forces après la visite, ce musée est la meilleure façon de clore la journée. Beaucoup de questions qui surgissent dans les ruines trouvent ici leur réponse.\n\nLe Musée régional de la Côte orientale a ouvert ses portes le sept septembre deux mille vingt-quatre. Il se trouve dans le Parc du Jaguar et il est géré par l’Institut national d’anthropologie et d’histoire (INAH). Il offre environ mille deux cents mètres carrés d’exposition et l’entrée est gratuite. Le scénario de l’exposition a été préparé par la chercheuse Karina Romero.\n\nLe parcours compte trois salles permanentes.\n\nLa première s’appelle Les grottes : mémoires souterraines. Elle parle du système de grottes et de cenotes de la péninsule. Elle explique comment les peuples anciens les utilisaient comme refuge, comme lieu pour observer le ciel et pour accomplir des rituels. Elle montre aussi comment ils les imaginaient : comme la demeure des dieux de l’eau et de la mort. Si vous avez écouté l’étape d’adieu, vous verrez ici l’autre moitié de cette histoire.\n\nDans cette même salle se trouve une pièce qui surprend presque tout le monde : deux dents de mégalodon, le grand requin préhistorique. Elles ont été trouvées à vingt-huit mètres de profondeur, dans le cenote Maravilla, à Puerto Morelos. Un plongeur en a trouvé une en deux mille dix-neuf. L’autre, de la taille de la main d’un adulte, a été récupérée par l’équipe du Grand Aquifère maya en deux mille vingt et un. Elles ont entre vingt-trois et deux millions et demi d’années. Quand ce requin nageait, la péninsule était sous la mer.\n\nÀ l’intérieur de cette salle se trouve aussi la salle d’immersion. Avec ses écrans incurvés en haute définition, elle vous emmène à travers les paysages de Quintana Roo, sa flore et sa faune, ses cenotes et ses zones archéologiques.\n\nLa deuxième salle s’appelle Les Mayas, une culture millénaire. Elle présente la manière de voir le monde, l’organisation sociale et les connaissances scientifiques des Mayas dans différentes régions et à différentes époques. Cherchez un plat à quatre pieds orné de la figure d’une langouste, de la période du Classique récent.\n\nLa troisième salle, Les Mayas de l’orient péninsulaire, est celle qui se rapporte le plus à ce que vous venez de parcourir. Elle explique le style de la Côte orientale, dont Tulum est le meilleur exemple. On y trouve une stèle portant des inscriptions de calendrier du Classique ancien. Il y a aussi une réplique de l’escalier hiéroglyphique d’El Resbalón, dans le sud de Quintana Roo, et des copies de deux codex mayas. La salle se termine avec les Mayas d’aujourd’hui, leur langue et leurs coutumes.\n\nIl y a en outre une maquette de la zone archéologique de Tulum. Elle vaut la peine d’être cherchée : vue d’en haut, on comprend d’un seul coup la muraille, la rue des palais et l’enceinte du Château.\n\nRegardez aussi le bâtiment. Son design s’inspire de l’architecture de cette côte : des lignes horizontales et des espaces à l’échelle du corps, comme les temples que vous venez de voir.\n\nLe musée continue de s’enrichir. En deux mille vingt-six, il a reçu cinquante-trois nouvelles pièces de différentes cultures mésoaméricaines. La plupart formeront une nouvelle salle d’introduction, qui était en préparation à la fin de cette année-là."
+    },
+    "retos_observacion": {
+      "hash": "249ebdb674eacac8",
+      "texto": [
+        "Cherchez sur la maquette l’endroit où vous avez commencé la visite",
+        "Trouvez les dents de mégalodon",
+        "Cherchez le plat à la langouste"
+      ]
+    },
+    "especificaciones": {
+      "hash": "1b167f53c6301a9f",
+      "texto": {
+        "Ouverture": "sept septembre deux mille vingt-quatre",
+        "Superficie": "environ mille deux cents mètres carrés",
+        "Salles": "trois permanentes et une salle d’immersion",
+        "Entrée": "gratuite"
+      }
+    },
+    "faq_mito": {
+      "hash": "75ae889f954fa9ec",
+      "texto": {
+        "pregunta": "Le musée se trouve-t-il dans la zone archéologique ?",
+        "respuesta": "Non. Il se trouve dans le Parc du Jaguar, à quelques minutes des ruines."
+      }
+    }
+  }
+}
