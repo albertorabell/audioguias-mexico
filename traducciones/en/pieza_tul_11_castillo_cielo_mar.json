@@ -1,0 +1,54 @@
+{
+  "id": "tul_11_castillo_cielo_mar",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1b72197215a18a5a",
+      "texto": "El Castillo: the Sun and the Ships"
+    },
+    "frase_gancho": {
+      "hash": "4fc31926fa1cad26",
+      "texto": "Twice a year, at sunset, El Castillo points straight at the sun."
+    },
+    "puente_narrativo": {
+      "hash": "626ada9f9477dd6a",
+      "texto": "Now walk toward the western side of the precinct, to a small temple where the oldest date at Tulum was found."
+    },
+    "guion_corto": {
+      "hash": "ca556df5cd6f12cb",
+      "texto": "El Castillo is not oriented by chance. The astronomers Ivan Šprajc and Pedro Francisco Sánchez Nava measured its axis with instruments. They found that the entrance of the upper temple points toward the spot where the sun sets on May twentieth and July twenty-fourth. Between those two dates there are sixty-five days, and on the other side of the year, three hundred. These numbers fit the Maya calendar. Most curious of all, El Castillo at Chichén Itzá, built centuries earlier, marks the same dates. From the sea, the building served as a signal. In fifteen eighteen, a Spanish chaplain sailed along this coast. He wrote that he had seen a town as large as Seville, with a very large tower."
+    },
+    "guion_largo": {
+      "hash": "7d3102f43019a2f5",
+      "texto": "Look at the entrance of the upper temple of El Castillo. It has two outer columns and, behind them, the jambs of the inner doorway. Together they form a kind of sight, like the one on a rifle. That sight points west, toward the jungle.\n\nA few years ago, the archaeoastronomer Ivan Šprajc and the archaeologist Pedro Francisco Sánchez Nava precisely measured that axis. Their result is clear. Following that line, the sun sets in exactly two dates of the year: May twentieth and July twenty-fourth. In front of the temple, on the same axis, there is even a small stela.\n\nWhy those dates? Because they divide the year in a special way. From May twentieth to July twenty-fourth, sixty-five days go by. From July twenty-fourth to May twentieth of the following year, three hundred go by. Sixty-five is five times thirteen. Three hundred is fifteen times twenty. Thirteen and twenty are the basic numbers of the Maya ritual calendar.\n\nIn other words, the building worked as a horizon clock. It was enough to watch where the sun set to know what point of the cycle the community was in. Šprajc and other researchers propose that dates like these helped organize farming tasks, such as planting and the rain ceremonies.\n\nHere comes the most interesting part. El Castillo at Chichén Itzá, built centuries earlier, marks the sunsets on the same dates. Two different cities, separated by more than one hundred kilometers and by several centuries, used the same calendar in their main building. If you visited Chichén Itzá with Xolotli, you already know its twin.\n\nNow turn toward the sea. From the coast, El Castillo was the most visible structure. It is often said that it worked as a lighthouse and that at night fires were lit in its windows to guide the canoes. It is possible that this was done at some point, but there is no archaeological evidence. What is certain is that by day it was an unmistakable signal above the cliff, in front of the opening in the reef.\n\nAnd it was seen. In May of fifteen eighteen, the expedition of Juan de Grijalva sailed along this coast. Its chaplain, Juan Díaz, wrote that they saw a town so large that Seville would not have seemed bigger or better. In it stood a very large tower. The National Institute of Anthropology and History (INAH) says it could be Tulum.\n\nThat same year and the year before, other Spanish expeditions had already touched the peninsula. Within a few decades, disease and conquest would change this coast forever. But on that day in May, Zamá was still alive.\n\nPicture that scene from the ship. A white wall above the rock, buildings painted in bright colors, and a tower high above. For Andalusian sailors, the closest thing they knew was their own city. They did not know they were looking at a calendar made of stone."
+    },
+    "retos_observacion": {
+      "hash": "2ead7d63467216df",
+      "texto": [
+        "Line up the columns and the doorway of the upper temple with your eyes",
+        "Look for the small stela in front of the temple's axis",
+        "Find where the sun sets today"
+      ]
+    },
+    "especificaciones": {
+      "hash": "590fbc9965f19a41",
+      "texto": {
+        "Marked dates": "sunsets on May twentieth and July twenty-fourth",
+        "Intervals": "sixty-five and three hundred days",
+        "Same dates": "El Castillo at Chichén Itzá",
+        "European testimony": "Juan Díaz, Grijalva expedition, May fifteen eighteen"
+      }
+    },
+    "faq_mito": {
+      "hash": "562a8f0b2686cf43",
+      "texto": {
+        "pregunta": "Myth: El Castillo was a lighthouse with fires that could be seen from kilometers away.",
+        "respuesta": "Reality: there is no archaeological evidence of fire; by day, however, it was a clear landmark for sailors."
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "tul_00_vistazo",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"East Coast\" para \"Costa Oriental\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "9daf61c7d37d0a81",
+      "texto": "Tulum at a Glance"
+    },
+    "frase_gancho": {
+      "hash": "ccaab654b2590657",
+      "texto": "A small city with an enormous sea: here is what you will see and in what order."
+    },
+    "puente_narrativo": {
+      "hash": "4a6a9b491a965c3b",
+      "texto": "Before you cross the wall, it is worth knowing what this city was called when it was alive."
+    },
+    "guion_corto": {
+      "hash": "ea9b339e3d944c70",
+      "texto": "Welcome to Tulum. Before we begin, let me leave you with a map in your head. The city is small, and a wall encloses it on three sides. The fourth side is the Caribbean Sea. You will enter from the west, walk toward the north coast, and follow the edge of the cliff to the Castle, the tallest building. Then you will return along a street of palaces and leave by the south. There is almost no shade, so drink some water before you cross. No building can be climbed, and everything is roped off. It does not matter: from the path you can see everything. If you have one hour, follow the Essentials of Zamá route. If you have two, take the full tour. When you are ready, play the next stop."
+    },
+    "guion_largo": {
+      "hash": "a10205a0eb189dee",
+      "texto": "Welcome to Tulum. Before you take your first step, let me leave you with a map in your head, because here the order matters.\n\nWhat you are about to walk through is the heart of a Maya city. A stone wall encloses it on the north, the south, and the west. The fourth side did not need a wall: it is a cliff of about twelve meters that drops to the Caribbean Sea. The whole enclosure can be walked in a little over a kilometer and a half.\n\nYou will enter from the jungle side. First you will cross the wall through a narrow passage. Then you will head toward the north coast, where a house rises above a cenote and a small temple looks out at the sea from a rock. There you will also see the cove, the beach where the canoes arrived.\n\nAfterward you will follow the edge of the cliff toward the south. There stands the Castle, the tallest building in Tulum and in almost this entire coast. Next to it is a temple whose walls are deliberately slanted. High above its doorway, a figure falls from the sky head first. You will see it repeated on several buildings. Learn to look for it.\n\nThen you will turn west, along a street of palaces. There stands the Temple of the Frescoes, with paintings about seven hundred years old. You will also pass a spot where, in two thousand twenty-three, a new path uncovered a cave with burials. And you will leave through the southwest corner, where I will tell you the story of a woman who ruled Tulum in the nineteenth century.\n\nA few simple rules. No building can be climbed, and almost everything is roped off. Don't worry: from the path you can see everything, and I will tell you where to look. There is almost no shade inside the wall. Drink water now, put on your hat, and look for the trees whenever you can.\n\nYou will see many iguanas sunning themselves on the stones. They are part of the landscape. Do not feed them, and leave them in peace.\n\nAbout time. If you have one hour, follow the Essentials of Zamá route. If you have two, take the full tour. And if you have energy left at the end, a few minutes away is the Museum of the Eastern Coast, with free admission. It is closed on Mondays.\n\nPay attention to the small details, too. On the facade of the Temple of the Frescoes there are handprints painted in red. On several buildings, stains of blue remain. They are clues to a city that was full of color. And in front of the Castle, I will tell you which sunsets it marks, measured by astronomers with instruments.\n\nOne last piece of advice. This site is seen quickly, but understood slowly. Many buildings look small and plain. They were covered in stucco painted in bright colors and full of figures. When something looks to you like just a gray ruin, imagine it painted. That is the city you are about to walk through.\n\nWhen you are ready, play the next stop. We begin with its name, which was not always Tulum."
+    },
+    "retos_observacion": {
+      "hash": "2281fd5d9321e6f4",
+      "texto": [
+        "Count how many head-down figures you can find along the tour",
+        "Notice which buildings still keep traces of red or blue paint"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2af8b43f3db74865",
+      "texto": {
+        "Enclosure": "three walled sides and the sea to the east",
+        "Cliff": "about twelve meters",
+        "Era of the visible buildings": "one thousand two hundred fifty to one thousand five hundred fifty AD"
+      }
+    },
+    "faq_mito": {
+      "hash": "8abc8a3e3e122222",
+      "texto": {
+        "pregunta": "Can you climb the Castle?",
+        "respuesta": "No. The entire site is roped off to protect the buildings and their paintings."
+      }
+    }
+  }
+}

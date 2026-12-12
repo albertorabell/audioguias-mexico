@@ -1,0 +1,53 @@
+{
+  "id": "tul_12_serie_inicial_estela",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "78ffd50c7b8c6613",
+      "texto": "Stela One: A Stone That Came from Another City"
+    },
+    "frase_gancho": {
+      "hash": "1dfd6aa924f091cb",
+      "texto": "The oldest date in Tulum is in London, and it may not even be from here."
+    },
+    "puente_narrativo": {
+      "hash": "a4bd3d959a183cc9",
+      "texto": "Now leave the Castle enclosure and walk toward the street of the palaces. On the way, I'll tell you how people built on this coast."
+    },
+    "guion_corto": {
+      "hash": "5dca89eb206fe51c",
+      "texto": "This small, single-room temple is called the Temple of the Initial Series. Its name comes from a stone that was found here: Stela One. It had a date carved into it in the long count of the Maya calendar. The date corresponds to the year five hundred sixty-four of our era. That is almost seven hundred years older than the buildings you see around you. For this reason, many researchers think the stela was not made in Tulum, but was brought from another city, perhaps Tancah or Cobá. It was discovered by the explorers John Lloyd Stephens and Frederick Catherwood in the nineteenth century. In nineteen twenty-four, the archaeologist Thomas Gann sold it to the British Museum in London. It is still there today."
+    },
+    "guion_largo": {
+      "hash": "f6013b21e7d82177",
+      "texto": "This temple is small and easy to walk past. A single room, traces of stucco, and a little paint. But its name hides one of the mysteries of Tulum: it is called the Temple of the Initial Series.\n\nAn initial series is the most complete way of writing a date in the Maya calendar. It counts the days elapsed since a mythical starting point, in cycles of twenty, three hundred sixty, seven thousand two hundred days, and more. The Maya of the Classic period carved it on their stelae to fix the exact moment of an event.\n\nBeside this temple, a stela was found bearing one of those dates. Today we call it Stela One of Tulum. It shows a standing lord, surrounded by hieroglyphs. Its date corresponds to the year five hundred sixty-four of our era.\n\nNow do the math. The buildings you see around you date from between one thousand two hundred fifty and one thousand five hundred fifty. The stela is almost seven hundred years older than the visible city. In five hundred sixty-four, this coast had no walls or temples like these. The great cities of the region lay inland, like Cobá.\n\nThat is why the most accepted explanation is that the stela was not made here. It was brought from somewhere else. The most frequently mentioned candidates are Tancah, an older site about four kilometers to the north, and Cobá, the great city of the interior. The people of Zamá would have set the stone beside their temple, as a relic of the ancients.\n\nThis is not so unusual. Many peoples have kept objects from their ancestors to gain prestige. An ancient stone, with writing that perhaps few could still read, was a way of saying: we come from an old lineage.\n\nThe story of the stela outside Tulum is another adventure. It was found by the explorers John Lloyd Stephens and Frederick Catherwood, who visited the site in the nineteenth century. Stephens described it in his book about Yucatán.\n\nDecades later, the British archaeologist and physician Thomas Gann took it away. In nineteen twenty-four he sold it to the British Museum in London, where it remains today. At that time, the current laws that protect Mexico’s archaeological heritage did not exist. Many pieces left the country this way.\n\nThere is something poetic in all of this. The oldest date in Tulum may not be from Tulum, and it is also thousands of kilometers away. And even so, the temple that held it still carries its name.\n\nToday the context is different. Mexico has recovered thousands of archaeological objects that left the country, although Stela One is still in London. If you ever visit it, look for the label that says Tulum.\n\nLook at the interior from the outside. Imagine the stela standing beside the entrance, with its carved lord and its glyphs, facing the people who came to the temple."
+    },
+    "retos_observacion": {
+      "hash": "5c72e8fcb6a34b55",
+      "texto": [
+        "Look for traces of stucco or paint in the temple",
+        "Imagine where the stela stood"
+      ]
+    },
+    "especificaciones": {
+      "hash": "b8b4cfa30c056c22",
+      "texto": {
+        "Building": "Structure Nine, Temple of the Initial Series",
+        "Stela One": "date of the year five hundred sixty-four",
+        "Discovery": "Stephens and Catherwood",
+        "Today": "British Museum, London, since nineteen twenty-four"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7fb44645a0a4e92",
+      "texto": {
+        "pregunta": "Myth: Tulum was founded in the year five hundred sixty-four.",
+        "respuesta": "Reality: that date comes from Stela One, which was probably brought from another city."
+      }
+    }
+  }
+}

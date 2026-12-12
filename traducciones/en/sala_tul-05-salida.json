@@ -1,0 +1,26 @@
+{
+  "id": "tul-05-salida",
+  "tipo": "sala",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "introduccion_narrativa": [
+      "el glosario pide \"East Coast\" para \"Costa Oriental\" y no aparece"
+    ]
+  },
+  "campos": {
+    "nombre_oficial": {
+      "hash": "473c9d7cf5fe7846",
+      "texto": "Exit and Memory"
+    },
+    "frase_gancho": {
+      "hash": "8708be44f7738afa",
+      "texto": "Tulum did not end with the Spaniards."
+    },
+    "introduccion_narrativa": {
+      "hash": "0ee6a4490c607a8d",
+      "texto": "The last stops tell what happened afterward: the Maya queen María Uicab, the people who lived in the caves more than ten thousand years ago, and the Museum of the Eastern Coast, just a few minutes from the exit."
+    }
+  }
+}

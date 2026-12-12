@@ -1,0 +1,52 @@
+{
+  "id": "tul_07_caminata_mar",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "46ae92df67ac6b01",
+      "texto": "Walk: The Sea Was the Road"
+    },
+    "frase_gancho": {
+      "hash": "51ffadcdc6006565",
+      "texto": "For Zamá, the highway was the Caribbean."
+    },
+    "puente_narrativo": {
+      "hash": "bbdde678d052a2aa",
+      "texto": "You are now facing the El Castillo compound. Begin with the small temple on its north side."
+    },
+    "guion_corto": {
+      "hash": "cdcbdbcd540df14f",
+      "texto": "This is a walk. Follow the path along the cliff and listen. For the people of Zamá, the sea was not a border: it was the highway. Canoes traveled the coast of the peninsula loaded with cotton, salt, honey and other goods. In fifteen oh two, on his fourth voyage, Christopher Columbus met one of them near the islands of Honduras. According to his son's account, it was as long as a galley and came loaded with merchandise. Pilgrims also passed along this coast on their way to Cozumel, where Ixchel was worshipped, a goddess linked to the moon and to childbirth. Tulum was a stop on that network. When you see El Castillo up close, play the next stop."
+    },
+    "guion_largo": {
+      "hash": "29940f166bf59c80",
+      "texto": "This is a walk. Follow the path along the cliff, at your own pace, and let the audio keep you company.\n\nLook at the sea on your left. For us it is a landscape. For the people of Zamá it was the main road. Moving overland on the peninsula was slow: jungle, heat, few sources of water. By sea, on the other hand, a canoe could carry a heavy load and keep moving without rest, following the coast.\n\nThere is a European account that shows this very well. It happened in fifteen oh two, during the fourth voyage of Christopher Columbus. Near the island of Guanaja, off the coast of Honduras, his ships met a large Maya canoe. His son, Ferdinand Columbus, described it years later. He said it was as long as a galley and that it carried a canopy of palm leaves in the middle. The chroniclers speak of some twenty-five men, in addition to women and children. It was loaded with cotton blankets, copper axes, cacao and other goods. It was one of the first encounters between Europeans and the Maya. And it took place at sea, right on a trade route.\n\nTulum stood at the center of that route. To the north, the coast led to Cozumel and the ports of Yucatán. To the south, to the bay of Chetumal and Central America. To the west, overland, there were roads to inland cities such as Cobá.\n\nCozumel deserves a moment. According to the chroniclers of the sixteenth century, the island was a pilgrimage center. There, Ixchel was worshipped, a goddess associated with the moon, weaving and childbirth. People from many places crossed the channel by canoe to bring her offerings. The National Institute of Anthropology and History (INAH) itself recalls this in its museum at Tulum: people traveled across this sea to trade, to forge alliances and to worship the gods.\n\nImagine the movement. Canoes with salt from the salt flats of the north. Others with honey and wax, highly valuable. Cotton and woven blankets. Dried fish. And on the return trip, things that were not found here: obsidian from the mountains, jade, cacao from the south. Tulum lived by receiving, storing and forwarding.\n\nAlong this coast there are other sites from the same period, all facing the sea or very close to it: Tancah, Xelhá, Xcaret, El Meco. Many have the same building style you are about to see here. They were a network of ports, each with its temple, its dock and its people.\n\nThat network survived until the arrival of the Europeans. For centuries, no one on this coast needed a land road to travel far. Spanish ships saw this coast for the first time in fifteen eighteen. At El Castillo I will tell you what one of them wrote.\n\nKeep walking calmly. When you have El Castillo in front of you, with its staircase, play the next stop."
+    },
+    "retos_observacion": {
+      "hash": "4fc8a410c1b4e287",
+      "texto": [
+        "Count how many ships you can see on the horizon today",
+        "Look for the white line of the reef"
+      ]
+    },
+    "especificaciones": {
+      "hash": "cbe7e4c33460eeac",
+      "texto": {
+        "Columbus's encounter with a Maya canoe": "the year fifteen oh two, near the Bay Islands, Honduras",
+        "Pilgrimage destination": "Cozumel, goddess Ixchel",
+        "Neighboring sites": "Tancah, Xelhá, Xcaret, El Meco"
+      }
+    },
+    "faq_mito": {
+      "hash": "28c3121cb734f1e5",
+      "texto": {
+        "pregunta": "Did the Maya sail on the open sea?",
+        "respuesta": "They sailed mostly along the coast and crossed short channels, such as the one at Cozumel."
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "tul_21_mureco",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "titulo": [
+      "el glosario pide \"East Coast\" para \"Costa Oriental\" y no aparece"
+    ],
+    "guion_corto": [
+      "el glosario pide \"East Coast\" para \"Costa Oriental\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "dff1ac3fd20aaf10",
+      "texto": "The Museum of the Eastern Coast"
+    },
+    "frase_gancho": {
+      "hash": "31857d0ba9af896a",
+      "texto": "What the ruins can’t teach you is just minutes from here."
+    },
+    "puente_narrativo": {
+      "hash": "30bb93c91fbde18f",
+      "texto": "This is the end of the tour. Thank you for visiting Tulum with Xolotli."
+    },
+    "guion_corto": {
+      "hash": "be87d7ea0c34502e",
+      "texto": "The Regional Museum of the Eastern Coast opened in September two thousand twenty-four, inside Jaguar Park. It is run by the National Institute of Anthropology and History (INAH), and admission is free. It has three permanent halls and an immersion hall with curved screens. The first hall is about caves and cenotes, and it displays two megalodon teeth found in a cenote in Puerto Morelos. The second presents Maya culture in general, with pieces such as a plate bearing the figure of a lobster. The third is devoted to the Maya of this coast and their style of building. There is also a model of the archaeological site. It is the best complement to what you have just seen."
+    },
+    "guion_largo": {
+      "hash": "43cda6220b594e97",
+      "texto": "If you have any energy left after the tour, this museum is the best way to close out the day. Many of the questions that come up at the ruins find their answer here.\n\nThe Regional Museum of the Eastern Coast opened on September seventh, two thousand twenty-four. It is inside Jaguar Park and is run by the National Institute of Anthropology and History. It has about one thousand two hundred square meters of exhibition space, and admission is free. The script for the exhibition was prepared by the researcher Karina Romero.\n\nThe tour has three permanent halls.\n\nThe first is called The Caves: Underground Memories. It tells of the system of caves and cenotes of the peninsula. It explains how ancient peoples used them as shelter, as places to observe the sky, and for rituals. It also shows how they imagined them: as the home of the gods of water and death. If you heard the farewell stop, here you will see the other half of that story.\n\nIn that same hall there is a piece that surprises almost everyone: two megalodon teeth, from the great prehistoric shark. They were found twenty-eight meters deep, in the Maravilla cenote, in Puerto Morelos. One was found by a diver in two thousand nineteen. The other, the size of an adult’s hand, was recovered by the Great Maya Aquifer team in two thousand twenty-one. They are between twenty-three and two and a half million years old. When that shark swam, the peninsula was under the sea.\n\nInside this hall there is also the immersion hall. With high-definition curved screens, it takes you through the landscapes of Quintana Roo, its flora and fauna, its cenotes and its archaeological sites.\n\nThe second hall is called The Maya, an Ancient Culture. It presents the worldview, the social organization and the scientific knowledge of the Maya in different regions and eras. Look for a four-legged plate with the figure of a lobster, from the Late Classic period.\n\nThe third hall, The Maya of the Eastern Peninsula, is the one most closely related to what you have just toured. It explains the East Coast style, of which Tulum is the best example. There you will find a stela with calendar inscriptions from the Early Classic. There is also a replica of the hieroglyphic staircase of El Resbalón, in southern Quintana Roo, and copies of two Maya codices. The hall ends with the Maya of today, their language and their customs.\n\nThere is also a model of the archaeological site of Tulum. It is worth looking for: from above, you understand at a glance the wall, the street of palaces and the precinct of the Castle.\n\nPay attention to the building as well. Its design is inspired by the architecture of this coast: horizontal lines and spaces at the scale of the human body, like the temples you have just seen.\n\nThe museum keeps growing. In two thousand twenty-six it received fifty-three new pieces from different Mesoamerican cultures. Most of them will form a new introductory hall, which was in preparation at the end of that year."
+    },
+    "retos_observacion": {
+      "hash": "249ebdb674eacac8",
+      "texto": [
+        "Look in the model for the place where you began the tour",
+        "Find the megalodon teeth",
+        "Look for the plate with the lobster"
+      ]
+    },
+    "especificaciones": {
+      "hash": "1b167f53c6301a9f",
+      "texto": {
+        "Opening": "September seventh, two thousand twenty-four",
+        "Area": "about one thousand two hundred square meters",
+        "Halls": "three permanent and one immersion hall",
+        "Admission": "free"
+      }
+    },
+    "faq_mito": {
+      "hash": "75ae889f954fa9ec",
+      "texto": {
+        "pregunta": "Is the museum inside the archaeological site?",
+        "respuesta": "Myth: The museum is inside the archaeological site. Reality: No. It is inside Jaguar Park, a few minutes from the ruins."
+      }
+    }
+  }
+}

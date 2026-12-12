@@ -1,0 +1,54 @@
+{
+  "id": "tul_08_dios_descendente",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a44ac341a433c125",
+      "texto": "The Temple of the Descending God"
+    },
+    "frase_gancho": {
+      "hash": "acd0f6608779042d",
+      "texto": "Its walls didn’t fall: they were built at an angle on purpose."
+    },
+    "puente_narrativo": {
+      "hash": "bd28a9178283e7a7",
+      "texto": "Now turn toward the tallest building in Tulum, El Castillo. Let’s start with what lies beneath it."
+    },
+    "guion_corto": {
+      "hash": "9a6bf0014ef0dfb5",
+      "texto": "Look at the doorway of this small temple. The walls and the frame widen toward the top, as if the building were about to collapse. This is not damage from time. The site’s information panels explain that it was built this way. Now raise your eyes to the niche above the doorway. There is a figure there, head down, with wings, that seems to fall from the sky. It is the so-called Descending God, the most repeated image in Tulum. No one knows for certain who it is. The miniguide of the National Institute of Anthropology and History (INAH) suggests it could be Venus. Others think of the setting sun, a bee, or the Maize God (Corn God). Inside this same temple there is a mural where the one who descends is another god, with wings: Kawiil."
+    },
+    "guion_largo": {
+      "hash": "6017aa6858c603f5",
+      "texto": "Before getting into details, try a test. Look at the doorway of this temple and notice its edges. They are not vertical. The frame widens toward the top, and the walls also lean outward.\n\nMany people think the building is falling down. It is not. The site’s information panels explain that these slants are original. The builders of this coast used them on purpose. Some specialists believe it was a way to make the walls look taller from below. Others link it to the way the stucco was applied. What is certain is that you will see it in several buildings in Tulum.\n\nThe temple is a single room on a small platform. It rises on the north side of the El Castillo precinct. It is modest in size, but it is one of the most famous at the site because of what sits above the doorway.\n\nLook at the niche. There is a stucco figure there, head down, with arms spread wide and wings at its sides. It seems to hurl itself from the sky toward the earth. We call it the Descending God. It is the most repeated image in Tulum: you will find it at El Castillo, at the House of the Halach Uinic, and at the Temple of the Frescoes.\n\nWho is it? That is the question everyone asks, and the honest answer is that no one knows for certain. There are several proposals.\n\nThe miniguide of the National Institute of Anthropology and History says it could be Venus, the planet that appears and disappears on the horizon. Other authors see the setting sun, which sinks every evening behind the jungle. One very popular reading links it to bees. This region produced a great deal of honey, and the figure recalls a bee descending to a flower. And some identify it with the Maize God, who comes down to the earth when the seed is sown.\n\nThat last reading gained strength with two discoveries. One is at El Castillo, and I will tell you about it in a moment. The other is right here, inside this temple.\n\nOn the interior walls there are mural paintings, dark and hard to see from outside. In 2021, three researchers published a detailed study of these murals and those of the Temple of the Frescoes. They are Eduardo Pérez de Heredia, Péter Bíró, and Sylviane Boucher. According to them, the figure that descends in the mural of this temple is Kawiil, with wings. Kawiil is a Maya god of power, abundance, and seeds.\n\nThat does not solve the mystery of the stucco figure, but it enriches it. Perhaps the Descending God was not a single character. Perhaps it was an idea: something that comes down from the sky to give life to the earth. The rain, the light, the seed, the honey.\n\nThink of it this way. A city beside the sea, surrounded by jungle, that depended on the rains, on maize, and on honey. Repeating on its buildings a figure that descends was a way of asking that the sky keep coming down."
+    },
+    "retos_observacion": {
+      "hash": "2a29efa8dd29435b",
+      "texto": [
+        "Find the slanted edges of the doorway",
+        "Find the wings of the figure in the niche",
+        "Count how many descending figures you find along the tour"
+      ]
+    },
+    "especificaciones": {
+      "hash": "4cc19690a6972782",
+      "texto": {
+        "Building": "Structure five",
+        "Floor plan": "a single room",
+        "Walls and doorway": "slanted from the original construction",
+        "Main image": "winged figure descending, in the niche above the doorway"
+      }
+    },
+    "faq_mito": {
+      "hash": "4c8a5a46baeb1c6f",
+      "texto": {
+        "pregunta": "Myth: the temple is crooked because it is falling down.",
+        "respuesta": "Reality: the slant of the walls and the doorway is original; that is how it was built."
+      }
+    }
+  }
+}

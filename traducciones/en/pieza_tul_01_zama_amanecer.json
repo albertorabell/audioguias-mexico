@@ -1,0 +1,53 @@
+{
+  "id": "tul_01_zama_amanecer",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6445d66c58041d32",
+      "texto": "Zamá, the City of Dawn"
+    },
+    "frase_gancho": {
+      "hash": "6843a9e855949c4b",
+      "texto": "Before it was called a wall, this city was called dawn."
+    },
+    "puente_narrativo": {
+      "hash": "6590b94eeafe7b2d",
+      "texto": "Now walk toward the wall. On the way, I’ll tell you who lived in this jungle."
+    },
+    "guion_corto": {
+      "hash": "781a5d76ecbe12bd",
+      "texto": "The name Tulum means wall, fence or palisade. It is a recent name: it was given when the city was already abandoned. Sixteenth-century sources call it something else: Zamá, which possibly means morning or dawn. It makes sense. From here, the sun rises straight out of the sea. The buildings you are about to see were raised between the years twelve fifty and fifteen fifty. By then, the great Maya cities of the jungle had been empty for centuries. Zamá, on the other hand, was at its peak. It was the largest city in the province of Ecab and a port where canoes arrived from all over the peninsula. Behind the wall lived the rulers and the priests. Most people lived outside, in the jungle you are walking on."
+    },
+    "guion_largo": {
+      "hash": "5af507f8f37456f0",
+      "texto": "Look toward where the sea is, even if you can’t see it yet. Every morning, the sun rises right on that side, straight out of the water. That detail gave the city its name.\n\nToday we call it Tulum. In Maya, the word means wall, fence or palisade. It is a good name, because the first thing you see is the stone wall. But it is a late name. According to the National Institute of Anthropology and History (INAH), it began to be used when the city was already abandoned.\n\nSixteenth-century Spanish documents call it something else: Zamá. It possibly means morning or dawn. Think of it this way. Those who lived here did not name themselves after their walls. They named themselves after the light that arrived each day from the sea.\n\nMany of the city’s buildings open toward that side. For a port on this coast, the east was the beginning of everything. That was where the day began, and that was the way the canoes arrived.\n\nNow, the era. The buildings you are about to walk through were raised between the years twelve fifty and fifteen fifty. It is a moment that archaeologists call the Postclassic. The population grew from the year twelve hundred, and most of the construction began around the year fourteen hundred.\n\nTo give you an idea, when Zamá was at its peak, the great Maya cities of the jungle, like Calakmul or Tikal, had been empty for centuries. Life had moved toward the north of the peninsula and toward the coast. Cities like Mayapán held power there, and on this shore of the Caribbean, ports like this one flourished.\n\nZamá was the largest settlement of a Maya province called Ecab, which controlled a good part of the northeast of the peninsula. It was a port. Canoes arrived here from different points of Yucatán, loaded with goods and news.\n\nThere are clues that the place had people long before. A stela with a date of the year five hundred sixty-four and an older building, outside the wall, suggest it. The Institute thinks that Tulum may have begun as a town dependent on Tancah, a site about four kilometers to the north. Later on, near El Castillo, I’ll tell you why that stela is a mystery.\n\nOne more idea before you cross. What you are about to see was not the whole city. Behind the wall lived the rulers, the priests and their servants. Most people lived outside, in houses of wood and palm that the jungle has long since swallowed.\n\nThat is why this place is deceiving. It looks like a small, complete city, when in reality it is only its center. It was the district of temples and power, facing the sea.\n\nThe Spaniards arrived on this coast in fifteen eighteen. A few decades later, the city was already in ruins. But that is not the whole story. At the end of the tour, I’ll tell you who came back to rule here, three hundred years later."
+    },
+    "retos_observacion": {
+      "hash": "c714f25e0bedf325",
+      "texto": [
+        "Find which side the sun rises on and look for which buildings face that way",
+        "When you see the wall, count how many sides it has"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c76b8a22fce20b11",
+      "texto": {
+        "Ancient name": "Zamá, possibly “morning” or “dawn”",
+        "Current name": "Tulum, “wall” or “palisade”",
+        "Era": "Postclassic, twelve fifty to fifteen fifty AD",
+        "Province": "Ecab"
+      }
+    },
+    "faq_mito": {
+      "hash": "40e375f527b64bae",
+      "texto": {
+        "pregunta": "Was Tulum an enormous city?",
+        "respuesta": "Myth: Tulum was an enormous city. Reality: The walled enclosure was only the center of power; most people lived outside, in the jungle."
+      }
+    }
+  }
+}

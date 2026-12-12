@@ -1,0 +1,52 @@
+{
+  "id": "tul_02_caminata_selva",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d10010a9d561ba18",
+      "texto": "A Walk: The City You Can’t See"
+    },
+    "frase_gancho": {
+      "hash": "8793d021fb80a59a",
+      "texto": "Beneath this jungle lived most of the people of Zamá."
+    },
+    "puente_narrativo": {
+      "hash": "2ab1f64a14322698",
+      "texto": "You are now in front of the wall. Before you cross it, notice how narrow the passage is."
+    },
+    "guion_corto": {
+      "hash": "28a2a272c4e63793",
+      "texto": "This is a walk. You don’t need to stop. Follow the path toward the wall and listen. As you move forward, think that this wild land was not always empty. Here lived most of the people of Zamá: fishermen, porters, farmers, artisans. Their houses were made of materials that do not last, which is why almost nothing remains. There was even another wall, larger, that surrounded this area of houses. Today all of this is a protected area. Tulum National Park has existed since nineteen eighty-one. Today Jaguar Park covers almost three thousand hectares of jungle, mangrove and beach. Walk calmly and look for shade. When you reach the stone wall, set your next stop."
+    },
+    "guion_largo": {
+      "hash": "79d758dae1fa1f80",
+      "texto": "This is a walk. You don’t need to stop. Follow the path toward the wall and let the audio keep you company.\n\nLook around you. You see low jungle, slender trees, limestone peeking out of the soil. It looks like a landscape without history. It is not.\n\nAbout six hundred years ago, most of the people of Zamá lived here. Behind the wall stood the temples and the houses of the powerful. But those who fished, hauled the canoes, farmed, wove and cooked lived on this side. Their houses were made of wood, palm and mud, materials that cannot withstand centuries of rain. That is why almost no traces remain in plain sight.\n\nThere is a fact that few people know. Tulum did not have just one wall. In addition to the one you are about to cross, there was another, wider one, that surrounded this area of houses. And one more, to the south. In other words, the city protected itself in layers. First the neighborhood, then the center.\n\nThink about what it would have been like to walk here back then. The smell of wood smoke and fish. The noise of people at work. Paths that went down toward the sea and others that led inland, toward cities like Cobá.\n\nAbout four kilometers to the north is Tancah, an older site, with its own mural paintings. Some archaeologists think that Tulum began as a town that depended on that place. In time, the small neighbor became the most important one.\n\nWhen the Spaniards arrived on this coast, the port was still alive. Within a few decades the population collapsed and the wild land covered everything again.\n\nToday this jungle is protected, and that is also part of the story. In nineteen eighty-one, Tulum National Park was decreed. Twelve years later, in nineteen ninety-three, the zone of archaeological monuments of Tulum and Tancah was declared. And in recent years everything came to lie within Jaguar Park, which covers almost three thousand hectares.\n\nThat park protects jungle, mangrove, dunes and beach. Between May and October, sea turtles nest on the beaches of this coast. That is why some access points to the sea are sometimes closed. It is not a whim: it is nesting season.\n\nAs you walk, pay attention to one thing. You will see white stone everywhere, at ground level. It is the same limestone the city was built with. Beneath it runs water. On this peninsula there are almost no rivers on the surface. The water travels underground, through caves and cenotes. Farther along you will see a house built right on top of one.\n\nA practical tip. Drink water now, before going in. Inside the wall there is very little shade and the sun bounces off the pale stone.\n\nFollow your own pace. When you have the stone wall and its narrow passage in front of you, set your next stop."
+    },
+    "retos_observacion": {
+      "hash": "2de82e31066db9ec",
+      "texto": [
+        "Look for limestone peeking out of the ground along the path",
+        "See if you can spot an iguana or a long-tailed bird"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea0d00e5278a50fb",
+      "texto": {
+        "Tulum National Park": "decreed on April twenty-third, nineteen eighty-one",
+        "Tulum-Tancah Monuments Zone": "December nineteen ninety-three",
+        "Jaguar Park": "two thousand nine hundred thirteen hectares"
+      }
+    },
+    "faq_mito": {
+      "hash": "e684b519ae8c6485",
+      "texto": {
+        "pregunta": "Did everyone live inside the wall?",
+        "respuesta": "Myth: Everyone lived inside the wall. Reality: No. The elite lived inside; most people lived outside, in houses that no longer survive."
+      }
+    }
+  }
+}

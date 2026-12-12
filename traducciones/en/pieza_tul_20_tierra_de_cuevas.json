@@ -1,0 +1,59 @@
+{
+  "id": "tul_20_tierra_de_cuevas",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "puente_narrativo": [
+      "el glosario pide \"East Coast\" para \"Costa Oriental\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"East Coast\" para \"Costa Oriental\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "c407908503588c17",
+      "texto": "Farewell: Land of Caves"
+    },
+    "frase_gancho": {
+      "hash": "10a0d6119a18c9f3",
+      "texto": "Before Zamá, before the Maya, people were already here."
+    },
+    "puente_narrativo": {
+      "hash": "703f14e456aa220d",
+      "texto": "If you want to keep going, walk toward the Museum of the Eastern Coast. If not, safe travels."
+    },
+    "guion_corto": {
+      "hash": "e2cce8f06d0fd075",
+      "texto": "You have now walked through the city of Zamá. Before you leave, look at the ground. Beneath this rock lies an enormous network of flooded caves. Very close to here runs the Sac Actun system, one of the longest in the world. In those caves, divers have found human remains more than ten thousand years old. They belong to some of the oldest people in the Americas. When they lived, the sea level was much lower and the caves were dry. Later the water rose and preserved them. So Tulum is much more than a Maya city. It is a place where people have lived since the last ice age. And it still is: the Maya of today live in their towns, speak their language and care for this land."
+    },
+    "guion_largo": {
+      "hash": "abb6f757921a9b74",
+      "texto": "You are almost at the edge of the wall. Before you go, I suggest you look down, at the stone ground you have walked on throughout the tour.\n\nBeneath this limestone, water flows. A lot of it. The Yucatán Peninsula is riddled with underground rivers and flooded caves. Very close to Tulum runs the Sac Actun system, one of the longest flooded cave systems known in the world. Divers have explored it for decades and keep finding new galleries.\n\nIn those caves there is more than water. Underwater archaeologists have found very ancient human remains. Some are more than ten thousand years old. In late two thousand twenty-five, the archaeologist Carmen Rojas Sandoval spoke about them at a conference of the National Institute of Anthropology and History (INAH). She mentioned burials in caves and cenotes of Tulum, such as that of the so-called Mujer de Naharon and that of the Señora de Las Palmas.\n\nHow did they get there? More than ten thousand years ago, at the end of the last ice age, the sea level was much lower. These caves were dry. People went into them, perhaps to look for water or shelter, and some people died or were buried there. Later the world's ice melted, the sea rose and water flooded the caves. The remains stayed sealed underwater for thousands of years.\n\nOne of the best-known finds is in a deep pit of the same system, called Hoyo Negro. There, the skeleton of a teenage girl was found, whom researchers named Naia. She lived about twelve or thirteen thousand years ago, and the study of her remains helped us understand how the first people reached the Americas.\n\nExploring those caves is very dangerous. Only specialized divers, with permits and special equipment, can enter the deep passages. What you see in the cenotes open to the public is barely the entrance to that world.\n\nThink about the scale of time. The buildings you have just seen are between five hundred and eight hundred years old. The people of the caves lived ten thousand years earlier. Between the two came hunters, gatherers, the first farmers, the great Maya cities of the Classic period and, in the end, the ports of this coast.\n\nAnd history did not stop with the Spanish or with the Caste War. Today, in the towns around Tulum, many people speak Yucatec Maya at home. They plant milpa, keep bees, prepare their grandparents' food and celebrate their festivals. Some work at this very site. If you hear a conversation in Maya near the exit, you are not hearing a dead language. It is a living language, which has come all the way here from the times of Zamá.\n\nThank you for exploring Tulum with Xolotli. If you have any energy left, the Museum of the Eastern Coast is a few minutes away and admission is free. There you will see pieces from this region and a hall dedicated precisely to the caves."
+    },
+    "retos_observacion": {
+      "hash": "f948f38d7f360a9d",
+      "texto": [
+        "Look on the ground for a crack or a hollow in the limestone",
+        "Listen for anyone speaking Maya near the exit"
+      ]
+    },
+    "especificaciones": {
+      "hash": "dc317646a170dec6",
+      "texto": {
+        "Nearby cave system": "Sac Actun",
+        "Oldest human remains in the region": "more than ten thousand years",
+        "Cited finds": "Mujer de Naharon, Señora de Las Palmas and Naia in Hoyo Negro"
+      }
+    },
+    "faq_mito": {
+      "hash": "1acf097035ca8bc7",
+      "texto": {
+        "pregunta": "Were the Maya the first inhabitants of Tulum?",
+        "respuesta": "Myth: The Maya were the first inhabitants of Tulum. Reality: No. In the caves of the region there are human remains more than ten thousand years old, long before the Maya."
+      }
+    }
+  }
+}

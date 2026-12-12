@@ -1,0 +1,53 @@
+{
+  "id": "tul_14_casa_columnas",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "b77360cb76dadce6",
+      "texto": "The House of the Columns"
+    },
+    "frase_gancho": {
+      "hash": "e3161a7984da32c7",
+      "texto": "The largest palace in Tulum is shaped like an L."
+    },
+    "puente_narrativo": {
+      "hash": "f7b145fbaf4140af",
+      "texto": "Walk a few steps toward the House of the Halach Uinic. Between the two buildings, a sealed cave was found."
+    },
+    "guion_corto": {
+      "hash": "df77f74b139f7b3f",
+      "texto": "This long building is the House of the Columns, also known as the Great Palace. It is the largest residential structure in Tulum. It rises on a platform shaped like an L. Its main entrance faces south and opens through five openings, separated by four columns. That open façade let in light and the sea breeze, something very valuable in this climate. Here, one of the most powerful families of Zamá probably lived and conducted its business. A Maya palace was not just a home. It also served for receiving visitors, settling matters and storing goods. Imagine this space with a beam roof, painted walls, and people moving in and out, from shade into sun."
+    },
+    "guion_largo": {
+      "hash": "b5234e4a15d641cd",
+      "texto": "Count the columns at the entrance. There are four, and they divide the front of the building into five openings. It is an open façade, almost like a portico. That is why this building is called the House of the Columns.\n\nIt is also known as the Great Palace. It is the largest residential structure in Tulum. It rises on a platform shaped like an L, and its main entrance faces south.\n\nWhy so many columns? In a building with a flat roof, columns make it possible to open large gaps in the wall without the roof collapsing. The wooden beams rest on them and on the walls. The result is a spacious room, full of light and ventilated by the sea breeze. On a hot, humid coast, that made the difference between a stifling room and a livable one.\n\nNow, the word palace. When we think of a palace, we imagine a king on his throne. For the Maya, a palace was something more everyday and more complex. It was the home of a powerful family, but also its office, its reception room and its storehouse. There, visitors were received, disputes were settled, tribute was stored and ceremonies were organized.\n\nIn Tulum, the palaces are concentrated along a street that runs from north to south, parallel to the coast. It is the street you are walking along now. On one side and the other stand the House of the Columns, the House of the Halach Uinic and the Temple of the Frescoes. It is the most important neighborhood in the city, after the precinct of the Castle.\n\nArchaeologists think that the families who controlled the port's trade and the religious offices lived here. We do not know their names. In Tulum there are no inscriptions from this period saying who lived in each house, as there are in cities of the Classic period.\n\nWhat we do have are the objects of daily life that turn up in excavations along the coast: pottery, obsidian blades, net weights, shell beads. They speak of an elite that lived from the sea.\n\nAnd the architecture speaks too. The size of the building, its position beside the main street and its open façade say a great deal. Power was here, and that power was on display. People walked past these columns every day.\n\nImagine this place at its best. The beam roof covered with lime mortar, the walls plastered and painted, reed mats on the floor, pots and baskets in the corners. Outside, the midday sun. Inside, shade and breeze. A conversation about a canoe that arrived with salt, about a festival that is coming, about the rain that still has not come.\n\nThere is one more detail worth knowing. In twenty twenty-three, a new path was opened between this building and the House of the Halach Uinic. In doing so, something nobody expected came to light. A sealed cave, with burials. It is very close to where you are standing."
+    },
+    "retos_observacion": {
+      "hash": "ce9dea68997cad09",
+      "texto": [
+        "Count the columns and the openings at the entrance",
+        "Look for the bend of the L in the platform",
+        "Imagine where the beam roof once stood"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea330cfe67f31afe",
+      "texto": {
+        "Building": "Structure twenty-one, also called the Great Palace",
+        "Platform": "L-shaped",
+        "Main entrance": "facing south, five openings and four columns"
+      }
+    },
+    "faq_mito": {
+      "hash": "d66f7c5dffdd0e50",
+      "texto": {
+        "pregunta": "Did the king of Tulum live here?",
+        "respuesta": "It is not known who lived here; it was the residence of an elite family, but there are no inscriptions that identify it."
+      }
+    }
+  }
+}
