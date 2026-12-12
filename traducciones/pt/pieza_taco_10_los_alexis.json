@@ -1,0 +1,34 @@
+{
+  "id": "taco_10_los_alexis",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4263be24fca04906",
+      "texto": "Tacos Los Alexis"
+    },
+    "frase_gancho": {
+      "hash": "71f0f3dffb8a1561",
+      "texto": "Cozinha nortenha na brasa com sotaque chilango."
+    },
+    "guion_corto": {
+      "hash": "36338cdb47b6aba8",
+      "texto": "Aqui quem manda é a parrilla. É uma cozinha nortenha na brasa com estilo chilango, e o que se pede é a carne assada, os vulcões e as crostas. O local é pequeno e costuma ter gente esperando. O melhor é chegar com calma, pedir poucos tacos e repetir. Se você gosta de carne com sabor de fumaça, este é um bom primeiro lugar para entender o estilo do norte dentro da Roma."
+    },
+    "especificaciones": {
+      "hash": "056295ea57016f37",
+      "texto": {
+        "O que pedir": "carne assada, vulcões, crostas",
+        "Para quem": "de rua clássico",
+        "Como se come": "local pequeno, costuma ter espera",
+        "Pagamento": "costumam aceitar cartão",
+        "Sem carne": "tem seção vegetariana, como o taco de huitlacoche",
+        "Dias": "fecha às segundas-feiras",
+        "Reconhecimento": "Bib Gourmand do guia Michelin 2026"
+      }
+    }
+  }
+}

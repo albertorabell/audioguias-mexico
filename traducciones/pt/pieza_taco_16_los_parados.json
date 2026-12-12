@@ -1,0 +1,34 @@
+{
+  "id": "taco_16_los_parados",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c4ac5f1a8312d907",
+      "texto": "Taquería Los Parados"
+    },
+    "frase_gancho": {
+      "hash": "da8c52831f771570",
+      "texto": "Sem cadeiras, com carvão."
+    },
+    "guion_corto": {
+      "hash": "abc2b7d18196c151",
+      "texto": "Aqui não há cadeiras. Há prateleiras de metal na altura do balcão e carne na brasa. É uma taquería aberta desde mil novecentos e sessenta e cinco. Tudo é preparado na hora. Peça o bistec, que sai com uma leve fumaça da grelha, a costela, fina e bem passada, e o pastor, que também é uma boa aposta. Coma em pé, num canto, e distribua o molho com calma."
+    },
+    "especificaciones": {
+      "hash": "c2959524af79ee8d",
+      "texto": {
+        "O que pedir": "bistec, costela, pastor",
+        "Para quem": "clássico de rua",
+        "Como se come": "em pé, em prateleiras junto ao balcão",
+        "Pagamento": "costumam aceitar cartão",
+        "Sem carne": "quase tudo é carne",
+        "Dias": "abre todos os dias até a madrugada",
+        "Reconhecimento": "recomendada pelo guia Michelin 2026"
+      }
+    }
+  }
+}

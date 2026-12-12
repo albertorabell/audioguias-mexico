@@ -1,0 +1,22 @@
+{
+  "id": "tac-a-aprende",
+  "tipo": "sala",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "nombre_oficial": {
+      "hash": "80e46cebbb51a20c",
+      "texto": "Aprenda a pedir e a comer"
+    },
+    "frase_gancho": {
+      "hash": "3ec2913b890ee51c",
+      "texto": "Antes de escolher uma taquería, vale saber como pedir um taco e como comê-lo."
+    },
+    "introduccion_narrativa": {
+      "hash": "a3841aee1d57fd46",
+      "texto": "Duas paradas para começar com o pé direito: o que é um taco, como pedir, como pagar, como usar os molhos e como comer."
+    }
+  }
+}

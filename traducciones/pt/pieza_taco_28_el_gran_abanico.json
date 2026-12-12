@@ -1,0 +1,34 @@
+{
+  "id": "taco_28_el_gran_abanico",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "78609d7c89e507d5",
+      "texto": "Taquería El Gran Abanico"
+    },
+    "frase_gancho": {
+      "hash": "8b7a8fcb161f6d9b",
+      "texto": "Carnitas sobre tortilla dupla."
+    },
+    "guion_corto": {
+      "hash": "9ffff1999d514197",
+      "texto": "El Gran Abanico é uma taquería de bairro. O que se pede são as carnitas, empilhadas sobre uma tortilla dupla de milho macia, com molho vermelho e verde. Também há costela de boi, macia e com osso. As porções são generosas e a fila anda rápido. Peça uma carnita variada e uma costela, e reserve um tempo para escolher o molho. É uma parada com clima de bairro."
+    },
+    "especificaciones": {
+      "hash": "9b0d0d28b6b5c77c",
+      "texto": {
+        "O que pedir": "carnitas variadas, costela de boi",
+        "Para quem": "clássico de rua",
+        "Como se come": "taquería de bairro, a fila anda rápido",
+        "Pagamento": "somente dinheiro",
+        "Sem carne": "não",
+        "Dias": "abre durante o dia e fecha cedo",
+        "Reconhecimento": "recomendada pelo guia Michelin 2026"
+      }
+    }
+  }
+}

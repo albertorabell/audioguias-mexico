@@ -1,0 +1,57 @@
+{
+  "id": "taco_01_que_es_un_taco_y_como_se_pide",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0b2819322fc593b3",
+      "texto": "O que é um taco e como pedir"
+    },
+    "frase_gancho": {
+      "hash": "ba0f1cd09b1e16be",
+      "texto": "Um taco não é um prato: é um formato em que cabe quase tudo."
+    },
+    "puente_narrativo": {
+      "hash": "03dc3fa6f48e2eb3",
+      "texto": "Você já sabe pedir. Agora, o molho e a maneira de comer."
+    },
+    "guion_corto": {
+      "hash": "57004bc8506cdf98",
+      "texto": "Um taco não é um prato. É um formato. Uma tortilha, quase sempre de milho, envolve algo: carne, um guisado, um torresmo no molho verde. A tortilha é aquecida no comal logo antes de servir. Para pedir, bastam três frases. Primeiro, quantos e de quê, por exemplo dois de suadero e um de pastor. Segundo, responda se você quer com tudo. No taco, costuma significar cebola e coentro. No pastor, leva também abacaxi. Terceiro, diga se prefere uma tortilha ou duas. Se não há uma fila clara, cumprimente e diga seu pedido com voz clara, olhando para o taqueiro. Ao terminar, diga a quem cobra quantos você comeu e pague. Peça poucos no começo. Três é um bom número. Na tela, você tem as três frases escritas."
+    },
+    "guion_largo": {
+      "hash": "47d3260c962f76be",
+      "texto": "Antes de falar de carnes e de lugares, convém entender o que é um taco. É uma pergunta simples com uma resposta bonita. Um taco não é um prato. É um formato. Uma tortilha, quase sempre de milho, dobrada ou enrolada em volta de algo. Esse algo pode ser carne assada, um guisado de caçarola, batata com chorizo, tiras de pimenta com creme ou um torresmo no molho verde. Por isso a palavra abrange desde um petisco de duas mordidas na rua até um jantar com vários tempos em um restaurante.\n\nA tortilha é metade da história. A de milho é feita com massa de milho nixtamalizado, ou seja, milho cozido com cal e moído. É aquecida no comal logo antes de servir. Também existem tacos em tortilha de farinha de trigo e em pão árabe, que você verá mais adiante.\n\nAgora, o pedido. A primeira frase diz quantos e de quê. Dois de suadero e um de pastor. Se você não sabe o que há, olhe o que estão cozinhando ou pergunte. A segunda responde a uma pergunta que você quase certamente ouvirá: com tudo? No taco, costuma significar cebola e coentro picados, o que muita gente chama de jardim. No pastor, leva também abacaxi. Já em uns esquites ou em uma espiga de milho, com tudo quer dizer maionese, queijo e pimenta. Se tiver dúvida, pergunte o que leva. Se não quiser coentro ou cebola, diga sem receio. É um pedido muito comum.\n\nA terceira frase tem a ver com a tortilha. Muitas barracas servem os tacos com duas tortilhas sobrepostas, a chamada tortilha dupla, para que aguentem o caldo. Se você prefere uma só, peça assim.\n\nQuando há muita gente, muitas vezes não existe uma fila ordenada, mas um grupo em volta do taqueiro. Cumprimente com um boa tarde ou boa noite e pergunte quem é o próximo. Quando chegar a sua vez, olhe para o taqueiro e diga seu pedido com voz clara. Esperar em silêncio quase nunca funciona.\n\nAgora, o pagamento. Em muitas barracas ninguém anota o que você come. Você pede, continua pedindo por rodadas e, ao terminar, diz a quem cobra quantos comeu e o que bebeu. Em outros lugares você paga primeiro e recebe uma ficha ou um bilhete, que entrega ao taqueiro. Se não tiver certeza, pergunte antes de pedir.\n\nMais dois avisos. Em alguns lugares os tacos são vendidos por porção, e o número de tacos de uma porção muda de uma barraca para outra. Pergunte quantos vêm antes de pedir. E se você tem alguma alergia ou algo que não come, diga desde o começo. Se você não come porco ou é vegetariano, pergunte se leva banha, mesmo nos tacos de feijão ou de batata, porque alguns guisados e tortilhas podem levá-la.\n\nPeça três e observe como os outros pedem. Em uma barraca, olhar é a melhor maneira de aprender."
+    },
+    "retos_observacion": {
+      "hash": "790d43403e6baf54",
+      "texto": [
+        "Observe se a barraca tem comal, trompo, tacho ou panelas",
+        "Repare como aquecem a tortilha",
+        "Peça três e decida se vai repetir"
+      ]
+    },
+    "especificaciones": {
+      "hash": "663d6e8f40532912",
+      "texto": {
+        "Para pedir": "“Dois de suadero e um de pastor, por favor” · “Com tudo” ou “sem cebola” · “Quanto devo?”",
+        "Taco": "tortilha, quase sempre de milho, dobrada ou enrolada em volta de um recheio",
+        "Com tudo": "cebola e coentro; no pastor, também abacaxi",
+        "Jardim": "cebola e coentro",
+        "Tortilha dupla": "duas tortilhas por taco",
+        "Porção": "quantidade de tacos que varia conforme a barraca",
+        "Ficha": "bilhete que se troca com o taqueiro em lugares de pagamento antecipado"
+      }
+    },
+    "faq_mito": {
+      "hash": "233ffb27945c07c1",
+      "texto": {
+        "pregunta": "Mito: “Com tudo” significa a mesma coisa em todas as barracas.",
+        "respuesta": "Realidade: No taco costuma ser cebola e coentro, com abacaxi no pastor, mas em esquites ou espigas de milho leva maionese, queijo e pimenta."
+      }
+    }
+  }
+}

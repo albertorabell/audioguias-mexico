@@ -1,0 +1,34 @@
+{
+  "id": "taco_12_el_jarocho",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6d9817c393fd6fba",
+      "texto": "Taquería El Jarocho"
+    },
+    "frase_gancho": {
+      "hash": "56da37315f5e76a8",
+      "texto": "O campechano com feijão e chicharrón prensado."
+    },
+    "guion_corto": {
+      "hash": "bfda32a69059207a",
+      "texto": "O Jarocho é de guisados, e o taco mais pedido é o campechano. Leva feijão e chicharrón prensado por cima. Você já sabe que campechano quer dizer misturado, então aqui é uma boa oportunidade de provar um taco de várias texturas. É uma taquería familiar do bairro. Peça um de campechano e outro de algum guisado do dia para comparar. Veja quais panelas há nesse dia e deixe o taquero recomendar."
+    },
+    "especificaciones": {
+      "hash": "a08b074703f31b90",
+      "texto": {
+        "O que pedir": "campechano com feijão e chicharrón prensado; guisados do dia",
+        "Para quem": "clássico de rua",
+        "Como se come": "taquería familiar do bairro",
+        "Pagamento": "costumam aceitar cartão",
+        "Sem carne": "pergunte quais guisados há nesse dia",
+        "Dias": "abre todos os dias desde a manhã",
+        "Reconhecimento": "Bib Gourmand do guia Michelin 2026"
+      }
+    }
+  }
+}

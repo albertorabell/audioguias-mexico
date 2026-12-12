@@ -1,0 +1,55 @@
+{
+  "id": "taco_07_fuera_del_molde",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bfbd8413bb4f6c7b",
+      "texto": "Fora do molde: o norte, o milho e os tacos de autor"
+    },
+    "frase_gancho": {
+      "hash": "b8d2c1da321e5648",
+      "texto": "O taco se reinventa sem deixar de ser taco."
+    },
+    "puente_narrativo": {
+      "hash": "8e90a98ed04a5bd6",
+      "texto": "Você já tem o mapa dos tipos. Agora, entre pela taquería."
+    },
+    "guion_corto": {
+      "hash": "4bbfa36660e2d9ea",
+      "texto": "Além dos clássicos, existe um taco que se reinventa. Do norte vem a taquería regiomontana, com poucas carnes bem trabalhadas: trompo, rês e chicharrón, em tortilla de milho ou de trigo, e as costras. Outra corrente coloca o milho no centro. Trata-se de usar milho crioulo e nixtamalizá-lo com cuidado, porque a tortilla já não é o fundo, e sim a estrela. E há os tacos de autor, em que um cozinheiro pensa cada peça como num restaurante. Todos continuam sendo tacos. O que muda é o cuidado que se dedica a cada peça. Peça um de cada família e compare com calma. Na tela, você tem os lugares da nossa lista onde experimentá-lo."
+    },
+    "guion_largo": {
+      "hash": "d961db5c0be2bd88",
+      "texto": "Quando você já conhece os clássicos, surge outra pergunta: o que mais se pode fazer com uma tortilla? A resposta é muita coisa, e na cidade há três correntes que vale a pena distinguir.\n\nA primeira vem do norte. Há taquerías de estilo regiomontano com poucas proteínas bem trabalhadas: trompo, rês e chicharrón. Elas são pedidas em tortilla de milho, de trigo ou em tostada, e também em costras. Há tacos avulsos e combinações como a gringa, a campechana e a norteña. Outras casas do norte trabalham a carne assada no carvão com estilo chilango.\n\nA segunda corrente coloca o milho no centro. Há lugares que começaram como moinho e tortillería, e que recuperam o milho crioulo, o milho das variedades locais que durante anos perdeu espaço para a tortilla industrial. Eles nixtamalizam com cuidado, fazem suas tortillas à mão e constroem o taco a partir delas. A tortilla deixa de ser o fundo e se torna a estrela.\n\nA terceira é a dos tacos de autor. Alguns misturam técnicas de outras cozinhas, como os tacos de inspiração asiática. Outros defumam as carnes. Outros levam o taco a um menu de vários tempos, com reserva, e há um lugar cujo nome faz referência ao código postal do bairro onde fica. O guia Michelin reconheceu na cidade desde barracas de bairro até taquerías com estrela.\n\nNenhuma dessas correntes substitui as outras. Elas convivem na mesma cidade, e conhecê-las ajuda a escolher de acordo com a vontade do momento."
+    },
+    "retos_observacion": {
+      "hash": "07dec2da90294cce",
+      "texto": [
+        "Compare uma tortilla de milho com uma de trigo",
+        "Pergunte que milho eles usam",
+        "Peça um taco que você nunca provou na vida"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9e0f47e4954ad212",
+      "texto": {
+        "Estilo regiomontano": "trompo, rês e chicharrón, em tortilla de milho, de trigo ou em tostada, e costras",
+        "Milho crioulo": "variedades locais de milho",
+        "Nixtamal": "milho cozido com cal e moído",
+        "Taco de autor": "taco pensado como prato de restaurante",
+        "Onde experimentar (nossa lista)": "Taquería Orinoco (estilo regiomontano); Tacos Los Alexis (carne assada no carvão com estilo chilango); Maizajo (milho crioulo); Cariñito Tacos (inspiração asiática); Tizne Tacomotora (tacos defumados); El Parnita (combinações criativas); La Once Mil (Roma e matriz); Ricos Tacos Toluca (embutidos estilo Toluca); La 89 (birria e quesabirria); La Pezciosa (tacos de peixe e camarão estilo Sonora); Por Siempre Vegana (tacos cem por cento veganos)"
+      }
+    },
+    "faq_mito": {
+      "hash": "ca051ccd38e3c89f",
+      "texto": {
+        "pregunta": "Mito: Um taco de autor já não é um taco.",
+        "respuesta": "Realidade: Continua sendo uma tortilla que envolve algo; o que muda é o cuidado dedicado a cada peça."
+      }
+    }
+  }
+}

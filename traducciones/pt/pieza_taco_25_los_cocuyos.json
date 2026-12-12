@@ -1,0 +1,35 @@
+{
+  "id": "taco_25_los_cocuyos",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bc1c67d7ec4769fa",
+      "texto": "Los Cocuyos"
+    },
+    "frase_gancho": {
+      "hash": "fa2ffa4538b8794b",
+      "texto": "O suadero do Centro."
+    },
+    "guion_corto": {
+      "hash": "0c428db178f97342",
+      "texto": "Los Cocuyos fica no Centro e é uma das taquerias mais reconhecidas da cidade. Aqui, o que se pede é o suadero, a cabeça e o campechano, que mistura carnes. É um lugar pequeno, de barraca, onde se come em pé ou na calçada. Se for a sua primeira vez, peça um de suadero e um de cabeça, e leve o seu tempo com o molho. Você pode combinar a visita com uma caminhada pelo Centro."
+    },
+    "especificaciones": {
+      "hash": "8b0b795cac059877",
+      "texto": {
+        "O que pedir": "suadero, cabeça, campechano",
+        "Para quem": "aventureiro: barraca de rua e vísceras",
+        "Como se come": "em pé ou na calçada",
+        "Pagamento": "costumam aceitar cartão, mas leve dinheiro em espécie por precaução",
+        "Sem carne": "não",
+        "Dias": "abre vinte e quatro horas, todos os dias",
+        "Reconhecimento": "Bib Gourmand do guia Michelin 2026",
+        "Perto daqui": "audioguias do Centro Histórico e do Templo Mayor e Catedral"
+      }
+    }
+  }
+}

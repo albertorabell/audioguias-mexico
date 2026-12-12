@@ -1,0 +1,55 @@
+{
+  "id": "taco_06_carnitas_y_barbacoa",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6166311b0295be47",
+      "texto": "O caldeirão e o buraco: carnitas e barbacoa"
+    },
+    "frase_gancho": {
+      "hash": "ea2f60b3a797ff14",
+      "texto": "Há tacos que não se fazem, se esperam."
+    },
+    "puente_narrativo": {
+      "hash": "7940e19013838d07",
+      "texto": "Os tacos clássicos você já conhece. Falta ver o que foge do molde."
+    },
+    "guion_corto": {
+      "hash": "8e363f68ca2a66a8",
+      "texto": "A barbacoa e as carnitas precisam de horas de cozimento, e por isso têm seu próprio calendário. A barbacoa é carne de carneiro, às vezes de cabrito, envolta em folhas de maguey e cozida em um forno de terra. Acompanha o consomé, o caldo do seu cozimento. É um prato de fim de semana, principalmente pela manhã. As carnitas são carne de porco cozida lentamente na própria gordura, dourada por fora e macia por dentro. São servidas com cebola, coentro e molho. A barbacoa é cozida no vapor e as carnitas, submersas em gordura. Na tela você tem os lugares da nossa lista onde experimentar."
+    },
+    "guion_largo": {
+      "hash": "aeca98e0605c8e1e",
+      "texto": "Há tacos que se fazem na hora e há tacos que se esperam. Estes são os segundos. A barbacoa e as carnitas precisam de horas de cozimento, e por isso têm seu próprio calendário.\n\nComecemos pela barbacoa. Chama-se assim a carne de carneiro, às vezes de cabrito, envolta em folhas de maguey e cozida em um forno de terra. A tradição pede que se cave um buraco, se acenda lenha e se coloquem pedras quentes no fundo. Sobre o fogo se coloca uma panela com água, grão-de-bico e outros ingredientes, que recebe os sucos da carne. A carne é envolta nas folhas, o buraco é tampado e se deixa cozinhar por muitas horas. Quando é aberto, está tão macia que quase se solta sozinha do osso.\n\nEssa panela é a origem do consomé, o caldo que acompanha a barbacoa. É servido quente, com grão-de-bico, cebola, coentro e limão. Muitos o consideram a antessala do taco, e ele é tomado antes dos tacos ou junto com eles. E o calendário: a barbacoa é um prato de fim de semana, principalmente de sábado e domingo pela manhã. Há lugares que só abrem nesses dias, então convém confirmar antes de ir.\n\nPassemos ao caldeirão. As carnitas são carne de porco cozida lentamente na própria gordura, em um caldeirão grande. Ficam macias por dentro e douradas por fora. As mais conhecidas são ao estilo Michoacán. São servidas em tacos com cebola, coentro e molho.\n\nA diferença está no cozimento. A barbacoa é cozida no vapor, debaixo da terra, envolta em maguey. As carnitas são cozidas submersas em gordura. Ambas exigem paciência."
+    },
+    "retos_observacion": {
+      "hash": "1651a46ece7e0a59",
+      "texto": [
+        "Pergunte se a barbacoa é de buraco",
+        "Experimente o consomé antes do taco",
+        "Veja se as tortilhas são feitas à mão"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9b68be89082f08f8",
+      "texto": {
+        "Barbacoa": "carneiro, às vezes cabrito, envolto em folhas de maguey e cozido em forno de terra",
+        "Consomé": "caldo do cozimento, com grão-de-bico, cebola, coentro e limão",
+        "Carnitas": "carne de porco cozida lentamente na própria gordura",
+        "Estilo Michoacán": "variedade muito conhecida de carnitas",
+        "Onde experimentar (nossa lista)": "Barbacoa: El Hidalguense (barbacoa de buraco; fim de semana); Barbacoa Gonzalitos (de boi, estilo do norte: é outra tradição, não substitui a de carneiro). Carnitas: Taquería El Gran Abanico; El Kioskito (estilo Michoacán); Los Panchos (carnitas, fora do bairro; opcional)"
+      }
+    },
+    "faq_mito": {
+      "hash": "f74fbe02ae313a46",
+      "texto": {
+        "pregunta": "Mito: A barbacoa é feita na grelha.",
+        "respuesta": "Realidade: Tradicionalmente ela é cozida envolta em maguey, em um forno de terra, durante muitas horas."
+      }
+    }
+  }
+}
