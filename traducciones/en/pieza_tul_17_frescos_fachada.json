@@ -1,0 +1,54 @@
+{
+  "id": "tul_17_frescos_fachada",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3f4838832fc572bf",
+      "texto": "The Temple of the Frescoes: a flower mountain"
+    },
+    "frase_gancho": {
+      "hash": "3900f66a366f38d6",
+      "texto": "Look at the facade: it has red hands and the faces of old men at the corners."
+    },
+    "puente_narrativo": {
+      "hash": "b31510d5a217df75",
+      "texto": "Stay in front of the temple. At the next stop, we look inside, at the murals."
+    },
+    "guion_corto": {
+      "hash": "fb0cf826a4817293",
+      "texto": "This is the Temple of the Frescoes, the building with the most famous paintings in Tulum. It has two floors. Below, a gallery with columns surrounds an inner room. Above, there is a smaller temple. Look at the corners of the ground floor. There are large stucco faces there, with wrinkles and deep-set eyes, which many identify with an elderly god. Now look on the facade for some handprints painted in red. Someone pressed a hand wet with paint against the wall, centuries ago. Above the entrance, in a niche, the Descending God appears again. For the archaeologist Karl Taube, the entire building represents a flower mountain, the paradise of the sun and of the ancestors. The murals are inside; you will see them at the next stop."
+    },
+    "guion_largo": {
+      "hash": "56c9bb97922f1629",
+      "texto": "This building has something that sets it apart from all the others in Tulum: two floors. Below, a gallery with columns surrounds an inner room. Above, a smaller temple rises from the roof of the first.\n\nIt was not built this way from the start. Like the Castle, it grew in stages. First came the inner room, the sanctuary with the paintings. Later, the outer gallery with columns was added, which wrapped around it and protected it. That is why the oldest murals ended up inside, better sheltered from the sun and the salt.\n\nNow look at the corners of the ground floor. There are large faces modeled in stucco. They have wrinkles, deep-set eyes, and a mouth that seems to have no teeth. Many researchers identify them with an elderly god, perhaps Itzamná, the wise creator of the Maya. Their position at the corners makes sense: that way they could be seen from two sides of the street.\n\nNow look on the facade for some red marks shaped like hands. They are human handprints, painted on the stucco. The mini-guide from the National Institute of Anthropology and History (INAH) mentions them as one of the features of this temple. Someone pressed a hand wet with red paint against the wall, centuries ago.\n\nWhy? We do not know for certain. In many cultures, a hand on a wall is a signature, a mark left by someone who took part in something. It may be an offering, a way of touching the sacred, or of leaving a record of a ceremony. It is one of the most human details in all of Tulum.\n\nAbove the main entrance, in a niche, the Descending God appears once more. By now you recognize him without effort.\n\nNow, the meaning of the whole. The archaeologist Karl Taube proposed in twenty ten an idea that many have followed. According to him, the scene painted in this temple represents a flower mountain. In Mesoamerican thought, the flower mountain is a paradise, full of flowers and water. It is associated with the sun, with the east, and with the ancestors. It is the place where life comes from and where illustrious dead go.\n\nThink about where Tulum is: on the eastern edge of Mexico, facing the sea where the sun rises. A temple that paints the paradise of the east, in the city called dawn. Everything fits.\n\nThis building has been studied and photographed since the nineteenth century. Stephens and Catherwood drew it. The expeditions of the Carnegie Institution documented it in the early twentieth century. And even today it keeps surprising those who study it.\n\nThe paintings you see today are only a part of what once existed. The facades were painted too, in colors that the sun and the salt erased long ago. Imagine this temple complete, shining on the main street.\n\nCome up to the rope and look into the darkness of the interior. There, on the walls of the original room, are the murals. At the next stop I will tell you what they say and why a god with dog features appears in them."
+    },
+    "retos_observacion": {
+      "hash": "666ca9c439ae76ae",
+      "texto": [
+        "Find a stucco face on a corner",
+        "Look for a red handprint on the facade",
+        "Tell the lower floor from the temple above"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e4f38cd429772e29",
+      "texto": {
+        "Building": "Structure Sixteen, Temple of the Frescoes",
+        "Floors": "two",
+        "Facade features": "large masks at the corners, red handprints, and a niche with the Descending God",
+        "Karl Taube’s interpretation": "flower mountain"
+      }
+    },
+    "faq_mito": {
+      "hash": "eca81aae6c12f88c",
+      "texto": {
+        "pregunta": "Were the red hands painted by archaeologists or by some modern visitor?",
+        "respuesta": "No. They are ancient handprints, which someone left on the stucco in pre-Hispanic times."
+      }
+    }
+  }
+}
