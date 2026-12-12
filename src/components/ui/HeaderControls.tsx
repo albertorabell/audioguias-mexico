@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Check, Globe, Lock, Moon, ShieldCheck, Sun } from 'lucide-react';
 import { useLanguage } from '../../utils/LanguageContext';
 import { useTheme } from '../../utils/ThemeContext';
-import { isFreeAccess } from '../../utils/license';
+import { isFreeAccess, isCurrentSiteFree } from '../../utils/license';
 
 /** Botón de idioma con su menú. Con un solo idioma publicado no se muestra. */
 export const LanguageMenu: React.FC = () => {
@@ -95,6 +95,8 @@ export const ThemeButton: React.FC = () => {
 /** Estado del pase: "Pase" (comprar) o "Pase activo". Los ids los usan las pruebas. */
 export const PassButton: React.FC<{ hasPass: boolean; onClick: () => void }> = ({ hasPass, onClick }) => {
   const t = useLanguage().strings.ui.pass;
+  // Sitio gratis siempre: no hay pase que comprar ni que mostrar
+  if (hasPass && isCurrentSiteFree()) return null;
   if (hasPass && isFreeAccess()) {
     return (
       <span id="free-access-indicator" title={t.freeTitle} className="h-11 px-0.5 inline-flex items-center">

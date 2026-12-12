@@ -970,7 +970,10 @@ export async function sync() {
     for (const m of avisosPrecios) console.warn(`::warning title=Precios::${m}`);
     write(path.join(DATA_DIR, 'precios.json'), tabla);
     const sitesPath = path.join(DATA_DIR, 'sites.json');
-    if (fs.existsSync(sitesPath)) write(sitesPath, aplicarPreciosASites(JSON.parse(fs.readFileSync(sitesPath, 'utf-8')), tabla));
+    // En sites.json también los sitios en vista previa: así un sitio gratis se ve gratis desde antes de publicarlo.
+    // precios.json (lo que lee el servidor de cobro) sigue con los publicados nada más.
+    const tablaSites = construirPrecios(sitiosCtl, [], () => {});
+    if (fs.existsSync(sitesPath)) write(sitesPath, aplicarPreciosASites(JSON.parse(fs.readFileSync(sitesPath, 'utf-8')), tablaSites));
     // Nombres traducidos, tipo de sitio, región y orden de la portada (columnas nombre_en…, tipo, region, orden de CONTROL)
     if (fs.existsSync(sitesPath)) {
       const avisosControl = [];
