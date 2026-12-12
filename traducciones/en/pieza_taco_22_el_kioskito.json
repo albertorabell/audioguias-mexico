@@ -1,0 +1,34 @@
+{
+  "id": "taco_22_el_kioskito",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "94b9d74269418311",
+      "texto": "El Kioskito"
+    },
+    "frase_gancho": {
+      "hash": "b3f2520691a98151",
+      "texto": "Michoacán-style carnitas in the heart of Roma."
+    },
+    "guion_corto": {
+      "hash": "794b733192fa48ed",
+      "texto": "El Kioskito serves Michoacán-style carnitas, and it also offers breakfast. Carnitas are pork cooked slowly in its own fat, golden on the outside and tender on the inside. They are ordered as tacos with onion, cilantro, and salsa. Order the carnitas tacos and notice the balance between meat and fat. If you want some variety, try a breakfast dish. It is a good stop for anyone looking for carnitas without leaving the neighborhood."
+    },
+    "especificaciones": {
+      "hash": "74ec1847972157be",
+      "texto": {
+        "What to order": "Michoacán-style carnitas; breakfast dishes",
+        "Who it's for": "quiet, a family-friendly option for going with children",
+        "How you eat": "sit-down restaurant with tables",
+        "Payment": "they usually accept cards",
+        "Meatless": "ask about the breakfast options",
+        "Days": "open every day from 9 am to 9 pm; closes at 8 pm on Sunday",
+        "Nearby": "audio guides to Chapultepec Castle and the National Museum of Anthropology"
+      }
+    }
+  }
+}

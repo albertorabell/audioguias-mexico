@@ -1,0 +1,34 @@
+{
+  "id": "taco_12_el_jarocho",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6d9817c393fd6fba",
+      "texto": "Taquería El Jarocho"
+    },
+    "frase_gancho": {
+      "hash": "56da37315f5e76a8",
+      "texto": "The campechano with beans and pressed chicharrón."
+    },
+    "guion_corto": {
+      "hash": "bfda32a69059207a",
+      "texto": "El Jarocho specializes in stewed fillings, and its most-ordered taco is the campechano. It comes topped with beans and pressed chicharrón. You already know that campechano means mixed, so this is a great chance to try a taco with a variety of textures. It's a family-run taquería in the neighborhood. Order one campechano and another with one of the stews of the day to compare. Take a look at which pots are out that day and let the taquero recommend something."
+    },
+    "especificaciones": {
+      "hash": "a08b074703f31b90",
+      "texto": {
+        "What to order": "campechano with beans and pressed chicharrón; stews of the day",
+        "Who it's for": "Classic street food",
+        "How to eat it": "family-run neighborhood taquería",
+        "Payment": "they usually accept cards",
+        "Meatless": "ask which stews are available that day",
+        "Days": "open every day from the morning",
+        "Recognition": "Bib Gourmand in the 2026 Michelin Guide"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "taco_11_hola_el_guero",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "688ce18e53c411d3",
+      "texto": "Tacos Hola El Güero"
+    },
+    "frase_gancho": {
+      "hash": "9bef9bf774ee6c56",
+      "texto": "A different stew in every taco."
+    },
+    "guion_corto": {
+      "hash": "726a6acf90984e82",
+      "texto": "This is a stop for home-style stews. Each pot holds a different stew, and you choose by pointing. If it’s your first visit, order three different stews to compare: one with chicharrón, one with potato, and one with chicken. You don’t need to think too hard, because the fun is in the variety. Ask for the salsa on the side and taste it before serving yourself. It’s a good place to start your tour of the Condesa."
+    },
+    "especificaciones": {
+      "hash": "a150d574f8d8cc6c",
+      "texto": {
+        "What to order": "three different stews to compare",
+        "Who it’s for": "easygoing, a good place to start",
+        "How to eat": "stews served from clay pots, you order by pointing at the pot",
+        "Payment": "they accept debit cards; bring cash just in case",
+        "Meatless": "there are meatless stews, such as rajas, quelites, cauliflower or nopales; ask about the lard",
+        "Days": "open every day from morning; closes early on Sunday",
+        "Recognition": "recommended by the 2026 Michelin Guide",
+        "Nearby": "audio guides for Chapultepec Castle and the National Museum of Anthropology"
+      }
+    }
+  }
+}

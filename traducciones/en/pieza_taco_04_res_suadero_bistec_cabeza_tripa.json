@@ -1,0 +1,61 @@
+{
+  "id": "taco_04_res_suadero_bistec_cabeza_tripa",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "61a1eec066481a93",
+      "texto": "Beef: suadero, bistec, cabeza, tripa and campechano"
+    },
+    "frase_gancho": {
+      "hash": "8a1844df0d4eac49",
+      "texto": "Words you won’t find in any restaurant: the beef dictionary."
+    },
+    "puente_narrativo": {
+      "hash": "516777f9f829dbed",
+      "texto": "So far, afternoon and evening tacos. Now, the morning ones."
+    },
+    "guion_corto": {
+      "hash": "a6959d6a0e80caba",
+      "texto": "At a beef taco stand, almost the whole animal is used. Suadero is the fatty meat attached to the inner side of the hide, from the low area between the chest and the belly. It is cooked slowly in lard, which is why it turns out tender, with golden edges. Bistec is thin slices cooked on the griddle. The costilla is similar, but it has bone. The cabeza is steamed and gives tongue, cachete and maciza. Tripa is beef intestine. And a campechano mixes more than one meat. Order just one of each and ask what it has. On the screen you have the places from our list where you can try it."
+    },
+    "guion_largo": {
+      "hash": "089ce1051c9e3b26",
+      "texto": "Open the menu at a beef taco stand and you will see names that do not appear in any restaurant. In Mexico almost the whole animal is used, and tacos are the best example. This stop is a spoken dictionary.\n\nSuadero is the most famous. According to the Encyclopedic Dictionary of Mexican Gastronomy, it is the fatty meat attached to the inner side of the beef hide. It comes from the low area, between the chest and the belly. It is cooked slowly in lard, which is why it turns out tender, with golden edges. The suadero taco makers use a concave pot called a choricera. At the bottom the meats are slow-cooked in fat, and at the top the tortillas are warmed. Some light their fire at eight in the morning, so there is suadero by lunchtime.\n\nBistec is beef in thin slices, cooked on the griddle. The costilla is similar, but it has bone. The cabeza is a whole family. It is steamed, and you will see the taco maker lift a sheet of plastic over the comal to let the steam out. From it come the tongue, which is the one most often ordered, the cachete, which is the cheek, and the maciza, which is the compact meat of the head.\n\nTripa is beef intestine. Many people ask for it nice and golden, so it turns out crispy. Campechano means mixed: a taco with more than one meat. The most common combination joins suadero with longaniza, and sometimes chicharrón. Every stand has its own version, so ask which one is the house special.\n\nAnd there are more mysterious words. Machitos are beef intestine stuffed with other organ meats. It is often repeated that they are made of bull penis, and that is false. Nana is the uterus. Bofe is the lungs. If it is your first time with organ meats, order just one taco and try it before going on."
+    },
+    "retos_observacion": {
+      "hash": "540e3dedf56e3f35",
+      "texto": [
+        "Look for a concave pot for the suadero",
+        "Ask which parts of the head are available today",
+        "Find a word from this list on the menu"
+      ]
+    },
+    "especificaciones": {
+      "hash": "fb22ef005f29f50d",
+      "texto": {
+        "Suadero": "fatty beef attached to the inner side of the hide, from the low area between the chest and the belly",
+        "Bistec": "beef in thin slices, cooked on the griddle",
+        "Costilla": "like bistec, with bone",
+        "Cabeza": "tongue, cheek, maciza; steamed",
+        "Tripa": "beef intestine",
+        "Campechano": "a mix of meats in one taco",
+        "Machitos": "beef intestine stuffed with other organ meats",
+        "Nana": "uterus",
+        "Bofe": "lungs",
+        "Choricera": "concave pot used by the suadero taco maker",
+        "Where to try it (our list)": "Los Cocuyos (suadero, cabeza, campechano); Taquería El Paisa (suadero); Taquería Los Parados (bistec, charcoal-grilled costilla); Taquería El Gran Abanico (beef costilla); Taquería El Jarocho (campechano with beans and pressed chicharrón); Taquería El Califa de León (gaonera: thin beef fillet with salt and lime); La 89 (birria and grilled beef)"
+      }
+    },
+    "faq_mito": {
+      "hash": "c6575fbf559712a0",
+      "texto": {
+        "pregunta": "Myth: Machitos are made of bull penis.",
+        "respuesta": "Reality: They are beef intestine stuffed with other organ meats."
+      }
+    }
+  }
+}

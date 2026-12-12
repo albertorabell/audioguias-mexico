@@ -1,0 +1,34 @@
+{
+  "id": "taco_10_los_alexis",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4263be24fca04906",
+      "texto": "Tacos Los Alexis"
+    },
+    "frase_gancho": {
+      "hash": "71f0f3dffb8a1561",
+      "texto": "Northern-style charcoal cooking with a Mexico City accent."
+    },
+    "guion_corto": {
+      "hash": "36338cdb47b6aba8",
+      "texto": "Here, the grill rules. It is northern-style charcoal cooking with a Mexico City flair, and what you order is the carne asada, the volcanes, and the costras. The place is small, and there is usually a crowd waiting. It is best to arrive unhurried, order just a few tacos, and go back for more. If you love smoky meat, this is a great first stop for understanding the northern style right in the Roma."
+    },
+    "especificaciones": {
+      "hash": "056295ea57016f37",
+      "texto": {
+        "What to order": "carne asada, volcanes, costras",
+        "Who it's for": "Classic street food",
+        "How to eat": "small place, there is usually a wait",
+        "Payment": "they usually accept cards",
+        "Meat-free": "they have a vegetarian section, such as the huitlacoche taco",
+        "Days": "closed on Mondays",
+        "Recognition": "Bib Gourmand in the 2026 Michelin Guide"
+      }
+    }
+  }
+}

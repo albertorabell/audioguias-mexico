@@ -1,0 +1,56 @@
+{
+  "id": "taco_05_la_manana_canasta_y_guisados",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c9d44cc027a32f09",
+      "texto": "Morning: Baskets and Stews"
+    },
+    "frase_gancho": {
+      "hash": "e008b5285784415a",
+      "texto": "Before the al pastor spit comes out, the city is already having breakfast on tacos made in the early hours."
+    },
+    "puente_narrativo": {
+      "hash": "1e0bfbf02d1f146a",
+      "texto": "From the stews we move on to the big pots: the cauldron and the pit."
+    },
+    "guion_corto": {
+      "hash": "44d93170de011cc2",
+      "texto": "Basket tacos are corn tortillas filled with simple stews, such as potato, beans, pressed pork rind or adobo. They are bathed in oil, often tinted with guajillo chile. Then they are packed into a basket covered with cloth, so they stay hot and soft. That is why they are also called sweaty tacos. They are usually sold in the morning and run out by afternoon. The stew taco is different: it is a pot stew served in a tortilla, and you see several pots lined up, each with its own stew. Point to the one you like. On the screen you have the places on our list where you can try it."
+    },
+    "guion_largo": {
+      "hash": "ac29ce4c6b994a55",
+      "texto": "The taco morning is not like the taco night. There is no spit turning and no charcoal smoke. There are baskets covered with cloth and pots of steaming stews. These are the tacos for the walk to work and the quick breakfast.\n\nLet's start with the basket. These are corn tortillas filled with simple stews. The traditional fillings are potato, beans, pressed pork rind and adobo. After they are filled, the tacos are arranged in a basket, bathed in oil or lard, often tinted with guajillo chile, and covered with cloth. That bath explains the orange color of some tortillas. The trapped steam keeps them soft, and that is why they are also called sweaty tacos. They are associated with the state of Tlaxcala, and many of their vendors deliver them by bicycle through the streets of the city. They usually appear in the morning and run out by afternoon. If you arrive late, the basket may be empty.\n\nEach filling has its own character. The potato one is mild. The bean one is creamy. The pressed pork rind one is more intense. And the adobo one has meat in a chile sauce. They are served with salsa, pickled chiles and, in some places, guacamole.\n\nLet's move on to the stews. A stew is a dish cooked in a clay pot and served inside a tortilla. These are the stands with several pots lined up, each with a different stew. Some of the most common are pork rind in green sauce, potato with chorizo, poblano strips with cream, chicken tinga, picadillo and chicken with mole. The charm is the variety. With two or three tacos you try completely different stews, and to order them you just point at the pot. The stews change from one day to the next, because they depend on what the stand cooked that morning."
+    },
+    "retos_observacion": {
+      "hash": "b20cf82aa4f16426",
+      "texto": [
+        "Look for a basket covered with cloth",
+        "Count how many different stews there are",
+        "Try a potato one and a pork rind one and compare"
+      ]
+    },
+    "especificaciones": {
+      "hash": "8e826b73138189e2",
+      "texto": {
+        "Taco de canasta": "tortilla filled with stew, bathed in oil and covered to keep it hot and soft",
+        "Rellenos tradicionales": "potato, beans, pressed pork rind, adobo",
+        "También llamados": "sweaty tacos",
+        "Taco de guisado": "pot stew served in a tortilla",
+        "Guisos comunes": "pork rind in green sauce, potato with chorizo, poblano strips with cream, tinga, picadillo, chicken with mole",
+        "Dónde probarlo (nuestra lista)": "Tacos de Canasta Los Especiales (basket tacos); Tacos Hola El Güero (pot stews); Taquería El Jarocho (stews)"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7d7e0ed3bed4e90",
+      "texto": {
+        "pregunta": "Myth: Basket tacos are cold tacos.",
+        "respuesta": "Reality: The basket is covered to keep in the heat and moisture, which is why they are called sweaty tacos."
+      }
+    }
+  }
+}

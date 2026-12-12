@@ -1,0 +1,34 @@
+{
+  "id": "taco_16_los_parados",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c4ac5f1a8312d907",
+      "texto": "Taquería Los Parados"
+    },
+    "frase_gancho": {
+      "hash": "da8c52831f771570",
+      "texto": "No chairs, just charcoal."
+    },
+    "guion_corto": {
+      "hash": "abc2b7d18196c151",
+      "texto": "There are no chairs here. There are metal ledges at counter height and meat cooked over the coals. It is a taquería that has been open since nineteen sixty-five. Everything is cooked to order. Order the steak, which comes off the grill with a light smokiness, the rib, thin and well done, and the pastor, which is also a good bet. Eat standing, off to one side, and spread the salsa on at your own pace."
+    },
+    "especificaciones": {
+      "hash": "c2959524af79ee8d",
+      "texto": {
+        "What to order": "steak, rib, pastor",
+        "Who it's for": "Classic street food",
+        "How to eat": "standing, at ledges along the counter",
+        "Payment": "they usually accept cards",
+        "Meatless": "almost everything is meat",
+        "Days": "open every day until the early morning hours",
+        "Recognition": "recommended by the 2026 Michelin Guide"
+      }
+    }
+  }
+}

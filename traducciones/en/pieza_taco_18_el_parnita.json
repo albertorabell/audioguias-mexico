@@ -1,0 +1,34 @@
+{
+  "id": "taco_18_el_parnita",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "94f70547e7f7f567",
+      "texto": "El Parnita"
+    },
+    "frase_gancho": {
+      "hash": "39d5ae04dd1000e9",
+      "texto": "A neighborhood antojería for enjoying tacos at an unhurried pace."
+    },
+    "guion_corto": {
+      "hash": "31b7954ae9320fbb",
+      "texto": "El Parnita is an antojería in the Roma neighborhood, with a lively atmosphere, where people sit down and eat without rushing. Its best-known taco is the viajero, made with pork loin and leg, topped with red onion or avocado. Another one that is ordered a lot is the carmelita, made with breaded shrimp, lettuce and salsa costeña. Order one of each and ask about the daily suggestions."
+    },
+    "especificaciones": {
+      "hash": "bfb3fcd08c5da276",
+      "texto": {
+        "What to order": "taco viajero, taco carmelita, daily suggestions",
+        "Who it’s for": "relaxed, for a sit-down meal",
+        "How you eat": "antojería with tables",
+        "Payment": "they usually accept cards",
+        "Meatless": "the carmelita is made with shrimp",
+        "Days": "open every day; closes early on Sundays",
+        "Watch the entrance": "it shares number 84 with Expendio de Maíz and Páramo; look for the El Parnita entrance"
+      }
+    }
+  }
+}

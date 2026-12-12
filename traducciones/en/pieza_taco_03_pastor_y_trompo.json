@@ -1,0 +1,58 @@
+{
+  "id": "taco_03_pastor_y_trompo",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3e451531c3901e1a",
+      "texto": "Pastor and Trompo: Gringas, Costras, and Alambres"
+    },
+    "frase_gancho": {
+      "hash": "5aba1b6628a80b08",
+      "texto": "A tower of meat that spins, a pineapple that falls, and a flour tortilla with melted cheese."
+    },
+    "puente_narrativo": {
+      "hash": "abc9be78183df237",
+      "texto": "From the trompo we move on to beef, with words you won’t find on any restaurant menu."
+    },
+    "guion_corto": {
+      "hash": "0ef62d3d142947f7",
+      "texto": "Pastor is pork marinated in chiles and achiote. It is stacked on a vertical spit called a trompo and roasted in front of the fire. The taquero slices it thin straight onto the tortilla and crowns it with onion, cilantro, and pineapple. In the north of the country, pastor is called trompo. The same meat is used to make other things. A gringa is a flour tortilla with cheese and meat. A costra is a layer of cheese browned on the griddle, which is then filled. If it’s your first time, start with a pastor taco with everything. Then try a gringa and compare. On the screen you have the places on our list where you can try it."
+    },
+    "guion_largo": {
+      "hash": "6d405dca43c575a2",
+      "texto": "There is an image that repeats on many street corners of the city: a tower of meat spinning in front of the embers. It is the trompo, and from it comes the most recognizable family of the Mexico City taco.\n\nPastor is pork marinated in chiles and achiote. It is stacked on a vertical spit called a trompo and roasted in front of the fire. The taquero slices it thin straight onto the tortilla and crowns it with onion, cilantro, and pineapple. Look at the trompo: at the top it usually carries a pineapple, which the taquero slices off along with the meat. The pineapple divides opinion. Some say that without it, pastor is not pastor, and some ask for it on the side.\n\nIn the north of the country, for example in Monterrey, pastor is called trompo, and there it is common to order it on a flour tortilla. There are also Arab tacos, which are associated with the city of Puebla and are made with meat from the trompo in Arab bread, a flat bread similar to pita. Sometimes you will see marinated pork, which is similar to pastor but is cooked on a griddle or grill and not on a trompo.\n\nNow, the cheese. A gringa is a flour tortilla with cheese, to which pastor meat is added. It is heated on the comal until the cheese melts. Its crispy relative is the costra: a layer of cheese browned directly on the griddle, which is filled with meat. And the alambre is meat chopped on the griddle with bell pepper and onion, covered with melted cheese, and eaten with tortillas, often flour ones.\n\nTo start, order a pastor taco with everything. Then, a gringa. And if you arrive very hungry, an alambre to share."
+    },
+    "retos_observacion": {
+      "hash": "05199eb6a801d0d4",
+      "texto": [
+        "Watch how the taquero cuts the meat",
+        "Find the pineapple at the top of the trompo",
+        "Order a pastor and a gringa and compare them"
+      ]
+    },
+    "especificaciones": {
+      "hash": "10b651aa0bc697e9",
+      "texto": {
+        "Pastor": "pork marinated in chiles and achiote, roasted on a trompo, with onion, cilantro, and pineapple",
+        "Trompo": "in the north of the country, pastor",
+        "Adobada": "marinated pork, cooked on a griddle or grill",
+        "Taco árabe": "meat from the trompo in Arab bread",
+        "Gringa": "flour tortilla with cheese and pastor meat",
+        "Costra": "cheese browned on a griddle, filled with meat",
+        "Alambre": "meat with bell pepper, onion, and melted cheese",
+        "Dónde probarlo (nuestra lista)": "El Vilsito (pastor, gringa, torta); Taquería Orinoco (northern-style trompo, gringa, costras); Taquería Los Parados (pastor, plus grill); Taquería El Paisa (pastor as a second option); Tacos del Valle (pork and beef trompos); Por Siempre Vegana (vegan pastor)"
+      }
+    },
+    "faq_mito": {
+      "hash": "1887926fbe5538a3",
+      "texto": {
+        "pregunta": "Myth: “Gringa” means the taco is from another country.",
+        "respuesta": "Reality: It is a flour tortilla with cheese and pastor meat, heated until the cheese melts."
+      }
+    }
+  }
+}

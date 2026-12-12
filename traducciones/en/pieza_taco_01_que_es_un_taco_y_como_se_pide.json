@@ -1,0 +1,57 @@
+{
+  "id": "taco_01_que_es_un_taco_y_como_se_pide",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0b2819322fc593b3",
+      "texto": "What a Taco Is and How to Order One"
+    },
+    "frase_gancho": {
+      "hash": "ba0f1cd09b1e16be",
+      "texto": "A taco is not a dish: it is a format that can hold almost anything."
+    },
+    "puente_narrativo": {
+      "hash": "03dc3fa6f48e2eb3",
+      "texto": "You already know how to order. Now, the salsa and the way to eat."
+    },
+    "guion_corto": {
+      "hash": "57004bc8506cdf98",
+      "texto": "A taco is not a dish. It is a format. A tortilla, almost always corn, wraps around something: meat, a stew, pork cracklings in green salsa. The tortilla is warmed on the griddle just before serving. To order, three phrases are enough. First, how many and of what, for example two suadero and one pastor. Second, answer whether you want it with everything. On a taco, that usually means onion and cilantro. On the pastor, it also includes pineapple. Third, say whether you prefer one tortilla or two. If there is no clear line, say hello and give your order in a clear voice, looking at the taco maker. When you finish, tell the person who takes the money how many you ate, and pay. Order just a few at first. Three is a good number. On the screen you have the three phrases written out."
+    },
+    "guion_largo": {
+      "hash": "47d3260c962f76be",
+      "texto": "Before talking about meats and places, it helps to understand what a taco is. It is a simple question with a lovely answer. A taco is not a dish. It is a format. A tortilla, almost always corn, folded or rolled around something. That something can be grilled steak, a stew from a clay pot, potato with chorizo, poblano strips with cream, or pork cracklings in green salsa. That is why the word covers everything from a two-bite snack on the street to a multi-course dinner in a restaurant.\n\nThe tortilla is half the story. The corn tortilla is made from nixtamalized corn dough, that is, corn cooked with lime and ground. It is warmed on the griddle just before serving. There are also tacos made with wheat flour tortillas and with pita bread, which you will see later on.\n\nNow, the order. The first phrase says how many and of what. Two suadero and one pastor. If you do not know what is available, look at what they are cooking or ask. The second answers a question you will almost certainly hear: with everything? On a taco, that usually means chopped onion and cilantro, what many people call “the garden.” On the pastor, it also includes pineapple. With corn kernels in a cup or corn on the cob, however, with everything means mayonnaise, cheese, and chile. If you are unsure, ask what it comes with. If you do not want cilantro or onion, say so without embarrassment. It is a very common request.\n\nThe third phrase has to do with the tortilla. Many stands serve tacos with two tortillas stacked on top of each other, called a double tortilla, so that they hold up to the juices. If you prefer just one, ask for it that way.\n\nWhen it is crowded, there is often no orderly line, just a group gathered around the taco maker. Say good afternoon or good evening and ask who is next. When it is your turn, look at the taco maker and give your order in a clear voice. Waiting in silence almost never works.\n\nNow, the payment. At many stands, nobody writes down what you eat. You order, keep ordering in rounds, and when you finish you tell the person who takes the money how many you ate and what you drank. At other places you pay first and are given a token or a ticket, which you hand to the taco maker. If you are not sure, ask before ordering.\n\nTwo more warnings. In some places tacos are sold by the order, and the number of tacos in an order changes from one stand to another. Ask how many come before you order. And if you have an allergy or something you do not eat, say so from the start. If you do not eat pork or you are vegetarian, ask whether it contains lard, even in bean or potato tacos, because some stews and tortillas may contain it.\n\nOrder three and watch how others order. At a stand, watching is the best way to learn."
+    },
+    "retos_observacion": {
+      "hash": "790d43403e6baf54",
+      "texto": [
+        "Notice whether the stand has a griddle, a vertical spit, a large pot, or clay pots",
+        "Pay attention to how they warm the tortilla",
+        "Order three and decide whether to go back for more"
+      ]
+    },
+    "especificaciones": {
+      "hash": "663d6e8f40532912",
+      "texto": {
+        "How to order": "“Two suadero and one pastor, please” · “With everything” or “no onion” · “How much do I owe you?”",
+        "Taco": "tortilla, almost always corn, folded or rolled around a filling",
+        "With everything": "onion and cilantro; on pastor, also pineapple",
+        "Garden": "onion and cilantro",
+        "Double tortilla": "two tortillas per taco",
+        "Order": "number of tacos, which varies from stand to stand",
+        "Token": "ticket that is exchanged with the taco maker at places where you pay in advance"
+      }
+    },
+    "faq_mito": {
+      "hash": "233ffb27945c07c1",
+      "texto": {
+        "pregunta": "Myth: “With everything” means the same thing at every stand.",
+        "respuesta": "Reality: On a taco it usually means onion and cilantro, with pineapple on the pastor, but with corn kernels in a cup or corn on the cob it means mayonnaise, cheese, and chile."
+      }
+    }
+  }
+}

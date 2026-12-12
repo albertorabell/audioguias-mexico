@@ -1,0 +1,33 @@
+{
+  "id": "taco_15_tizne",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d9ab0a2f5b00c722",
+      "texto": "Tizne Tacomotora"
+    },
+    "frase_gancho": {
+      "hash": "e3ce75786da4026d",
+      "texto": "Tacos passed through wood smoke in the heart of Roma."
+    },
+    "guion_corto": {
+      "hash": "4f9a996810bebe5d",
+      "texto": "Tizne specializes in smoked tacos. The meat passes through wood smoke and arrives in tacos of beef brisket, Korean-style rib, or pork belly. There is one meatless option, the oyster mushroom shawarma. To finish, there is an ice cream taco. It is on the same block as Cariñito, at number twenty-seven B, not twenty-seven. Order one of beef brisket and one of rib, and ask what else is available that day."
+    },
+    "especificaciones": {
+      "hash": "b50f45871381fa44",
+      "texto": {
+        "What to order": "smoked beef brisket, Korean-style rib, pork belly",
+        "Who it's for": "the curious, smoked tacos",
+        "How to eat it": "same block as Cariñito; the number is 27-B",
+        "Payment": "they usually accept cards",
+        "Meatless": "oyster mushroom shawarma",
+        "Days": "open every day"
+      }
+    }
+  }
+}
