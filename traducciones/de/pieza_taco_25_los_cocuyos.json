@@ -1,0 +1,39 @@
+{
+  "id": "taco_25_los_cocuyos",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "el glosario pide \"Historisches Zentrum\" para \"Centro Histórico\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "bc1c67d7ec4769fa",
+      "texto": "Los Cocuyos"
+    },
+    "frase_gancho": {
+      "hash": "fa2ffa4538b8794b",
+      "texto": "Der Suadero des Zentrums."
+    },
+    "guion_corto": {
+      "hash": "0c428db178f97342",
+      "texto": "Los Cocuyos liegt im Zentrum und ist eine der bekanntesten Taquerías der Stadt. Hier bestellt man Suadero, Kopffleisch und den Campechano, der verschiedene Fleischsorten mischt. Es ist ein kleiner Ort, ein Straßenstand, an dem man im Stehen oder auf dem Bürgersteig isst. Wenn du zum ersten Mal hier bist, bestell einen Taco mit Suadero und einen mit Kopffleisch und lass dir mit der Salsa ruhig Zeit. Du kannst den Besuch mit einem Spaziergang durch das Zentrum verbinden."
+    },
+    "especificaciones": {
+      "hash": "8b0b795cac059877",
+      "texto": {
+        "Was man bestellen sollte": "Suadero, Kopffleisch, Campechano",
+        "Für wen": "Abenteuerlustige: Straßenstand und Innereien",
+        "Wie man isst": "im Stehen oder auf dem Bürgersteig",
+        "Bezahlung": "Karten werden meist akzeptiert, aber nimm vorsichtshalber Bargeld mit",
+        "Ohne Fleisch": "nein",
+        "Öffnungstage": "rund um die Uhr geöffnet, jeden Tag",
+        "Auszeichnung": "Bib Gourmand des Guide Michelin 2026",
+        "In der Nähe": "Audioguides zum Historischen Zentrum und zum Templo Mayor und zur Kathedrale"
+      }
+    }
+  }
+}

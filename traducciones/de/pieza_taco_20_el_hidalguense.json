@@ -1,0 +1,37 @@
+{
+  "id": "taco_20_el_hidalguense",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "el glosario pide \"Klassik\" para \"Clásico\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "d9fab465e45aa9f4",
+      "texto": "El Hidalguense"
+    },
+    "frase_gancho": {
+      "hash": "a902737ea7d0ff5d",
+      "texto": "Barbacoa aus dem Erdofen, mit der Tradition von Hidalgo."
+    },
+    "guion_corto": {
+      "hash": "c8450c06fc8f62ca",
+      "texto": "El Hidalguense ist der Ort für Barbacoa aus dem Erdofen nach Art von Hidalgo. Das Schaffleisch wird in Agavenblätter gewickelt und viele Stunden lang in einem Erdofen gegart. Man isst es mit Consommé und heißen Tortillas. Frag vor deinem Besuch nach, an welchen Tagen es Barbacoa gibt. Bestell die Barbacoa und lass dir den Consommé empfehlen. Das ist kein Taco für zwischendurch: Es ist ein Essen, bei dem man lange sitzen bleibt."
+    },
+    "especificaciones": {
+      "hash": "f5ef00e200cba08f",
+      "texto": {
+        "Was du bestellen solltest": "Barbacoa aus dem Erdofen mit Consommé",
+        "Für wen": "Klassiker der Straßenküche, zum langen Sitzenbleiben",
+        "So isst man es": "in Ruhe genießen, kein Taco für zwischendurch",
+        "Bezahlung": "Kartenzahlung wird meist akzeptiert",
+        "Ohne Fleisch": "nein",
+        "Tage": "nur von Freitag bis Sonntag; komm früh, es ist schnell ausverkauft"
+      }
+    }
+  }
+}

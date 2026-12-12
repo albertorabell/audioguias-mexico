@@ -1,0 +1,38 @@
+{
+  "id": "taco_24_el_califa_de_leon",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "el glosario pide \"Klassik\" para \"Clásico\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "bdbb7f783d9556c3",
+      "texto": "Taquería El Califa de León"
+    },
+    "frase_gancho": {
+      "hash": "b73ee1dd4104c5b6",
+      "texto": "Das erste Taco-Lokal mit Michelin-Stern."
+    },
+    "guion_corto": {
+      "hash": "49fbf8b5de754c15",
+      "texto": "El Califa de León war das erste Taco-Lokal, das einen Stern des Guide Michelin erhielt. Im Jahr zweitausendsechsundzwanzig verlor es ihn, doch der Guide empfiehlt es weiterhin. Der bekannteste Taco ist die Gaonera, ein dünn geschnittenes Rinderfilet, frisch angebraten und nur mit Salz und Limette gewürzt. An der Theke finden nur wenige Menschen im Stehen Platz, deshalb kann es eine Wartezeit geben. Wenn du zum ersten Mal hier bist, bestell die Gaonera und einen weiteren Taco zum Vergleich. Sie hier zu essen heißt zu verstehen, warum die Leute für einen Taco quer durch die Stadt fahren."
+    },
+    "especificaciones": {
+      "hash": "b889cb9358ce9fb6",
+      "texto": {
+        "Was bestellen": "Gaonera; Kotelett und Rippchen",
+        "Für wen": "Klassiker der Straßenküche",
+        "Wie man isst": "im Stehen an der Theke; meist gibt es eine Schlange",
+        "Zahlung": "nur Bargeld",
+        "Ohne Fleisch": "nein",
+        "Tage": "täglich geöffnet bis in die frühen Morgenstunden",
+        "Anerkennung": "verlor 2026 den Stern; wird weiterhin vom Guide Michelin empfohlen"
+      }
+    }
+  }
+}

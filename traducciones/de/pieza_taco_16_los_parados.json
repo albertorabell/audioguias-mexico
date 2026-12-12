@@ -1,0 +1,38 @@
+{
+  "id": "taco_16_los_parados",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "el glosario pide \"Klassik\" para \"Clásico\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "c4ac5f1a8312d907",
+      "texto": "Taquería Los Parados"
+    },
+    "frase_gancho": {
+      "hash": "da8c52831f771570",
+      "texto": "Ohne Stühle, mit Holzkohle."
+    },
+    "guion_corto": {
+      "hash": "abc2b7d18196c151",
+      "texto": "Hier gibt es keine Stühle. Es gibt Metallablagen auf Höhe der Theke und Fleisch vom Holzkohlegrill. Es ist eine Taquería, die seit neunzehnhundertfünfundsechzig geöffnet hat. Alles wird frisch zubereitet. Bestell das Bistec, das mit einem leichten Rauch vom Grill kommt, die Costilla, dünn und gut durchgebraten, und das Pastor, das ebenfalls eine gute Wahl ist. Iss im Stehen, etwas abseits, und verteile die Salsa in aller Ruhe."
+    },
+    "especificaciones": {
+      "hash": "c2959524af79ee8d",
+      "texto": {
+        "Was du bestellen solltest": "Bistec, Costilla, Pastor",
+        "Für wen": "Straßenküche-Klassiker",
+        "Wie man isst": "im Stehen, an Ablagen neben der Theke",
+        "Bezahlung": "Kartenzahlung wird in der Regel akzeptiert",
+        "Ohne Fleisch": "fast alles enthält Fleisch",
+        "Öffnungstage": "täglich geöffnet bis in die frühen Morgenstunden",
+        "Auszeichnung": "vom Guide Michelin 2026 empfohlen"
+      }
+    }
+  }
+}

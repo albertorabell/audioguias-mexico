@@ -1,0 +1,38 @@
+{
+  "id": "taco_12_el_jarocho",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "el glosario pide \"Klassik\" para \"Clásico\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "6d9817c393fd6fba",
+      "texto": "Taquería El Jarocho"
+    },
+    "frase_gancho": {
+      "hash": "56da37315f5e76a8",
+      "texto": "Der Campechano mit Bohnen und gepresstem Chicharrón."
+    },
+    "guion_corto": {
+      "hash": "bfda32a69059207a",
+      "texto": "El Jarocho ist auf Schmorgerichte spezialisiert, und der am häufigsten bestellte Taco ist der Campechano. Obendrauf kommen Bohnen und gepresster Chicharrón. Du weißt ja bereits, dass campechano „gemischt“ bedeutet, und so ist das hier eine gute Gelegenheit, einen Taco mit vielen verschiedenen Texturen zu probieren. Es ist eine familiengeführte Taquería im Viertel. Bestell einen Campechano und einen weiteren Taco mit einem Schmorgericht des Tages, um die beiden zu vergleichen. Schau, welche Töpfe an diesem Tag auf dem Herd stehen, und lass dich vom Taquero beraten."
+    },
+    "especificaciones": {
+      "hash": "a08b074703f31b90",
+      "texto": {
+        "Was bestellen": "Campechano mit Bohnen und gepresstem Chicharrón; Schmorgerichte des Tages",
+        "Für wen": "Straßenklassiker",
+        "Wie man isst": "familiengeführte Taquería im Viertel",
+        "Bezahlung": "Kartenzahlung ist in der Regel möglich",
+        "Ohne Fleisch": "frag nach, welche Schmorgerichte es an diesem Tag gibt",
+        "Tage": "täglich ab morgens geöffnet",
+        "Auszeichnung": "Bib Gourmand des Guide Michelin 2026"
+      }
+    }
+  }
+}

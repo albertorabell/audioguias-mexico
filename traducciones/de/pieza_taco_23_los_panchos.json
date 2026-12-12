@@ -1,0 +1,40 @@
+{
+  "id": "taco_23_los_panchos",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "no encuentro estos números del español: 10",
+      "el glosario pide \"Nationalmuseum für Anthropologie\" para \"Museo Nacional de Antropología\" y no aparece",
+      "el glosario pide \"Schloss Chapultepec\" para \"Castillo de Chapultepec\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "68d1e4fdbc3f589c",
+      "texto": "Los Panchos"
+    },
+    "frase_gancho": {
+      "hash": "c786a0b495b8b0ef",
+      "texto": "Carnitas aus Michoacán, abseits des Viertels."
+    },
+    "guion_corto": {
+      "hash": "2e121d8c68b1d4ac",
+      "texto": "Los Panchos ist ein Restaurant für Carnitas aus Michoacán, das seit Jahrzehnten in Anzures zu Hause ist. Es liegt außerhalb von Roma und Condesa, ist aber eine gute Station, wenn du in der Gegend von Chapultepec unterwegs bist. Carnitas sind Schweinefleisch, das im eigenen Fett gegart wird. Hier bestellt man sie als maciza, als cuerito oder als buche, oder gemischt als surtida, um alles zu probieren. Der campechano mischt Rippenfleisch mit cuerito und Schweinekrusten. Bestell dir eine surtida und achte auf jede einzelne Textur."
+    },
+    "especificaciones": {
+      "hash": "e8258c1c9c869542",
+      "texto": {
+        "Was bestellen": "maciza, cuerito, buche, surtida, campechano",
+        "Für wen": "ruhig, zum Essen im Sitzen",
+        "Wie man isst": "Restaurant mit Tischen",
+        "Zahlung": "Kartenzahlung wird in der Regel akzeptiert",
+        "Ohne Fleisch": "Quesadillas mit Kürbisblüten und mit Pilzen",
+        "Tage": "täglich von 9 bis 22 Uhr geöffnet",
+        "In der Nähe": "Audioguides des Schlosses Chapultepec und des Nationalmuseums für Anthropologie"
+      }
+    }
+  }
+}

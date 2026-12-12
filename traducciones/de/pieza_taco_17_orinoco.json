@@ -1,0 +1,33 @@
+{
+  "id": "taco_17_orinoco",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "efeabc75ae337018",
+      "texto": "Taquería Orinoco"
+    },
+    "frase_gancho": {
+      "hash": "b8749b6496bb1d47",
+      "texto": "Ein Taco aus Monterrey mitten in der Roma."
+    },
+    "guion_corto": {
+      "hash": "fa10155bf2606510",
+      "texto": "Orinoco hat den Stil von Monterrey in die Stadt gebracht. Das Angebot beschränkt sich auf drei Fleischsorten: Trompo, Rind und Chicharrón norteño. Trompo ist in Monterrey der Name für das Fleisch vom Drehspieß, das man anderswo als Pastor kennt. Die Tacos bestellt man auf Maistortilla, auf Weizentortilla oder auf Tostada, und auch als Costra. Probier den Taco mit Chicharrón norteño, über den am meisten gesprochen wird, und den mit Trompo, um ihn mit dem Pastor aus Mexiko-Stadt zu vergleichen. Die hauseigenen Salsas verdienen einen Tropfen, bevor du dich bedienst. Es gibt mehrere Filialen, dies ist die an der Avenida."
+    },
+    "especificaciones": {
+      "hash": "9e6968f91ca27c4f",
+      "texto": {
+        "Was man bestellen sollte": "Trompo, Chicharrón norteño, Rind, Costras",
+        "Für wen": "entspannt, für den Einstieg; Salsas milder als der Durchschnitt",
+        "Wie man isst": "gemütliches Lokal mit Tischen",
+        "Bezahlung": "Kartenzahlung ist in der Regel möglich",
+        "Ohne Fleisch": "fast alles ist Fleisch",
+        "Öffnungstage": "täglich geöffnet bis in die frühen Morgenstunden"
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "taco_11_hola_el_guero",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "el glosario pide \"Nationalmuseum für Anthropologie\" para \"Museo Nacional de Antropología\" y no aparece",
+      "el glosario pide \"Schloss Chapultepec\" para \"Castillo de Chapultepec\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "688ce18e53c411d3",
+      "texto": "Tacos Hola El Güero"
+    },
+    "frase_gancho": {
+      "hash": "9bef9bf774ee6c56",
+      "texto": "In jedem Taco ein anderer Eintopf."
+    },
+    "guion_corto": {
+      "hash": "726a6acf90984e82",
+      "texto": "Das hier ist ein Stand für Schmorgerichte. Jeder Topf enthält ein anderes Gericht, und du suchst es dir einfach mit dem Finger aus. Wenn du zum ersten Mal kommst, bestell drei verschiedene Gerichte zum Vergleichen: eines mit Chicharrón, eines mit Kartoffeln und eines mit Hähnchen. Du musst nicht lange überlegen, denn der Reiz liegt in der Vielfalt. Bestell die Salsa separat und probiere sie, bevor du dir etwas auflegst. Das ist ein guter Ort, um den Rundgang durch die Condesa zu beginnen."
+    },
+    "especificaciones": {
+      "hash": "a150d574f8d8cc6c",
+      "texto": {
+        "Was du bestellen solltest": "drei verschiedene Schmorgerichte zum Vergleichen",
+        "Für wen": "entspannt, für den Einstieg",
+        "So isst man": "Schmorgerichte im Tontopf, man bestellt, indem man auf den Topf zeigt",
+        "Bezahlung": "Debitkarte wird akzeptiert; nimm sicherheitshalber Bargeld mit",
+        "Ohne Fleisch": "es gibt Gerichte ohne Fleisch, zum Beispiel mit Paprikastreifen, Quelites, Blumenkohl oder Nopales; frag nach dem Schweineschmalz",
+        "Öffnungstage": "täglich ab dem Morgen geöffnet; sonntags schließt sie früher",
+        "Auszeichnung": "vom Guide Michelin 2026 empfohlen",
+        "In der Nähe": "Audioguides des Schlosses Chapultepec und des Nationalmuseums für Anthropologie"
+      }
+    }
+  }
+}

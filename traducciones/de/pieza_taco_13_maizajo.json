@@ -1,0 +1,40 @@
+{
+  "id": "taco_13_maizajo",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "el glosario pide \"Nationalmuseum für Anthropologie\" para \"Museo Nacional de Antropología\" y no aparece",
+      "el glosario pide \"Schloss Chapultepec\" para \"Castillo de Chapultepec\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "b35a2fc290a7c6d0",
+      "texto": "Maizajo"
+    },
+    "frase_gancho": {
+      "hash": "c9b575240961f67d",
+      "texto": "Hier ist die Tortilla der Star."
+    },
+    "guion_corto": {
+      "hash": "cb2f78cff5049c84",
+      "texto": "Maizajo hat als Mühle und Tortillería begonnen, und alles dreht sich um den kreolischen Mais. Sie nixtamalisieren mit Sorgfalt und machen die Tortillas von Hand. Unten befindet sich die Taco-Theke, an der man im Stehen isst, und oben gibt es Tische. Die Tacos wechseln mit der Zeit, frag also, was es heute gibt, und bestell einen, um auf die Tortilla zu achten, noch bevor du auf die Füllung schaust. Achte auf das Aroma, auf die Dicke und darauf, wie sie bricht. Es ist ein guter Ort, um zu verstehen, warum die Tortilla wichtig ist."
+    },
+    "especificaciones": {
+      "hash": "3ee2a904bc96082a",
+      "texto": {
+        "Was man bestellen sollte": "der Taco des Tages, um die Tortilla zu probieren; Suadero oder Longaniza; Tamal de boda",
+        "Für wen": "für Neugierige, die den Mais verstehen möchten",
+        "Wie man isst": "unten Theke im Stehen und oben Tische; zur Mittagszeit gibt es meist eine Wartezeit",
+        "Bezahlung": "Kartenzahlung wird in der Regel akzeptiert",
+        "Ohne Fleisch": "frag nach, was es an dem Tag gibt",
+        "Tage": "täglich geöffnet; sonntags schließt es früher",
+        "Auszeichnung": "empfohlen vom Guide Michelin 2026",
+        "In der Nähe": "Audioguides des Schlosses Chapultepec und des Nationalmuseums für Anthropologie"
+      }
+    }
+  }
+}
