@@ -1,0 +1,34 @@
+{
+  "id": "taco_10_los_alexis",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4263be24fca04906",
+      "texto": "Tacos Los Alexis"
+    },
+    "frase_gancho": {
+      "hash": "71f0f3dffb8a1561",
+      "texto": "Kuchnia północna z grilla na węglu drzewnym ze stołecznym akcentem."
+    },
+    "guion_corto": {
+      "hash": "36338cdb47b6aba8",
+      "texto": "Tutaj rządzi grill. To kuchnia północna z grilla na węglu drzewnym w stołecznym stylu, a zamawia się w niej mięso z grilla, wulkany i skorupki. Lokal jest niewielki i zwykle ktoś w nim na coś czeka. Najlepiej przyjść bez pośpiechu, zamówić niewiele tacos i prosić o dokładkę. Jeśli lubisz mięso z dymkiem, to dobre pierwsze miejsce, by zrozumieć północny styl w dzielnicy Roma."
+    },
+    "especificaciones": {
+      "hash": "056295ea57016f37",
+      "texto": {
+        "Co zamówić": "mięso z grilla, wulkany, skorupki",
+        "Dla kogo": "uliczny klasyk",
+        "Jak się je": "mały lokal, zwykle trzeba poczekać",
+        "Płatność": "zwykle przyjmują karty",
+        "Bez mięsa": "mają sekcję wegetariańską, na przykład taco z huitlacoche",
+        "Dni": "zamknięte w poniedziałki",
+        "Wyróżnienie": "Bib Gourmand w przewodniku Michelin 2026"
+      }
+    }
+  }
+}

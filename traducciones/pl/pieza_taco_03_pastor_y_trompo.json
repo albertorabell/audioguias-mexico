@@ -1,0 +1,58 @@
+{
+  "id": "taco_03_pastor_y_trompo",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3e451531c3901e1a",
+      "texto": "Pastor i trompo: gringas, costras i alambres"
+    },
+    "frase_gancho": {
+      "hash": "5aba1b6628a80b08",
+      "texto": "Wieża z mięsa, która się obraca, ananas, który spada, i tortilla z mąki z roztopionym serem."
+    },
+    "puente_narrativo": {
+      "hash": "abc9be78183df237",
+      "texto": "Od trompo przechodzimy do wołowiny, ze słowami, których nie znajdziesz w żadnej restauracji."
+    },
+    "guion_corto": {
+      "hash": "0ef62d3d142947f7",
+      "texto": "Pastor to wieprzowina marynowana w papryczkach chili i achiote. Układa się ją na pionowym trompo i piecze przed ogniem. Kucharz od taco kroi ją w cienkie plastry prosto na tortillę i wieńczy cebulą, kolendrą i ananasem. Na północy kraju pastor nazywa się trompo. Z tego samego mięsa robi się też inne rzeczy. Gringa to tortilla z mąki z serem i mięsem. Costra to warstwa sera zrumienionego na płycie, którą się nadziewa. Jeśli jesteś tu pierwszy raz, zacznij od taco pastor ze wszystkim. Potem spróbuj gringi i porównaj. Na ekranie masz miejsca z naszej listy, w których możesz tego spróbować."
+    },
+    "guion_largo": {
+      "hash": "6d405dca43c575a2",
+      "texto": "Jest obraz, który powtarza się na wielu rogach ulic w mieście: wieża z mięsa, która obraca się przed żarem. To trompo, a z niego wywodzi się najbardziej rozpoznawalna rodzina taco z Miasta Meksyk.\n\nPastor to wieprzowina marynowana w papryczkach chili i achiote. Układa się ją na pionowym trompo i piecze przed ogniem. Kucharz od taco kroi ją w cienkie plastry prosto na tortillę i wieńczy cebulą, kolendrą i ananasem. Spójrz na trompo: na szczycie zwykle ma ananasa, który kucharz kroi razem z mięsem. Ananas dzieli opinie. Jedni mówią, że bez niego pastor nie jest pastorem, a inni proszą o niego osobno.\n\nNa północy kraju, na przykład w Monterrey, pastor nazywa się trompo i tam często zamawia się go w tortilli z mąki. Są też tacos árabes, które kojarzy się z miastem Puebla i w których mięso z trompo podaje się w arabskim chlebie, płaskim chlebie podobnym do pity. Czasem zobaczysz mięso adobada, które przypomina pastor, ale przyrządza się je na płycie lub na grillu, a nie na trompo.\n\nA teraz ser. Gringa to tortilla z mąki z serem, do której dodaje się mięso al pastor. Podgrzewa się ją na gorącej płycie, aż ser się roztopi. Jej chrupiąca krewna to costra: warstwa sera zrumienionego prosto na płycie, którą nadziewa się mięsem. A alambre to posiekane mięso smażone na płycie z papryką i cebulą, przykryte roztopionym serem, które je się z tortillami, często z mąki.\n\nNa początek zamów taco pastor ze wszystkim. Potem gringę. A jeśli przychodzisz bardzo głodny, alambre do podziału."
+    },
+    "retos_observacion": {
+      "hash": "05199eb6a801d0d4",
+      "texto": [
+        "Zobacz, jak kucharz od taco kroi mięso",
+        "Znajdź ananasa na szczycie trompo",
+        "Zamów pastor i gringę i porównaj"
+      ]
+    },
+    "especificaciones": {
+      "hash": "10b651aa0bc697e9",
+      "texto": {
+        "Pastor": "wieprzowina marynowana w papryczkach chili i achiote, pieczona na trompo, z cebulą, kolendrą i ananasem",
+        "Trompo": "na północy kraju, pastor",
+        "Adobada": "marynowana wieprzowina, z płyty lub z grilla",
+        "Taco arabskie": "mięso z trompo w arabskim chlebie",
+        "Gringa": "tortilla z mąki z serem i mięsem al pastor",
+        "Costra": "ser zrumieniony na płycie, nadziewany mięsem",
+        "Alambre": "mięso z papryką, cebulą i roztopionym serem",
+        "Gdzie spróbować (nasza lista)": "El Vilsito (pastor, gringa, torta); Taquería Orinoco (trompo w stylu północnym, gringa, costras); Taquería Los Parados (pastor, a także grill); Taquería El Paisa (pastor jako druga opcja); Tacos del Valle (trompo wieprzowe i wołowe); Por Siempre Vegana (wegański pastor)"
+      }
+    },
+    "faq_mito": {
+      "hash": "1887926fbe5538a3",
+      "texto": {
+        "pregunta": "Mit: „Gringa” oznacza, że taco pochodzi z innego kraju.",
+        "respuesta": "Rzeczywistość: To tortilla z mąki z serem i mięsem al pastor, podgrzewana, aż ser się roztopi."
+      }
+    }
+  }
+}

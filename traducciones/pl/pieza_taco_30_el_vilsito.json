@@ -1,0 +1,34 @@
+{
+  "id": "taco_30_el_vilsito",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0ed6131d9043649e",
+      "texto": "El Vilsito"
+    },
+    "frase_gancho": {
+      "hash": "1e82d48cc7954fe6",
+      "texto": "Warsztat mechaniczny za dnia, taqueria nocą."
+    },
+    "guion_corto": {
+      "hash": "2dea40a2b51cf4fe",
+      "texto": "El Vilsito to taqueria, która dzieli lokal z warsztatem mechanicznym. Zamawia się tu pastor, jako taco, gringę albo tortę. Rożen kręci się na twoich oczach i możesz zobaczyć, jak spada z niego ananas. Nie oczekuj wygodnego miejsca, bo atrakcją są tacos i szybka obsługa. Zamów dwa taco pastor i jedną gringę, a potem porównaj je. To jeden z najbardziej znanych przystanków, by zrozumieć pastor."
+    },
+    "especificaciones": {
+      "hash": "e5096f65ecc5a77c",
+      "texto": {
+        "Co zamówić": "pastor jako taco, gringa albo torta",
+        "Dla kogo": "klasyk ulicznego jedzenia",
+        "Jak się je": "na stojąco; w dzień lokal jest warsztatem mechanicznym",
+        "Płatność": "zwykle przyjmują karty",
+        "Bez mięsa": "nie",
+        "Dni": "otwarte codziennie; klimat rożna panuje nocą",
+        "Wyróżnienie": "Bib Gourmand w przewodniku Michelin 2026"
+      }
+    }
+  }
+}

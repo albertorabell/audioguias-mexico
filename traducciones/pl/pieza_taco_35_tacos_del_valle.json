@@ -1,0 +1,34 @@
+{
+  "id": "taco_35_tacos_del_valle",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "cfecdd66fb422ab3",
+      "texto": "Tacos del Valle"
+    },
+    "frase_gancho": {
+      "hash": "e722ec36e35a9ef0",
+      "texto": "Trompos z północy w lokalu w stylu retro, przy tej samej alei co Orinoco."
+    },
+    "guion_corto": {
+      "hash": "508a183ecfd151a5",
+      "texto": "Tacos del Valle łączy estetykę retro z przepisami z północy kraju. Jego największą atrakcją są trompos z wieprzowiny i z wołowiny, które obracają się przed ogniem. Oprócz zwykłych tacos są też bardziej obfite propozycje, takie jak taco árabe czy tijuanita. Lokal leży przy tej samej alei co Orinoco, o kilka kroków stąd, więc podczas jednego spaceru możesz porównać dwa sposoby rozumienia północnego trompo. Jego salsy są bardzo ostre: próbuj ich z odrobiną, najlepiej z jedną kroplą. Zamów jedno taco z wieprzowiną i jedno z wołowiną."
+    },
+    "especificaciones": {
+      "hash": "5c7988cedacb8737",
+      "texto": {
+        "Co zamówić": "trompo z wieprzowiny, trompo z wołowiny, taco árabe, tijuanita",
+        "Dla kogo": "spokojne; uwaga, salsy są bardzo ostre",
+        "Jak się je": "lokal w stylu retro, w Pasaje El Parián",
+        "Płatność": "zwykle przyjmują karty",
+        "Bez mięsa": "prawie wszystko to mięso",
+        "Dni": "otwarte codziennie do późnej nocy",
+        "Wyróżnienie": "Bib Gourmand w przewodniku Michelin 2026"
+      }
+    }
+  }
+}

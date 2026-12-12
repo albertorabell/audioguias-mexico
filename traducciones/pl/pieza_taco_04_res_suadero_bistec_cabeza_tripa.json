@@ -1,0 +1,61 @@
+{
+  "id": "taco_04_res_suadero_bistec_cabeza_tripa",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "61a1eec066481a93",
+      "texto": "Wołowina: suadero, bistec, cabeza, tripa i campechano"
+    },
+    "frase_gancho": {
+      "hash": "8a1844df0d4eac49",
+      "texto": "Słowa, których nie znajdziesz w żadnej restauracji: słownik wołowiny."
+    },
+    "puente_narrativo": {
+      "hash": "516777f9f829dbed",
+      "texto": "Do tej pory były tacos na popołudnie i na wieczór. Teraz te poranne."
+    },
+    "guion_corto": {
+      "hash": "a6959d6a0e80caba",
+      "texto": "W budce z wołowiną wykorzystuje się prawie całe zwierzę. Suadero to tłuste mięso przylegające do wewnętrznej strony skóry, z dolnej partii między mostkiem a brzuchem. Gotuje się je powoli w smalcu, dlatego jest miękkie i ma złociste brzegi. Bistec to cienkie plastry z płyty grillowej. Costilla jest podobna, ale z kością. Cabeza gotuje się na parze i daje język, cachete i maciza. Tripa to jelito wołowe. A campechano miesza więcej niż jedno mięso. Zamów po jednym z każdego rodzaju i zapytaj, co zawiera. Na ekranie masz miejsca z naszej listy, gdzie możesz tego spróbować."
+    },
+    "guion_largo": {
+      "hash": "089ce1051c9e3b26",
+      "texto": "Otwórz menu budki z wołowiną, a zobaczysz nazwy, których nie ma w żadnej restauracji. W Meksyku wykorzystuje się prawie całe zwierzę, a tacos są tego najlepszym przykładem. Ten przystanek to mówiony słownik.\n\nSuadero jest najsłynniejsze. Według „Słownika encyklopedycznego gastronomii meksykańskiej” to tłuste mięso przylegające do wewnętrznej strony skóry wołowej. Pochodzi z dolnej partii, między mostkiem a brzuchem. Gotuje się je powoli w smalcu, dlatego jest miękkie, ze złocistymi brzegami. Kucharze od tacos z suadero używają wklęsłego kotła zwanego choricera. Na dnie konfitują się mięsa, a w górnej części podgrzewa się tortille. Niektórzy rozpalają ogień już o ósmej rano, żeby suadero było gotowe na porę drugiego śniadania.\n\nBistec to wołowina w cienkich plastrach, z płyty grillowej. Costilla jest podobna, ale z kością. Cabeza to cała rodzina. Gotuje się ją na parze, a zobaczysz, jak kucharz podnosi kawałek plastiku nad comal, żeby wypuścić parę. Z niej pochodzą język, o który prosi się najczęściej, cachete, czyli policzek, i maciza, czyli zwarte mięso z głowy.\n\nTripa to jelito wołowe. Wiele osób zamawia ją mocno przypieczoną, żeby była chrupiąca. Campechano oznacza „zmieszany”: to taco z więcej niż jednym mięsem. Najczęstsze połączenie łączy suadero z longaniza, a czasem z chicharrón. Każda budka ma swoją wersję, więc zapytaj, jaka jest ta firmowa.\n\nSą też słowa bardziej tajemnicze. Machitos to jelito wołowe nadziewane innymi podrobami. Powtarza się, że są zrobione z penisa byka, a to nieprawda. Nana to macica. Bofe to płuca. Jeśli podroby jesz po raz pierwszy, zamów jedno taco i spróbuj, zanim pójdziesz dalej."
+    },
+    "retos_observacion": {
+      "hash": "540e3dedf56e3f35",
+      "texto": [
+        "Poszukaj wklęsłego kotła do suadero",
+        "Zapytaj, jakie części głowy są dzisiaj",
+        "Znajdź w menu jedno słowo z tej listy"
+      ]
+    },
+    "especificaciones": {
+      "hash": "fb22ef005f29f50d",
+      "texto": {
+        "Suadero": "tłuste mięso wołowe przylegające do wewnętrznej strony skóry, z dolnej partii między mostkiem a brzuchem",
+        "Bistec": "wołowina w cienkich plastrach, z płyty grillowej",
+        "Costilla": "jak bistec, z kością",
+        "Cabeza": "język, cachete, maciza; gotowana na parze",
+        "Tripa": "jelito wołowe",
+        "Campechano": "mieszanka mięs w jednym taco",
+        "Machitos": "jelito wołowe nadziewane innymi podrobami",
+        "Nana": "macica",
+        "Bofe": "płuca",
+        "Choricera": "wklęsły kocioł kucharza od tacos z suadero",
+        "Gdzie spróbować (nasza lista)": "Los Cocuyos (suadero, cabeza, campechano); Taquería El Paisa (suadero); Taquería Los Parados (bistec, costilla z grilla węglowego); Taquería El Gran Abanico (wołowa costilla); Taquería El Jarocho (campechano z fasolą i prasowanym chicharrón); Taquería El Califa de León (gaonera: cienki filet wołowy z solą i limonką); La 89 (birria i grillowane mięso)"
+      }
+    },
+    "faq_mito": {
+      "hash": "c6575fbf559712a0",
+      "texto": {
+        "pregunta": "Mit: Machitos są zrobione z penisa byka.",
+        "respuesta": "Rzeczywistość: To jelito wołowe nadziewane innymi podrobami."
+      }
+    }
+  }
+}

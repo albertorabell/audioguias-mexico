@@ -1,0 +1,34 @@
+{
+  "id": "taco_24_el_califa_de_leon",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bdbb7f783d9556c3",
+      "texto": "Taquería El Califa de León"
+    },
+    "frase_gancho": {
+      "hash": "b73ee1dd4104c5b6",
+      "texto": "Pierwszy lokal z tacos z gwiazdką Michelin."
+    },
+    "guion_corto": {
+      "hash": "49fbf8b5de754c15",
+      "texto": "El Califa de León był pierwszym lokalem z tacos, który otrzymał gwiazdkę przewodnika Michelin. W dwa tysiące dwudziestym szóstym roku lokal ją stracił, ale przewodnik nadal go poleca. Jego najsłynniejsze taco to gaonera, cienko pokrojony filet wołowy, obsmażony na bieżąco i doprawiony tylko solą i limonką. Przy ladzie jest miejsce tylko dla kilku osób na stojąco, więc może trzeba będzie poczekać. Jeśli jesteś tu pierwszy raz, zamów gaonerę i jeszcze jedno taco, żeby je porównać. Jeść je tutaj to zrozumieć, dlaczego ludzie przejeżdżają przez całe miasto dla jednego taco."
+    },
+    "especificaciones": {
+      "hash": "b889cb9358ce9fb6",
+      "texto": {
+        "Co zamówić": "gaonera; kotlet i żeberka",
+        "Dla kogo": "klasyk ulicznego jedzenia",
+        "Jak się je": "na stojąco przy ladzie; zwykle jest kolejka",
+        "Płatność": "tylko gotówka",
+        "Bez mięsa": "nie",
+        "Dni": "otwarte codziennie do wczesnych godzin porannych",
+        "Wyróżnienie": "lokal stracił gwiazdkę w 2026 roku; nadal jest polecany przez przewodnik Michelin"
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "taco_22_el_kioskito",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "no encuentro estos números del español: 8"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "94b9d74269418311",
+      "texto": "El Kioskito"
+    },
+    "frase_gancho": {
+      "hash": "b3f2520691a98151",
+      "texto": "Carnitas w stylu Michoacán w samym sercu dzielnicy Roma."
+    },
+    "guion_corto": {
+      "hash": "794b733192fa48ed",
+      "texto": "El Kioskito serwuje carnitas w stylu Michoacán, a także śniadania. Carnitas to wieprzowina powoli gotowana we własnym tłuszczu, z wierzchu złocista, w środku krucha. Podaje się je w tacos z cebulą, kolendrą i salsą. Zamów tacos z carnitas i zwróć uwagę na równowagę między mięsem a tłuszczem. Jeśli chcesz coś zmienić, spróbuj dania śniadaniowego. To dobry przystanek dla tych, którzy szukają carnitas i nie chcą opuszczać dzielnicy."
+    },
+    "especificaciones": {
+      "hash": "74ec1847972157be",
+      "texto": {
+        "Co zamówić": "carnitas w stylu Michoacán; dania śniadaniowe",
+        "Dla kogo": "spokojne miejsce, opcja rodzinna, dobra z dziećmi",
+        "Jak się je": "restauracja ze stolikami",
+        "Płatność": "zwykle przyjmują karty",
+        "Bez mięsa": "zapytaj przy daniach śniadaniowych",
+        "Dni": "otwarte codziennie od 9:00 do 21:00; w niedzielę zamykają o 20:00",
+        "W pobliżu": "audioprzewodniki po Zamku Chapultepec i Narodowym Muzeum Antropologii"
+      }
+    }
+  }
+}

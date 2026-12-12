@@ -1,0 +1,35 @@
+{
+  "id": "taco_26_los_especiales",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d9199f948caa85f7",
+      "texto": "Tacos de Canasta Los Especiales"
+    },
+    "frase_gancho": {
+      "hash": "964804c6fcf415eb",
+      "texto": "Kosz z tacos na ulicy dla pieszych."
+    },
+    "guion_corto": {
+      "hash": "701cf01266d05972",
+      "texto": "Los Especiales to punkt z tacos de canasta w Centrum. To tortille nadziewane prostymi potrawkami, skąpane w oleju i przechowywane w przykrytym koszu. Płaci się najpierw, a w zamian dostaje się żetony. Zamów te z ziemniakami, z fasolą i z chicharrón, i porównaj je. Podaje się je z papryczkami w occie i z guacamole. To dobry sposób, by zacząć zwiedzanie Centrum."
+    },
+    "especificaciones": {
+      "hash": "b5f4837c8e3244d0",
+      "texto": {
+        "Co zamówić": "tacos de canasta z ziemniakami, fasolą i chicharrón; papryczki w occie",
+        "Dla kogo": "klasyk street foodu, na poranek",
+        "Jak się je": "najpierw płacisz w kasie i dostajesz żetony",
+        "Płatność": "tylko gotówka",
+        "Bez mięsa": "z ziemniakami i z fasolą; zapytaj o smalec",
+        "Dni": "otwarte codziennie; tacos kończą się pod wieczór",
+        "Wyróżnienie": "polecane przez przewodnik Michelin 2026",
+        "W pobliżu": "audioprzewodniki po Centrum Historycznym oraz po Templo Mayor i Katedrze"
+      }
+    }
+  }
+}

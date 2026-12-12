@@ -1,0 +1,38 @@
+{
+  "id": "taco_23_los_panchos",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "no encuentro estos números del español: 10"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "68d1e4fdbc3f589c",
+      "texto": "Los Panchos"
+    },
+    "frase_gancho": {
+      "hash": "c786a0b495b8b0ef",
+      "texto": "Michoacańskie carnitas, poza dzielnicą."
+    },
+    "guion_corto": {
+      "hash": "2e121d8c68b1d4ac",
+      "texto": "Los Panchos to restauracja z michoacańskimi carnitas, która od dziesięcioleci działa w Anzures. Leży poza dzielnicami Roma i Condesa, ale to dobry przystanek, jeśli jesteś w okolicy Chapultepec. Carnitas to wieprzowina gotowana we własnym tłuszczu. Tutaj zamawia się je z chudego mięsa, ze skórki albo z żołądka, a także w wersji mieszanej, żeby spróbować wszystkiego po trochu. Mieszanka łączy żeberka ze skórką i chrupiącymi skwarkami. Zamów zestaw mieszany i zwróć uwagę na każdą konsystencję."
+    },
+    "especificaciones": {
+      "hash": "e8258c1c9c869542",
+      "texto": {
+        "Co zamówić": "chude mięso, skórka, żołądek, zestaw mieszany, mieszanka żeberek, skórki i skwarków",
+        "Dla kogo": "spokojne miejsce, na posiłek przy stole",
+        "Jak się je": "restauracja ze stolikami",
+        "Płatność": "zwykle przyjmują karty",
+        "Bez mięsa": "quesadille z kwiatem cukinii i z grzybami",
+        "Dni": "otwarte codziennie od 9:00 do 22:00",
+        "W pobliżu": "audioprzewodniki po Zamku Chapultepec i po Narodowym Muzeum Antropologii"
+      }
+    }
+  }
+}

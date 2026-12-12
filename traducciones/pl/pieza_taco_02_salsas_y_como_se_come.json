@@ -1,0 +1,55 @@
+{
+  "id": "taco_02_salsas_y_como_se_come",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a422c9b97875ec6a",
+      "texto": "Salsy i jak się je taco"
+    },
+    "frase_gancho": {
+      "hash": "904114dccedad9dd",
+      "texto": "Taco bez salsy wydaje się niekompletne, ale trzeba wiedzieć, jak ją próbować."
+    },
+    "puente_narrativo": {
+      "hash": "7388cd34a0862f51",
+      "texto": "Teraz już wiesz, jak zamawiać i jak jeść. Czas na rodzaje taco, zaczynając od tego z pionowego rożna."
+    },
+    "guion_corto": {
+      "hash": "2051244e57be8f56",
+      "texto": "Prawie każde stoisko ma salsę czerwoną i zieloną. Czerwona zwykle zawiera pomidor albo suszone papryczki chili. Zielona zawiera miechunkę pomidorową i bywa bardziej kwaśna. Która jest ostrzejsza, zależy od stoiska, więc zanim nałożysz sobie salsę, spróbuj jednej kropli na czubku taco. Jeśli ci smakuje, polej nią taco. Limonkę wyciska się na końcu. Weź taco w palce, pochyl się nad talerzem i zjedz je szybko, póki tortilla jest ciepła. Soczyste taco to część zabawy. Jeśli coś jest dla ciebie zbyt ostre, zjedz trochę samej tortilli albo poproś o coś do picia, a następnym razem nałóż mniej."
+    },
+    "guion_largo": {
+      "hash": "9cc585bc1fdd7429",
+      "texto": "W Meksyku często powtarza się powiedzenie: taco bez salsy nie jest taco. Jest w nim trochę prawdy, bo salsa to trzeci element, obok tortilli i duszonego nadzienia.\n\nPrawie każde stoisko oferuje przynajmniej jedną czerwoną i jedną zieloną, w salsierkach, w małych naczyniach albo w kamiennych moździerzach. Podstawowy podział opiera się na głównym składniku. Czerwone zwykle zawierają pomidor albo suszone papryczki chili. Zielone zawierają miechunkę pomidorową, tę, która jest owinięta w łupinkę, a ich smak bywa bardziej kwaśny. Potem przychodzi cała reszta: świeże albo suszone papryczki chili, czosnek, cebula, kolendra, a czasem awokado, które sprawia, że salsa jest bardziej kremowa.\n\nKtóra jest ostrzejsza, zależy od stoiska. Dlatego radzimy spróbować, zanim nałożysz sobie salsę. Połóż kroplę na czubku taco, ugryź i zdecyduj. Są tacy, którzy mieszają czerwoną i zieloną w tym samym taco, i tacy, którzy nigdy by tego nie zrobili. Istnieją też klasyczne połączenia, które wiele osób lubi, jak czerwona salsa z suszonych papryczek chili do mięsa barbacoa. To nie są przykazania, tylko wskazówki na początek.\n\nLimonkę wyciska się na końcu, tuż przed pierwszym kęsem.\n\nTeraz o tym, jak się je. Palcami, bez sztućców. Trzymaj taco opuszkami palców i znajdź takie ułożenie, które nie pozwoli uciec nadzieniu. Pochyl się nad talerzem i przybliż się do taco, a nie odwrotnie. To, co skapnie, spadnie na talerz, a nie na twoją koszulę. Soczyste taco to część zabawy.\n\nZjedz je szybko, póki tortilla i mięso są ciepłe. Zamawiaj po trochu, żeby żadne nie stygło, czekając na swoją kolej.\n\nJeśli coś jest dla ciebie zbyt ostre, nie martw się. Zjedz trochę samej tortilli albo poproś o coś do picia. Następnym razem nałóż mniej salsy."
+    },
+    "retos_observacion": {
+      "hash": "ddb09aecc8ee261a",
+      "texto": [
+        "Spróbuj kropli każdej salsy",
+        "Zwróć uwagę, czy stoisko ma kamienny moździerz",
+        "Wyciśnij limonkę na końcu i zauważ różnicę"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6654463e01af155a",
+      "texto": {
+        "Salsa czerwona": "zwykle zawiera pomidor albo suszone papryczki chili",
+        "Salsa zielona": "zwykle zawiera miechunkę pomidorową, bardziej kwaśna",
+        "Salsa z awokado": "salsa zielona z awokado, bardziej kremowa",
+        "Pico de gallo": "posiekany pomidor, cebula, papryczka chili i kolendra",
+        "Kamienny moździerz": "kamienny moździerz do przygotowywania i podawania salsy"
+      }
+    },
+    "faq_mito": {
+      "hash": "dd0a70c5259f679a",
+      "texto": {
+        "pregunta": "Mit: Zielona salsa zawsze jest ostrzejsza niż czerwona.",
+        "respuesta": "Rzeczywistość: Zależy od papryczek chili używanych w danym stoisku, dlatego warto spróbować jednej kropli."
+      }
+    }
+  }
+}

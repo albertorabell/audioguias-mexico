@@ -1,0 +1,33 @@
+{
+  "id": "taco_34_por_siempre_vegana",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "ec4c1e9b447c0240",
+      "texto": "Por Siempre Vegana"
+    },
+    "frase_gancho": {
+      "hash": "073c76d2bc203c2f",
+      "texto": "Pastor, milanesa i chorizo – wszystko z roślin."
+    },
+    "guion_corto": {
+      "hash": "902f6600333ba4ea",
+      "texto": "Por Siempre Vegana to taquería w stu procentach wegańska, z duszą ulicznego straganu. Zaczęła jako blaszany stragan na rogu ulic Manzanillo i Chiapas, który nadal działa po południu. W lokalu przy ulicy Coahuila stoją stoliki i trompo z wegańskim pastorem, zrobionym na bazie pszenicy. Są też tacos z soi i z boczniaków, a jeśli chcesz, także wegański ser. Zamów pastor i milanesę z pszenicy, a potem porównaj je z mięsnymi, które już próbowałeś."
+    },
+    "especificaciones": {
+      "hash": "c764175c714d6bfa",
+      "texto": {
+        "Qué pedir": "wegański pastor, milanesa z pszenicy, tacos z boczniaków",
+        "Para quién": "spokojne miejsce; idealne, jeśli jesteś weganinem lub wegetarianinem",
+        "Cómo se come": "lokal ze stolikami przy ulicy Coahuila 169; uliczny stragan na rogu ulic Manzanillo i Chiapas",
+        "Pago": "przyjmują karty debetowe; na wszelki wypadek weź gotówkę",
+        "Sin carne": "wszystko jest wegańskie",
+        "Días": "lokal jest otwarty codziennie; stragan od poniedziałku do soboty po południu"
+      }
+    }
+  }
+}

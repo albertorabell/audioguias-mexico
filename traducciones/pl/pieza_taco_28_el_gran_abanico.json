@@ -1,0 +1,34 @@
+{
+  "id": "taco_28_el_gran_abanico",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "78609d7c89e507d5",
+      "texto": "Taquería El Gran Abanico"
+    },
+    "frase_gancho": {
+      "hash": "8b7a8fcb161f6d9b",
+      "texto": "Carnitas na podwójnej tortilli."
+    },
+    "guion_corto": {
+      "hash": "9ffff1999d514197",
+      "texto": "El Gran Abanico to dzielnicowa taquería. Zamawia się tu carnitas, ułożone na podwójnej, miękkiej tortilli kukurydzianej, z czerwonym i zielonym sosem. Jest też wołowe żeberko, kruche i na kości. Porcje są obfite, a kolejka posuwa się szybko. Zamów carnitę mieszaną i żeberko, i daj sobie czas na wybór sosu. To przystanek z dzielnicową atmosferą."
+    },
+    "especificaciones": {
+      "hash": "9b0d0d28b6b5c77c",
+      "texto": {
+        "Co zamówić": "carnitas mieszane, wołowe żeberko",
+        "Dla kogo": "klasyk street foodu",
+        "Jak się je": "dzielnicowa taquería, kolejka posuwa się szybko",
+        "Płatność": "tylko gotówka",
+        "Bez mięsa": "nie",
+        "Dni": "otwarta w ciągu dnia, zamyka się wcześnie",
+        "Wyróżnienie": "polecana przez przewodnik Michelin 2026"
+      }
+    }
+  }
+}

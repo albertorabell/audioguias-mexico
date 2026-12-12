@@ -1,0 +1,33 @@
+{
+  "id": "taco_15_tizne",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d9ab0a2f5b00c722",
+      "texto": "Tizne Tacomotora"
+    },
+    "frase_gancho": {
+      "hash": "e3ce75786da4026d",
+      "texto": "Tacos przepuszczone przez dym drewna w samym sercu dzielnicy Roma."
+    },
+    "guion_corto": {
+      "hash": "4f9a996810bebe5d",
+      "texto": "Tizne specjalizuje się w wędzonych tacos. Mięso przechodzi przez dym drzewny i trafia do tacos z wołowej piersi, z żeberek w stylu koreańskim albo z boczku wieprzowego. Jest też opcja bez mięsa, shawarma z boczniaków. Na zakończenie czeka taco lodowe. Znajdziesz je na tej samej ulicy co Cariñito, pod numerem dwadzieścia siedem B, a nie dwadzieścia siedem. Zamów jedno z wołową piersią i jedno z żeberkami, i zapytaj, co jeszcze jest tego dnia."
+    },
+    "especificaciones": {
+      "hash": "b50f45871381fa44",
+      "texto": {
+        "Co zamówić": "wędzona wołowa pierś, żeberka w stylu koreańskim, boczek wieprzowy",
+        "Dla kogo": "dla ciekawskich, wędzone tacos",
+        "Jak to się je": "ta sama ulica co Cariñito; numer to 27-B",
+        "Płatność": "zwykle przyjmują karty",
+        "Bez mięsa": "shawarma z boczniaków",
+        "Dni": "otwarte codziennie"
+      }
+    }
+  }
+}

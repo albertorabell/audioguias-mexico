@@ -1,0 +1,55 @@
+{
+  "id": "taco_07_fuera_del_molde",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bfbd8413bb4f6c7b",
+      "texto": "Poza schematem: północ, kukurydza i tacos autorskie"
+    },
+    "frase_gancho": {
+      "hash": "b8d2c1da321e5648",
+      "texto": "Taco wymyśla się na nowo, nie przestając być taco."
+    },
+    "puente_narrativo": {
+      "hash": "8e90a98ed04a5bd6",
+      "texto": "Masz już mapę rodzajów. Teraz wejdź do taquerii."
+    },
+    "guion_corto": {
+      "hash": "4bbfa36660e2d9ea",
+      "texto": "Poza klasykami jest taco, które wymyśla się na nowo. Z północy pochodzi taqueria w stylu z Monterrey, z kilkoma dobrze opracowanymi mięsami: mięsem z obrotowego rożna, wołowiną i chrupiącą skórką wieprzową, w tortilli kukurydzianej lub pszennej, a do tego skorupki. Inny nurt stawia kukurydzę w centrum. Chodzi o to, by używać rodzimej kukurydzy i starannie poddawać ją nixtamalizacji, bo tortilla nie jest już tłem, lecz gwiazdą. Są też tacos autorskie, w których kucharz myśli o każdej sztuce jak w restauracji. Wszystkie nadal są tacos. Zmienia się staranność, jaką wkłada się w każdą sztukę. Zamów po jednym z każdej rodziny i porównaj je na spokojnie. Na ekranie masz miejsca z naszej listy, w których możesz tego spróbować."
+    },
+    "guion_largo": {
+      "hash": "d961db5c0be2bd88",
+      "texto": "Kiedy znasz już klasyki, pojawia się kolejne pytanie: co jeszcze można zrobić z tortillą? Odpowiedź brzmi: bardzo wiele, a w mieście warto wyróżnić trzy nurty.\n\nPierwszy pochodzi z północy. Są taquerie w stylu z Monterrey, z kilkoma dobrze opracowanymi rodzajami mięsa: mięsem z obrotowego rożna, wołowiną i chrupiącą skórką wieprzową. Zamawia się je w tortilli kukurydzianej, pszennej albo na chrupiącym placku, a także w skorupkach. Są pojedyncze tacos i połączenia, takie jak „gringa”, „campechana” i „norteña”. Inne lokale z północy przyrządzają mięso grillowane na węglu drzewnym w stylu stołecznym.\n\nDrugi nurt stawia kukurydzę w centrum. Są miejsca, które zaczynały jako młyn i wytwórnia tortilli i które przywracają rodzimą kukurydzę, kukurydzę lokalnych odmian, która przez lata traciła grunt wobec tortilli przemysłowej. Starannie poddają ją nixtamalizacji, robią tortille ręcznie i na ich podstawie budują taco. Tortilla przestaje być tłem i staje się gwiazdą.\n\nTrzeci nurt to tacos autorskie. Niektóre łączą techniki innych kuchni, jak tacos inspirowane kuchnią azjatycką. Inne wędzą mięsa. Jeszcze inne przenoszą taco do menu degustacyjnego złożonego z kilku dań, z rezerwacją, a jedno z miejsc ma nazwę nawiązującą do kodu pocztowego dzielnicy, w której się mieści. Przewodnik Michelin wyróżnił w mieście wszystko, od osiedlowych straganów po taquerie z gwiazdką.\n\nŻaden z tych nurtów nie zastępuje pozostałych. Współistnieją w tym samym mieście, a ich znajomość pomaga wybrać zgodnie z zachcianką."
+    },
+    "retos_observacion": {
+      "hash": "07dec2da90294cce",
+      "texto": [
+        "Porównaj tortillę kukurydzianą z pszenną",
+        "Zapytaj, jakiej kukurydzy używają",
+        "Zamów taco, którego jeszcze nigdy w życiu nie próbowałeś"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9e0f47e4954ad212",
+      "texto": {
+        "Styl z Monterrey": "mięso z obrotowego rożna, wołowina i chrupiąca skórka wieprzowa, w tortilli kukurydzianej, pszennej lub na chrupiącym placku, oraz skorupki",
+        "Kukurydza rodzima": "lokalne odmiany kukurydzy",
+        "Nixtamal": "kukurydza gotowana z wapnem i zmielona",
+        "Taco autorskie": "taco pomyślane jak danie z restauracji",
+        "Gdzie spróbować (nasza lista)": "Taquería Orinoco (styl z Monterrey); Tacos Los Alexis (mięso grillowane na węglu drzewnym w stylu stołecznym); Maizajo (rodzima kukurydza); Cariñito Tacos (inspiracja kuchnią azjatycką); Tizne Tacomotora (tacos wędzone); El Parnita (kreatywne połączenia); La Once Mil (Roma i lokal główny); Ricos Tacos Toluca (wędliny w stylu z Toluca); La 89 (birria i quesabirria); La Pezciosa (tacos z rybą i krewetkami w stylu Sonora); Por Siempre Vegana (tacos w stu procentach wegańskie)"
+      }
+    },
+    "faq_mito": {
+      "hash": "ca051ccd38e3c89f",
+      "texto": {
+        "pregunta": "Mit: Taco autorskie przestaje być taco.",
+        "respuesta": "Rzeczywistość: Nadal jest tortillą, która coś otula; zmienia się staranność, jaką wkłada się w każdą sztukę."
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "taco_06_carnitas_y_barbacoa",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6166311b0295be47",
+      "texto": "Kocioł i dół: carnitas i barbacoa"
+    },
+    "frase_gancho": {
+      "hash": "ea2f60b3a797ff14",
+      "texto": "Są tacos, których się nie robi, tylko na które się czeka."
+    },
+    "puente_narrativo": {
+      "hash": "7940e19013838d07",
+      "texto": "Klasyczne tacos już znasz. Pora zobaczyć te, które nie mieszczą się w schemacie."
+    },
+    "guion_corto": {
+      "hash": "8e363f68ca2a66a8",
+      "texto": "Barbacoa i carnitas potrzebują wielu godzin gotowania, dlatego mają swój własny kalendarz. Barbacoa to mięso z owcy, czasem z kozy, owinięte w liście agawy i upieczone w piecu ziemnym. Podaje się je z consomé, czyli wywarem z jego gotowania. To danie na weekend, zwłaszcza na poranek. Carnitas to wieprzowina powoli gotowana we własnym tłuszczu, złocista z zewnątrz i krucha w środku. Podaje się ją z cebulą, kolendrą i salsą. Barbacoa dusi się w parze, a carnitas gotuje się zanurzone w tłuszczu. Na ekranie masz miejsca z naszej listy, w których możesz tego spróbować."
+    },
+    "guion_largo": {
+      "hash": "aeca98e0605c8e1e",
+      "texto": "Są tacos, które robi się na poczekaniu, i są takie, na które się czeka. Te są z drugiej grupy. Barbacoa i carnitas potrzebują wielu godzin gotowania, dlatego mają swój własny kalendarz.\n\nZacznijmy od barbacoa. Tak nazywa się mięso z owcy, czasem z kozy, owinięte w liście agawy i upieczone w piecu ziemnym. Tradycja każe wykopać dół, rozpalić drewno i położyć na dnie rozgrzane kamienie. Nad ogniem stawia się garnek z wodą, ciecierzycą i innymi składnikami, do którego spływają soki z mięsa. Mięso owija się w liście, przykrywa dół i zostawia na wiele godzin. Kiedy dół się otwiera, mięso jest tak miękkie, że prawie samo odchodzi od kości.\n\nTen garnek jest początkiem consomé, wywaru, który towarzyszy barbacoa. Podaje się go gorący, z ciecierzycą, cebulą, kolendrą i limonką. Wielu uważa go za przedsionek tacos i pije się go przed tacos albo razem z nimi. A teraz kalendarz: barbacoa to danie weekendowe, zwłaszcza na sobotni i niedzielny poranek. Są miejsca otwarte tylko w te dni, więc warto sprawdzić przed wyjściem.\n\nPrzejdźmy do kotła. Carnitas to wieprzowina powoli gotowana we własnym tłuszczu, w dużym kotle. Wychodzi krucha w środku i złocista z zewnątrz. Najbardziej znane są te w stylu Michoacán. Podaje się je w tacos z cebulą, kolendrą i salsą.\n\nRóżnica tkwi w gotowaniu. Barbacoa dusi się w parze, pod ziemią, owinięta w agawę. Carnitas gotuje się zanurzone w tłuszczu. Jedno i drugie wymaga cierpliwości."
+    },
+    "retos_observacion": {
+      "hash": "1651a46ece7e0a59",
+      "texto": [
+        "Zapytaj, czy barbacoa jest z dołu",
+        "Spróbuj consomé przed tacos",
+        "Sprawdź, czy tortille są robione ręcznie"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9b68be89082f08f8",
+      "texto": {
+        "Barbacoa": "owca, czasem koza, owinięta w liście agawy i upieczona w piecu ziemnym",
+        "Consomé": "wywar z gotowania, z ciecierzycą, cebulą, kolendrą i limonką",
+        "Carnitas": "wieprzowina powoli gotowana we własnym tłuszczu",
+        "Estilo Michoacán": "bardzo znana odmiana carnitas",
+        "Dónde probarlo (nuestra lista)": "Barbacoa: El Hidalguense (barbacoa z dołu; w weekend); Barbacoa Gonzalitos (wołowa, w stylu północnym: to inna tradycja, nie zastępuje tej z owcy). Carnitas: Taquería El Gran Abanico; El Kioskito (styl Michoacán); Los Panchos (carnitas, poza dzielnicą; opcjonalnie)"
+      }
+    },
+    "faq_mito": {
+      "hash": "f74fbe02ae313a46",
+      "texto": {
+        "pregunta": "Mit: Barbacoa robi się na grillu.",
+        "respuesta": "Rzeczywistość: Tradycyjnie gotuje się ją owiniętą w agawę, w piecu ziemnym, przez wiele godzin."
+      }
+    }
+  }
+}
