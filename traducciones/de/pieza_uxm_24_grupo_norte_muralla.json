@@ -1,0 +1,65 @@
+{
+  "id": "uxm_24_grupo_norte_muralla",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece",
+      "el glosario pide \"Nonnenviereck\" para \"Cuadrángulo de las Monjas\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Frühe Klassik\" para \"Clásico Temprano\" y no aparece",
+      "el glosario pide \"Nonnenviereck\" para \"Cuadrángulo de las Monjas\" y no aparece"
+    ],
+    "especificaciones": [
+      "el glosario pide \"Frühe Klassik\" para \"Clásico Temprano\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "1ef4d08f3866f562",
+      "texto": "Die Nordgruppe und die Stadtmauer"
+    },
+    "frase_gancho": {
+      "hash": "6cfbd2036390b5a4",
+      "texto": "Die ältesten Wurzeln von Uxmal und eine Mauer, die verrät, dass die Stadt Angst hatte."
+    },
+    "puente_narrativo": {
+      "hash": "b10b5547990de582",
+      "texto": "Während du zum Ausgang gehst, erzähle ich dir von dem weißen Weg, der Uxmal mit einer anderen Stadt verband."
+    },
+    "guion_corto": {
+      "hash": "ee7c13f58d08dfd4",
+      "texto": "Du befindest dich in der Nähe der Nordgruppe, nördlich des Nonnenvierecks. Sie ist eine der ältesten Anlagen von Uxmal. Das INAH sieht in ihr, wie in der Großen Pyramide, die Spur des Petén, von wo die ersten monumentalen Ideen kamen. Bei einem ihrer Gebäude verwendeten die Baumeister lange Steinplatten, die in nur einer Richtung verlegt wurden. Das ist eine in der Region seltene Technik, die für eine frühe Zeit typisch ist. Halte jetzt nach den Resten einer niedrigen Mauer Ausschau. Uxmal hatte eine Stadtmauer, die sein Zentrum umgab. Stephens und Catherwood zeichneten sie schon im neunzehnten Jahrhundert. Eine Stadt baut keine Mauern, wenn sie keine Angst hat. Am Ende ihrer Blütezeit, im zehnten Jahrhundert, erlebte der Norden von Yucatán Zeiten der Spannung und des Krieges."
+    },
+    "guion_largo": {
+      "hash": "62f36d219f18b0a4",
+      "texto": "Du befindest dich in der Nähe der Nordgruppe, nördlich des Nonnenvierecks. Wenn dich der Pfad nicht näher herankommen lässt, betrachte sie vom nächstgelegenen Punkt aus.\n\nDies ist eine der ältesten Anlagen von Uxmal. Das INAH erklärt, dass man hier, genau wie in der Großen Pyramide, die Spur des Petén erkennt. Das ist die Region in Guatemala, in der die großen Maya-Städte entstanden. Die ersten monumentalen Gebäude von Uxmal wurden in dieser Tradition errichtet, etwa zwischen den Jahren vierhundert und sechshundert.\n\nEines ihrer Details lieben die Archäologen besonders. In einem Gebäude mit Tandemräumen, einer hinter dem anderen, besteht der Südtrakt aus langen Steinplatten, die in nur einer Richtung aufgeschichtet sind. Das ist eine in der Region wenig verbreitete Technik. Das INAH geht davon aus, dass sie bei Gebäuden der Frühen Klassik verwendet wurde, die weit älter sind als der Puuc-Stil, den du heute gesehen hast. Wenn du die Mauern erkennen kannst, such nach Steinen, die länger und flacher sind als gewöhnlich.\n\nJetzt zur Stadtmauer.\n\nSuch um dich herum nach den Resten einer niedrigen Steinmauer, die über das Gelände verläuft. Uxmal hatte eine Stadtmauer, die sein zeremonielles Zentrum umgab. Sie war nicht so hoch wie die Mauern der europäischen Städte, aber sie schloss den heiligen Raum und den Regierungsbereich ab.\n\nAls Stephens und Catherwood Uxmal im neunzehnten Jahrhundert besuchten, war die Vegetation gerade abgebrannt worden, um Mais anzubauen. So konnten sie Reste dieser Mauer sehen und in ihren Plan einzeichnen. Nach ihrer Karte verlief sie von einem Punkt vor dem Wahrsager bis zum Haus der Alten im Süden.\n\nDenk nun darüber nach, was das bedeutet. Eine Stadt baut keine Mauer, wenn sie keine Angst hat. Jahrhundertelang brauchte Uxmal keine. Doch am Ende seiner Blütezeit, im zehnten Jahrhundert, erlebte der Norden von Yucatán Zeiten der Spannung. Die Städte konkurrierten um Land, um Wasser und um Handelsrouten. Es gab Kriege.\n\nDas INAH schlägt sogar vor, dass es etwa im Jahr achthundertvierundsiebzig einen Eingriff von Chichén Itzá in Uxmal gab. Andere Forscher glauben, dass die beiden Städte Verbündete waren. Die Mauer sagt zumindest, dass die Gefahr real war.\n\nWir wissen, dass Uxmal nach dem Jahr neunhundert einen langsamen Niedergang begann. Die Bevölkerung ging zurück. Große Paläste wurden nicht mehr gebaut. Aber die Stadt verschwand nicht auf einen Schlag. Im Südgebäude von Las Monjas hast du gesehen, dass hier bis ins zwölfte Jahrhundert Menschen lebten.\n\nEs gibt ein Bild, das alles zusammenfasst. Innerhalb der Mauer die feinsten Paläste der Maya-Welt. Draußen die gewöhnliche Stadt, die Maisfelder, die Zisternen, der Dschungel. Und dazwischen eine Mauer, die zu schützen versuchte, was erbaut worden war.\n\nBevor du gehst, schau nach Süden. Von hier aus siehst du einen großen Teil dessen, was du durchquert hast: den Wahrsager, Las Monjas, die große Plattform. All das lag auf der Innenseite.\n\nWährend du zum Ausgang gehst, erzähle ich dir von dem weißen Weg, der Uxmal mit einer anderen Stadt verband."
+    },
+    "retos_observacion": {
+      "hash": "8a2a361085b275c9",
+      "texto": [
+        "Such nach Resten einer niedrigen Mauer, die über das Gelände verläuft",
+        "Wenn du die Mauern der Nordgruppe sehen kannst, such nach Steinplatten, die länger sind als gewöhnlich"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6df1507dfff5b929",
+      "texto": {
+        "Nordgruppe": "eine der ältesten Anlagen, mit Tradition aus dem Petén",
+        "Technik": "lange Steinplatten in nur einer Richtung, aus der Frühen Klassik",
+        "Stadtmauer": "umgab das Zentrum, von einem Punkt vor dem Wahrsager bis zum Haus der Alten",
+        "Kontext": "Spannungen im Norden von Yucatán im zehnten Jahrhundert"
+      }
+    },
+    "faq_mito": {
+      "hash": "24b8fd11f798e138",
+      "texto": {
+        "pregunta": "Wurde Uxmal in einem Krieg zerstört?",
+        "respuesta": "Es gibt keine Beweise für eine Zerstörung. Es gab Spannungen und eine Stadtmauer, und nach dem Jahr neunhundert einen langsamen Niedergang."
+      }
+    }
+  }
+}

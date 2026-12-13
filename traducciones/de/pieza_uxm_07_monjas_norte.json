@@ -1,0 +1,62 @@
+{
+  "id": "uxm_07_monjas_norte",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece",
+      "el glosario pide \"Nonnenviereck\" para \"Cuadrángulo de las Monjas\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Nonnenviereck\" para \"Cuadrángulo de las Monjas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "667102042d59b814",
+      "texto": "Las Monjas: der Hof und das Nordgebäude"
+    },
+    "frase_gancho": {
+      "hash": "30b9a2ab5b37dfeb",
+      "texto": "Vier Paläste auf vier Höhen: Der höchste blickte auf alle anderen herab."
+    },
+    "puente_narrativo": {
+      "hash": "c0e5bfba96a19a03",
+      "texto": "Wende dich jetzt nach links, zur Westseite des Hofs. Dort winden sich zwei Steinschlangen entlang eines ganzen Gebäudes."
+    },
+    "guion_corto": {
+      "hash": "bf9d7244f7d1cd6f",
+      "texto": "Du stehst im Hof des Nonnenvierecks. Vier Gebäude schließen ihn ein, und keines liegt auf derselben Höhe. Das nördliche, direkt vor dir, wenn du in diese Richtung blickst, ist das höchste. Es erhebt sich auf einer sieben Meter hohen Plattform, mit einer dreißig Meter breiten Freitreppe. Das südliche ist das niedrigste. Dieser Unterschied ist kein Zufall: Er markiert eine Hierarchie. Den Namen „Nonnen“ gaben ihm die Spanier, die sich hier ein Kloster vorstellten. In Wirklichkeit war es eine Anlage der Macht, erbaut zur Zeit des Herrn Chaak. Suche im Fries des Nordgebäudes nach kleinen, in Stein gehauenen Häusern mit ihrem Palmdach. Es sind die einfachen Häuser der Maya, in Stein gesetzt über den Palast. Und an den Ecken siehst du Reihen von Chaak-Gesichtern."
+    },
+    "guion_largo": {
+      "hash": "294fa7eb6ac9caa0",
+      "texto": "Du stehst im Hof des Nonnenvierecks. Stell dich, wenn du kannst, in die Mitte und dreh dich langsam um. Du wirst vier Gebäude sehen, die einen riesigen Hof umschließen, fast hundert Meter lang auf jeder Seite.\n\nAchte zuerst auf etwas, das man auf den ersten Blick nicht bemerkt. Keines der vier Gebäude liegt auf derselben Höhe. Das südliche, durch das du hinausgehen wirst, ist das niedrigste. Das östliche und das westliche liegen dazwischen. Und das nördliche ist das höchste von allen. Es erhebt sich auf einer etwa sieben Meter hohen Plattform, mit einer dreißig Meter breiten Freitreppe.\n\nFür die Maya stand der Norden in Verbindung mit dem Hohen, mit dem Himmel und mit den Ahnen. Wer dieses Gebäude hinaufstieg, stieg auch im Rang auf. Viele Archäologen sehen in diesem Hof eine Weltkarte aus Gebäuden, jede Seite an ihrem Platz.\n\nNun zum Namen. Die Spanier, die im sechzehnten Jahrhundert kamen, sahen so viele kleine Räume rund um einen Hof, dass sie an ein Kloster dachten. Deshalb nannten sie es Las Monjas. Es ist ein falscher Name, aber er ist geblieben. Was du vor dir hast, war eine Anlage für Regierung und Zeremonien, erbaut zur Zeit des Herrn Chaak. Eine Inschrift auf der Freitreppe des Nordgebäudes nennt ein Datum im Jahr neunhundertneun.\n\nSieh dir das Nordgebäude an. Es ist mehr als achtzig Meter lang und hat zweiundzwanzig Räume in zwei Reihen. Hebe nun den Blick zum Fries. Suche nach Figuren, die wie kleine Häuser aussehen, mit geraden Wänden und einem hohen, spitzen Dach. Es sind die Palmhäuser, die man in den Dörfern von Yucatán noch heute sieht. Sie wurden in Stein gehauen, über den Türen des Palastes.\n\nWarum trägt ein Palast einfache Häuser an seiner Fassade? Eine Deutung lautet, dass er an den Ursprung erinnerte: das gewöhnliche Maya-Haus von jeher, verwandelt in einen Tempel. Eine andere besagt, dass jede Tür der Eingang zu einem heiligen Haus war. Beide Deutungen können zugleich zutreffen.\n\nSieh dir nun die Ecken des Gebäudes an. Dort sind wieder die Gesichter von Chaak, übereinandergestapelt, mit ihren Nasen nach außen. Du weißt schon, warum: In dieser Stadt war der Regen die oberste Sorge.\n\nAn den Enden des Nordgebäudes erkannten die Forscher auch andere Gesichter. Sie haben große Ringe um die Augen. Sie erinnern an Tláloc, den Regengott aus Zentralmexiko. Das INAH schlägt vor, dass um das Jahr achthundertvierundsiebzig Menschen nach Uxmal kamen, die mit Chichén Itzá in Verbindung standen. Diese Menschen hätten einige dieser Bilder mitgebracht. Das ist ein Thema, über das noch diskutiert wird. Klar ist jedenfalls: Uxmal lebte nicht abgeschottet.\n\nZum Schluss noch ein Detail. Vor der Freitreppe des Nordgebäudes liegen die Reste eines kleinen, älteren Tempels, der zur Seite blieb, als der Palast errichtet wurde. Es ist ein weiterer Hinweis darauf, dass dieser Hof in Etappen entstanden ist.\n\nBevor du weitergehst, stell dir den Hof voller Menschen vor. Musiker, Würdenträger mit Federn, der Herr oben auf der Freitreppe. Vom Nordgebäude aus sah und hörte man jeden, der sprach, im ganzen Hof. Es war eine Bühne der Macht.\n\nWende dich jetzt nach links, zur Westseite des Hofs. Dort winden sich zwei Steinschlangen entlang eines ganzen Gebäudes."
+    },
+    "retos_observacion": {
+      "hash": "b9ba17b241b9cb42",
+      "texto": [
+        "Vergleiche die Höhe der vier Gebäude und ordne sie vom höchsten zum niedrigsten",
+        "Suche im Fries des Nordgebäudes die kleinen Häuser mit Palmdach",
+        "Suche an den Enden Gesichter mit Ringen um die Augen"
+      ]
+    },
+    "especificaciones": {
+      "hash": "231814aa07f6b610",
+      "texto": {
+        "Ensemble": "vier Gebäude auf einer künstlichen Plattform, auf unterschiedlichen Höhen",
+        "Nordgebäude": "mehr als achtzig Meter lang, zweiundzwanzig Räume in zwei Reihen",
+        "Nordplattform": "etwa sieben Meter hoch, Freitreppe von dreißig Metern",
+        "Datum an der Nordtreppe": "neunhundertneun nach Christus"
+      }
+    },
+    "faq_mito": {
+      "hash": "52faca503394ce40",
+      "texto": {
+        "pregunta": "Lebten hier Nonnen oder Priesterinnen?",
+        "respuesta": "Mythos: Hier lebten Nonnen oder Priesterinnen. Realität: Nein. Den Namen gaben die Spanier. Es war eine Anlage für Regierung und Zeremonien aus der Zeit des Herrn Chaak."
+      }
+    }
+  }
+}

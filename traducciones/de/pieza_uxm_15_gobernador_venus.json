@@ -1,0 +1,61 @@
+{
+  "id": "uxm_15_gobernador_venus",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Gouverneurspalast\" para \"Palacio del Gobernador\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Gouverneurspalast\" para \"Palacio del Gobernador\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "26b0aa715d0ee821",
+      "texto": "Der Gouverneurspalast: die Venuslinie"
+    },
+    "frase_gancho": {
+      "hash": "c4729dcbeb55630f",
+      "texto": "Ein Palast, der absichtlich gedreht wurde, um Venus zu folgen, dem Gestirn, das den Regen ankündigte."
+    },
+    "puente_narrativo": {
+      "hash": "0045ff435967770d",
+      "texto": "Dreh dich jetzt um und schau auf die kleine Plattform direkt vor dir, im Osten. Darauf liegt ein steinerner Jaguar mit zwei Köpfen."
+    },
+    "guion_corto": {
+      "hash": "dd6d1571d9563eec",
+      "texto": "Du stehst weiterhin vor dem mittleren Eingang des Gouverneurspalasts. Fast alle Gebäude von Uxmal teilen sich dieselbe Ausrichtung. Dieses nicht. Es ist nach Südosten gedreht, als wäre es aus der Reihe getanzt. Das ist kein Fehler. Wenn du vom mittleren Eingang eine Linie nach Südosten ziehst, weist sie auf eine ferne Pyramide an einem Ort namens Cehtzuc, etwa fünf Kilometer entfernt. Über diesem Punkt am Horizont ging Venus auf, wenn sie ihre südlichste Position erreichte. Für die Maya war Venus von zentraler Bedeutung: Ihre Priester verfolgten sie, um den Beginn der Regenzeit anzukündigen. Deshalb wirst du am Fries, unter den Augen vieler Chaak-Gesichter, ein kleines Venuszeichen entdecken. Der Palast vereint in einem einzigen Werk den König, den Regen und den Himmel."
+    },
+    "guion_largo": {
+      "hash": "58c4ce999834e174",
+      "texto": "Du stehst weiterhin vor dem mittleren Eingang des Gouverneurspalasts. Stell dich mit dem Rücken zur Tür und schau zum Horizont, geradeaus und ein wenig nach rechts. Das ist Südosten.\n\nDu siehst Dschungel und vielleicht ein paar niedrige Hügel. Mehr nicht. Doch du blickst entlang einer der am besten erforschten astronomischen Linien des antiken Amerika.\n\nBeginnen wir mit einem Hinweis. Fast alle Gebäude im Zentrum von Uxmal haben eine ähnliche Ausrichtung. Der Wahrsager, Las Monjas, der Ballspielplatz. Dieser Palast dagegen ist nach Südosten gedreht. Wenn du ihn auf einer Karte ansiehst, scheint er aus der Reihe zu tanzen.\n\nLange Zeit wusste niemand, warum. Dann führten Astronomen, die die antiken Kulturen erforschen, Messungen durch. Sie fanden heraus, dass eine Linie, die von dieser Tür aus nach Südosten gezogen wird, genau auf eine ferne Pyramide weist. Sie liegt an einem Ort namens Cehtzuc, etwa fünf Kilometer von hier entfernt.\n\nUnd das Interessanteste: Über diesem Punkt am Horizont ging der Planet Venus auf, wenn er seine südlichste Position erreichte. Umgekehrt betrachtet, von Cehtzuc aus hierher blickend, markiert dieselbe Linie, wo Venus an ihrem nördlichsten Punkt unterging.\n\nWarum dieses große Interesse an Venus?\n\nVenus ist nach Sonne und Mond das hellste Gestirn. Manchmal erscheint sie im Morgengrauen, manchmal in der Abenddämmerung, und dann verschwindet sie für Wochen. Die Maya verfolgten sie über Jahrhunderte mit enormer Genauigkeit. Das INAH erklärt, dass ihre Priester die Bewegungen der Venus nutzten, um den Beginn der Regenzeit und die Dauer der Trockenzeit anzukündigen.\n\nDer Archäoastronom Ivan Šprajc hat diesen Zusammenhang untersucht. Er stellte fest, dass die Extrempunkte der Venus am Horizont alle acht Jahre mit dem Beginn der Regenzeit in Mesoamerika zusammenfallen. Venus, Regen und Mais waren so in einem einzigen Zyklus verbunden.\n\nHeb jetzt den Blick zum Fries. Suche ein Chaak-Gesicht und achte auf die Stelle unter seinen Augen. Bei vielen von ihnen gibt es dort ein kleines Zeichen, wie einen Stern oder einen Halbkreis mit Punkten. Es ist die Venusglyphe. Sie wiederholt sich im Palast immer und immer wieder.\n\nDenk daran, was Herrscher Chaak mit diesem Gebäude sagen wollte. Mein Palast blickt zur Venus. Meine Fassade ist voller Bilder des Regengottes, gezeichnet mit dem Zeichen der Venus. Ich beherrsche den Kalender des Himmels, und deshalb weiß ich, wann das Wasser kommt. In einer Stadt ohne Flüsse war das die mächtigste Botschaft, die ein König geben konnte.\n\nDas INAH ergänzt, dass der Palast auch die Extrempositionen der Sonne zu den Sonnenwenden verzeichnet. Das heißt, er war nicht nur ein Palast. Er war auch ein Instrument, um den Himmel zu lesen.\n\nNoch ein Detail. Vor dir, auf der Plattform, steht der Thron des zweiköpfigen Jaguars. Einige Studien legen nahe, dass er Teil derselben Linie zur Venus ist. Thron, Tür und Horizont, in einer Flucht.\n\nBevor du gehst, bleib noch einen Moment stehen und schau nach Südosten. Wenn du vor Sonnenaufgang zur richtigen Jahreszeit hier bist, könnte Venus genau über dieser Linie erscheinen. Nur selten kommen sich Architektur und Himmel so nah.\n\nDreh dich jetzt um und schau auf die kleine Plattform direkt vor dir, im Osten. Darauf liegt ein steinerner Jaguar mit zwei Köpfen."
+    },
+    "retos_observacion": {
+      "hash": "225056bc367bea38",
+      "texto": [
+        "Schau von der mittleren Tür aus nach Südosten und suche am Horizont nach einem Hügel",
+        "Suche unter den Augen eines Chaak-Gesichts das Venuszeichen",
+        "Vergleiche die Ausrichtung des Palasts mit der von Las Monjas"
+      ]
+    },
+    "especificaciones": {
+      "hash": "85d4b7bad5e90f69",
+      "texto": {
+        "Ausrichtung": "nach Südosten gedreht, auf etwa hundertachtzehn Grad",
+        "Referenz": "Pyramide von Cehtzuc, etwa fünf Kilometer entfernt",
+        "Gestirn": "Venus bei ihrem südlichsten Aufgang und ihrem nördlichsten Untergang",
+        "Registriert außerdem": "die Sonnenwenden"
+      }
+    },
+    "faq_mito": {
+      "hash": "182881aac2c9575a",
+      "texto": {
+        "pregunta": "Mythos: Der Palast ist aus Versehen schief gebaut.",
+        "respuesta": "Realität: Nein. Er wurde absichtlich gedreht, um sich an einem Extrempunkt der Venus am Horizont auszurichten, in Richtung der Pyramide von Cehtzuc."
+      }
+    }
+  }
+}

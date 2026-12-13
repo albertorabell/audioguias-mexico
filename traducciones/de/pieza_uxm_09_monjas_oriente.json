@@ -1,0 +1,62 @@
+{
+  "id": "uxm_09_monjas_oriente",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "puente_narrativo": [
+      "el glosario pide \"Ballspiel\" para \"juego de pelota\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Ballspiel\" para \"juego de pelota\" y no aparece",
+      "el glosario pide \"Nonnenviereck\" para \"Cuadrángulo de las Monjas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "9fd6ef5ea319e3f1",
+      "texto": "Las Monjas: das Ostgebäude und die gemalten Daten"
+    },
+    "frase_gancho": {
+      "hash": "dfbe96c75c79ff14",
+      "texto": "Ein Datum, in einer Decke aufgemalt: der zweite Oktober des Jahres neunhundertsechs."
+    },
+    "puente_narrativo": {
+      "hash": "a8487cbc77416c3c",
+      "texto": "Wende dich jetzt der Südseite des Hofes zu, dem niedrigsten Gebäude. Durch den Bogen in seiner Mitte gelangst du zum Ballspielplatz."
+    },
+    "guion_corto": {
+      "hash": "b5a6e2a71e172fdd",
+      "texto": "Du stehst vor dem Ostgebäude von Las Monjas. Es ist das schlichteste der vier und deshalb eines der elegantesten. Es ist etwa achtundvierzig Meter lang und hat in jeder seiner zwei Reihen acht Räume. Sieh dir den Fries an. Statt Schlangen zeigt er übereinandergestapelte waagerechte Balken, die Dreiecke bilden, wie ineinandergeschobene Dächer. In der Mitte sitzt ein Eulenkopf und darunter ein menschliches Gesicht. Dieses Gebäude hat uns ein sehr genaues Datum geliefert. In seinen Decken lagen Schlusssteine, die mit Glyphen bemalt waren. Dank ihnen und dank Radiokarbonuntersuchungen datieren die Archäologen es auf etwa den zweiten Oktober des Jahres neunhundertsechs. Es ist der Moment der größten Pracht von Uxmal, zur Zeit des Herrschers Chaak."
+    },
+    "guion_largo": {
+      "hash": "9387fd432aacb1ac",
+      "texto": "Du stehst vor dem Ostgebäude des Nonnenvierecks, auf der Seite, auf der die Sonne aufgeht. Stell dich vor seine Freitreppe.\n\nNach den Schlangen des Westgebäudes wirkt dieses hier ruhig. Es ist das schlichteste der vier. Und für viele das eleganteste.\n\nEs ist etwa achtundvierzig Meter lang und erhebt sich auf einer niedrigen Plattform von knapp über zwei Metern. Es hat zwei Reihen von Räumen, in jeder acht. Die Türen im unteren Bereich sind schlicht, wie immer.\n\nSieh dir jetzt den Fries an. Es gibt keine Schlangen und keine verschlungenen Figuren. Es gibt waagerechte Steinbalken, übereinandergestapelt, die nach und nach Dreiecke bilden. Sie sehen aus wie Palmdächer, die man aufeinandergesetzt hat. Manche lesen sie als stark vereinfachte Schlangenkörper. Andere als das Bild eines heiligen Daches. Die Wirkung ist die von Ordnung und Ruhe.\n\nSuche in der Mitte dieser Dreiecke einen Eulenkopf. Und darunter ein menschliches Gesicht. Die Eule wird in der Welt der Maya mit den Boten der Unterwelt in Verbindung gebracht. Ihre Anwesenheit hier bleibt ein kleines Rätsel.\n\nJetzt kommt der Teil, der dieses Gebäude so besonders macht. Die Daten.\n\nDie Maya-Gewölbe werden oben mit einem flachen Stein geschlossen, einer Deckplatte. An einigen Gebäuden im Puuc wurden diese Platten mit Glyphen bemalt, wie eine Einweihungstafel. In Las Monjas sind mehrere bemalte Platten aufgetaucht. Die Epigraphiker haben sie gelesen und mit Kohlenstoff-vierzehn-Untersuchungen verglichen.\n\nDas Ergebnis ist von seltener Genauigkeit. Das INAH datiert das Ostgebäude auf etwa den zweiten Oktober des Jahres neunhundertsechs. Das Südgebäude auf etwa den dreiundzwanzigsten April desselben Jahres. Und den Thron der Nordtreppe auf Januar neunhundertneun.\n\nDenk darüber nach, was das bedeutet. Fast der ganze Hof wurde innerhalb weniger Jahre fertiggestellt. Er ist das Werk einer einzigen Generation, der des Herrschers Chaak, als Uxmal auf seinem Höhepunkt stand.\n\nUm dir eine Vorstellung von der Zeit zu geben: In denselben Jahren formten sich in Europa gerade erst die Reiche, aus denen später Frankreich und Deutschland werden sollten. Und hier weihte man Paläste ein, mit dem Datum in die Decke gemalt.\n\nAchte auch darauf, wie es gebaut ist. Sieh dir die Ecken an: Sie tragen keine übereinandergestapelten Chaak-Gesichter wie das Nordgebäude. Dieses Gebäude hat beschlossen, anders zu sein. Jede Seite des Hofes hat ihren eigenen Charakter, und doch bilden alle zusammen ein Ensemble. Das ist Design.\n\nWenn du dich einer der Türen näherst, ohne die Absperrungen zu überschreiten, sieh nach oben. Du wirst die Form des Maya-Gewölbes erkennen, das sich dreieckig schließt. Die Maya kannten den Rundbogen nicht. Sie schlossen die Decken, indem sie die Steine von beiden Seiten einander annäherten, bis sie sich fast berührten. Oben vollendete die Deckplatte die Arbeit. Dort, auf einer dieser Platten, war das Datum aufgemalt.\n\nBevor du gehst, sieh dir noch einmal die Dreiecke des Frieses an. Zähle, wie viele Balken jedes von ihnen bilden. Dieses Spiel der Linien sieht zu jeder Tageszeit anders aus, je nachdem, wo die Sonne steht.\n\nWende dich jetzt der Südseite des Hofes zu, dem niedrigsten Gebäude. Durch den Bogen in seiner Mitte gelangst du zum Ballspielplatz."
+    },
+    "retos_observacion": {
+      "hash": "9ad6e877bd1619f0",
+      "texto": [
+        "Zähle, wie viele Balken jedes Dreieck des Frieses bilden",
+        "Suche den Eulenkopf in der Mitte",
+        "Betrachte von einer Tür aus die dreieckige Form des Gewölbes"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2a98dca6fcd8f9c4",
+      "texto": {
+        "Ostgebäude": "etwa achtundvierzig Meter lang, zehneinhalb Meter hoch",
+        "Räume": "acht in jeder von zwei Reihen",
+        "Fries": "waagerechte Balken in Dreiecken, Eulenkopf",
+        "Datum": "um den zweiten Oktober des Jahres neunhundertsechs nach Christus"
+      }
+    },
+    "faq_mito": {
+      "hash": "ee218e8cee0429a3",
+      "texto": {
+        "pregunta": "Wie kann man das genaue Datum wissen?",
+        "respuesta": "Durch die Deckplatten der Gewölbe, die mit Datumsglyphen bemalt sind und mit Kohlenstoff-vierzehn-Untersuchungen verglichen wurden."
+      }
+    }
+  }
+}
