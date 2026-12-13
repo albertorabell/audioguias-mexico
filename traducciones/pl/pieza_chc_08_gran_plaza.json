@@ -1,0 +1,53 @@
+{
+  "id": "chc_08_gran_plaza",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0c059eadf52ace68",
+      "texto": "Wielki Plac i stele bez głosu"
+    },
+    "frase_gancho": {
+      "hash": "98e533e8d78bd0b3",
+      "texto": "Plac stworzony po to, by patrzeć i być widzianym, oraz stele, które już nie potrafią przemówić."
+    },
+    "puente_narrativo": {
+      "hash": "ee0528500adf1cdb",
+      "texto": "Przed tobą są schody. Kiedy będziesz gotów, wejdź w stronę świątyń."
+    },
+    "guion_corto": {
+      "hash": "1c0da18fb0cbd9d1",
+      "texto": "Stoisz na Wielkim Placu, przestrzeni publicznej Chacchoben. To otwarty majdan rozciągający się u stóp wielkiej platformy. Tutaj zbierało się miasto, podczas gdy na górze odbywały się uroczystości religijne i publiczne. Wyobraź sobie ten plac pełen ludzi, z oczami zwróconymi w górę. Plac jest parterem, a platforma sceną. Spójrz w głąb: schody prowadzą w górę, do głównych świątyń. W tym mieście też były stele, kamienie, na których władcy zapisywali daty i imiona. Te, które odnaleziono, mają hieroglify, ale są tak zniszczone przez erozję, że nie da się ich odczytać. Dlatego Chacchoben znamy przede wszystkim z jego budowli, a prawie wcale z jego słów."
+    },
+    "guion_largo": {
+      "hash": "a24b15814039ee72",
+      "texto": "Wyobraź sobie, że ten plac jest pełen. Mnóstwo ludzi, stojących, z twarzami zwróconymi w górę. Przed sobą mają wielkie schody, a na ich szczycie świątynie.\n\nStoisz na Wielkim Placu, przestrzeni publicznej Chacchoben. To otwarty majdan rozciągający się u stóp wielkiej platformy. Jeśli spojrzysz w głąb, zobaczysz schody prowadzące w górę, do głównych świątyń.\n\nWielka Podstawa była, według Narodowego Instytutu Antropologii i Historii (INAH), główną sceną uroczystości religijnych i publicznych miasta. To wyjaśnia tę architekturę. Plac jest parterem. Platforma jest sceną. Kto na nią wchodził, znajdował się ponad wszystkimi.\n\nZ dołu ludzie śledziliby ceremonię wzrokiem. Widzieliby sylwetki tych, którzy ją odprawiali, dym kadzidła i kolory budowli. Z góry odprawiający widzieliby całe zgromadzone miasto. Był to sposób na uporządkowanie tego, kto patrzy, a kto jest oglądany.\n\nTeraz stele. Stela to wysoki, płaski kamień, postawiony jak pionowa kartka. Władcy Majów kazali w nich wykuwać swoje imiona, swoje daty i swoje triumfy. Był to ich sposób, by zostawić zapis: tu byłem, to uczyniłem. Ustawiano je na placach, na widoku wszystkich.\n\nW Chacchoben również były stele. Odnaleziono fragmenty z hieroglifami, ale są bardzo zniszczone przez erozję. Wapień to miękki kamień, deszcz jest stały, a minęło wiele stuleci. Z ich tekstów zostało niewiele więcej niż cień.\n\nPomyśl o tym, co zostało utracone. Gdyby jakaś stela była czytelna, wiedzielibyśmy, jak nazywało się to miasto. Wiedzielibyśmy, kto nim rządził. Wiedzielibyśmy, z którymi miastami zawarło sojusz, a z którymi walczyło. Skoro brakuje tego głosu, archeolodzy muszą dochodzić do tych samych pytań inną drogą: przez schody, ceramikę, układ placów.\n\nTo zmienia sposób opowiadania o mieście. W Chacchoben nie ma króla z imieniem, którego historię można by śledzić. Jest miejsce, które przemawia kamieniami, a te kamienie w każdej epoce mówią co innego.\n\nPoświęć chwilę, by zmierzyć ten plac własnymi krokami. Majdan tej wielkości wymagał wielu rąk, by go wyrównać i utrzymać. Deszcze w tym regionie niosą ze sobą ziemię, a stiuk posadzki się ściera. Co jakiś czas trzeba go było odnawiać. To znaczy, że plac nie powstał tylko raz. Dbano o niego przez stulecia, tak samo jak o świątynie.\n\nTi, którzy go zamiatali i naprawiali, także byli częścią życia miasta, choć nikt nie pamięta ich imion. Być może scena, która najlepiej go opisuje, to nie wielkie święto. To spokojny poranek, z placem pustym i czystym, czekającym na ludzi.\n\nDlatego tak ważne jest to, co znajduje się wyżej. Jest tam kamień, który wyznaczał kalendarz, są budowle, które kontrolowały przejście, i są główne świątynie. To ta część miasta, w której jego głos wciąż brzmi najwyraźniej."
+    },
+    "retos_observacion": {
+      "hash": "723a7568fdbd8b05",
+      "texto": [
+        "Zwróć uwagę, jak plac otwiera się na schody, niczym teatr",
+        "Wyobraź sobie, ilu ludzi mogło stać na tym majdanie",
+        "Spójrz na schody i oszacuj, skąd byłoby widać kogoś stojącego na górze"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea1b887da541fbd0",
+      "texto": {
+        "Przestrzeń": "Wielki Plac",
+        "Funkcja": "przestrzeń publiczna u stóp Wielkiej Podstawy",
+        "Stele": "z hieroglifami, bardzo zniszczone przez erozję"
+      }
+    },
+    "faq_mito": {
+      "hash": "789adbc8a082a588",
+      "texto": {
+        "pregunta": "Czy można odczytać, co mówią stele?",
+        "respuesta": "Nie. Są tak zniszczone przez erozję, że hieroglify są nieczytelne; dlatego pierwotna nazwa miasta jest nieznana."
+      }
+    }
+  }
+}

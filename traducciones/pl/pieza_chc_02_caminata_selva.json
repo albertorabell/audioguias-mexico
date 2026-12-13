@@ -1,0 +1,51 @@
+{
+  "id": "chc_02_caminata_selva",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3f216e1cd5d0ff6c",
+      "texto": "Spacer: dżungla nad miastem"
+    },
+    "frase_gancho": {
+      "hash": "0f9b49ac9b0ace4f",
+      "texto": "Ta dżungla wyrosła na miasto i wciąż skrywa je prawie w całości."
+    },
+    "puente_narrativo": {
+      "hash": "def2f355f78d0207",
+      "texto": "Jesteś przy pierwszej wielkiej piramidzie. Ustaw następny przystanek."
+    },
+    "guion_corto": {
+      "hash": "c03f33b8bd4d8909",
+      "texto": "To jest spacer. Nie musisz się zatrzymywać. Idź ścieżką pod drzewami i słuchaj. Ta dżungla nie zawsze tak wyglądała: wyrosła na mieście, gdy ludzie je opuścili. Dziś pokrywa prawie wszystko, czym były dzielnice, ogrody i drogi. Po bokach zobaczysz zaokrąglone wzgórki. Wiele z nich skrywa budowle Majów, których nikt nie odkopał. Jeśli dopisze ci szczęście, być może usłyszysz małpy wyjce. Słuchaj powietrza, owadów i własnych kroków. Wyobraź sobie ten sam dźwięk wiele wieków temu, pod tymi samymi drzewami. Idź we własnym tempie. Gdy przed tobą pojawi się wielka schodkowa piramida obok otwartego placu, ustaw następny przystanek."
+    },
+    "guion_largo": {
+      "hash": "b8445d97da3a8511",
+      "texto": "To jest spacer. Nie musisz się zatrzymywać. Idź ścieżką pod drzewami i pozwól, by audio ci towarzyszyło.\n\nPosłuchaj przez chwilę. Korony drzew przesączają światło. Jest cień, wilgoć i prawie zawsze brzęczenie owadów. Jeśli dopisze ci szczęście, w oddali usłyszysz małpy wyjce, które żyją w tym regionie.\n\nSpójrz na wapień, który wyziera spod ziemi. Jest biały i porowaty, i to z tego samego materiału wzniesiono miasto. Ten półwysep jest wielką płytą wapienia. Dlatego prawie nie ma tu rzek i dlatego woda ma tak wielkie znaczenie.\n\nA teraz pomyśl o tym, po czym stąpasz. Tysiąc pięćset lat temu biegły tędy drogi między placami, dziedzińcami i ogrodami. Dżungla, którą widzisz, wyrosła później, gdy miasto przestało się rozwijać. Niektóre drzewa tego regionu, takie jak sapodylla i ramon, były już znane Majom. Z sapodylli pochodzi guma do żucia. Z ramonu wykorzystywano owoce i nasiona.\n\nPo bokach ścieżki zauważysz zaokrąglone wzgórki. Wyglądają jak pagórki, ale wiele z nich skrywa budowle. Archeolodzy rozpoznają je po kształcie, po wystających kamieniach i po tym, jak się układają w jednej linii. Kiedy budowla zostaje odkopana, nie da się już zacząć od nowa. Dlatego wiele z nich zostawia się tak, jak są, pod lasem, który także je chroni.\n\nTo oznacza coś ważnego. To, co zwiedzisz, jest tylko częścią Chacchoben. Reszta wciąż spoczywa pod drzewami i czeka.\n\nIdź we własnym tempie. Gdy przed tobą pojawi się wielka schodkowa piramida obok otwartego placu, ustaw następny przystanek."
+    },
+    "retos_observacion": {
+      "hash": "b8bf2670f2eb137e",
+      "texto": [
+        "Wypatruj zaokrąglonych wzgórków między drzewami",
+        "Zwróć uwagę na jasny wapień wyziera­jący z ziemi"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f19f91ae49f6c76e",
+      "texto": {
+        "Typ": "spacer, bez stałego przystanku",
+        "Roślinność": "średni las tropikalny tego regionu"
+      }
+    },
+    "faq_mito": {
+      "hash": "775e8290d30daccb",
+      "texto": {
+        "pregunta": "Czy te wzgórki to naturalne pagórki?",
+        "respuesta": "Wiele z nich skrywa nieodkopane budowle Majów; nie wszystkie, a potwierdzić to może tylko wykopalisko."
+      }
+    }
+  }
+}

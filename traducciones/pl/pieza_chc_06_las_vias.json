@@ -1,0 +1,53 @@
+{
+  "id": "chc_06_las_vias",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "46c7883562f5f9ed",
+      "texto": "Las Vías: życie na platformach"
+    },
+    "frase_gancho": {
+      "hash": "fbd64d1173fff3c4",
+      "texto": "Z domów elity zostały tylko podstawy, ale wystarczą, by wyobrazić sobie resztę."
+    },
+    "puente_narrativo": {
+      "hash": "c0d789fc17d44cd7",
+      "texto": "Idź dalej ścieżką. Pośrodku zespołu stoi budowla, która kryje w środku tajemnicę."
+    },
+    "guion_corto": {
+      "hash": "0c23ee2b2b5382ff",
+      "texto": "Wyobraź sobie zwykły poranek w tym miejscu: zamiecione patio, dym z kuchni, mieszające się głosy. Tu nie ma świątyń, są domy. Ten zespół nazywa się Las Vías. Ma niskie kamienne platformy, zbudowane równolegle, na kilku poziomach. Wznosiły się na nich pomieszczenia z materiałów, które nie są trwałe, takich jak drewno i liście palmowe. Dlatego dziś widzisz tylko podstawy. Zobacz, jak platformy powtarzają się, jedna obok drugiej, jak bardzo szerokie stopnie. Archeolodzy uważają, że było to miejsce zamieszkania grupy rządzącej miastem. A pośrodku tego wszystkiego stoi budowla, która zmieniła kształt, by przechowywać coś wyjątkowego. To kolejny przystanek."
+    },
+    "guion_largo": {
+      "hash": "b13b8892a1ed891e",
+      "texto": "Wyobraź sobie zwykły poranek w tym miejscu. Ktoś zamiata patio. Z kuchni unosi się dym. Mieszają się głosy, kroki i hałas codziennych zajęć. Tu nie ma świątyń. Są domy.\n\nTen zespół nazywa się Las Vías. Ma niskie kamienne platformy, zbudowane równolegle, jedna obok drugiej, na kilku poziomach. Wyglądają jak bardzo szerokie stopnie. Te platformy były fundamentami domów.\n\nNa górze wznosiły się pomieszczenia z materiałów, które nie są trwałe, takich jak drewno i liście palmowe. Dlatego dziś widzisz tylko podstawy. Właśnie dlatego tak trudno wyobrazić sobie dom Majów: przetrwało to, co było na dole, a nie to, w czym się mieszkało.\n\nArcheolodzy uważają, że ten zespół był miejscem zamieszkania grupy rządzącej. To tylko interpretacja, ponieważ same domy zniknęły. To, co widzimy, to starannie zbudowana strefa, położona niedaleko centrum miasta. Można logicznie sądzić, że mieszkać tutaj znaczyło być blisko władzy.\n\nDom Majów nie był jednym pomieszczeniem. Był zespołem budynków wokół patio: sypialni, kuchni, spiżarni, a czasem małego ołtarza. Duża część życia toczyła się pod gołym niebem, właśnie na tym patio. To, co dziś widzisz jako niską platformę, było codzienną sceną.\n\nPomyśl, co znajdowało się na takim patio. Był ogień do gotowania, kamienie do mielenia kukurydzy i gliniane naczynia na wodę. Były dzieci, tkaniny i narzędzia do pracy. Z tego wszystkiego prawie nie został ślad, bo to, czego używa się codziennie, psuje się, jest naprawiane i wyrzucane.\n\nMimo to archeolodzy potrafią wiele odtworzyć. Fragment ceramiki może podpowiedzieć, co jadano. Kamień do mielenia może wskazywać, kto tu pracował. Dlatego domy, choć nie zwracają na siebie uwagi, dostarczają informacji, jakich nie da żadna świątynia. Świątynie mówią o tym, co chciano pokazać. Domy mówią o tym, jak się żyło.\n\nPorównaj tę skalę ze skalą piramidy, którą widziałeś wcześniej. Tam ogromna budowla, prawie bez przestrzeni do mieszkania. Tutaj niskie platformy przeznaczone na codzienne życie. Miasto potrzebuje jednego i drugiego: tego, co się podziwia, i tego, w czym się mieszka. Bez domów świątynie stałyby puste.\n\nJeszcze jedna uwaga o nazwie. Las Vías to nazwa, pod którą ten zespół znamy dzisiaj. Nie wiemy, jak nazywali go ci, którzy tu mieszkali. Opowiadano bardzo piękne wyjaśnienia tej nazwy, ale żadne z nich nie ma poparcia w oficjalnym opisie.\n\nTeraz zwróć uwagę na środek zespołu. Stoi tam budowla, która nie zawsze wyglądała tak, jak ją widzisz. Powstała jako jedna rzecz, a skończyła jako inna. Jej budowniczowie przekształcili ją w zamkniętą komnatę ze sklepieniem, a w środku umieścili ołtarz z malowidłem. To jeden z najwyjątkowszych obiektów w Chacchoben i właśnie o nim usłyszysz za chwilę."
+    },
+    "retos_observacion": {
+      "hash": "b8180e24752444a7",
+      "texto": [
+        "Policz poziomy niskich platform",
+        "Wyobraź sobie, gdzie było patio, a gdzie kuchnia",
+        "Porównaj wielkość tych platform z wielkością piramid, które już widziałeś"
+      ]
+    },
+    "especificaciones": {
+      "hash": "112639089d6e55ef",
+      "texto": {
+        "Zespół": "Las Vías",
+        "Platformy": "niskie, z muru kamiennego, równoległe, na kilku poziomach",
+        "Proponowana funkcja": "miejsce zamieszkania grupy rządzącej"
+      }
+    },
+    "faq_mito": {
+      "hash": "bdf1e5b0171e465c",
+      "texto": {
+        "pregunta": "Mit: „Nazwa Las Vías pochodzi od wayob, duchów opiekuńczych Majów.”",
+        "respuesta": "Rzeczywistość: oficjalny opis nie wyjaśnia nazwy; jedynie przedstawia zespół jako miejsce zamieszkania grupy rządzącej."
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "chc_01_maiz_colorado",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1f8e18673d95d24b",
+      "texto": "Miejsce czerwonej kukurydzy"
+    },
+    "frase_gancho": {
+      "hash": "ab53551268d80417",
+      "texto": "Nikt nie wie, jak nazywało się to miasto, a kamienie, które mogły to powiedzieć, uległy zatarciu."
+    },
+    "puente_narrativo": {
+      "hash": "e33a6f1b9d61f4bc",
+      "texto": "Idź dalej ścieżką. Między drzewami zaczyna wyłaniać się miasto."
+    },
+    "guion_corto": {
+      "hash": "ced9545eadee3af3",
+      "texto": "Nikt nie wie, jak nazywało się to miasto. Stele z hieroglifami, które tu znaleziono, są tak zniszczone przez erozję, że nie da się ich odczytać. Dlatego obecna nazwa jest współczesna: Chacchoben, co w języku maya znaczy miejsce czerwonej kukurydzy, od nazwy wspólnoty rolnej, na której terenie leży stanowisko. To, co znamy, to jego długa historia. Pierwsze wioski pojawiły się nad lagunami ponad dwa tysiące lat temu. Około roku dwieście pięćdziesiątego naszej ery miasto się rozrosło i wytyczono jego jądro, które dziś zwiedzasz. Około roku siedemsetnego przestano budować. A pięć wieków później ludzie wrócili. Miasto bez nazwy, z dwoma życiami."
+    },
+    "guion_largo": {
+      "hash": "6654f3c8a1039615",
+      "texto": "Nikt nie wie, jak nazywało się to miasto. Ci, którzy tu mieszkali, mieli dla niego nazwę, ale nie dotarła ona do nas.\n\nZwykle nazwa miasta Majów jest zapisana. Władcy kazali rzeźbić stele z datami, imionami i czynami. Tutaj także były stele z hieroglifami. Ale te, które znaleziono, są tak starte, że nie można już odczytać, co mówiły. Wilgoć, deszcz i wieki zatarły głos tego miasta.\n\nWięc nazwa, której używamy, jest współczesna. Kiedy archeolog Peter Harrison zarejestrował stanowisko, w roku tysiąc dziewięćset siedemdziesiątym drugim, nadał mu nazwę wspólnoty rolnej, na której terenie się znajduje. Chacchoben znaczy miejsce czerwonej kukurydzy. Nie wiemy, czy ta nazwa ma coś wspólnego z tym, co uprawiano tu przed wiekami. To po prostu nazwa, która przylgnęła.\n\nTo, co wiemy, to całkiem sporo. Systematyczne badania Narodowego Instytutu Antropologii i Historii (INAH) rozpoczęły się w roku tysiąc dziewięćset dziewięćdziesiątym czwartym. Od tamtej pory miasto stopniowo wyłania się z dżungli. Dzięki nim archeolodzy mogli uporządkować jego historię w pięciu momentach.\n\nPierwszy przypada na okres między trzecim a drugim wiekiem przed naszą erą. Były to małe wioski nad lagunami ze słodką wodą. Nie było jeszcze piramid. Byli ludzie, którzy uprawiali ziemię, łowili ryby i gromadzili się wokół wody.\n\nDrugi nadchodzi około roku dwieście pięćdziesiątego naszej ery. To wielki skok. Ktoś postanowił wytyczyć miasto z placami i budynkami publicznymi, a spora część tego, co widzisz, powstała właśnie w tamtej epoce.\n\nTrzeci to długi okres wzrostu, trwający około pięciuset lat. Miasto stało się wielkie i otworzyło się na idee z sąsiednich regionów. Dalej zobaczysz, jak to widać w kamieniu.\n\nCzwarty to cisza. Około roku siedemsetnego poważniejsza działalność budowlana osłabła. Instytut ostrzega, że upadek być może nie był całkowity na całym obszarze, ale miasto przestało się rozwijać i prawie opustoszało.\n\nPiąty to powrót. Między rokiem tysiąc dwusetnym a tysiąc czterysta pięćdziesiątym inne społeczności wróciły do dawnych świątyń i używały ich do kultu. Kadzielnice, które zostawiły, opowiadają o tym drugim życiu.\n\nTa lista pięciu momentów nie pochodzi ze starożytnego tekstu. Pochodzi z warstw budowlanych, z odłamków ceramiki i z kadzielnic pozostawionych przez ostatnich gości. To historia odtworzona z tego, co zostało w ziemi i w murach.\n\nPomyśl, co to znaczy. To miasto zgromadziło blisko siedemnaście wieków historii, z długimi przerwami. A z całego tego czasu najlepiej zachowały się nie teksty, lecz architektura.\n\nUtracona nazwa nie oznacza zapomnianego miasta. Oznacza, że trzeba je czytać inaczej: w kształcie schodów, w układzie placów, w tym, co zmieniło się z jednej epoki na drugą. Tym właśnie się zajmiemy."
+    },
+    "retos_observacion": {
+      "hash": "8fb7e3754f41c882",
+      "texto": [
+        "Poszukaj na trasie jakiegoś rzeźbionego kamienia, który jest bardzo zniszczony",
+        "Zwróć uwagę, czy zobaczysz budynki z dwiema różnymi epokami budowy"
+      ]
+    },
+    "especificaciones": {
+      "hash": "0db677035110b2d3",
+      "texto": {
+        "Obecna nazwa": "Chacchoben, „miejsce czerwonej kukurydzy”",
+        "Dawna nazwa": "nieznana",
+        "Rejestracja": "Peter Harrison, 1972",
+        "Systematyczne badania INAH": "od 1994",
+        "Zasiedlenie": "od późnego preklasyku do późnego postklasyku"
+      }
+    },
+    "faq_mito": {
+      "hash": "34dd8eb70f7024ce",
+      "texto": {
+        "pregunta": "Czy Chacchoben to dawna nazwa tego miasta?",
+        "respuesta": "Nie. To nazwa współczesna; ponieważ nie ma czytelnych inskrypcji, pierwotna nazwa jest nieznana."
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "chc_13_templo_2",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "8900700cd53213ca",
+      "texto": "Świątynia Dwa: najbardziej zastrzeżone miejsce"
+    },
+    "frase_gancho": {
+      "hash": "f7c47d39c2ffa2cc",
+      "texto": "Po drugiej stronie strzeżonego przejścia stoi świątynia zbudowana dla niewielu osób."
+    },
+    "puente_narrativo": {
+      "hash": "d7277de2f80b6afc",
+      "texto": "Idź dalej ścieżką. Największa część tego miasta nie znajduje się na tej platformie."
+    },
+    "guion_corto": {
+      "hash": "ace36d8a2ed8bd71",
+      "texto": "Stoisz przed Świątynią Dwa, drugim wielkim budynkiem platformy. Aby tu dotrzeć, trzeba było przejść między dwoma małymi budynkami, które strzegły schodów. To surowa budowla: stopnie, niskie mury, mała świątynia na górze i ołtarz. Ale miejsce, w którym stoi, mówi wszystko. Była to najbardziej zastrzeżona przestrzeń w mieście. Przyjrzyj się spokojnie jej schodom i niskim murom. To miejsce niewielu kroków, stworzone dla niewielu osób. W głównych świątyniach odnaleziono bardzo wiele kadzielnic, w których spalano kadzidło, a jego dym unosił się ku niebu. Im wyżej wchodziło się w Chacchoben, tym mniej ludzi było obok ciebie. A tutaj, na górze, cisza musiała być całkowita."
+    },
+    "guion_largo": {
+      "hash": "e83ce24937efcfc0",
+      "texto": "Po drugiej stronie strzeżonego przejścia stoi świątynia zbudowana dla niewielu osób. Stoisz przed Świątynią Dwa.\n\nTo drugi wielki budynek platformy, obok Świątyni Jeden. Według opisu Narodowego Instytutu Antropologii i Historii (INAH) jest to budowla prostokątna, o trzech schodkowych częściach, ze schodami flankowanymi niskimi murami. Na szczycie znajduje się mała świątynia na planie prostokąta i niski ołtarz.\n\nMała świątynia, niski ołtarz, schody między murami. Wszystko jest surowe. Ale miejsce, w którym stoi, mówi wszystko. Aby tu dotrzeć, trzeba było przejść między dwoma budynkami, które strzegły schodów. To jest ta święta przestrzeń, którą chroniły.\n\nW takiej świątyni ludzie składali ofiary. Majowie ofiarowywali kadzidło, jedzenie, przedmioty i modlitwy. Z tego wszystkiego najlepiej zachowały się naczynia, w których spalano kadzidło. Archeolodzy odnaleźli ogromną liczbę kadzielnic w górnej części Wielkiej Podstawy i w głównych świątyniach. Wiele z nich pochodzi z ostatniego okresu użytkowania miasta.\n\nW kadzielnicy płonął kopal, aromatyczna żywica. Dym unosił się ku niebu, a dla Majów był on sposobem porozumiewania się z tym, co święte. Niektóre kadzielnice mają kształt twarzy. Uważa się, że przedstawiają bóstwa, które przywoływano.\n\nPopatrz, jak zorganizowana jest ta przestrzeń. Na dole wielki plac, dla wszystkich. Wyżej strzeżone przejście. A na końcu ta świątynia, najbardziej zastrzeżone miejsce w mieście. Im wyżej się wchodziło, tym mniej ludzi było obok ciebie. Każdy stopień schodów oznaczał kolejny stopień bliskości tego, co święte.\n\nWyobraź sobie całą tę drogę. Najpierw przechodzisz przez wielki plac, otwarty dla wszystkich. Potem wchodzisz po schodach. Następnie przechodzisz między dwoma małymi budynkami, gdzie ktoś mógł cię zatrzymać. Na koniec docierasz tutaj.\n\nKażdy odcinek wymaga więcej: więcej wysiłku, więcej pozwolenia, więcej ciszy. To sposób myślenia o przestrzeni, który widać w wielu miastach Majów. Architektura nie ograniczała się do tego, by zawierać ołtarz. Porządkowała drogę do niego. Kiedy przechodzisz ten porządek własnym ciałem, rozumiesz coś, czego żadne wyjaśnienie nie oddaje w pełni: dotarcie na miejsce było częścią rytuału.\n\nW latach od tysiąc dwieście do tysiąc czterysta pięćdziesiąt, kiedy Chacchoben znów stało się miejscem pielgrzymek, to musiał być najbardziej czczony punkt. Cisza, dym, wysokość, cień świątyń. Kiedy tu staniesz, zatrzymaj się na chwilę bez słowa. To najlepszy sposób, by zrozumieć, po co powstało to miejsce.\n\nZanim odejdziesz, zwróć wzrok ku schodom i pomyśl, ile kroków dzieli to miejsce od placu. Tak blisko było to, co święte, a dla prawie wszystkich tak daleko.\n\nI pomyśl o tym, czego nie widzisz. Wszystko, co przeszedłeś, to część, którą zbadano i pokazano. To, czego nie widzisz, jest jeszcze większe. Ta część ma nazwę: [Grupa Dwa](chc_14_grupo_2)."
+    },
+    "retos_observacion": {
+      "hash": "f4300d6a5a0a963e",
+      "texto": [
+        "Poszukaj schodów flankowanych niskimi murami",
+        "Zwróć uwagę na małą świątynię wieńczącą budynek",
+        "Sprawdź, czy dostrzeżesz niski ołtarz"
+      ]
+    },
+    "especificaciones": {
+      "hash": "5c4616bac6dd5c85",
+      "texto": {
+        "Budynek": "Świątynia 2, na Wielkiej Podstawie",
+        "Dostęp": "ograniczony przez dwa małe budynki",
+        "Elementy": "schody z niskimi murami, mała świątynia i niski ołtarz"
+      }
+    },
+    "faq_mito": {
+      "hash": "e2e6ce12a49850d1",
+      "texto": {
+        "pregunta": "Dlaczego nazywa się Świątynia Dwa, a nie ma majowskiej nazwy?",
+        "respuesta": "To numer z rejestru archeologicznego; karta INAH nazywa ją tak, ponieważ jej dawna nazwa nie jest znana."
+      }
+    }
+  }
+}

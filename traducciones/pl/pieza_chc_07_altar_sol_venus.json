@@ -1,0 +1,53 @@
+{
+  "id": "chc_07_altar_sol_venus",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d5c934688e3b0f23",
+      "texto": "Sklepione pomieszczenie: Słońce, Wenus i cztery strony świata"
+    },
+    "frase_gancho": {
+      "hash": "8a67119ea1608e60",
+      "texto": "Ten budynek zmienił kształt, by strzec ołtarza pomalowanego czasem, Słońcem i Wenus."
+    },
+    "puente_narrativo": {
+      "hash": "e3042da80c43f1f3",
+      "texto": "Idź dalej ścieżką. Miasto otwiera się teraz na swoją największą przestrzeń."
+    },
+    "guion_corto": {
+      "hash": "40f95b5b0ba8a615",
+      "texto": "Stań przed głównym budynkiem zespołu Las Vías. Przy wielkich piramidach wydaje się skromny, ale archeolodzy znaleźli tu niezwykłą przemianę. Ta budowla nie zawsze wyglądała tak, jak ją widzisz: z czasem stała się zamkniętym pomieszczeniem ze sklepieniem. Wewnątrz pozostał centralny ołtarz z malowanym motywem. Specjaliści wiążą go z rachubą czasu, z cyklami Słońca i Wenus oraz z czterema stronami wszechświata. To niewielka przestrzeń, pomyślana dla niewielu osób. Jej malowidło łączy niebo z ziemią. Dla władców panowanie nad kalendarzem było formą władzy. A tutaj, w małej izbie, ta wiedza została namalowana."
+    },
+    "guion_largo": {
+      "hash": "6892fa35270c256d",
+      "texto": "Ten budynek zmienił kształt, by strzec tajemnicy. Stań przed głównym budynkiem zespołu Las Vías. Przy wielkich piramidach wydaje się skromny. Ale archeolodzy znaleźli tu jeden z najcenniejszych elementów Chacchoben.\n\nTa budowla nie zawsze wyglądała tak, jak ją widzisz. Z czasem jej budowniczowie przekształcili ją w pomieszczenie ze sklepieniem, zamkniętą izbę z kamiennym stropem. Sklepienie Majów powstawało przez zbliżanie do siebie kamieni z każdej strony, powoli, aż przestrzeń u góry się zamknęła. To technika, która wymaga dużo obliczeń.\n\nWewnątrz, pośrodku, stoi ołtarz. A na tym ołtarzu uwieczniono malowany motyw. Według oficjalnej karty Narodowego Instytutu Antropologii i Historii (INAH) malowidło dotyczy kilku idei. Jedna z nich to rachuba czasu. Inne to cykle Słońca i Wenus oraz cztery strony wszechświata.\n\nZatrzymajmy się przy Wenus. Dla Majów była jednym z najuważniej obserwowanych ciał niebieskich. Widziano ją jako gwiazdę poranną i jako gwiazdę wieczorną, a każde jej pojawienie się miało znaczenie rytualne. W Kodeksie Drezdeńskim, księdze Majów z późniejszej epoki, są tablice śledzące jej cykl, trwający około pięciuset osiemdziesięciu czterech dni. To pokazuje, że śledzenie Wenus było nauką.\n\nCztery strony świata były majowskim sposobem porządkowania świata: wschód, północ, zachód i południe, ze środkiem jako piątym punktem. Ołtarz pośrodku zamkniętego pomieszczenia to dobry sposób, by przedstawić ten porządek.\n\nPomyśl teraz o tym, kto mógł tu wejść. Mała, zamknięta izba to nie plac. Tłum by się tu nie zmieścił. Ołtarz znajdował się z dala od wzroku publiczności, w obrębie zespołu mieszkalnego. To każe myśleć, że znajomość kalendarza była czymś, czego strzegły rody rządzące.\n\nPanować nad czasem znaczyło panować nad życiem. Kalendarz mówił, kiedy siać, kiedy odprawić ceremonię i kiedy warto zawrzeć sojusz. Kto umiał go czytać, miał autorytet. Ten autorytet przechowywano tutaj, w izbie z malowidłem.\n\nZobacz, jak skupia się sens tego miejsca. Mała izba łączy kalendarz, niebo i porządek wszechświata. Nie potrzeba wielkiego budynku, by strzec wielkiej idei. Czasem wystarczy dobrze przemyślana przestrzeń i starannie wykonane malowidło. Można to rozumieć jako miejsce wiedzy, a nie widowiska.\n\nWilgoć tego regionu zaciera prawie wszystko, co namalowano na kamieniu. Możliwe, że ten motyw zdołał dotrzeć aż do nas, ponieważ znajdował się pod dachem, chroniony przed słońcem i deszczem.\n\nW zależności od tego, skąd zajrzysz, być może zobaczysz ołtarz albo tylko półmrok zamkniętej izby. W każdym razie wiesz już, co jest w środku.\n\nZanim ruszysz dalej, ostatnia myśl. To miasto bez nazwy i bez czytelnych tekstów. Ale swoją wiedzę o niebie zachowało w malowidle, a jeden malowany motyw zdołał dotrzeć aż do nas."
+    },
+    "retos_observacion": {
+      "hash": "2c66219484c31821",
+      "texto": [
+        "Poszukaj wejścia do sklepionego pomieszczenia",
+        "Zwróć uwagę na kamienny strop: widzisz, jak kamienie po bokach zbliżają się do siebie?",
+        "Sprawdź, czy dojrzysz ołtarz pośrodku"
+      ]
+    },
+    "especificaciones": {
+      "hash": "58dc893db1db7600",
+      "texto": {
+        "Budowla": "główny budynek zespołu Las Vías",
+        "Element": "sklepione pomieszczenie z centralnym ołtarzem",
+        "Malowany motyw związany z": "rachuba czasu, cykle Słońca i Wenus, cztery strony świata"
+      }
+    },
+    "faq_mito": {
+      "hash": "fcf78957cb840ca3",
+      "texto": {
+        "pregunta": "Mit: „Nie ma tu żadnego malowidła.”",
+        "respuesta": "Rzeczywistość: karta INAH odnotowuje malowany motyw na ołtarzu sklepionego pomieszczenia w Las Vías."
+      }
+    }
+  }
+}

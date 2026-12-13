@@ -1,0 +1,52 @@
+{
+  "id": "chc_10_monumento_gemelos",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0ee40fe2cf705eca",
+      "texto": "Monument jeden i dwa budynki przy przejściu"
+    },
+    "frase_gancho": {
+      "hash": "c5674d9d25dcb5d3",
+      "texto": "Kamień, który wyznaczał kalendarz, i dwa budynki, które decydowały, kto może przejść."
+    },
+    "puente_narrativo": {
+      "hash": "f6237b403958f7e6",
+      "texto": "Idź dalej, w stronę środka platformy. Wznosi się tam główny budynek."
+    },
+    "guion_corto": {
+      "hash": "82293911695bb3fb",
+      "texto": "Właśnie przekroczyłeś próg. Na jednych ze schodów tej platformy stoi monument, który archeolodzy nazywają Monumentem jeden. Wygląda na to, że służył do wyznaczania dat w kalendarzu, zwłaszcza równonocy i przesileń, a wraz z nimi początku okresów rolniczych. Na górze dwa małe budynki wieńczą schody. Ich funkcją było ograniczanie przejścia do Świątyni Dwa i do świętej przestrzeni platformy. Żeby tam dotrzeć, trzeba się wspiąć, a ta wysokość też ma znaczenie. Z szczytu platformy lepiej widać niebo. Tutaj niebo i władza się dotykały. Kamień, który liczy rok. Dwa budynki, które decydują, kto wchodzi."
+    },
+    "guion_largo": {
+      "hash": "6d58073f8e885bba",
+      "texto": "Na tej platformie często opowiada się pewną historię: o otworze w kamieniu, przez który słońce w czasie przesilenia rysuje promień światła na placu. To dobra historia. Ale to, co jest udokumentowane, jest jeszcze ciekawsze.\n\nStoisz na górnej krawędzi schodów Wielkiej Podstawy. Właśnie przekroczyłeś próg. Spójrz najpierw za siebie: tam w dole została Wielki Plac. A teraz zwróć uwagę na boki przejścia.\n\nNa jednych ze schodów Wielkiej Podstawy pozostał monument, który archeolodzy nazywają Monumentem jeden. Według karty Narodowego Instytutu Antropologii i Historii (INAH) wygląda na to, że służył jako znacznik dat w kalendarzu. Chodziło przede wszystkim o równonoce i przesilenia. Uważa się, że wyznaczał początek okresów rolniczych.\n\nDlaczego te daty były ważne. Równonoce i przesilenia to momenty, w których Słońce wyznacza skrajne punkty i środek roku. Dla społeczeństwa żyjącego z kukurydzy wiedzieć, w którym punkcie roku się jest, znaczyło wiedzieć, kiedy oczyścić pole. A także kiedy czekać na deszcze i kiedy siać. Dobrze wymierzony kalendarz oznaczał jedzenie na stole.\n\nTeraz dwa małe budynki, które wieńczą schody. Były to proste budowle. Ale ich położenie mówiło wszystko: stały dokładnie na szczycie schodów, po obu stronach przejścia. Ich funkcją, według Instytutu, było ograniczanie dostępu do Świątyni Dwa i do świętej przestrzeni platformy.\n\nTo jest architektura władzy. Nie potrzeba muru ani drzwi. Wystarczą dwa budynki, które zwężają drogę i zmuszają, by przechodzić po kilka osób naraz. Prawdopodobnie z dołu tłum widział tylko dym i sylwetki, a na górze tylko nieliczni zbliżali się do ołtarzy.\n\nWróćmy do historii o otworze. Niektóre źródła opowiadają, że w jednym z filarów na szczycie jest otwór, przez który wpadało zachodzące słońce zimowego przesilenia. Ten promień oświetlał pewien punkt Wielkiego Placu. To bardzo kuszący obraz. Ale oficjalne karty o nim nie wspominają. Dopóki nie ma badania, które by go potwierdzało, warto opowiadać go jako to, czym jest: historię krążącą wśród odwiedzających.\n\nZwróć też uwagę na miejsce, w którym stoisz. Znacznik kalendarza potrzebuje punktu, z którego można patrzeć, i czystego horyzontu. Wysoka platforma pomagała patrzeć daleko. Specjaliści od kalendarza wśród Majów potrafili śledzić drogę Słońca od jednego przesilenia do drugiego. To jest ogólne wyjaśnienie tego, jak pracowali Majowie. Nie wiemy dokładnie, jak używano tego konkretnego monumentu.\n\nZostań przy tym, co pewne. Tutaj niebo i władza się dotykały. Kamień, który liczy rok. Dwa budynki, które decydują, kto wchodzi. Dalej [Świątynia Dwa](chc_13_templo_2) opowie ci, co znajdowało się po drugiej stronie przejścia."
+    },
+    "retos_observacion": {
+      "hash": "26bbbd611c797a52",
+      "texto": [
+        "Poszukaj kamienia wmurowanego w schody",
+        "Zwróć uwagę na dwa małe budynki, które zwężają przejście",
+        "Spójrz za siebie i porównaj wysokość z wysokością Wielkiego Placu"
+      ]
+    },
+    "especificaciones": {
+      "hash": "bf2bbf43444c7647",
+      "texto": {
+        "Elementy": "Monument 1, znacznik kalendarzowy, i dwa małe budynki, które ograniczały dostęp",
+        "Powiązane daty": "równonoce i przesilenia"
+      }
+    },
+    "faq_mito": {
+      "hash": "f150139f6ba47aa2",
+      "texto": {
+        "pregunta": "Mit: „Jeden z filarów ma otwór, który rzuca światło słońca z czasu przesilenia na Wielki Plac.”",
+        "respuesta": "Rzeczywistość: karta INAH o tym nie wspomina; dokumentuje ona Monument jeden jako znacznik równonocy i przesileń oraz dwa budynki, które ograniczały przejście."
+      }
+    }
+  }
+}
