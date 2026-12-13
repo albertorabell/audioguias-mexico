@@ -1,0 +1,53 @@
+{
+  "id": "uxm_22_casa_vieja",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a43b9a5f07767681",
+      "texto": "Das Haus der Alten"
+    },
+    "frase_gancho": {
+      "hash": "0e6181373683351c",
+      "texto": "Ein abgelegener Winkel im Süden von Uxmal, wo die Legende die Mutter des Zwergs wohnen lässt."
+    },
+    "puente_narrativo": {
+      "hash": "dc88a7aae700c4db",
+      "texto": "Geh auf demselben Pfad zurück und weiter nach Norden, in Richtung Ausgang, an der Westseite der Stadt entlang."
+    },
+    "guion_corto": {
+      "hash": "e66126e32354ebea",
+      "texto": "Dies ist ein optionaler Halt. Du stehst am Haus der Alten, einer kleinen Gruppe von Bauwerken im Süden der Stadt, abseits des Hauptwegs. Der Weg hierher dauert ein paar Minuten länger, und meist sind nur wenige Menschen da. Der Name stammt aus der Legende vom Zwerg des Wahrsagers. Der Überlieferung nach lebte hier die alte Frau, die das Ei fand, aus dem der Zwerg geboren wurde. Es ist eine Erzählung, aber die Menschen der Region bringen diesen Ort schon seit Langem mit ihr in Verbindung. In der Nähe liegt eine weitere Anlage, die für Steinskulpturen in Form eines Phallus bekannt ist, Symbole der Fruchtbarkeit. Sieh dich um: So sah fast ganz Uxmal vor den Restaurierungen aus, mit dem Urwald über den Steinen."
+    },
+    "guion_largo": {
+      "hash": "9151135d8867f632",
+      "texto": "Dies ist ein optionaler Halt. Wenn du bis hierher gekommen bist, herzlichen Glückwunsch: Du befindest dich in einem der am seltensten besuchten Teile von Uxmal.\n\nDu stehst am Haus der Alten, einer kleinen Gruppe von Bauwerken im Süden der Stadt, abseits des Hauptwegs. Sieh dich um. Die Steine sind stärker von Pflanzen überwuchert, die Mauern weniger restauriert. So sah fast ganz Uxmal aus, bevor die Archäologen im zwanzigsten Jahrhundert hier zu arbeiten begannen.\n\nDer Name stammt aus der Legende, die ich dir an der Pyramide des Wahrsagers erzählt habe. Erinnerst du dich an die alte Frau, die ein Ei fand, aus dem der Zwerg geboren wurde? Der Überlieferung der Region nach war dies ihr Haus. Hier lebte sie, hier zog sie das Kind auf, und von hier aus schickte sie ihn, den Herrscher herauszufordern.\n\nIn manchen Versionen der Erzählung ist die alte Frau eine Hexe mit Zauberkräften. In anderen eine weise Großmutter. Es gibt Versionen, in denen sie die Herausforderung selbst herbeiführt, und andere, in denen sie den Zwerg nur mit ihrer Magie beschützt. Wie alle Legenden, die von Mund zu Mund weitergegeben werden, verändert sie sich, je nachdem, wer sie erzählt.\n\nWichtig ist Folgendes: Die Menschen, die jahrhundertelang rund um diese Ruinen lebten, gaben ihnen einen Sinn. Sie wussten nicht, wer sie erbaut hatte und wozu, aber sie erzählten Geschichten darüber. Die Pyramide des Wahrsagers war das Haus des Zwergs. Dieser Winkel das Haus seiner Mutter. So blieben die Ruinen in der Erinnerung lebendig.\n\nEs gibt da noch etwas Kurioses, das dir vielleicht gefällt. Als Stephens und Catherwood im neunzehnten Jahrhundert Uxmal besuchten, fertigten sie einen Plan an. Darin zeichneten sie die Reste einer Mauer ein, die von der Vorderseite der Pyramide des Wahrsagers bis zum Haus der Alten verlief. Das heißt, dieser Ort lag am Rand der ummauerten Stadt. Mehr über diese Mauer erzähle ich dir an einem der nächsten Halte.\n\nIn der Nähe liegt eine weitere Anlage, die für Steinskulpturen in Form eines Phallus bekannt ist. In der Welt der Maya brachte man solche Bilder mit der Fruchtbarkeit in Verbindung, mit der Erde, die Früchte trägt. In einer Stadt, die auf Regen und Ernte angewiesen war, überrascht es nicht, sie zu finden.\n\nNoch etwas ist bemerkenswert. Legenden entstehen oft dort, wo es etwas gibt, das man nicht versteht. Ein Haufen von Steinen, vom Urwald überwuchert und abseits des Zentrums, war der perfekte Ort für eine Hexe. So arbeitete die Fantasie der Menschen jahrhundertelang, bevor die Archäologen kamen.\n\nJetzt noch ein praktischer Rat. In diesem Bereich gibt es mehr Schatten, aber auch mehr Mücken. Wenn du Insektenschutzmittel dabeihast, ist jetzt ein guter Moment, es zu benutzen. Und achte darauf, wohin du trittst: Der Pfad ist unebener.\n\nBevor du gehst, bleib einen Moment lang still. Ohne Gruppen, ohne Stimmen. Lausche den Vögeln und dem Wind in den Bäumen. So klang Uxmal, als Stephens ankam, vom Urwald überwuchert. Und so klang es während der Jahrhunderte, in denen nur die Menschen aus den umliegenden Dörfern kamen, um Geschichten vom Zwerg und seiner Mutter zu erzählen.\n\nGeh auf demselben Pfad zurück und weiter nach Norden, in Richtung Ausgang, an der Westseite der Stadt entlang."
+    },
+    "retos_observacion": {
+      "hash": "0f61efd8e485d455",
+      "texto": [
+        "Vergleiche, wie viel Bewuchs es hier gibt, mit dem, was du im Zentrum gesehen hast",
+        "Suche zwischen den Bäumen nach Mauerresten"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ac5d9b8ffdb3a9f5",
+      "texto": {
+        "Typ": "optionaler Halt, abseits des Hauptwegs",
+        "Standort": "Süden der Stadt",
+        "Legende": "Haus der alten Frau, der Mutter des Zwergs des Wahrsagers",
+        "In der Nähe": "Anlage mit Steinskulpturen in Form eines Phallus"
+      }
+    },
+    "faq_mito": {
+      "hash": "0c0649b12f05600b",
+      "texto": {
+        "pregunta": "Hat hier wirklich die Mutter des Zwergs gelebt?",
+        "respuesta": "Es ist eine Legende. Der Name Haus der Alten stammt aus der mündlichen Überlieferung der Region, nicht aus der Archäologie."
+      }
+    }
+  }
+}
