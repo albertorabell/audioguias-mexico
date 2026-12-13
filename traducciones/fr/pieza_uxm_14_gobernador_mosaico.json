@@ -1,0 +1,54 @@
+{
+  "id": "uxm_14_gobernador_mosaico",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7a4ca195b78724d3",
+      "texto": "Le Palais du Gouverneur : une mosaïque de pierre"
+    },
+    "frase_gancho": {
+      "hash": "34762115be0c27d8",
+      "texto": "Cent mètres de façade assemblés à partir de milliers de pierres sculptées, comme un puzzle monumental."
+    },
+    "puente_narrativo": {
+      "hash": "20f189fc448d4eae",
+      "texto": "Restez devant la porte centrale. À la prochaine étape, je vous dirai vers où regarde ce palais et pourquoi il ne ressemble à aucun autre édifice de la ville."
+    },
+    "guion_corto": {
+      "hash": "7e52e4bf9da4f45b",
+      "texto": "Vous êtes devant le Palais du Gouverneur, l’édifice qui est, pour beaucoup, le chef-d’œuvre de l’architecture maya. Sa façade mesure presque cent mètres. En bas, le mur est lisse. En haut, la frise est une immense mosaïque. Des milliers de pierres sculptées une à une forment des grecques, des treillis ajourés et des visages de Chaak. Les visages sont disposés en zigzag, comme un serpent qui avance. Cherchez la porte centrale. Au-dessus, on voit la figure d’un gouverneur assis, coiffé d’un immense ornement de tête, entouré de serpents à deux têtes. C’est, presque à coup sûr, le Seigneur Chaak. C’est lui qui fit construire ce palais au début du dixième siècle. Quand l’explorateur Stephens l’a vu, en mille huit cent quarante, il a écrit qu’il n’y avait rien de grossier ni de barbare dans son dessin."
+    },
+    "guion_largo": {
+      "hash": "1117d758b17521af",
+      "texto": "Vous êtes devant le Palais du Gouverneur. Placez-vous à distance de la façade est, la façade principale, pour la voir en entier. Si vous le pouvez, cherchez un peu d’ombre.\n\nC’est, pour beaucoup d’archéologues, l’édifice le plus raffiné de toute l’architecture maya. L’INAH indique que beaucoup le considèrent comme l’exemple le plus remarquable d’architecture précolombienne des Amériques. Voyons pourquoi.\n\nD’abord, la taille. La façade mesure presque cent mètres de long. Elle est divisée en trois parties. Entre elles, il y avait deux grands passages voûtés qui traversaient l’édifice, et qui ont été fermés plus tard par des murs. Cherchez sur la façade où ils se trouvaient : ce sont deux ouvertures hautes et étroites, en forme de triangle.\n\nMaintenant, la règle Puuc. En bas, le mur est lisse et les portes sont simples. En haut, au-dessus de la moulure, se trouve la frise. Et ici, la frise atteint sa plus haute expression.\n\nRegardez-la tranquillement. C’est une mosaïque. Des milliers de pierres sculptées une à une, chacune avec sa forme, emboîtées comme un puzzle. Elles forment des grecques qui se replient en escaliers. Des treillis ajourés, comme un tissage. Et, surtout, des visages de Chaak.\n\nObservez comment ces visages sont disposés. Ils ne sont pas en rangées droites. Ils montent et descendent en zigzag tout le long de la frise. L’INAH indique que ce mouvement évoque le corps d’un serpent qui avance sur tout l’édifice. Suivez le zigzag des yeux, d’une extrémité à l’autre.\n\nMaintenant, cherchez la porte centrale. Au-dessus, dans la frise, il y a une figure humaine assise sur un trône. Elle porte une immense coiffe de plumes qui s’ouvre comme un éventail. Autour d’elle, des serpents à deux têtes, un symbole du pouvoir royal. C’est presque à coup sûr le portrait du Seigneur Chaak, le gouverneur qui fit construire ce palais au début du dixième siècle.\n\nImaginez l’effet. Vous arrivez par la plateforme, vous montez l’escalier et, juste au-dessus de la porte par laquelle vous allez entrer, il est là. Entouré de serpents et de visages du dieu de la pluie. Pas besoin de savoir lire pour comprendre le message.\n\nLa frise comportait aussi d’autres figures de gouverneurs, sur différents plans. Beaucoup ont disparu. Mais ce qui reste suffit pour imaginer l’ensemble.\n\nMaintenant, une histoire. En mille huit cent quarante, l’écrivain John Lloyd Stephens et le dessinateur Frederick Catherwood sont arrivés ici. La plateforme était couverte de végétation. Stephens a écrit que dans cet édifice il n’y avait rien de grossier ni de barbare. Que tout y avait de la symétrie et de la grandeur. Pour un lecteur de son époque, qui pensait que seules la Grèce et Rome avaient produit une architecture classique, ce fut une surprise.\n\nLors de leur seconde visite, ils ont emporté une poutre de bois sculpté pour l’exposer à New York. Plus tard, elle a brûlé dans un incendie, avec d’autres pièces de leur collection. Ce que vous voyez aujourd’hui, en revanche, est toujours là. Il a été restauré par l’INAH au vingtième siècle.\n\nAvant de partir, approchez-vous un peu, sans franchir les cordons, et regardez un seul visage de Chaak. Comptez combien de pierres le composent. Chacune a été taillée à la main pour cet endroit précis. Maintenant, multipliez par toute la frise.\n\nRestez devant la porte centrale. À la prochaine étape, je vous dirai vers où regarde ce palais et pourquoi il ne ressemble à aucun autre édifice de la ville."
+    },
+    "retos_observacion": {
+      "hash": "162abdb423db1bd7",
+      "texto": [
+        "Suivez des yeux le zigzag des visages de Chaak tout le long de la frise",
+        "Trouvez la figure assise au-dessus de la porte centrale",
+        "Cherchez les deux ouvertures hautes où se trouvaient les passages voûtés"
+      ]
+    },
+    "especificaciones": {
+      "hash": "31804cad87b794c7",
+      "texto": {
+        "Façade": "presque cent mètres de long, en trois sections",
+        "Frise": "mosaïque de pierre avec des grecques, des treillis ajourés et des visages de Chaak en zigzag",
+        "Figure centrale": "gouverneur assis, coiffé de plumes et entouré de serpents bicéphales",
+        "Bâtisseur": "le Seigneur Chaak, début du dixième siècle"
+      }
+    },
+    "faq_mito": {
+      "hash": "8cfe91476a1e2224",
+      "texto": {
+        "pregunta": "Pourquoi l’appelle-t-on Palais du Gouverneur ?",
+        "respuesta": "Le nom date de l’époque coloniale, mais il tombe juste : c’était le siège du pouvoir du Seigneur Chaak et sa figure se trouve au-dessus de la porte centrale."
+      }
+    }
+  }
+}

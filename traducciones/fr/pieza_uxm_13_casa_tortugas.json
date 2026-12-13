@@ -1,0 +1,53 @@
+{
+  "id": "uxm_13_casa_tortugas",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "f41d436815b67ec9",
+      "texto": "La Maison des Tortues"
+    },
+    "frase_gancho": {
+      "hash": "d87d01424132fed1",
+      "texto": "L’édifice le plus simple d’Uxmal parle d’eau et de l’origine du monde."
+    },
+    "puente_narrativo": {
+      "hash": "086ba9dab661d351",
+      "texto": "Marchez maintenant vers le grand palais qui se trouve à côté de vous. Placez-vous face à sa façade principale, qui regarde vers l’est."
+    },
+    "guion_corto": {
+      "hash": "47321930e0748ac8",
+      "texto": "Vous êtes devant la Maison des Tortues, un petit édifice au bord de la grande plateforme. Elle a été construite vers l’an neuf cents. Après le tumulte du Quadrilatère des Nonnes, ici règne le silence. La frise n’est qu’une rangée de colonnettes, comme les troncs d’une maison en bois. Regardez maintenant la moulure du haut. Cherchez des tortues sculptées qui marchent tout autour de l’édifice. Pour les Mayas, la tortue était liée à l’eau et à la création du monde. Dans certaines images, le Dieu du Maïs renaît de la carapace fendue d’une tortue. Voilà pourquoi cet édifice si simple est si profond. Il parle de pluie, de terre et de renaissance."
+    },
+    "guion_largo": {
+      "hash": "aef9a189584cb3f9",
+      "texto": "Vous êtes devant la Maison des Tortues, au bord nord de la grande plateforme. Elle est petite. Placez-vous face à sa façade, sans trop vous approcher.\n\nElle a été construite vers l’an neuf cents, sur un agrandissement de la grande plateforme. C’est-à-dire à la même époque de splendeur que le Quadrilatère des Nonnes et le palais. Et pourtant, elle ne leur ressemble pas.\n\nObservez la frise. Il n’y a ni treillis, ni serpents, ni visages de Chaac aux angles. Il n’y a qu’une seule chose, répétée : des colonnettes. Ce sont de petites colonnes de pierre, placées les unes à côté des autres, comme une rangée de troncs. Elles rappellent les murs des maisons mayas en bois, faits de piquets attachés.\n\nLevez maintenant les yeux vers la moulure supérieure, la corniche qui court au-dessus de la frise. Cherchez de petites figures qui font saillie. Ce sont des tortues. Elles marchent autour de l’édifice, l’une derrière l’autre. D’où son nom.\n\nPourquoi des tortues ?\n\nPour les Mayas, la tortue occupait une place particulière dans l’histoire du monde. Dans certaines images anciennes, la terre apparaît comme la carapace d’une grande tortue qui flotte sur la mer. Et de cette carapace fendue renaît le Dieu du Maïs, qui apporte la vie.\n\nLa tortue était aussi liée à l’eau et à la pluie. Elle vit entre l’eau et la terre. Quand il pleut, elle apparaît. Dans une ville sans rivières ni cénotes, c’était un bon symbole à placer sur un édifice.\n\nIl y a une autre idée qui pourrait vous plaire. Dans le ciel maya, il y avait une constellation de la tortue, près de ce que nous appelons le baudrier d’Orion. Certains spécialistes pensent que ces tortues regardent aussi vers le ciel. C’est une proposition, pas une certitude.\n\nRegardez maintenant l’édifice tout entier. C’est le contraire du palais qui se trouve à côté de vous. Là-bas, une mosaïque de milliers de pierres. Ici, une rangée de colonnes et quelques tortues. Les deux datent de la même époque et de la même ville. Cela nous dit que les architectes d’Uxmal savaient choisir. Tout n’avait pas besoin de crier. Certains édifices parlaient à voix basse.\n\nBeaucoup d’architectes qui visitent Uxmal disent que c’est leur construction préférée. Pour ses proportions, pour son calme, pour la façon dont elle se détache sur le ciel.\n\nUn détail de construction. Regardez les colonnettes de près, sans les toucher. Chacune est faite de plusieurs pièces de pierre empilées, et non d’un seul bloc. Elles ont été taillées avec précision pour s’emboîter et ressembler à des troncs continus. C’est le même soin que pour la mosaïque, mais appliqué à quelque chose de simple.\n\nEt une autre chose. Cet édifice se trouve juste au bord de la plateforme. Depuis ses portes, on voyait en contrebas le jeu de balle et le Quadrilatère des Nonnes. C’était un lieu pour contempler la ville.\n\nAvant de partir, comptez les tortues que vous parvenez à voir d’ici. Certaines ont disparu avec le temps. Celles qui restent continuent de marcher autour de l’édifice, comme il y a plus de mille ans.\n\nMarchez maintenant vers le grand palais qui se trouve à côté de vous. Placez-vous face à sa façade principale, qui regarde vers l’est."
+    },
+    "retos_observacion": {
+      "hash": "fbe3a0e1cd71ca7d",
+      "texto": [
+        "Comptez les tortues que vous voyez sur la moulure",
+        "Comparez la frise de colonnettes avec celle du palais voisin"
+      ]
+    },
+    "especificaciones": {
+      "hash": "d6b5fb11c7bde5dc",
+      "texto": {
+        "Édifice": "Maison des Tortues",
+        "Date": "vers l’an neuf cents après Jésus-Christ",
+        "Frise": "colonnettes",
+        "Moulure": "tortues sculptées, associées à l’eau et à la création"
+      }
+    },
+    "faq_mito": {
+      "hash": "9c1b00d70d8d5f51",
+      "texto": {
+        "pregunta": "Pourquoi un édifice si simple à côté du palais le plus élaboré ?",
+        "respuesta": "Ils datent de la même époque. Les architectes d’Uxmal combinaient les styles selon le message de chaque édifice."
+      }
+    }
+  }
+}

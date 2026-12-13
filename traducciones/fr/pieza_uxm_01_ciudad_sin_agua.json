@@ -1,0 +1,53 @@
+{
+  "id": "uxm_01_ciudad_sin_agua",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "5678695797a74f79",
+      "texto": "Une capitale sans rivières ni cénotes"
+    },
+    "frase_gancho": {
+      "hash": "aac26351e032aa61",
+      "texto": "Une grande ville maya dans un lieu sans rivières, sans lacs et sans un seul cénote."
+    },
+    "puente_narrativo": {
+      "hash": "30bdec085becb820",
+      "texto": "Si vous voulez voir comment on conservait cette eau, le musée se trouve près de l’entrée. Si vous préférez entrer directement dans la ville, suivez le sentier vers la grande pyramide arrondie."
+    },
+    "guion_corto": {
+      "hash": "15b66fe942f3346a",
+      "texto": "Regardez les collines basses qui entourent cette vallée. En maya, elles s’appellent Puuc, et elles donnent leur nom à toute la région. La terre est ici l’une des meilleures de la péninsule pour les semailles. Mais elle a un problème : il n’y a ni rivières, ni lacs, ni cénotes. L’eau souterraine coule à des dizaines de mètres de profondeur, trop bas pour qu’on puisse l’atteindre. À Chichén Itzá, les gens descendaient dans un cénote. Ici, il n’y avait même pas cela. Pour vivre, les habitants d’Uxmal devaient capter la pluie. Ils ont creusé des citernes dans la roche, appelées chultúns, et ils ont scellé des dépressions avec de l’argile pour faire des bassins. C’est pourquoi vous verrez partout le visage de Chaac, le dieu de la pluie. Dans cette ville, demander de l’eau était une nécessité quotidienne."
+    },
+    "guion_largo": {
+      "hash": "3822781643af78ba",
+      "texto": "Arrêtez-vous un instant avant de traverser vers les temples. Levez les yeux et regardez l’horizon. Il n’est pas plat, comme dans presque tout le Yucatán. Il se plie en douces collines.\n\nLes Mayas appellent cette géographie Puuc, ce qui veut dire chaîne de collines ou colline basse. C’est une bande de coteaux d’environ sept mille cinq cents kilomètres carrés, entre le Yucatán et le Campeche. Le nom est resté pour la région, et aussi pour le style d’architecture que vous allez voir aujourd’hui.\n\nCes terres ont quelque chose de précieux : des sols profonds et rougeâtres, parmi les meilleurs de la péninsule pour cultiver le maïs. C’est pourquoi de nombreuses villes se sont développées ici, l’une près de l’autre.\n\nMais elles ont aussi un énorme problème. Ici, il n’y a pas de rivières. Il n’y a pas de lacs. Et il n’y a pas de cénotes, ces puits naturels qui, dans le reste du Yucatán, donnent accès à l’eau souterraine. L’eau existe, mais elle coule très bas, à des dizaines de mètres sous la roche. Avec les outils de l’époque, il était impossible de l’atteindre.\n\nSi vous venez de Chichén Itzá, pensez à la différence. Là-bas, la ville entière s’est organisée autour d’un grand cénote. Les gens descendaient et puisaient de l’eau. Ici, il n’y avait même pas cela.\n\nAlors, comment des dizaines de milliers de personnes vivaient-elles ici ? La réponse se trouve sous vos pieds.\n\nLes habitants d’Uxmal ont appris à capter la pluie. Ils ont creusé dans la roche des citernes en forme de bouteille, avec une ouverture étroite en haut et une large chambre en bas. Ils les recouvraient à l’intérieur de stuc pour que l’eau ne s’infiltre pas. Elles s’appellent chultúns. Chaque maison, chaque place et chaque cour avait les siens. Les sols et les toits étaient construits en pente, pour que l’eau coule vers ces ouvertures.\n\nIls ont aussi tiré parti des dépressions naturelles du terrain. Ils les ont nettoyées, scellées avec de l’argile et de la pierre, et transformées en grands bassins, que l’on appelle aiguades au Yucatán. L’archéologue José Huchim, qui travaille à Uxmal depuis des décennies, a étudié ce système. Pour la ville, il était aussi important que n’importe quel temple.\n\nPensez à ce que cela signifiait. À la saison des pluies, l’eau était abondante. Mais pendant la saison sèche, qui dure plusieurs mois, chaque famille vivait de ce qu’elle avait mis en réserve. Si les pluies tardaient, le maïs ne poussait pas et les citernes se vidaient. Une mauvaise saison pouvait être une catastrophe.\n\nC’est pourquoi, en marchant dans Uxmal, vous remarquerez quelque chose qui se répète sur presque toutes les façades. Un visage aux grands yeux et au long nez recourbé, qui tantôt monte et tantôt descend. C’est Chaac, le dieu de la pluie. À Uxmal, il apparaît aux angles, au-dessus des portes, en rangées entières. Dans très peu d’endroits du monde maya, il se répète autant.\n\nCe n’était pas de la décoration. C’était une requête faite en pierre. Celui qui gouvernait cette ville devait montrer qu’il entretenait de bonnes relations avec la pluie. Si les pluies arrivaient, son pouvoir était confirmé.\n\nLes premiers villages de cette vallée ont plus de deux mille ans. Mais la ville que vous allez voir a surtout brillé entre les années huit cent quatre-vingts et neuf cent dix, en à peine une génération. En mille neuf cent quatre-vingt-seize, l’UNESCO a déclaré Uxmal patrimoine mondial.\n\nMaintenant, entrez. Vous allez parcourir une ville faite pour parler avec le ciel et lui demander de l’eau."
+    },
+    "retos_observacion": {
+      "hash": "7dbbba88953d5ffb",
+      "texto": [
+        "Cherchez sur le sol des places une ouverture ronde couverte : ce peut être un chultún",
+        "Regardez si les sols et les escaliers sont en pente vers un point précis"
+      ]
+    },
+    "especificaciones": {
+      "hash": "fe88b9f9c3c68892",
+      "texto": {
+        "Région": "Puuc, environ sept mille cinq cents kilomètres carrés entre le Yucatán et le Campeche",
+        "Eau": "chultúns creusés dans la roche et aiguades scellées",
+        "Rivières, lacs ou cénotes dans la ville": "aucun",
+        "Apogée": "de huit cent quatre-vingts à neuf cent dix après Jésus-Christ"
+      }
+    },
+    "faq_mito": {
+      "hash": "686f8e225e888e1e",
+      "texto": {
+        "pregunta": "Uxmal est-elle une version réduite de Chichén Itzá ?",
+        "respuesta": "Non. Elles étaient contemporaines et ont eu des échanges, mais Uxmal est la capitale du style Puuc, avec une histoire et une architecture propres."
+      }
+    }
+  }
+}
