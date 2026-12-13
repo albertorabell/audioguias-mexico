@@ -1,0 +1,53 @@
+{
+  "id": "uxm_19_caminata_palomar",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4341c8de84e28dec",
+      "texto": "Walk: Toward the Newest Uxmal"
+    },
+    "frase_gancho": {
+      "hash": "6a542247714483e2",
+      "texto": "You are walking toward the part of Uxmal that stayed hidden the longest."
+    },
+    "puente_narrativo": {
+      "hash": "9a8d6d88b7aed6d2",
+      "texto": "When you reach a low plaza surrounded by stone rooms, set your next stop."
+    },
+    "guion_corto": {
+      "hash": "59a9356579c58de4",
+      "texto": "This is a walking stop. Listen as you head west, toward the walls with triangles that you can see in the distance. That is El Palomar. For decades, visitors only photographed it from afar. Behind it were complexes covered by jungle. Between two thousand twenty-two and two thousand twenty-three, a team from the INAH explored and restored this part of the city. It was led by archaeologist José Huchim, with people from nearby towns. On November seventeenth, two thousand twenty-three, it opened to the public. With that, the area open to visitors grew by a fifth. You are about to enter one of the oldest areas of Uxmal and, at the same time, the newest one for visitors."
+    },
+    "guion_largo": {
+      "hash": "228e518cc1bfa5a3",
+      "texto": "This is a walking stop. There is no need to stand still. Let the audio keep you company as you head west, toward the walls with triangles that you can see between the trees.\n\nWhat is peeking out is El Palomar. For a long time it was a famous silhouette, but a distant one. Visitors photographed it from here and turned back. What lay behind it was covered by jungle.\n\nThat changed very recently.\n\nBetween two thousand twenty-two and two thousand twenty-three, the INAH worked in this area. It was part of a program to improve the archaeological sites near the route of the Tren Maya. The team was led by archaeologist José Huchim, who has been in charge of Uxmal for decades.\n\nThere is one important detail. The work was not done only by archaeologists. Women and men from the surrounding towns, such as Santa Elena, San Simón and Muna, cleaned, excavated and restored the buildings. Many of them are descendants of the people who lived here. The INAH has highlighted that work as an essential part of the project.\n\nOn November seventeenth, two thousand twenty-three, the complex opened to the public. With that, the space that can be visited at Uxmal grew by about a fifth.\n\nWhat will you find? First, a sunken patio, a plaza lower than the surrounding ground, ringed by rooms. Then, El Palomar, with its roof comb. After that, another quadrangle. And at the end, a temple on a base, with three structures on top, in the manner of the ancient cities of the Petén.\n\nWhat is interesting is the age. While the palace you just saw dates from the tenth century, here there are much older phases. Part of this complex predates the great splendor of Uxmal and the Puuc style itself. It is like walking backward in time.\n\nAnd there is a discovery that made this place famous. At the next stop I will tell you about a stone carved on both sides, found here in late two thousand twenty-two. Today it has a monumental replica in the city of Mérida.\n\nAs you walk, look at the ground. In places you will step on a sacbé, a white internal road that connected this group with the center of the city. The Maya paved their roads with stone and white stucco. At night, under the moon, they gleamed.\n\nA note on how work is done today. Along with the excavation, the INAH used laser scanners and drones to record Uxmal in three dimensions. This is how the buildings are documented before and after they are restored. If a storm ever damages a wall, that record helps repair it just as it was.\n\nAnd an invitation. Notice how the atmosphere changes. The center of Uxmal is open, sunny, full of people. This part is quieter and more enclosed. That is how much of the ancient city felt: small patios, rooms, paths among the trees.\n\nWalk at your own pace beneath the trees. There is usually more shade here and fewer people.\n\nWhen you reach a low plaza surrounded by stone rooms, set your next stop."
+    },
+    "retos_observacion": {
+      "hash": "cb7ded456134e45d",
+      "texto": [
+        "As you walk, look for the roof comb of triangles among the trees",
+        "Notice whether the path is flatter and raised, like a sacbé"
+      ]
+    },
+    "especificaciones": {
+      "hash": "1a7af0f90b44ebd8",
+      "texto": {
+        "Type": "walk, to be listened to while walking",
+        "Complex": "El Palomar Group, with the Sunken Patio, El Palomar, a quadrangle and the South Temple",
+        "Open to the public": "November seventeenth, two thousand twenty-three",
+        "Work": "INAH, led by José Huchim, with people from Santa Elena, San Simón and Muna"
+      }
+    },
+    "faq_mito": {
+      "hash": "567d364e3deac9fc",
+      "texto": {
+        "pregunta": "Could this part always be visited?",
+        "respuesta": "Myth: This part was always open to visitors. Reality: No. The Sunken Patio and the Late Group opened in November two thousand twenty-three, after the work of the Promeza."
+      }
+    }
+  }
+}

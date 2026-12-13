@@ -1,0 +1,53 @@
+{
+  "id": "uxm_13_casa_tortugas",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "f41d436815b67ec9",
+      "texto": "The House of the Turtles"
+    },
+    "frase_gancho": {
+      "hash": "d87d01424132fed1",
+      "texto": "The simplest building in Uxmal speaks of water and of the origin of the world."
+    },
+    "puente_narrativo": {
+      "hash": "086ba9dab661d351",
+      "texto": "Now walk toward the great palace beside you. Stand in front of its main façade, which faces east."
+    },
+    "guion_corto": {
+      "hash": "47321930e0748ac8",
+      "texto": "You are standing in front of the House of the Turtles, a small building at the edge of the great platform. It was built around the year nine hundred. After the noise of the Nunnery, here there is silence. The frieze is just a row of small columns, like the trunks of a wooden house. Now look at the molding above. Look for some carved turtles that walk around the building. For the Maya, the turtle was linked to water and to the creation of the world. In some images, the maize god (corn god) is reborn from the split shell of a turtle. That is why this simple building is so profound. It speaks of rain, of earth, and of rebirth."
+    },
+    "guion_largo": {
+      "hash": "aef9a189584cb3f9",
+      "texto": "You are standing in front of the House of the Turtles, on the northern edge of the great platform. It is small. Stand in front of its façade, without getting too close.\n\nIt was built around the year nine hundred, on an extension of the great platform. That is, at the same moment of splendor as the Nunnery and the palace. And yet, it does not look like them.\n\nLook at the frieze. There are no lattices, no serpents, no faces of Chaac on the corners. There is only one thing, repeated: small columns. They are little stone columns, set one beside another, like a row of tree trunks. They recall the walls of Maya wooden houses, made of tied poles.\n\nNow raise your eyes to the upper molding, the cornice that runs above the frieze. Look for some small figures that stick out. They are turtles. They walk around the building, one after another. Hence the name.\n\nWhy turtles?\n\nFor the Maya, the turtle had a special place in the story of the world. In some ancient images, the earth appears as the shell of a great turtle floating in the sea. And from that split shell the maize god (corn god) is reborn, bringing life.\n\nThe turtle was also linked to water and to rain. It lives between water and land. When it rains, it appears. In a city with no rivers or cenotes, it was a good symbol to place on a building.\n\nThere is another idea you might like. In the Maya sky there was a turtle constellation, near what we call Orion's belt. Some scholars think these turtles also look to the sky. It is a proposal, not a certainty.\n\nNow look at the whole building. It is the opposite of the palace beside you. There, a mosaic of thousands of stones. Here, a row of columns and a few turtles. Both are from the same moment and the same city. That tells us that the architects of Uxmal knew how to choose. Not everything had to shout. Some buildings spoke softly.\n\nMany architects who visit Uxmal say that this is their favorite structure. For its proportions, for its calm, for how beautiful it looks against the sky.\n\nOne construction detail. Look at the small columns up close, without touching them. Each one is made of several pieces of stone stacked together, not of a single block. They were cut with precision so that they would fit together and look like continuous trunks. It is the same care as the mosaic, but applied to something simple.\n\nAnd one more thing. This building sits right at the edge of the platform. From its doorways you could see, below, the Ball Court and the Nunnery Quadrangle. It was a place from which to watch the city.\n\nBefore you leave, count the turtles you can see from here. Some have been lost over time. The ones that remain keep walking around the building, as they have for more than a thousand years.\n\nNow walk toward the great palace beside you. Stand in front of its main façade, which faces east."
+    },
+    "retos_observacion": {
+      "hash": "fbe3a0e1cd71ca7d",
+      "texto": [
+        "Count the turtles you see on the molding",
+        "Compare the frieze of small columns with the frieze of the palace next door"
+      ]
+    },
+    "especificaciones": {
+      "hash": "d6b5fb11c7bde5dc",
+      "texto": {
+        "Building": "House of the Turtles",
+        "Date": "around the year nine hundred AD",
+        "Frieze": "small columns",
+        "Molding": "carved turtles, associated with water and creation"
+      }
+    },
+    "faq_mito": {
+      "hash": "9c1b00d70d8d5f51",
+      "texto": {
+        "pregunta": "Why is such a simple building next to the most elaborate palace?",
+        "respuesta": "They are from the same moment. The architects of Uxmal combined styles according to the message of each building."
+      }
+    }
+  }
+}

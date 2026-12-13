@@ -1,0 +1,54 @@
+{
+  "id": "uxm_17_plataforma_agua",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d1e8f444919c7d28",
+      "texto": "The Platform That Drinks the Rain"
+    },
+    "frase_gancho": {
+      "hash": "1153f2910ec1dff8",
+      "texto": "In Uxmal, even a platform of power served to store the rain."
+    },
+    "puente_narrativo": {
+      "hash": "96db7828564d5d3a",
+      "texto": "Now look to the south for the great pyramid of stepped tiers. Climb down from the platform on that side and head toward its base."
+    },
+    "guion_corto": {
+      "hash": "13dc6bc720ffd970",
+      "texto": "You are standing on the great platform of the Governor’s Palace. Look at the ground. Today it is uneven, but in its time it was covered with smooth, sloping stucco. A surface like this, of more than thirty thousand square meters, was also an enormous roof for catching rain. The water ran toward the mouths of cisterns dug into the rock, the chultunes. The INAH explains that between the seventh and tenth centuries, the people of the Puuc built chultunes, ponds, cisterns, channels, and caves to store water. See if you can spot a round opening in the ground, covered over or with a stone on top. In this region it was said that whoever controlled the water controlled the world. This palace controlled everything: the sky, the rain, and the place where it was kept."
+    },
+    "guion_largo": {
+      "hash": "fc2000436f9d87bd",
+      "texto": "You are standing on the great platform of the Governor’s Palace. Step a little away from the building and look at the ground around you.\n\nToday it looks uneven, with loose stones and grass. But imagine this surface in its time. It was covered with a stucco floor, smooth and light-colored, with a slight slope. It gleamed in the sun.\n\nNow think about the size. This platform measures more than thirty thousand square meters. When it rained, that whole surface received water. It was, in practice, an enormous roof for catching the rain.\n\nWhere did that water go? To the cisterns. I already told you that in Uxmal there are no rivers or cenotes. The people dug chultunes into the rock, bottle-shaped cisterns lined inside with stucco. The plazas, courtyards, and platforms were built with slopes that carried the water toward their mouths.\n\nThe INAH explains that, between the seventh and tenth centuries, the people of the Puuc made a complete system. Chultunes, ponds, cisterns, channels to carry the water, and even caves to store it. There were also the aguadas, natural hollows sealed with clay, which the archaeologist José Huchim has studied in the area around Uxmal.\n\nLook around you for a round opening in the ground. Sometimes it is covered with a flat stone, other times with a grate. If you see one, don’t get too close. Imagine the chamber below, dark and cool, filled with rainwater.\n\nThink about what this meant for power. During the dry months, stored water was the difference between life and death. Whoever controlled the great cisterns controlled something more valuable than gold.\n\nThat is why the phrase the INAH uses sums up this city so well: in the Puuc, whoever controlled the water controlled the world.\n\nNow put together all the pieces you have seen on this platform. The palace faces Venus, the star that announced the rains. Its facade is full of faces of Chaac, the god of rain. Above the doorway is the king, who bears the name of that god. And beneath his feet, the platform gathered the rain and kept it.\n\nAll in one place. The sky that announces, the god who gives, the king who intercedes, and the stone that keeps. It is a very complete idea of power.\n\nToday, archaeologists continue to study this platform with new technology. With the INAH program to improve archaeological sites, laser scanners and drones were used to make three-dimensional models of Uxmal. Those models help us understand how the water flowed and how the buildings are cared for.\n\nBefore you go, turn toward the palace one more time. Imagine it under a summer storm. The water streaming down the facades, running over the stucco, disappearing into the mouths of the cisterns. And the next day, sun again. Year after year, for centuries.\n\nNow look to the south for the great pyramid of stepped tiers. Climb down from the platform on that side and head toward its base."
+    },
+    "retos_observacion": {
+      "hash": "77606383dfd1775d",
+      "texto": [
+        "Look for a round opening in the platform’s ground",
+        "Notice which way the slope of the ground runs",
+        "Imagine where the water from the facades flowed down"
+      ]
+    },
+    "especificaciones": {
+      "hash": "d6dadf3e6f2a76cf",
+      "texto": {
+        "Surface of the great platform": "more than thirty thousand square meters",
+        "Water system": "chultunes, ponds, cisterns, channels, caves, and aguadas",
+        "Era": "seventh to tenth centuries AD",
+        "Recent study": "laser scanning and drones from the INAH"
+      }
+    },
+    "faq_mito": {
+      "hash": "1b757893ffb99c84",
+      "texto": {
+        "pregunta": "Was there really no water in Uxmal?",
+        "respuesta": "Myth: There was no water in Uxmal. Reality: There was rainwater, plenty of it in summer. What there was not was permanent water in rivers or cenotes, so it had to be stored."
+      }
+    }
+  }
+}

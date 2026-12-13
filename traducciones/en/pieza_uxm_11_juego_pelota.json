@@ -1,0 +1,54 @@
+{
+  "id": "uxm_11_juego_pelota",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "5ab808efab4c8515",
+      "texto": "The Ball Court of Lord Chaak"
+    },
+    "frase_gancho": {
+      "hash": "4d2354cad29eb005",
+      "texto": "A narrow court, two stone rings, and a game in which far more than a match was at stake."
+    },
+    "puente_narrativo": {
+      "hash": "16612ba89fb45afd",
+      "texto": "Now look for the staircase that climbs to the great platform, to the south. On the way up, I’ll tell you what you’re stepping on."
+    },
+    "guion_corto": {
+      "hash": "15b8eb8ec62d74c3",
+      "texto": "You are at the Ball Court of Uxmal. Two long, parallel buildings enclose a court about thirty-four meters long and ten wide. Look at the walls: halfway up, on each side, a stone ring juts out. Players had to strike a solid rubber ball with their hips, elbows, or knees, never with their hands. Passing it through the ring was extremely difficult. The game was a ritual: it had to do with the stars, fertility, and the power of rulers. The rings bear inscriptions. According to the most widely cited reading, the court was dedicated in the year nine hundred one, in the time of Lord Chaak. Compare it with the one at Chichén Itzá: that one is enormous; this one is intimate, almost meant for just a few."
+    },
+    "guion_largo": {
+      "hash": "b4d8f086260fb7bf",
+      "texto": "You are at the Ball Court of Uxmal. Stand at one end of the court so you can see it along its full length.\n\nTwo long, parallel buildings enclose it, running north to south. Between them lies a corridor about thirty-four meters long and ten wide. That was the court.\n\nLook at the side walls. First there is a sloping bench, which made the ball bounce back. Above it, the wall rises straight up. And halfway up, at the center of each side, a stone ring with a hole juts out.\n\nNow imagine the game. A solid rubber ball, the size of a head, as heavy as a small stone. Players could not touch it with their hands or their feet. They struck it with their hips, elbows, or knees, protected by thick belts of leather and wood. The goal was to keep it in motion and, if possible, pass it through the ring. That rarely happened. When it did, the match could end at once.\n\nBefore entering the court, the players got ready. They gathered with their gear, made offerings, and prayed. The side buildings had rooms that could have served for this.\n\nThis game was not just sport. It was a ritual. It was tied to the movement of the sun and the stars. Also to the struggle between light and darkness, and to the fertility of the earth. For a ruler, organizing it was a way of showing his power. And it is no coincidence that this court sits right between the great courtyard of the Nunnery Quadrangle and the Governor’s Palace.\n\nThe rings have inscriptions. According to the most widely cited reading, the court was dedicated in the year nine hundred one. It was during the reign of Lord Chaak. It is another of his works. In the same period, carved serpents were added to the buildings of the court.\n\nIf you have already been to Chichén Itzá, compare. There stands the largest court in Mesoamerica, with enormous walls and reliefs of beheaded players. This one is small, almost intimate. Here the audience was small, probably the people close to power. Two contemporary cities, two ways of living the same ritual.\n\nNotice also the shape of the court. It is shaped like the letter I, with the ends a little wider, although here it is barely noticeable. In many Maya cities, the court was conceived as a crack in the earth, an entrance to the underworld. To play was, in some way, to descend to the world of the dead and return.\n\nOne more detail. The rings you see today may be replicas. Many original pieces from Maya sites are kept safe to protect them from the weather. If you like, ask at the entrance or at the museum.\n\nBefore you go, try a simple exercise. Look at the height of the ring and work out how many times you would have to strike a heavy ball with your hip to get it up there. You will understand why the best players were important figures.\n\nNow look for the staircase that climbs to the great platform, to the south. On the way up, I’ll tell you what you’re stepping on."
+    },
+    "retos_observacion": {
+      "hash": "a95a8f56770ae379",
+      "texto": [
+        "Find the two rings and compare their height with your own",
+        "Observe the sloping bench at the foot of the walls",
+        "Look for remains of carved serpents on the side buildings"
+      ]
+    },
+    "especificaciones": {
+      "hash": "d056e14cb0529cff",
+      "texto": {
+        "Court": "about thirty-four by ten meters",
+        "Buildings": "two, parallel, running north to south",
+        "Rings": "stone, with inscriptions",
+        "Dedication": "around the year nine hundred one, in the time of Lord Chaak"
+      }
+    },
+    "faq_mito": {
+      "hash": "69fd45b030bda006",
+      "texto": {
+        "pregunta": "Did they sacrifice the losing team?",
+        "respuesta": "Myth: The losing team was always sacrificed. Reality: In some places there were sacrifices linked to the game, but it is not known that this was the rule, and at Uxmal there is no evidence of it."
+      }
+    }
+  }
+}

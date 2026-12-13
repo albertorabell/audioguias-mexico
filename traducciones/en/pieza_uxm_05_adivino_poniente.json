@@ -1,0 +1,54 @@
+{
+  "id": "uxm_05_adivino_poniente",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "adc35ef6cd9e49f8",
+      "texto": "The Magician: The Monster’s Mouth and the Queen of Uxmal"
+    },
+    "frase_gancho": {
+      "hash": "1192b928dcbc06ad",
+      "texto": "Entering through the mouth of a stone monster: the temple that came from the south."
+    },
+    "puente_narrativo": {
+      "hash": "7a9d4c2bddc4a32a",
+      "texto": "Now continue north, along the foot of the pyramid. A few steps away is a small courtyard surrounded by rooms: the Quadrangle of the Birds."
+    },
+    "guion_corto": {
+      "hash": "8de37f309d255707",
+      "texto": "You are standing in front of the west face of the Pyramid of the Magician. It looks like a different building, doesn’t it? Above, at the top of the stairway, is a facade covered in reliefs. All of it forms the face of a sacred being, and the doorway is its open mouth. This is the Chenes style, which comes from the lands of Campeche, to the south. Entering through that doorway meant entering the interior of the sacred mountain. Now lower your gaze to almost ground level. There stands the oldest temple of the pyramid that can be seen. From its facade came a famous sculpture: a human face emerging from the jaws of a serpent. It is called the Queen of Uxmal, although it probably represents a young man. Today it is in the Maya Hall of the National Museum of Anthropology, in Mexico City."
+    },
+    "guion_largo": {
+      "hash": "75d6d4ba64f6725d",
+      "texto": "You are standing in front of the west face of the Pyramid of the Magician. Find a spot where you can see the upper part of the stairway clearly.\n\nIf you come from the other side, the change is enormous. The east face is restrained. This one, by contrast, rises toward a temple covered in reliefs from top to bottom.\n\nLook at the facade of that temple. It is not a wall with decorations. All of it is a face. Above, the eyes. At the sides, the cheeks and the ears. And in the center, the doorway, which is the open mouth of the creature, with fangs all around it. For the Maya, a pyramid was a sacred mountain and a temple on its summit was a cave. Entering through that doorway meant entering the womb of the earth.\n\nThis way of building is not typical of Uxmal. It comes from the south, from a region of Campeche called Chenes, where facades shaped like monsters are the norm. Here they adopted it for one of the most important temples in the city. It is proof that Uxmal watched and copied what was being done in other regions.\n\nAt the sides of the stairway, notice the stacked faces of Chaac. They climb alongside whoever climbs, like guardians.\n\nNow remember the trick I told you about on the other side. When builders raised a new temple over an old one, they sometimes did not cover it completely. That is why here you can see, in a single face, parts from different periods.\n\nLower your gaze to almost ground level. There, at the base, is another temple, an older one. Archaeologists call it Temple One. It is one of the earliest visible stages of the pyramid.\n\nAbove the central doorway of that temple there was a sculpture that is now famous all over the world. It is a human face peering out from the open jaws of a serpent. The face is marked with scarification, decorative scars that the Maya made on purpose.\n\nThis piece was christened the Queen of Uxmal. The name is modern, and probably mistaken. The National Museum of Anthropology itself explains that it represents a young man, an initiate, emerging from the mouth of a serpent deity. To emerge from that mouth was to be reborn, to pass from one state to another.\n\nIf you travel to Mexico City, you can see it. It is in the Maya Hall of the National Museum of Anthropology. And if you have that museum’s guide on Xolotli, we tell its story there too. In Mérida, in the Cantón Palace Regional Museum, there is another similar piece, less detailed.\n\nLook once more at the mouth of the facade above and the mouth of the serpent below. They are the same idea repeated at two sizes. Entering through a sacred mouth and coming out transformed.\n\nBefore you go, turn to the west, behind you. The sun sets on that side. Some studies propose that this face looks toward the summer solstice sunset. If you come in June in the afternoon, the light falls straight onto the stairway.\n\nNow walk north, along the foot of the pyramid. A few steps away is a small courtyard surrounded by rooms. It is the Quadrangle of the Birds."
+    },
+    "retos_observacion": {
+      "hash": "3a759c566e509b27",
+      "texto": [
+        "Find the eyes and the mouth of the great stone face",
+        "Follow with your eyes the row of faces of Chaac beside the stairway",
+        "Look below for the oldest temple, almost at ground level"
+      ]
+    },
+    "especificaciones": {
+      "hash": "67222a001561441d",
+      "texto": {
+        "Side": "west",
+        "Upper temple": "facade in the shape of a monster’s mouth, Chenes style",
+        "Lower temple": "Temple One, where the Queen of Uxmal comes from",
+        "Queen of Uxmal": "Late Classic, six hundred to nine hundred AD, today in the National Museum of Anthropology"
+      }
+    },
+    "faq_mito": {
+      "hash": "3dd99a6711cfc94f",
+      "texto": {
+        "pregunta": "Is the Queen of Uxmal a queen?",
+        "respuesta": "The name is modern. The National Museum of Anthropology describes her as a young initiate emerging from a serpent deity."
+      }
+    }
+  }
+}

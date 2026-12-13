@@ -1,0 +1,54 @@
+{
+  "id": "uxm_07_monjas_norte",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "667102042d59b814",
+      "texto": "The Nunnery: the Courtyard and the North Building"
+    },
+    "frase_gancho": {
+      "hash": "30b9a2ab5b37dfeb",
+      "texto": "Four palaces at four heights: the tallest looked down on all the others."
+    },
+    "puente_narrativo": {
+      "hash": "c0e5bfba96a19a03",
+      "texto": "Now turn to your left, to the west side of the courtyard. There, two stone serpents run along the entire length of a building."
+    },
+    "guion_corto": {
+      "hash": "bf9d7244f7d1cd6f",
+      "texto": "You are in the courtyard of the Nunnery Quadrangle. Four buildings enclose it, and no two stand at the same height. The north building, in front of you if you look that way, is the tallest. It rises on a platform seven meters high, with a staircase thirty meters wide. The south building is the lowest. That difference is no accident: it marks a hierarchy. The name Nunnery was given by the Spaniards, who imagined a convent here. In reality it was a complex of power, built in the time of Lord Chaak. On the frieze of the North Building, look for small carved houses with their palm roofs. They are the common houses of the Maya, set in stone upon the palace. And on the corners, rows of Chaak faces."
+    },
+    "guion_largo": {
+      "hash": "294fa7eb6ac9caa0",
+      "texto": "You are in the courtyard of the Nunnery Quadrangle. Stand in the center, if you can, and turn slowly. You will see four buildings enclosing an enormous courtyard, almost one hundred meters on each side.\n\nFirst, notice something that is not obvious at a glance. None of the four buildings stands at the same height. The south building, where you will exit, is the lowest. The east and west buildings fall in between. And the north building is the tallest of all. It rises on a platform of about seven meters, with a staircase thirty meters wide.\n\nFor the Maya, the north was associated with the heights, with the sky, and with the ancestors. Whoever climbed to that building also rose in rank. Many archaeologists see in this courtyard a map of the world made of buildings, with each side in its proper place.\n\nNow, the name. The Spaniards who arrived in the sixteenth century saw so many small rooms around a courtyard that they thought of a convent. That is why they called it the Nunnery. It is a mistaken name, but it stuck. What you have before you was a complex for government and ceremonies, built in the time of Lord Chaak. An inscription on the staircase of the North Building gives a date in the year nine hundred nine.\n\nLook at the North Building. It is more than eighty meters long and has twenty-two rooms in two rows. Now raise your eyes to the frieze. Look for figures that resemble little houses, with straight walls and a high, pointed roof. They are the palm houses that can still be seen in the villages of Yucatán. They were carved in stone, above the palace doorways.\n\nWhy would a palace carry simple houses on its facade? One idea is that it recalled the origin: the everyday Maya house, transformed into a temple. Another is that each doorway was the entrance to a sacred house. Both ideas may be true at the same time.\n\nNow look at the corners of the building. There are the faces of Chaak again, stacked one upon another, with their noses projecting outward. You already know why: in this city, rain was the foremost concern.\n\nAt the ends of the North Building, scholars have also recognized some different faces. They have large rings around the eyes. They recall Tláloc, the rain god of central Mexico. The INAH proposes that around the year eight hundred seventy-four, people connected with Chichén Itzá arrived at Uxmal. These people would have brought some of those images. It is a subject still under debate. What is clear is that Uxmal did not live in isolation.\n\nOne last detail. In front of the staircase of the North Building there are remains of a small, older temple, which was left to one side when the palace was built. It is another clue that this courtyard was put together in stages.\n\nBefore moving on, imagine the courtyard full of people. Musicians, dignitaries with feathers, the lord at the top of the staircase. From the North Building, anyone who spoke could be seen and heard throughout the courtyard. It was a stage of power.\n\nNow turn to your left, to the west side of the courtyard. There, two stone serpents run along the entire length of a building."
+    },
+    "retos_observacion": {
+      "hash": "b9ba17b241b9cb42",
+      "texto": [
+        "Compare the height of the four buildings and order them from tallest to lowest",
+        "On the frieze of the North Building, look for the little houses with palm roofs",
+        "Look at the ends for faces with rings around the eyes"
+      ]
+    },
+    "especificaciones": {
+      "hash": "231814aa07f6b610",
+      "texto": {
+        "Complex": "four buildings on an artificial platform, at different heights",
+        "North Building": "more than eighty meters long, twenty-two rooms in two rows",
+        "North platform": "about seven meters high, staircase thirty meters wide",
+        "Date on the north staircase": "nine hundred nine AD"
+      }
+    },
+    "faq_mito": {
+      "hash": "52faca503394ce40",
+      "texto": {
+        "pregunta": "Did nuns or priestesses live here?",
+        "respuesta": "No. The name was given by the Spaniards. It was a complex for government and ceremonies from the time of Lord Chaak."
+      }
+    }
+  }
+}

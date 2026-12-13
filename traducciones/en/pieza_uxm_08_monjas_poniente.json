@@ -1,0 +1,54 @@
+{
+  "id": "uxm_08_monjas_poniente",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1d49943c60bfc07c",
+      "texto": "The Nunnery: The Serpents of the West Building"
+    },
+    "frase_gancho": {
+      "hash": "58f84563fdcd1fda",
+      "texto": "Two feathered serpents wind along an entire building, and one of them has a human face between its jaws."
+    },
+    "puente_narrativo": {
+      "hash": "005e3c3cd045e0af",
+      "texto": "Cross the courtyard to the east side. The building opposite bears a painted date that we know almost to the day."
+    },
+    "guion_corto": {
+      "hash": "9297d0012b8dc66b",
+      "texto": "You are standing in front of the West Building of the Nunnery. It is about fifty-four meters long and has seven pairs of rooms. Raise your eyes to the frieze. You will see two great feathered serpents coiling along the whole facade. Their bodies cross over a lattice, as if they were swimming. Look for one of the heads: between its jaws, a human face appears. In the center, above the main doorway, a figure sits beneath a small roof. Feathered serpents are associated with the sky and with rulers. In eighteen forty-two, the draftsman Frederick Catherwood copied this frieze in great detail. His drawings are still useful for knowing how it looked before the restorations."
+    },
+    "guion_largo": {
+      "hash": "83b1a7e965543afe",
+      "texto": "You are standing in front of the West Building of the Nunnery Quadrangle. Step back a little into the courtyard so you can see the entire facade.\n\nIt is the longer of the two side buildings. It measures about fifty-four meters and has seven pairs of rooms, one behind the other. The doorways below are plain. You already know the rule: down below, silence.\n\nNow raise your eyes to the frieze. Up above, all the noise.\n\nThe first thing you will see is a lattice background, like a cloth woven in stone. Across that background run two enormous serpents. Their bodies are thick and covered in feathers. They coil and cross along the whole facade, from one end to the other.\n\nFollow the body of one of them to its head. Its jaws are open. And between the jaws, a human face appears. It is the same idea you saw in the Queen of Uxmal, at the base of the Soothsayer. A human being emerges from the mouth of a sacred serpent.\n\nFeathered serpents are linked with the sky, with the wind that brings the rain, and with the power of rulers. In central Mexico it was called Quetzalcóatl, and at Chichén Itzá, Kukulcán. Here we see it in a version of its own, blended with the lattice work of the Puuc style. If you have already been to Chichén, compare: there the serpents descend the stairways; here they run along the length of a palace.\n\nNow look for the center of the facade, above the main doorway. There is a seated human figure beneath a kind of little roof. It probably represents a lord or an ancestor, sheltered by a canopy.\n\nThere are more figures on the frieze. Some are naked or bound, and scholars have interpreted them as captives. Others are faces of Chaac stacked in columns, like towers. The more you look, the more appears. Take a minute just to look.\n\nNow, a story about how we know what was once here. In eighteen forty, the writer John Lloyd Stephens and the English draftsman Frederick Catherwood arrived at Uxmal. They returned two years later to stay longer. Catherwood set himself up in front of these buildings with a camera lucida, a device with a prism that helped him trace what he saw. He drew the facades with a level of detail unusual for his time.\n\nIn eighteen forty-four he published in London a book of engravings with those views. Thanks to them, archaeologists can tell which parts of this frieze were in place and which fell later. Part of what you see today was restored with the help of those drawings.\n\nThink about that. One man with a pencil, almost two hundred years ago, sitting under this very same sun. His work still helps to care for the building.\n\nBefore you go, count the turns of the serpents. It is not easy, because they get lost among the lattice. That sense that everything is moving is exactly what the sculptors were after.\n\nNow cross the courtyard to the east side. The building opposite bears a date that we know almost to the day."
+    },
+    "retos_observacion": {
+      "hash": "dd53e708bfd6d8c5",
+      "texto": [
+        "Follow the body of a serpent from one end of the facade to the other",
+        "Find the human face between the jaws",
+        "Look for the seated figure above the central doorway"
+      ]
+    },
+    "especificaciones": {
+      "hash": "cb434fe5f5897c5b",
+      "texto": {
+        "West Building": "about fifty-four meters long",
+        "Rooms": "seven pairs",
+        "Frieze": "two feathered serpents over a lattice, a seated figure beneath a canopy",
+        "Drawn by": "Frederick Catherwood, eighteen forty-two, published in eighteen forty-four"
+      }
+    },
+    "faq_mito": {
+      "hash": "5b5ed6504e27680e",
+      "texto": {
+        "pregunta": "Is everything I see original?",
+        "respuesta": "Much of it, yes, but the frieze was restored in the twentieth century, partly with the help of Catherwood’s drawings."
+      }
+    }
+  }
+}

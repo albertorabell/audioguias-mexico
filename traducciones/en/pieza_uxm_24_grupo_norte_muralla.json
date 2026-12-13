@@ -1,0 +1,53 @@
+{
+  "id": "uxm_24_grupo_norte_muralla",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1ef4d08f3866f562",
+      "texto": "The North Group and the Wall"
+    },
+    "frase_gancho": {
+      "hash": "6cfbd2036390b5a4",
+      "texto": "The oldest roots of Uxmal, and a wall that says the city was afraid."
+    },
+    "puente_narrativo": {
+      "hash": "b10b5547990de582",
+      "texto": "As you walk toward the exit, let me tell you about the white road that linked Uxmal with another city."
+    },
+    "guion_corto": {
+      "hash": "ee7c13f58d08dfd4",
+      "texto": "You are near the North Group, north of the Nunnery Quadrangle. It is one of the oldest complexes in Uxmal. The INAH sees in it, as in the Great Pyramid, the mark of the Petén, where the first monumental ideas came from. In one of its buildings, the builders used long slabs laid in a single direction. It is a rare technique in the region, typical of an early period. Now look for the remains of a low wall. Uxmal had a wall that surrounded its center. Stephens and Catherwood already drew it in the nineteenth century. A city does not build walls unless it is afraid. At the end of its splendor, in the tenth century, northern Yucatán was living through times of tension and war."
+    },
+    "guion_largo": {
+      "hash": "62f36d219f18b0a4",
+      "texto": "You are near the North Group, north of the Nunnery Quadrangle. If the path does not let you get closer, look at it from the nearest point.\n\nThis is one of the oldest complexes in Uxmal. The INAH explains that here, just as in the Great Pyramid, you can see the mark of the Petén. It is the region of Guatemala where the great Maya cities were born. The first monumental buildings of Uxmal were raised following that tradition, around the years four hundred to six hundred.\n\nOne of its details delights archaeologists. In a building with tandem rooms, one behind the other, the south range is made with long slabs, stacked in a single direction. It is an uncommon technique in the region. The INAH thinks it was used in Early Classic buildings, long before the Puuc style you have seen today. If you can make out the walls, look for stones that are longer and flatter than usual.\n\nNow, the wall.\n\nLook around you for the remains of a low stone wall running across the ground. Uxmal had a wall that surrounded its ceremonial center. It was not as tall as the walls of European cities, but it enclosed the sacred and governing space.\n\nWhen Stephens and Catherwood visited Uxmal in the nineteenth century, the vegetation had just been burned to plant corn. That allowed them to see and draw remains of that wall on their plan. According to their map, it ran from in front of the Adivino to the House of the Old Woman, to the south.\n\nNow think about what it means. A city does not build a wall unless it is afraid. For centuries, Uxmal did not need one. But at the end of its splendor, in the tenth century, northern Yucatán was living through times of tension. Cities competed for land, for water, and for trade routes. There were wars.\n\nThe INAH even proposes that around the year eight hundred seventy-four there was an intervention by Chichén Itzá in Uxmal. Other researchers think the two cities were allies. The wall tells us, at the very least, that the danger was real.\n\nWhat we know is that, after the year nine hundred, Uxmal began a slow decline. The population fell. Great palaces were no longer built. But the city did not vanish all at once. In the South Building of the Nunnery you saw that people lived here until the twelfth century.\n\nThere is one image that sums it all up. Inside the wall, the finest palaces of the Maya world. Outside, the common city, the cornfields, the cisterns, the jungle. And between the two, a wall that tried to protect what had been built.\n\nBefore you leave, look to the south. From here you can see much of what you have walked through: the Adivino, the Nunnery, the great platform. All of that was on the inside.\n\nAs you walk toward the exit, let me tell you about the white road that linked Uxmal with another city."
+    },
+    "retos_observacion": {
+      "hash": "8a2a361085b275c9",
+      "texto": [
+        "Look for the remains of a low wall running across the ground",
+        "If you can see the walls of the North Group, look for slabs longer than usual"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6df1507dfff5b929",
+      "texto": {
+        "North Group": "one of the oldest complexes, with a Petén tradition",
+        "Technique": "long slabs in a single direction, from the Early Classic",
+        "Wall": "surrounded the center, from in front of the Adivino to the House of the Old Woman",
+        "Context": "tensions in northern Yucatán in the tenth century"
+      }
+    },
+    "faq_mito": {
+      "hash": "24b8fd11f798e138",
+      "texto": {
+        "pregunta": "Was Uxmal destroyed in a war?",
+        "respuesta": "Myth: Uxmal was destroyed in a war. Reality: There is no evidence of destruction. There were tensions and a wall, and after the year nine hundred a slow decline."
+      }
+    }
+  }
+}

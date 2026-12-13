@@ -1,0 +1,54 @@
+{
+  "id": "uxm_23_grupo_cementerio",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d834e18f48c81917",
+      "texto": "The Cemetery Group"
+    },
+    "frase_gancho": {
+      "hash": "9286fe62d2d650a0",
+      "texto": "Skulls and crossed bones carved in stone, in a plaza where no one was buried."
+    },
+    "puente_narrativo": {
+      "hash": "8852110f44cabfcf",
+      "texto": "Keep heading north. On your right will be the Nunnery; ahead, the North Group and what remains of the wall."
+    },
+    "guion_corto": {
+      "hash": "f076abe51d9d7bbe",
+      "texto": "You are at the Cemetery Group, on the western side of the city. It is a courtyard with buildings on all four sides. The most striking feature is in the center: four low platforms with reliefs of skulls wearing headdresses, crossed bones, and hieroglyphs. Because of this, visitors named it The Cemetery, although it is not known to have been a burial place. In Maya art, skulls and bones are linked to death. But also to ancestors and to the underworld, from which life is reborn. The INAH dates this complex to between the years six hundred seventy and seven hundred seventy, in the early Puuc period. Notice the style: it is older than the Nunnery. Look closely at the skulls, without touching."
+    },
+    "guion_largo": {
+      "hash": "2defc05a94a0e949",
+      "texto": "You are at the Cemetery Group, on the western side of the city, a little apart from the center. Come into the courtyard and look in the middle for some low platforms.\n\nThis complex is a quadrangle, a courtyard with buildings on all four sides. Some are badly ruined. But what is worth seeing is on the courtyard floor.\n\nThere are four small, low platforms, like stone benches. Look at them closely, without climbing on them or touching them. They are carved with reliefs. You will see skulls in profile, some with headdresses on their heads. Crossed bones, in the shape of an X. And hieroglyphs, signs of Maya writing.\n\nBecause of these images, visitors gave it the name The Cemetery. But it is not known to have been a burial place. The name is modern, like almost all the names in Uxmal.\n\nSo what do those skulls and bones mean?\n\nIn Maya art, death was not only an ending. Skulls and bones are linked to the underworld, the world below, where the ancestors live. And from the underworld, according to Maya mythology, life is reborn. The maize god (corn god) dies and is born again from the earth. Seeds are buried and they sprout.\n\nFor that reason, a platform with skulls could serve to remember the ancestors. It could also be used for ceremonies or to show the power of a lineage. Some scholars also link it to war and to captives. The inscriptions on these platforms might clarify it, but they have not yet been fully read.\n\nNow notice the period. The INAH dates this complex to between the years six hundred seventy and seven hundred seventy. It is early Puuc, from the same period as the Dovecote. Look at the stones of the buildings: they are rougher than those of the palace. You can already recognize it.\n\nIf you are from Mexico, it may remind you of something. At the Templo Mayor in Mexico City there is a wall with hundreds of carved skulls, the Tzompantli. It belongs to another culture and another era, several centuries later. But it shows that in Mesoamerica the image of the skull carried enormous religious weight. It was not something macabre, as we see it today. It was sacred.\n\nAnd there is an even closer connection. In Mexico, every November, the Days of the Dead are celebrated, with sugar and paper skulls. It is a tradition blended with centuries of history, not a direct copy of this. But it is hard not to think of it here.\n\nNow look at the buildings around the courtyard. They are more ruined than those in the center, partly because they were restored less. But if you look closely, you will see remains of walls made of thicker, less polished stone. They are clues to a period before the great splendor, as at the Dovecote.\n\nBefore you leave, find a skull with a headdress on one of the platforms. Imagine who it was. Perhaps a famous ancestor, perhaps a defeated enemy. One thousand three hundred years later, it is still looking back at you.\n\nKeep heading north. On your right will be the Nunnery; ahead, the North Group and what remains of the wall."
+    },
+    "retos_observacion": {
+      "hash": "49cdf246be92ddf5",
+      "texto": [
+        "Find a skull with a headdress on the platforms",
+        "Look for the crossed bones",
+        "See if you can spot a hieroglyph"
+      ]
+    },
+    "especificaciones": {
+      "hash": "3086673ff52f0759",
+      "texto": {
+        "Complex": "quadrangle with buildings on all four sides",
+        "Courtyard": "four platforms with reliefs of skulls with headdresses, crossed bones, and hieroglyphs",
+        "Date": "six hundred seventy to seven hundred seventy AD",
+        "Style": "early Puuc"
+      }
+    },
+    "faq_mito": {
+      "hash": "eeae6eb09673bfce",
+      "texto": {
+        "pregunta": "Did they bury the dead here?",
+        "respuesta": "Myth: They buried the dead here. Reality: It is not known to have been a cemetery. The name is modern and comes from the skulls and bones carved on the platforms."
+      }
+    }
+  }
+}

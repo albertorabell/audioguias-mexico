@@ -1,0 +1,53 @@
+{
+  "id": "uxm_02_museo_sitio",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "f10dfce34a7a208d",
+      "texto": "The Site Museum"
+    },
+    "frase_gancho": {
+      "hash": "5ef8e50e1846150c",
+      "texto": "Before the ruins, a hall that explains how rainwater was stored and which sculptors worked here."
+    },
+    "puente_narrativo": {
+      "hash": "a8a782955807e93a",
+      "texto": "When you leave the museum, take the path toward the great rounded pyramid. Along the way, I’ll teach you how to read a Puuc façade."
+    },
+    "guion_corto": {
+      "hash": "9edcf2ed26fb4af8",
+      "texto": "You are at the Uxmal Site Museum, next to the entrance. It is small and takes about fifteen minutes to walk through. It is worth it for two reasons. The first is water: here you learn how the cisterns, ponds, channels, and drains worked that kept the city alive. The second is sculpture. Up close, you will see Puuc-style pieces that outside can only be seen high up: faces, glyphs, and figures from the period of greatest splendor. Notice the detail of the carving. Each stone was carved separately and then fitted into the wall. Do you want to see the most famous stelae of Uxmal? Save your energy for the end. The new Puuc Museum, in Kabah, is about twenty minutes away."
+    },
+    "guion_largo": {
+      "hash": "cede165cc972c103",
+      "texto": "You are at the Uxmal Site Museum, beside the entrance. It is a small hall, and if you are short on time or the heat is getting to you, you can leave it for the end. But if you go in now, you will come out with two keys to understanding the city.\n\nThe first key is water. At the previous stop I told you that there are no rivers or cenotes here. In the museum you can see how they solved the problem. There are explanations of the cisterns dug into the rock, the chultunes, and of the tanks, channels, and drains. Notice how the mouth of a chultún was built and how the floors were leveled to direct rainwater. When you step out onto the plazas, you will see those slopes in the ground.\n\nThe second key is sculpture. Out there, almost everything carved is high up on the façades, several meters away. Here you have it at eye level. There are faces, figures, pieces from the friezes, and examples of writing. It is the best chance of the day to see the work of the Puuc sculptors up close.\n\nNotice one thing. Many of these pieces are not a complete sculpture. They are fragments of a mosaic. In the Puuc style, façades were assembled from thousands of stones carved one by one. Some formed an eye, others an eyebrow, others a piece of a nose. Then they were fitted into the wall like the pieces of an enormous jigsaw puzzle. When you stand in front of the Governor’s Palace, remember what you saw here.\n\nThe museum also displays stelae, large flat stones that rulers had carved to commemorate dates and ceremonies. In Uxmal, several are related to Chaac, the god of rain, and to a ruler who took his name. You will meet him soon, because he had almost everything you are going to see built.\n\nA practical note. The two most famous stelae of Uxmal are number fourteen and number eighteen. Number fourteen shows the portrait of that ruler. Number eighteen was found in two thousand twenty-two and is carved on both sides. In July of two thousand twenty-six, the new Puuc Archaeological Museum opened in Kabah. It was conceived to display them together with pieces from across the region. Kabah is about twenty minutes to the south. If you can, continue there when you leave.\n\nBefore you leave, look for a display case with a mosaic piece and try to guess which part of a face it belonged to. An eye? A fang? A piece of Chaac’s nose? It is the same exercise you will do outside, but here up close.\n\nOne last thing. This museum is small, and the great hall of the region is now in Kabah. Think of this visit as an introduction: here you learn how to look, and during the rest of the tour you put it to the test.\n\nInside the hall, flash is not allowed. Nor is bringing in food.\n\nWhen you finish, head out to the path. You will walk a few minutes toward the Pyramid of the Magician. Along the way, I’ll teach you how to read a Puuc façade, so that each building can tell you its age."
+    },
+    "retos_observacion": {
+      "hash": "bccf8a71c7fc2188",
+      "texto": [
+        "Find a piece that was once part of a face of Chaac and try to imagine where it went in the wall",
+        "Find in the hall how the mouth of a chultún was built"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9ec865ea742d725e",
+      "texto": {
+        "Hall": "Uxmal Site Museum, next to the entrance",
+        "Topics": "rainwater harvesting and Puuc sculpture",
+        "Suggested time": "fifteen minutes",
+        "Rule": "no flash and no food"
+      }
+    },
+    "faq_mito": {
+      "hash": "e75906471c765c45",
+      "texto": {
+        "pregunta": "Is admission to the museum paid separately?",
+        "respuesta": "Sources disagree. Most commonly it is included in the site ticket, but confirm at the ticket office."
+      }
+    }
+  }
+}

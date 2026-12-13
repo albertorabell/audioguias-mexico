@@ -1,0 +1,53 @@
+{
+  "id": "uxm_00_vistazo",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c79028d1c0d79b9c",
+      "texto": "Uxmal at a Glance"
+    },
+    "frase_gancho": {
+      "hash": "15756e9cf982f872",
+      "texto": "A city built to ask the sky for rain: here is what you will see and in what order."
+    },
+    "puente_narrativo": {
+      "hash": "c4f5e206bb5180be",
+      "texto": "Before you step into the buildings, it is worth understanding the problem this city had to solve every single day."
+    },
+    "guion_corto": {
+      "hash": "27d726b39fa76b1e",
+      "texto": "Welcome to Uxmal. Before we begin, let me put a map in your head. Ahead of you, the first great mass you will see is the Pyramid of the Magician. Behind it stands the Nunnery Quadrangle, four palaces around a courtyard. To the south, a great platform rises with the Governor’s Palace, and beyond it, the Great Pyramid and the Dovecote. There is almost no shade in the plazas. Drink some water before you go on. The Magician is not to be climbed. If you have one hour, follow the route Uxmal in One Hour. If you have two, The Essentials of Uxmal. If you arrived early and feel eager, take the complete tour. When you are ready, play the next stop."
+    },
+    "guion_largo": {
+      "hash": "62b0a4be787a3ab3",
+      "texto": "Welcome to Uxmal. Before you take your first step, let me put a map in your head, because this city is easier to understand if you know where you are going.\n\nWhat you are about to walk through is the center of a Maya capital. At its height, between twenty-five and thirty thousand people lived here and in the surrounding area. It was the most powerful city in a region of low hills that the Maya call Puuc.\n\nThe first thing you will see as you enter is a pyramid with rounded corners, taller than a ten-story building. It is the Pyramid of the Magician. We will devote two stops to it, one on each side, because its two faces look like they belong to different buildings.\n\nBehind the Magician is the Nunnery Quadrangle. It is made up of four palaces around a courtyard, each one at a different height. You will walk through it building by building, and you will leave through an arch toward the Ball Court.\n\nThen you will climb a huge platform, built by hand. On top stands the Governor’s Palace, which many archaeologists consider the most elegant building in all of ancient America. It is turned at an angle on purpose, and I will tell you where it faces.\n\nTo the south is the Great Pyramid and, next to it, the Dovecote, with its roof comb of triangles. Behind it, in two thousand twenty-three, a new area was opened, where a stone carved on both sides appeared. On the way back to the exit you will pass the Cemetery Group and the wall. There, too, begins an ancient road to the city of Kabah.\n\nNow, a key for the entire visit. Look closely at the facades. You will see a face repeated hundreds of times, with a long, curved nose. It is Chaac, the god of rain. Soon I will tell you why this city needed him so much.\n\nAnother clue. Uxmal is not a name that archaeologists invented. It is ancient, although no one knows for certain what it means. People in the region translate it as thrice built. The inscriptions of the period offer another clue: a place called K'ahk'nal, which could mean place of fire. Many believe that this is what the city was called in its time of glory.\n\nA few simple rules. The Pyramid of the Magician is not to be climbed. Respect the ropes and do not sit on the reliefs. The plazas have almost no shade, and after eleven o’clock the heat bears down. Drink water now and look for the trees when you can.\n\nYou will see iguanas sunning themselves on the stones. They are part of the landscape. Leave them in peace.\n\nAbout time. If you have one hour, follow the route Uxmal in One Hour. If you have two, The Essentials of Uxmal. If you arrived early and want to see everything, take the complete tour, which runs over three hours.\n\nOne last piece of advice. This city was not built in a single moment. There are buildings from before the year six hundred and others from after nine hundred. You will learn to tell them apart by the shape of their facades. When you finish, you will be able to look at any ruin in this region and say, more or less, what period it comes from.\n\nWhen you are ready, play the next stop. We begin with the problem this city had to solve every day: water."
+    },
+    "retos_observacion": {
+      "hash": "2e2c3d6a5273fb97",
+      "texto": [
+        "Count how many faces with curved noses you can see on the first facade near you",
+        "From here, look for the roof comb of triangles of the Dovecote, to the south"
+      ]
+    },
+    "especificaciones": {
+      "hash": "36cf605cde4b7cfe",
+      "texto": {
+        "City": "Uxmal, capital of the Puuc region",
+        "Population at its height": "between twenty-five and thirty thousand people",
+        "Period of greatest construction": "eight hundred eighty to nine hundred ten AD",
+        "World Heritage Site": "since nineteen ninety-six"
+      }
+    },
+    "faq_mito": {
+      "hash": "30ad11c28cc028f7",
+      "texto": {
+        "pregunta": "Does Uxmal mean thrice built?",
+        "respuesta": "Myth: That is the popular translation. Reality: The meaning of the name has not been proven, and ancient inscriptions speak of a place called K'ahk'nal."
+      }
+    }
+  }
+}

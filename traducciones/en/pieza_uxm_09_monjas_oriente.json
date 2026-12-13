@@ -1,0 +1,54 @@
+{
+  "id": "uxm_09_monjas_oriente",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "9fd6ef5ea319e3f1",
+      "texto": "The Nunnery: the East Building and the Painted Dates"
+    },
+    "frase_gancho": {
+      "hash": "dfbe96c75c79ff14",
+      "texto": "A date painted inside a ceiling: October second, in the year nine hundred six."
+    },
+    "puente_narrativo": {
+      "hash": "a8487cbc77416c3c",
+      "texto": "Now look toward the south side of the courtyard, the lowest building. Through the arch at its center, you will exit toward the Ball Court."
+    },
+    "guion_corto": {
+      "hash": "b5a6e2a71e172fdd",
+      "texto": "You are standing in front of the East Building of the Nunnery. It is the plainest of the four, and for that reason one of the most elegant. It measures about forty-eight meters long and has eight rooms in each of its two rows. Look at the frieze. Instead of serpents, it has stacked horizontal bars that form triangles, like roofs layered one over another. At the center, an owl's head and, below it, a human face. This building gave us a very precise date. Inside its ceilings there were capstones painted with glyphs. Thanks to them and to carbon tests, archaeologists date it to around October second, in the year nine hundred six. It is the moment of Uxmal's greatest splendor, in the time of Lord Chaak."
+    },
+    "guion_largo": {
+      "hash": "9387fd432aacb1ac",
+      "texto": "You are standing in front of the East Building of the Nunnery Quadrangle, on the side where the sun rises. Stand in front of its staircase.\n\nAfter the serpents of the West Building, this one seems calm. It is the plainest of the four. And for many, the most elegant.\n\nIt measures about forty-eight meters long and rises on a low platform of a little over two meters. It has two rows of rooms, eight in each. The doorways below are plain, as always.\n\nNow look at the frieze. There are no serpents or entwined figures. There are horizontal stone bars, stacked, that form triangles. They look like thatched roofs set one on top of another. Some read them as very simplified serpent bodies. Others, as the image of a sacred roof. The effect is one of order and calm.\n\nAt the center of those triangles, look for an owl's head. And below it, a human face. The owl, in the Maya world, is associated with the messengers of the underworld. Its presence here remains a small mystery.\n\nNow, the part that makes this building special. The dates.\n\nMaya vaults are closed at the top with a flat stone, a lid. In some Puuc buildings those lids were painted with glyphs, like an inauguration plaque. At the Nunnery, several painted lids were found. Epigraphers read them and compared them with carbon fourteen tests.\n\nThe result is of unusual precision. The INAH dates the East Building to around October second, in the year nine hundred six. The South Building, to around April twenty-third of that same year. And the throne on the north staircase, to January of nine hundred nine.\n\nThink about what that means. Almost the entire courtyard was finished in just a few years. It is the work of a single generation, that of Lord Chaak, when Uxmal was at its height.\n\nTo give you an idea of the era: in those same years, in Europe, the kingdoms that would later become France and Germany were barely taking shape. And here, palaces were being inaugurated with a date painted on the ceiling.\n\nNotice also how it is built. Look at the corners: they do not have stacked faces of Chaak, like the North Building. This building chose to be different. Each side of the courtyard has its own personality, and yet they all form one whole. That is design.\n\nIf you move closer to one of the doorways, without crossing the cords, look up. You will see the shape of the Maya vault, which closes in a triangle. The Maya did not use the semicircular arch. They closed the roofs by bringing the stones on each side closer together until they almost touched. At the top, the lid finished the work. There, in one of those lids, the date was painted.\n\nBefore you go, look again at the triangles of the frieze. Count how many bars form each one. That play of lines looks different at every hour of the day, depending on where the sun is.\n\nNow look toward the south side of the courtyard, the lowest building. Through the arch at its center, you will exit toward the Ball Court."
+    },
+    "retos_observacion": {
+      "hash": "9ad6e877bd1619f0",
+      "texto": [
+        "Count how many bars form each triangle of the frieze",
+        "Find the owl's head at the center",
+        "From a doorway, look at the triangular shape of the vault"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2a98dca6fcd8f9c4",
+      "texto": {
+        "East Building": "about forty-eight meters long, ten and a half meters high",
+        "Rooms": "eight in each of two rows",
+        "Frieze": "horizontal bars in triangles, owl's head",
+        "Date": "around October second, nine hundred six AD"
+      }
+    },
+    "faq_mito": {
+      "hash": "ee218e8cee0429a3",
+      "texto": {
+        "pregunta": "How can they know the exact date?",
+        "respuesta": "From the vault lids, painted with date glyphs, compared with carbon fourteen tests."
+      }
+    }
+  }
+}

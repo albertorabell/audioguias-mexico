@@ -1,0 +1,54 @@
+{
+  "id": "uxm_15_gobernador_venus",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "26b0aa715d0ee821",
+      "texto": "The Governor’s Palace: The Line of Venus"
+    },
+    "frase_gancho": {
+      "hash": "c4729dcbeb55630f",
+      "texto": "A palace deliberately turned to follow Venus, the celestial body that announced the rains."
+    },
+    "puente_narrativo": {
+      "hash": "0045ff435967770d",
+      "texto": "Now turn around and look at the small platform in front of you, to the east. On top is a two-headed stone jaguar."
+    },
+    "guion_corto": {
+      "hash": "dd6d1571d9563eec",
+      "texto": "You are still facing the central doorway of the Governor’s Palace. Almost all the buildings of Uxmal share the same orientation. This one does not. It is turned toward the southeast, as if it had stepped out of line. It is not a mistake. If you draw a line from the central doorway toward the southeast, it points to a distant pyramid, at a site called Cehtzuc, about five kilometers away. Over that point on the horizon, Venus rose when it reached its southernmost position. For the Maya, Venus was key: their priests followed it to announce the beginning of the rains. That is why on the frieze, beneath the eyes of many faces of Chaak, you will see a small sign of Venus. The palace joins the king, the rain, and the sky in a single work."
+    },
+    "guion_largo": {
+      "hash": "58c4ce999834e174",
+      "texto": "You are still facing the central doorway of the Governor’s Palace. Turn your back to the doorway and look toward the horizon, straight ahead and a little to the right. That is the southeast.\n\nYou will see jungle, and perhaps some low hills. Nothing more. But you are looking along one of the most studied astronomical lines of the ancient Americas.\n\nLet us begin with a clue. Almost all the buildings in the center of Uxmal share a similar orientation. The Pyramid of the Soothsayer, the Nunnery, the ball court. This palace, however, is turned toward the southeast. If you look at it on a map, it seems to step out of line.\n\nFor a long time nobody knew why. Then astronomers who study ancient cultures took measurements. They found that a line drawn from this doorway toward the southeast points straight to a distant pyramid. It is at a site called Cehtzuc, about five kilometers from here.\n\nAnd here is the most interesting part: over that point on the horizon, the planet Venus rose when it reached its southernmost position. Seen the other way around, from Cehtzuc looking back toward here, the same line marks where Venus set at its northernmost point.\n\nWhy so much interest in Venus?\n\nVenus is the brightest celestial body after the sun and the moon. Sometimes it appears at dawn, other times at dusk, and then it vanishes for weeks. The Maya followed it for centuries with enormous precision. The INAH explains that their priests used the movements of Venus to announce the beginning of the rains and the length of the dry season.\n\nThe archaeoastronomer Ivan Šprajc studied this relationship. He found that the extremes of Venus on the horizon coincide, every eight years, with the start of the rainy season in Mesoamerica. Venus, rain, and maize were joined in a single cycle.\n\nNow raise your eyes to the frieze. Look for a face of Chaak and notice what is beneath its eyes. On many of them there is a small sign, like a star or a half circle with dots. It is the glyph of Venus. It is repeated over and over on the palace.\n\nThink about what Lord Chaak was saying with this building. My palace faces Venus. My façade is filled with the god of rain, marked with the sign of Venus. I control the calendar of the sky, and that is why I know when the water will come. In a city without rivers, that was the most powerful message a king could give.\n\nThe INAH adds that the palace also records the extreme positions of the sun at the solstices. That is to say, it was not only a palace. It was also an instrument for reading the sky.\n\nOne more detail. In front of you, on the platform, is the throne of the two-headed jaguar. Some studies propose that it is part of the same line toward Venus. The throne, the doorway, and the horizon, aligned.\n\nBefore you go, stay a moment looking toward the southeast. If you are here before dawn at the right time of year, Venus might appear right above that line. Rarely are architecture and sky so close.\n\nNow turn around and look at the small platform in front of you, to the east. On top is a two-headed stone jaguar."
+    },
+    "retos_observacion": {
+      "hash": "225056bc367bea38",
+      "texto": [
+        "From the central doorway, look toward the southeast and search for a hill on the horizon",
+        "Look beneath the eyes of a face of Chaak for the sign of Venus",
+        "Compare the orientation of the palace with that of the Nunnery"
+      ]
+    },
+    "especificaciones": {
+      "hash": "85d4b7bad5e90f69",
+      "texto": {
+        "Orientation": "turned toward the southeast, at about one hundred eighteen degrees",
+        "Reference": "Cehtzuc pyramid, about five kilometers away",
+        "Celestial body": "Venus at its southernmost rising and northernmost setting",
+        "Also records": "the solstices of the sun"
+      }
+    },
+    "faq_mito": {
+      "hash": "182881aac2c9575a",
+      "texto": {
+        "pregunta": "Is the palace crooked because of a mistake?",
+        "respuesta": "No. It is turned on purpose to align with an extreme of Venus on the horizon, toward the Cehtzuc pyramid."
+      }
+    }
+  }
+}

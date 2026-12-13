@@ -1,0 +1,54 @@
+{
+  "id": "uxm_21_el_palomar",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bc3297668216141b",
+      "texto": "El Palomar: Nine Triangles Against the Sky"
+    },
+    "frase_gancho": {
+      "hash": "89ccdf2cd7572e15",
+      "texto": "Nine triangles of stone against the sky, and centuries of history in a single complex."
+    },
+    "puente_narrativo": {
+      "hash": "1d29e967658e304d",
+      "texto": "If you have the energy, the House of the Old Woman lies to the south, along a separate path. If not, head back north, toward the exit, along the west side of the city."
+    },
+    "guion_corto": {
+      "hash": "1e5c6a8bcfc00532",
+      "texto": "You are standing in front of El Palomar. What remains is a central wall topped by an enormous roof comb: nine stepped triangles of openwork stone, resting on pillars. With its many openings, it reminded nineteenth-century visitors of a dovecote, and the name stuck. It is early Puuc style, from around the years 670 to 770, earlier than the mosaic of the palace. El Palomar was part of a sequence of courtyards. At the back stands the South Temple, a platform with three buildings on top, as in the Petén. In this complex you can see centuries of history layered on top of one another: the oldest part of Uxmal and the newest part opened to the public."
+    },
+    "guion_largo": {
+      "hash": "9071777f7775a70d",
+      "texto": "You are standing in front of El Palomar. Move back to a certain distance to see the whole roof comb against the sky.\n\nWhat remains of this building is a central wall and half of its vaults. But what draws your attention is what rises above. On top of the roof stands an enormous roof comb, an openwork wall, like a stone comb. It is made up of nine stepped triangles, resting on pillars, full of openings.\n\nThose openings gave it its name. To nineteenth-century visitors, it recalled a dovecote, a house for doves. And doves, in fact, nest there. The name stuck.\n\nNow, its age. If you remember the walk at the beginning, you know that roof combs were common on the oldest buildings of the Puuc. The INAH classifies this one as early Puuc, from around the years 670 to 770. That is, about one hundred fifty years before the Governor’s Palace. Here there are no fine mosaics yet. There is rougher stone and a different idea of beauty: raising an openwork wall toward the sky.\n\nLook closely at the triangles. Each one is like a small hollow pyramid. Together they form a silhouette that can be recognized from almost anywhere in the city. In its time, it was a signal visible from far away.\n\nNow understand where you are. El Palomar was not alone. It was part of a sequence of spaces that you already know in part. First, the Sunken Courtyard you have just seen. Then, this platform with El Palomar. After that, another quadrangle. And at the back, the South Temple, a tall platform with three buildings on top.\n\nThis arrangement of three temples on one platform is called triadic. It is typical of the great cities of the Petén, in Guatemala, centuries earlier. Its appearance here confirms what I told you at the Great Pyramid: Uxmal began by looking toward the south.\n\nIn this group, the INAH found phases ranging from the time of the first monumental constructions to the great moment of the Puuc. In other words, centuries of history layered in a single complex. If there is one place in Uxmal where you can see how the city grew, it is this one.\n\nOne more detail. A projecting staircase, a flight of steps that juts out from the wall, connects the Triadic Temple with the Sunken Courtyard. Look for it if the path allows.\n\nBefore you leave, compare the roof comb with the House of the Turtles that you saw above. Two buildings of the same city, separated by a century and a half. One rises toward the sky with triangles. The other stays still, with columns and turtles. Uxmal changed a great deal in that time.\n\nAnd one last image. Sunset. The sun sinks behind the roof comb and the light passes through the openings of the triangles, as if through lace. If you are here late in the day, stay to see it.\n\nIf you have the energy, the House of the Old Woman lies to the south, along a separate path. If not, head back north, toward the exit, along the west side of the city."
+    },
+    "retos_observacion": {
+      "hash": "7a7300a6fd0ab068",
+      "texto": [
+        "Count the nine triangles of the roof comb",
+        "Find the South Temple at the back of the complex",
+        "Find the projecting staircase toward the Sunken Courtyard"
+      ]
+    },
+    "especificaciones": {
+      "hash": "0f7de02443c3e0d7",
+      "texto": {
+        "Roof comb": "nine openwork, stepped triangles on pillars",
+        "Style": "Early Puuc, 670 to 770 AD",
+        "Complex": "Sunken Courtyard, El Palomar, quadrangle and triadic South Temple",
+        "Opened as a complete complex": "November 2023"
+      }
+    },
+    "faq_mito": {
+      "hash": "80c981d57c2acada",
+      "texto": {
+        "pregunta": "Was El Palomar a dovecote?",
+        "respuesta": "Myth: El Palomar was a dovecote. Reality: No. The name comes from the openings in its roof comb, which reminded nineteenth-century travelers of a dovecote."
+      }
+    }
+  }
+}
