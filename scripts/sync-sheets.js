@@ -538,6 +538,8 @@ function attachAudio(pieces, warn) {
           path: `${e.remote ? 'pago' : 'libre'}/${e.file}`,
           premium: Boolean(e.remote),
           ...(e.seconds ? { seconds: e.seconds } : {}),
+          // Dónde empieza cada oración: [[segundo, posición en el guion leído], …] (para resaltar el texto al escuchar)
+          ...(Array.isArray(e.frases) && e.frases.length ? { frases: e.frases } : {}),
         };
         attached++;
       }

@@ -167,6 +167,8 @@ export interface PieceAudioFile {
   /** true = pieza de pago (carpeta pago/ del servidor de audio, pide el pase); false = pieza gratis (carpeta libre/). */
   premium: boolean;
   seconds?: number;
+  /** Dónde empieza cada oración: [segundo, posición en el guion leído (texto visible, sin enlaces, espacios juntados)]. */
+  frases?: [number, number][];
 }
 
 export type PieceAudio = Partial<Record<'es' | 'en' | 'fr' | 'pl' | 'de' | 'pt' | 'it' | 'ru' | 'ja', Partial<Record<'corto' | 'largo', PieceAudioFile>>>>;

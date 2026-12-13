@@ -77,9 +77,14 @@ export function mp3Duration(buf) {
   return frames > 0 ? seconds : null;
 }
 
+/** Parte un texto en oraciones (cada una conserva su puntuación final y el espacio que la sigue). */
+export function splitSentences(text) {
+  return String(text).match(/[^.!?…]+[.!?…]+["»”)]*\s*|[^.!?…]+$/g) || [String(text)];
+}
+
 /** Parte un texto en trozos de hasta `max` caracteres sin cortar frases. */
 export function splitText(text, max = 3000) {
-  const sentences = String(text).match(/[^.!?…]+[.!?…]+["»”)]*\s*|[^.!?…]+$/g) || [String(text)];
+  const sentences = splitSentences(text);
   const chunks = [];
   let cur = '';
   for (const s of sentences) {
