@@ -873,6 +873,10 @@ export default function App() {
       <Home
         sites={sites}
         onSelectSite={handleSelectSite}
+        onSelectPiece={(s, pieceId) => {
+          paradaPedida.current = pieceId;
+          void handleSelectSite(s);
+        }}
         isLoading={isLoadingSites}
         stats={{ rooms: mna?.total_stops || 0, works: mna?.highlights_count || 0, free: 0 }}
         coverPiece={homeCover}

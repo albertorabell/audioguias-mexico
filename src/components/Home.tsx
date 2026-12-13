@@ -31,6 +31,8 @@ const enIdioma = (m: Record<string, string>, l: string) => m[l] || m.en || m.es;
 interface HomeProps {
   sites: SiteSummary[];
   onSelectSite: (site: SiteSummary) => void;
+  /** Abre una parada concreta de un sitio (la tarjeta «De camino a Teotihuacán» va directo a su audio) */
+  onSelectPiece?: (site: SiteSummary, pieceId: string) => void;
   isLoading?: boolean;
   /** Cifras del museo abierto (salas, obras, obras gratis). */
   stats?: { rooms: number; works: number; free: number };
@@ -52,7 +54,7 @@ const ORDEN_REGIONES = ['cdmx', 'edomex', 'morelos', 'yucatan'];
  * Portada: promesa, muestra de 30 s, datos clave, sitios por región (una tarjeta por fila, con su precio),
  * pases combinados y «cómo funciona» una sola vez.
  */
-export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, isLoading = false, stats, coverPiece }) => {
+export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectPiece, isLoading = false, stats, coverPiece }) => {
   const { currentLanguage, strings } = useLanguage();
   const t = portadaTexts(currentLanguage);
   const u = strings.ui.home;
@@ -242,7 +244,7 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, isLoading = fal
               {teo && (
                 <button
                   type="button"
-                  onClick={() => onSelectSite(teo)}
+                  onClick={() => (onSelectPiece ? onSelectPiece(teo, 'teo_de_camino') : onSelectSite(teo))}
                   className="relative mb-3 block w-full h-[13rem] overflow-hidden rounded-[20px] text-left text-white active:scale-[0.99] transition-transform"
                 >
                   {teo.cover_image && (
