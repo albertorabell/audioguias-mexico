@@ -196,6 +196,8 @@ export interface SiteRoute {
   name: string;
   duration: string;
   description: string;
+  /** Una línea que dice de qué trata (columna `resumen` de RUTAS); sale bajo el nombre en la portada del sitio. */
+  summary?: string;
   stops: RouteStop[];
   /** tiempo = según cuánto tengas; tema = por interés; completo = ver todo (varias visitas). */
   group?: 'tiempo' | 'tema' | 'completo' | 'alta';

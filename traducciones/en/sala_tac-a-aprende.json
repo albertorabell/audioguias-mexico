@@ -1,0 +1,22 @@
+{
+  "id": "tac-a-aprende",
+  "tipo": "sala",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "nombre_oficial": {
+      "hash": "80e46cebbb51a20c",
+      "texto": "Learn How to Order and How to Eat"
+    },
+    "frase_gancho": {
+      "hash": "3ec2913b890ee51c",
+      "texto": "Before choosing a taquería, it helps to know how to order a taco and how to eat it."
+    },
+    "introduccion_narrativa": {
+      "hash": "a3841aee1d57fd46",
+      "texto": "Two stops to get off on the right foot: what a taco is, how to order one, how to pay, how to use the salsas, and how to eat."
+    }
+  }
+}

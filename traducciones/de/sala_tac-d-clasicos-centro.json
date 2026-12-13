@@ -1,0 +1,26 @@
+{
+  "id": "tac-d-clasicos-centro",
+  "tipo": "sala",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "frase_gancho": [
+      "el glosario pide \"Historisches Zentrum\" para \"Centro Histórico\" y no aparece"
+    ]
+  },
+  "campos": {
+    "nombre_oficial": {
+      "hash": "43f961a6e31ea43b",
+      "texto": "Klassiker: Centro, San Rafael, Tránsito und Narvarte"
+    },
+    "frase_gancho": {
+      "hash": "912dbb496b845615",
+      "texto": "Die Taquerías, die es schon immer gab, vom Historischen Zentrum bis nach Narvarte."
+    },
+    "introduccion_narrativa": {
+      "hash": "48262ea9e2ff74e4",
+      "texto": "Die bekanntesten Taquerías der Liste außerhalb der Roma: im Centro, in San Rafael, in Tránsito und in Narvarte, mit Suadero, Canasta, Carnitas, Pastor und Degustationstacos."
+    }
+  }
+}

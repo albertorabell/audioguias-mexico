@@ -1,0 +1,55 @@
+{
+  "id": "taco_06_carnitas_y_barbacoa",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6166311b0295be47",
+      "texto": "Le chaudron et la fosse : carnitas et barbacoa"
+    },
+    "frase_gancho": {
+      "hash": "ea2f60b3a797ff14",
+      "texto": "Il y a des tacos qu’on ne prépare pas, on les attend."
+    },
+    "puente_narrativo": {
+      "hash": "7940e19013838d07",
+      "texto": "Les tacos classiques, vous les connaissez déjà. Il reste à découvrir ceux qui sortent du moule."
+    },
+    "guion_corto": {
+      "hash": "8e363f68ca2a66a8",
+      "texto": "La barbacoa et les carnitas demandent des heures de cuisson, et c’est pourquoi elles ont leur propre calendrier. La barbacoa est de la viande de mouton, parfois de chèvre, enveloppée dans des feuilles de maguey et cuite dans un four en terre. Elle s’accompagne de consommé, le bouillon de sa cuisson. C’est un plat du week-end, surtout le matin. Les carnitas sont du porc cuit lentement dans sa propre graisse, doré à l’extérieur et tendre à l’intérieur. On les sert avec de l’oignon, de la coriandre et de la sauce. La barbacoa cuit à la vapeur et les carnitas, immergées dans la graisse. Sur l’écran, vous avez les adresses de notre liste où les goûter."
+    },
+    "guion_largo": {
+      "hash": "aeca98e0605c8e1e",
+      "texto": "Il y a des tacos qui se préparent à la minute et des tacos qui s’attendent. Ceux-ci sont les seconds. La barbacoa et les carnitas demandent des heures de cuisson, et c’est pourquoi elles ont leur propre calendrier.\n\nCommençons par la barbacoa. On appelle ainsi la viande de mouton, parfois de chèvre, enveloppée dans des feuilles de maguey et cuite dans un four en terre. La tradition veut que l’on creuse une fosse, que l’on allume du bois et que l’on dépose des pierres chaudes au fond. Au-dessus du feu, on place une marmite remplie d’eau, de pois chiches et d’autres ingrédients, qui recueille les jus de la viande. La viande est enveloppée dans les feuilles, on recouvre la fosse et on laisse cuire pendant de longues heures. Quand on l’ouvre, elle est si tendre qu’elle se détache presque toute seule de l’os.\n\nCette marmite est à l’origine du consommé, le bouillon qui accompagne la barbacoa. Il se sert chaud, avec des pois chiches, de l’oignon, de la coriandre et du citron vert. Beaucoup le considèrent comme l’antichambre du taco, et on le boit avant les tacos ou en même temps. Et le calendrier : la barbacoa est un plat du week-end, surtout le samedi et le dimanche matin. Certains établissements n’ouvrent que ces jours-là, il convient donc de confirmer avant d’y aller.\n\nPassons au chaudron. Les carnitas sont du porc cuit lentement dans sa propre graisse, dans un grand chaudron. Elles sont tendres à l’intérieur et dorées à l’extérieur. Les plus connues sont celles du style Michoacán. On les sert en tacos avec de l’oignon, de la coriandre et de la sauce.\n\nLa différence tient à la cuisson. La barbacoa cuit à la vapeur, sous terre, enveloppée de maguey. Les carnitas cuisent immergées dans la graisse. Toutes deux exigent de la patience."
+    },
+    "retos_observacion": {
+      "hash": "1651a46ece7e0a59",
+      "texto": [
+        "Demandez si la barbacoa est cuite dans une fosse",
+        "Goûtez le consommé avant le taco",
+        "Regardez si les tortillas sont faites à la main"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9b68be89082f08f8",
+      "texto": {
+        "Barbacoa": "mouton, parfois chèvre, enveloppé dans des feuilles de maguey et cuit dans un four en terre",
+        "Consommé": "bouillon de cuisson, avec des pois chiches, de l’oignon, de la coriandre et du citron vert",
+        "Carnitas": "porc cuit lentement dans sa graisse",
+        "Style Michoacán": "variété très connue de carnitas",
+        "Où les goûter (notre liste)": "Barbacoa : El Hidalguense (barbacoa de fosse ; week-end) ; Barbacoa Gonzalitos (de bœuf, style du nord : c’est une autre tradition, elle ne remplace pas celle de mouton). Carnitas : Taquería El Gran Abanico ; El Kioskito (style Michoacán) ; Los Panchos (carnitas, hors du quartier ; facultatif)"
+      }
+    },
+    "faq_mito": {
+      "hash": "f74fbe02ae313a46",
+      "texto": {
+        "pregunta": "Mythe : La barbacoa se prépare au gril.",
+        "respuesta": "Réalité : Traditionnellement, elle cuit enveloppée de maguey, dans un four en terre, pendant de longues heures."
+      }
+    }
+  }
+}

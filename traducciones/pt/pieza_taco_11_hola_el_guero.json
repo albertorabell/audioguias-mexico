@@ -1,0 +1,35 @@
+{
+  "id": "taco_11_hola_el_guero",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "688ce18e53c411d3",
+      "texto": "Tacos Hola El Güero"
+    },
+    "frase_gancho": {
+      "hash": "9bef9bf774ee6c56",
+      "texto": "Um guisado diferente em cada taco."
+    },
+    "guion_corto": {
+      "hash": "726a6acf90984e82",
+      "texto": "Esta é uma parada de guisados. Cada panela traz um guisado diferente, e você escolhe apontando com o dedo. Se você vem pela primeira vez, peça três guisados diferentes para comparar: um de torresmo, um de batata e um de frango. Não precisa pensar muito, porque a graça é a variedade. Peça o molho à parte e prove antes de se servir. É um bom lugar para começar o passeio pela Condesa."
+    },
+    "especificaciones": {
+      "hash": "a150d574f8d8cc6c",
+      "texto": {
+        "O que pedir": "três guisados diferentes para comparar",
+        "Para quem": "tranquilo, para começar",
+        "Como se come": "guisados em caçarola, pede-se apontando a panela",
+        "Pagamento": "aceitam cartão de débito; leve dinheiro em espécie por precaução",
+        "Sem carne": "há guisados sem carne, como rajas, quelites, couve-flor ou nopales; pergunte sobre a banha",
+        "Dias": "abre todos os dias desde a manhã; aos domingos fecha cedo",
+        "Reconhecimento": "recomendado pelo guia Michelin 2026",
+        "Perto daqui": "audioguias do Castelo de Chapultepec e do Museu Nacional de Antropologia"
+      }
+    }
+  }
+}

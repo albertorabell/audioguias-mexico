@@ -1,0 +1,58 @@
+{
+  "id": "taco_03_pastor_y_trompo",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3e451531c3901e1a",
+      "texto": "Pastor e trompo: gringas, costras e alambres"
+    },
+    "frase_gancho": {
+      "hash": "5aba1b6628a80b08",
+      "texto": "Uma torre de carne que gira, um abacaxi que cai e uma tortilha de trigo com queijo derretido."
+    },
+    "puente_narrativo": {
+      "hash": "abc9be78183df237",
+      "texto": "Do trompo passamos à carne bovina, com palavras que não aparecem em nenhum restaurante."
+    },
+    "guion_corto": {
+      "hash": "0ef62d3d142947f7",
+      "texto": "O pastor é carne de porco marinada com pimentas e urucum. É empilhada em um trompo vertical e assada diante do fogo. O taqueiro corta a carne em lâminas finas, direto na tortilha, e a coroa com cebola, coentro e abacaxi. No norte do país, o pastor é chamado de trompo. Com a mesma carne se preparam outras coisas. A gringa é uma tortilha de trigo com queijo e carne. A costra é uma camada de queijo dourado na chapa, que é recheada. Se é a sua primeira vez, comece por um taco de pastor com tudo. Depois experimente uma gringa e compare. Na tela você encontra os lugares da nossa lista onde provar."
+    },
+    "guion_largo": {
+      "hash": "6d405dca43c575a2",
+      "texto": "Há uma imagem que se repete em muitas esquinas da cidade: uma torre de carne que gira diante das brasas. É o trompo, e dele sai a família mais reconhecível do taco da Cidade do México.\n\nO pastor é carne de porco marinada com pimentas e urucum. É empilhada em um trompo vertical e assada diante do fogo. O taqueiro corta a carne em lâminas finas, direto na tortilha, e a coroa com cebola, coentro e abacaxi. Olhe o trompo: em cima costuma levar um abacaxi, que o taqueiro corta junto com a carne. O abacaxi divide opiniões. Há quem diga que sem ele o pastor não é pastor, e há quem o peça à parte.\n\nNo norte do país, por exemplo em Monterrey, o pastor é chamado de trompo, e lá é comum pedi-lo em tortilha de trigo. Também existem os tacos árabes, que se associam à cidade de Puebla e levam carne de trompo em pão árabe, um pão achatado parecido com a pita. Às vezes você verá carne adobada, que se parece com o pastor, mas é cozida na chapa ou na grelha e não no trompo.\n\nAgora, o queijo. A gringa é uma tortilha de trigo com queijo, à qual se acrescenta carne de pastor. É aquecida no comal até o queijo derreter. Sua parente crocante é a costra: uma camada de queijo dourado diretamente na chapa, que é recheada de carne. E o alambre é carne picada na chapa com pimentão e cebola, coberta de queijo derretido, que se come com tortilhas, muitas vezes de trigo.\n\nPara começar, peça um taco de pastor com tudo. Depois, uma gringa. E se você chegar com muita fome, um alambre para compartilhar."
+    },
+    "retos_observacion": {
+      "hash": "05199eb6a801d0d4",
+      "texto": [
+        "Veja como o taqueiro corta a carne",
+        "Procure o abacaxi no alto do trompo",
+        "Peça um pastor e uma gringa e compare"
+      ]
+    },
+    "especificaciones": {
+      "hash": "10b651aa0bc697e9",
+      "texto": {
+        "Pastor": "porco marinado com pimentas e urucum, assado no trompo, com cebola, coentro e abacaxi",
+        "Trompo": "no norte do país, o pastor",
+        "Adobada": "porco marinado, na chapa ou na grelha",
+        "Taco árabe": "carne de trompo em pão árabe",
+        "Gringa": "tortilha de trigo com queijo e carne de pastor",
+        "Costra": "queijo dourado na chapa, recheado de carne",
+        "Alambre": "carne com pimentão, cebola e queijo derretido",
+        "Onde provar (nossa lista)": "El Vilsito (pastor, gringa, torta); Taquería Orinoco (trompo ao estilo nortenho, gringa, costras); Taquería Los Parados (pastor, além da grelha); Taquería El Paisa (pastor como segunda opção); Tacos del Valle (trompos de porco e de carne bovina); Por Siempre Vegana (pastor vegano)"
+      }
+    },
+    "faq_mito": {
+      "hash": "1887926fbe5538a3",
+      "texto": {
+        "pregunta": "Mito: “Gringa” significa que o taco é de outro país.",
+        "respuesta": "Realidade: É uma tortilha de trigo com queijo e carne de pastor, aquecida até o queijo derreter."
+      }
+    }
+  }
+}

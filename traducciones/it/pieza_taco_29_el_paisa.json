@@ -1,0 +1,34 @@
+{
+  "id": "taco_29_el_paisa",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "2cedb40b45bbd2ec",
+      "texto": "Taquería El Paisa"
+    },
+    "frase_gancho": {
+      "hash": "47e372ecb9d92e02",
+      "texto": "Una bancarella di lamiera all’angolo di una strada."
+    },
+    "guion_corto": {
+      "hash": "cb6e9a577fb1b446",
+      "texto": "El Paisa è una bancarella di lamiera all’angolo di una strada di San Rafael che funziona come un ingranaggio ben oliato. Tutti vengono per il suadero, e anche il pastor vale la pena. I tacos sono piccoli, quindi la cosa normale è ordinarne tre o quattro a testa. Qui prima si paga e poi ci si gode il pasto. La gente mangia dove può: sul marciapiede, appoggiata a un muro o sul cofano di una macchina."
+    },
+    "especificaciones": {
+      "hash": "3283131485f23087",
+      "texto": {
+        "Cosa ordinare": "suadero, pastor",
+        "Per chi": "avventuroso: bancarella di strada",
+        "Come si mangia": "si paga prima; si mangia in piedi o sul marciapiede",
+        "Pagamento": "meglio portare contanti",
+        "Senza carne": "no",
+        "Giorni": "nei giorni feriali apre solo la sera; il sabato e la domenica dalla mattina",
+        "Riconoscimento": "consigliata dalla guida Michelin 2026"
+      }
+    }
+  }
+}

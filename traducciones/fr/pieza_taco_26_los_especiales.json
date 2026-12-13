@@ -1,0 +1,35 @@
+{
+  "id": "taco_26_los_especiales",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d9199f948caa85f7",
+      "texto": "Tacos de canasta Los Especiales"
+    },
+    "frase_gancho": {
+      "hash": "964804c6fcf415eb",
+      "texto": "Un panier dans une rue piétonne."
+    },
+    "guion_corto": {
+      "hash": "701cf01266d05972",
+      "texto": "Los Especiales est un stand de tacos de canasta dans le Centre. Ce sont des tortillas garnies de préparations mijotées toutes simples, trempées dans l’huile et conservées dans un panier couvert. On paie d’abord, puis on échange son ticket contre des jetons. Commandez-en à la pomme de terre, aux haricots et au chicharrón, et comparez-les. Ils se servent avec des piments au vinaigre et du guacamole. C’est une très bonne façon de commencer une promenade dans le Centre."
+    },
+    "especificaciones": {
+      "hash": "b5f4837c8e3244d0",
+      "texto": {
+        "Qué pedir": "tacos de canasta à la pomme de terre, aux haricots et au chicharrón ; piments au vinaigre",
+        "Para quién": "classique de la cuisine de rue, le matin",
+        "Cómo se come": "on paie d’abord à la caisse et on vous remet des jetons",
+        "Pago": "espèces uniquement",
+        "Sin carne": "à la pomme de terre et aux haricots ; renseignez-vous sur la graisse de porc",
+        "Días": "ouvert tous les jours ; les tacos sont épuisés vers le soir",
+        "Reconocimiento": "recommandée par le guide Michelin 2026",
+        "Cerca de aquí": "audioguides du Centre historique et du Templo Mayor et de la Cathédrale"
+      }
+    }
+  }
+}

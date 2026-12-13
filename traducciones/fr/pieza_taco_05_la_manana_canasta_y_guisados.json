@@ -1,0 +1,56 @@
+{
+  "id": "taco_05_la_manana_canasta_y_guisados",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c9d44cc027a32f09",
+      "texto": "Le matin : panier et ragoûts"
+    },
+    "frase_gancho": {
+      "hash": "e008b5285784415a",
+      "texto": "Avant que le pastor ne sorte, la ville petit-déjeune de tacos préparés à l’aube."
+    },
+    "puente_narrativo": {
+      "hash": "1e0bfbf02d1f146a",
+      "texto": "Des ragoûts, nous passons aux grandes marmites : le chaudron et la fosse."
+    },
+    "guion_corto": {
+      "hash": "44d93170de011cc2",
+      "texto": "Les tacos de panier sont des tortillas de maïs garnies de préparations mijotées simples, comme la pomme de terre, les haricots, la couenne de porc frite pressée ou l’adobo. On les baigne dans de l’huile, souvent teintée au piment guajillo. Ensuite, on les range dans un panier recouvert d’un tissu, pour qu’ils restent chauds et moelleux. C’est pourquoi on les appelle aussi tacos suants. On les vend généralement le matin, et il n’en reste plus vers l’après-midi. Le taco de ragoût est différent : c’est un plat mijoté en cocotte servi dans une tortilla, et vous voyez plusieurs marmites alignées, chacune avec sa préparation. Montrez celle qui vous intéresse. À l’écran, vous avez les adresses de notre liste où le goûter."
+    },
+    "guion_largo": {
+      "hash": "ac29ce4c6b994a55",
+      "texto": "Le matin des tacos ne ressemble pas à la nuit. Il n’y a ni broche qui tourne ni fumée de charbon. Il y a des paniers recouverts d’un tissu et des marmites de ragoûts fumants. Ce sont les tacos que l’on avale en allant travailler, le petit-déjeuner pris sur le pouce.\n\nCommençons par le panier. Ce sont des tortillas de maïs garnies de préparations mijotées simples. Les garnitures traditionnelles sont la pomme de terre, les haricots, la couenne de porc frite pressée et l’adobo. Une fois garnis, les tacos sont rangés dans un panier, baignés d’huile ou de saindoux, souvent teintés au piment guajillo, puis recouverts d’un tissu. Ce bain explique la couleur orangée de certaines tortillas. La vapeur prisonnière les garde moelleux, et c’est pourquoi on les appelle aussi tacos suants. On les associe à l’État de Tlaxcala, et beaucoup de leurs vendeurs les livrent à vélo dans les rues de la ville. Ils apparaissent généralement le matin et il n’en reste plus vers l’après-midi. Si vous arrivez tard, le panier peut être vide.\n\nChaque garniture a son caractère. Celle à la pomme de terre est douce. Celle aux haricots est onctueuse. Celle à la couenne pressée est plus intense. Et celle à l’adobo contient de la viande dans une sauce au piment. On les accompagne de sauce, de piments au vinaigre et, par endroits, de guacamole.\n\nPassons aux ragoûts. Un ragoût est un plat cuit en cocotte, que l’on sert dans une tortilla. Ce sont les stands avec plusieurs marmites alignées, chacune contenant une préparation différente. Parmi les plus courants, on trouve la couenne en sauce verte, la pomme de terre au chorizo, les lanières de piment à la crème, la tinga de poulet, le picadillo et le poulet au mole. Le charme, c’est la variété. Avec deux ou trois tacos, vous goûtez des préparations complètement différentes, et pour les commander, il suffit de montrer la marmite. Les ragoûts changent d’un jour à l’autre, car ils dépendent de ce que le stand a cuisiné ce matin-là."
+    },
+    "retos_observacion": {
+      "hash": "b20cf82aa4f16426",
+      "texto": [
+        "Cherchez un panier recouvert d’un tissu",
+        "Comptez combien de ragoûts différents il y a",
+        "Goûtez-en un à la pomme de terre et un à la couenne de porc, puis comparez"
+      ]
+    },
+    "especificaciones": {
+      "hash": "8e826b73138189e2",
+      "texto": {
+        "Taco de panier": "tortilla garnie d’un plat mijoté, baignée d’huile et recouverte pour rester chaude et moelleuse",
+        "Garnitures traditionnelles": "pomme de terre, haricots, couenne de porc frite pressée, adobo",
+        "Aussi appelés": "tacos suants",
+        "Taco de ragoût": "plat mijoté en cocotte servi dans une tortilla",
+        "Ragoûts courants": "couenne en sauce verte, pomme de terre au chorizo, lanières de piment à la crème, tinga, picadillo, poulet au mole",
+        "Où le goûter (notre liste)": "Tacos de Canasta Los Especiales (panier) ; Tacos Hola El Güero (plats mijotés en cocotte) ; Taquería El Jarocho (ragoûts)"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7d7e0ed3bed4e90",
+      "texto": {
+        "pregunta": "Mythe : Les tacos de panier sont des tacos froids.",
+        "respuesta": "Réalité : Le panier est recouvert pour conserver la chaleur et l’humidité, et c’est pourquoi on les appelle suants."
+      }
+    }
+  }
+}

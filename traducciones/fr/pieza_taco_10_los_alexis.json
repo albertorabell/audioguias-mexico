@@ -1,0 +1,34 @@
+{
+  "id": "taco_10_los_alexis",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4263be24fca04906",
+      "texto": "Tacos Los Alexis"
+    },
+    "frase_gancho": {
+      "hash": "71f0f3dffb8a1561",
+      "texto": "Une cuisine du nord du Mexique au charbon de bois, avec l’accent de Mexico."
+    },
+    "guion_corto": {
+      "hash": "36338cdb47b6aba8",
+      "texto": "Ici, c’est la grille qui commande. C’est une cuisine du nord du Mexique au charbon de bois, dans un style de Mexico, et ce que l’on commande, c’est la viande grillée, les volcans et les croûtes. Le local est petit et il y a souvent du monde qui attend. Le mieux est d’arriver sans se presser, de commander peu de tacos et d’en reprendre. Si vous aimez la viande fumée, c’est une bonne première adresse pour comprendre le style du nord dans le quartier de la Roma."
+    },
+    "especificaciones": {
+      "hash": "056295ea57016f37",
+      "texto": {
+        "À commander": "viande grillée, volcans, croûtes",
+        "Pour qui": "cuisine de rue classique",
+        "Comment on mange": "petit local, il y a souvent de l’attente",
+        "Paiement": "la carte est généralement acceptée",
+        "Sans viande": "une section végétarienne est proposée, comme le taco au huitlacoche",
+        "Jours": "fermé le lundi",
+        "Distinction": "Bib Gourmand du guide Michelin 2026"
+      }
+    }
+  }
+}

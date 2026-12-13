@@ -1,0 +1,55 @@
+{
+  "id": "taco_02_salsas_y_como_se_come",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a422c9b97875ec6a",
+      "texto": "Salsas and How to Eat a Taco"
+    },
+    "frase_gancho": {
+      "hash": "904114dccedad9dd",
+      "texto": "A taco without salsa feels incomplete, but you have to know how to taste it."
+    },
+    "puente_narrativo": {
+      "hash": "7388cd34a0862f51",
+      "texto": "Now you know how to order and how to eat. Next, the types of taco, starting with the one from the spit."
+    },
+    "guion_corto": {
+      "hash": "2051244e57be8f56",
+      "texto": "Almost every stand has a red salsa and a green one. The red usually contains tomato or dried chiles. The green contains tomatillo and tends to be more acidic. Which one is hotter depends on the stand, so try a drop on the tip of the taco before serving yourself. If you like it, pour it on. The lime is squeezed on last. Hold the taco with your fingers, lean over the plate, and eat it soon, while the tortilla is hot. A juicy taco is part of the game. If something is too hot for you, eat a bit of plain tortilla or ask for something to drink, and next time serve yourself less."
+    },
+    "guion_largo": {
+      "hash": "9cc585bc1fdd7429",
+      "texto": "There is a saying people repeat all over Mexico: a taco without salsa is not a taco. There is some truth in it, because salsa is the third piece, alongside the tortilla and the filling.\n\nAlmost every stand offers at least one red salsa and one green, in salsa bowls, in small containers, or in stone mortars. The basic division is by the main ingredient. Red salsas usually contain tomato or dried chiles. Green salsas contain tomatillo, the kind that comes wrapped in a husk, and their flavor tends to be more acidic. Then comes everything else: fresh or dried chiles, garlic, onion, cilantro, and sometimes avocado, which makes the salsa creamier.\n\nWhich one is hotter depends on the stand. That is why the advice is to taste before serving yourself. Put a drop on the tip of the taco, take a bite, and decide. Some people mix the red and the green on the same taco, and some would never do it. There are also classic pairings that many people enjoy, like a red salsa of dried chiles with barbacoa. They are not commandments, they are clues to get you started.\n\nThe lime is squeezed on last, right before the first bite.\n\nNow, how to eat it. With your fingers, no utensils. Hold the taco with your fingertips and find the position that keeps the filling from escaping. Lean over the plate and bring yourself to the taco, not the other way around. Whatever drips falls on the plate and not on your shirt. A juicy taco is part of the game.\n\nEat it soon, while the tortilla and the meat are hot. Order a few at a time so that none of them goes cold waiting its turn.\n\nIf something is too hot for you, don’t worry. Eat a bit of plain tortilla or ask for something to drink. On the next one, use less salsa."
+    },
+    "retos_observacion": {
+      "hash": "ddb09aecc8ee261a",
+      "texto": [
+        "Try a drop of each salsa",
+        "Notice whether the stand has a stone mortar",
+        "Squeeze the lime on last and notice the difference"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6654463e01af155a",
+      "texto": {
+        "Red salsa": "usually contains tomato or dried chiles",
+        "Green salsa": "usually contains tomatillo, more acidic",
+        "Avocado salsa": "green salsa with avocado, creamier",
+        "Pico de gallo": "chopped tomato, onion, chile and cilantro",
+        "Mortar": "stone mortar for making and serving salsas"
+      }
+    },
+    "faq_mito": {
+      "hash": "dd0a70c5259f679a",
+      "texto": {
+        "pregunta": "Myth: Green salsa is always hotter than red.",
+        "respuesta": "Reality: It depends on the chiles each stand uses, which is why it is a good idea to try a drop first."
+      }
+    }
+  }
+}

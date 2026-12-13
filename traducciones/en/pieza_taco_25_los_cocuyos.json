@@ -1,0 +1,35 @@
+{
+  "id": "taco_25_los_cocuyos",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bc1c67d7ec4769fa",
+      "texto": "Los Cocuyos"
+    },
+    "frase_gancho": {
+      "hash": "fa2ffa4538b8794b",
+      "texto": "The suadero of the Centro."
+    },
+    "guion_corto": {
+      "hash": "0c428db178f97342",
+      "texto": "Los Cocuyos is in the Centro and is one of the best-known taquerias in the city. What you order here is the suadero, the cabeza, and the campechano, which mixes meats. It is a small, stall-style place where you eat standing up or on the sidewalk. If it is your first time, order one suadero taco and one cabeza taco, and take your time with the salsa. You can combine it with a walk through the Centro."
+    },
+    "especificaciones": {
+      "hash": "8b0b795cac059877",
+      "texto": {
+        "What to order": "suadero, cabeza, campechano",
+        "Who it's for": "adventurous eaters: street stall and offal",
+        "How to eat": "standing up or on the sidewalk",
+        "Payment": "they usually accept cards, but bring cash just in case",
+        "Meatless": "no",
+        "Days": "open twenty-four hours a day, every day",
+        "Recognition": "Bib Gourmand in the 2026 Michelin Guide",
+        "Nearby": "audio guides to the Historic Center and to Templo Mayor and Cathedral"
+      }
+    }
+  }
+}

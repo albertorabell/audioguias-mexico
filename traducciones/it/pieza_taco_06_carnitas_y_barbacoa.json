@@ -1,0 +1,55 @@
+{
+  "id": "taco_06_carnitas_y_barbacoa",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6166311b0295be47",
+      "texto": "Il paiolo e la buca: carnitas e barbacoa"
+    },
+    "frase_gancho": {
+      "hash": "ea2f60b3a797ff14",
+      "texto": "Ci sono tacos che non si preparano, si aspettano."
+    },
+    "puente_narrativo": {
+      "hash": "7940e19013838d07",
+      "texto": "I tacos classici ormai li conosci. Resta da vedere ciò che esce dagli schemi."
+    },
+    "guion_corto": {
+      "hash": "8e363f68ca2a66a8",
+      "texto": "La barbacoa e le carnitas richiedono ore di cottura, e per questo hanno un loro calendario. La barbacoa è carne di pecora, a volte di capra, avvolta in foglie di maguey e cotta in un forno di terra. Si accompagna con il consomé, il brodo della sua cottura. È un piatto del fine settimana, soprattutto di mattina. Le carnitas sono maiale cotto lentamente nel suo stesso grasso, dorato fuori e tenero dentro. Si servono con cipolla, coriandolo e salsa. La barbacoa si cuoce a vapore e le carnitas immerse nel grasso. Sullo schermo trovi i locali della nostra lista dove assaggiarle."
+    },
+    "guion_largo": {
+      "hash": "aeca98e0605c8e1e",
+      "texto": "Ci sono tacos che si preparano al momento e ci sono tacos che si aspettano. Questi sono i secondi. La barbacoa e le carnitas richiedono ore di cottura, e per questo hanno un loro calendario.\n\nCominciamo dalla barbacoa. Si chiama così la carne di pecora, a volte di capra, avvolta in foglie di maguey e cotta in un forno di terra. La tradizione vuole che si scavi una buca, si accenda la legna e si mettano pietre roventi sul fondo. Sopra il fuoco si colloca una pentola con acqua, ceci e altri ingredienti, che raccoglie i succhi della carne. La carne si avvolge nelle foglie, si copre la buca e si lascia cuocere per molte ore. Quando si apre, è così morbida che quasi si stacca da sola dall’osso.\n\nQuella pentola è all’origine del consomé, il brodo che accompagna la barbacoa. Si serve caldo, con ceci, cipolla, coriandolo e lime. Molti lo considerano l’anticamera del taco, e si beve prima dei tacos o insieme a essi. E poi il calendario: la barbacoa è un piatto del fine settimana, soprattutto di sabato e domenica mattina. Ci sono locali che aprono solo in quei giorni, quindi conviene verificare prima di andare.\n\nPassiamo al paiolo. Le carnitas sono maiale cotto lentamente nel suo stesso grasso, in un grande paiolo. Restano tenere dentro e dorate fuori. Le più conosciute sono quelle in stile Michoacán. Si servono nei tacos con cipolla, coriandolo e salsa.\n\nLa differenza sta nella cottura. La barbacoa si cuoce a vapore, sottoterra, avvolta nel maguey. Le carnitas si cuociono immerse nel grasso. Entrambe richiedono pazienza."
+    },
+    "retos_observacion": {
+      "hash": "1651a46ece7e0a59",
+      "texto": [
+        "Chiedi se la barbacoa è cotta nella buca",
+        "Assaggia il consomé prima del taco",
+        "Controlla se le tortillas sono fatte a mano"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9b68be89082f08f8",
+      "texto": {
+        "Barbacoa": "pecora, a volte capra, avvolta in foglie di maguey e cotta in un forno di terra",
+        "Consomé": "brodo di cottura, con ceci, cipolla, coriandolo e lime",
+        "Carnitas": "maiale cotto lentamente nel suo grasso",
+        "Stile Michoacán": "variante molto conosciuta delle carnitas",
+        "Dove assaggiarle (la nostra lista)": "Barbacoa: El Hidalguense (barbacoa di buca; fine settimana); Barbacoa Gonzalitos (di manzo, stile del nord: è un’altra tradizione, non sostituisce quella di pecora). Carnitas: Taquería El Gran Abanico; El Kioskito (stile Michoacán); Los Panchos (carnitas, fuori dal quartiere; facoltativo)"
+      }
+    },
+    "faq_mito": {
+      "hash": "f74fbe02ae313a46",
+      "texto": {
+        "pregunta": "Mito: La barbacoa si prepara alla griglia.",
+        "respuesta": "Realtà: Tradizionalmente si cuoce avvolta nel maguey, in un forno di terra, per molte ore."
+      }
+    }
+  }
+}

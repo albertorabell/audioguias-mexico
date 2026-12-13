@@ -1,0 +1,55 @@
+{
+  "id": "taco_02_salsas_y_como_se_come",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a422c9b97875ec6a",
+      "texto": "Le salse e come si mangia"
+    },
+    "frase_gancho": {
+      "hash": "904114dccedad9dd",
+      "texto": "Un taco senza salsa sembra incompleto, ma bisogna saperla assaggiare."
+    },
+    "puente_narrativo": {
+      "hash": "7388cd34a0862f51",
+      "texto": "Ora sai come ordinare e come mangiare. Passiamo ai tipi di taco, cominciando da quello del trompo."
+    },
+    "guion_corto": {
+      "hash": "2051244e57be8f56",
+      "texto": "Quasi tutti i banchetti hanno una salsa rossa e una verde. La rossa di solito contiene pomodoro o peperoncini secchi. La verde contiene tomatillo e tende a essere più acida. Quale sia la più piccante dipende da ogni banchetto, quindi assaggia una goccia sulla punta del taco prima di servirti. Se ti piace, bagnalo pure. Il lime si spreme alla fine. Prendilo con le dita, inclinati sul piatto e mangialo subito, finché la tortilla è calda. Un taco succoso fa parte del gioco. Se qualcosa ti sembra troppo piccante, mangia un po’ di tortilla da sola o chiedi qualcosa da bere, e la volta successiva mettine meno."
+    },
+    "guion_largo": {
+      "hash": "9cc585bc1fdd7429",
+      "texto": "In Messico c’è un detto ripetutissimo: un taco senza salsa non è un taco. Un fondo di verità c’è, perché la salsa è il terzo elemento, insieme alla tortilla e al ripieno.\n\nQuasi tutti i banchetti offrono almeno una salsa rossa e una verde, in salsiere, in piccoli recipienti o in molcajetes di pietra. La divisione di base dipende dall’ingrediente principale. Le rosse di solito contengono pomodoro o peperoncini secchi. Le verdi contengono tomatillo, quello che arriva avvolto nella sua buccia, e il loro sapore tende a essere più acido. Poi viene tutto il resto: peperoncini freschi o secchi, aglio, cipolla, coriandolo e a volte avocado, che rende la salsa più cremosa.\n\nQuale sia la più piccante dipende da ogni banchetto. Per questo il consiglio è assaggiare prima di servirti. Metti una goccia sulla punta del taco, dai un morso e decidi. C’è chi mescola la rossa e la verde nello stesso taco, e chi non lo farebbe mai. Esistono anche abbinamenti classici che a molti piacciono, come una salsa rossa di peperoncini secchi con la barbacoa. Non sono comandamenti, sono indizi per cominciare.\n\nIl lime si spreme alla fine, subito prima del primo morso.\n\nOra, come si mangia. Con le dita, senza posate. Sostieni il taco con i polpastrelli e trova la posizione che non lasci scappare il ripieno. Inclinati sul piatto e avvicinati al taco, non il contrario. Quello che cola cade nel piatto e non sulla tua camicia. Un taco succoso fa parte del gioco.\n\nMangialo subito, finché la tortilla e la carne sono calde. Ordina poco per volta, così nessuno si raffredda aspettando il suo turno.\n\nSe qualcosa ti sembra troppo piccante, non preoccuparti. Mangia un po’ di tortilla da sola o chiedi qualcosa da bere. Nel prossimo, metti meno salsa."
+    },
+    "retos_observacion": {
+      "hash": "ddb09aecc8ee261a",
+      "texto": [
+        "Assaggia una goccia di ogni salsa",
+        "Controlla se il banchetto ha un molcajete",
+        "Spremi il lime alla fine e nota la differenza"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6654463e01af155a",
+      "texto": {
+        "Salsa rossa": "di solito contiene pomodoro o peperoncini secchi",
+        "Salsa verde": "di solito contiene tomatillo, più acida",
+        "Salsa di avocado": "salsa verde con avocado, più cremosa",
+        "Pico de gallo": "pomodoro, cipolla, peperoncino e coriandolo tritati",
+        "Molcajete": "mortaio di pietra per preparare e servire le salse"
+      }
+    },
+    "faq_mito": {
+      "hash": "dd0a70c5259f679a",
+      "texto": {
+        "pregunta": "Mito: La salsa verde è sempre più piccante di quella rossa.",
+        "respuesta": "Realtà: Dipende dai peperoncini di ogni banchetto; per questo conviene assaggiare una goccia."
+      }
+    }
+  }
+}

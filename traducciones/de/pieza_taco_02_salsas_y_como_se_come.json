@@ -1,0 +1,55 @@
+{
+  "id": "taco_02_salsas_y_como_se_come",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a422c9b97875ec6a",
+      "texto": "Die Salsas und wie man isst"
+    },
+    "frase_gancho": {
+      "hash": "904114dccedad9dd",
+      "texto": "Ein Taco ohne Salsa fühlt sich unvollständig an, aber man muss sie zu probieren wissen."
+    },
+    "puente_narrativo": {
+      "hash": "7388cd34a0862f51",
+      "texto": "Damit weißt du jetzt, wie man bestellt und isst. Nun zu den Arten von Tacos, beginnend mit dem vom Drehspieß."
+    },
+    "guion_corto": {
+      "hash": "2051244e57be8f56",
+      "texto": "Fast alle Stände haben eine rote und eine grüne Salsa. Die rote enthält meist Tomate oder getrocknete Chilis. Die grüne enthält Tomatillo und ist tendenziell säuerlicher. Welche schärfer ist, hängt vom jeweiligen Stand ab. Probiere also einen Tropfen auf der Spitze des Tacos, bevor du dir auftust. Wenn sie dir schmeckt, übergieße ihn damit. Die Limette wird zum Schluss ausgepresst. Nimm den Taco mit den Fingern, beuge dich über den Teller und iss ihn schnell, solange die Tortilla warm ist. Ein saftiger Taco gehört zum Spiel. Wenn dir etwas zu scharf ist, iss ein wenig Tortilla pur oder bestelle etwas zu trinken, und nimm beim nächsten Mal weniger."
+    },
+    "guion_largo": {
+      "hash": "9cc585bc1fdd7429",
+      "texto": "In Mexiko gibt es ein oft wiederholtes Sprichwort: Ein Taco ohne Salsa ist kein Taco. Etwas Wahres ist daran, denn die Salsa ist das dritte Element, neben der Tortilla und der Füllung.\n\nFast alle Stände bieten mindestens eine rote und eine grüne an, in Saucenschalen, in kleinen Gefäßen oder in Molcajetes aus Stein. Die grundlegende Einteilung richtet sich nach der Hauptzutat. Die roten enthalten meist Tomate oder getrocknete Chilis. Die grünen enthalten Tomatillo, jene Frucht, die in einer Hülle steckt, und ihr Geschmack ist tendenziell säuerlicher. Danach kommt alles Übrige: frische oder getrocknete Chilis, Knoblauch, Zwiebel, Koriander und manchmal Avocado, die die Salsa cremiger macht.\n\nWelche schärfer ist, hängt vom jeweiligen Stand ab. Deshalb lautet der Rat, vor dem Auftun zu probieren. Gib einen Tropfen auf die Spitze des Tacos, beiße zu und entscheide. Manche mischen die rote und die grüne Salsa im selben Taco, und andere würden das niemals tun. Es gibt auch klassische Kombinationen, die viele Menschen genießen, etwa eine rote Salsa aus getrockneten Chilis zur Barbacoa. Das sind keine Gebote, sondern Hinweise für den Anfang.\n\nDie Limette wird zum Schluss ausgepresst, direkt vor dem ersten Bissen.\n\nNun zur Frage, wie man isst. Mit den Fingern, ohne Besteck. Halte den Taco mit den Fingerspitzen und finde die Haltung, bei der die Füllung nicht herausfällt. Beuge dich über den Teller und nähere dich dem Taco, nicht umgekehrt. Was herabtropft, landet auf dem Teller und nicht auf deinem Hemd. Ein saftiger Taco gehört zum Spiel.\n\nIss ihn schnell, solange Tortilla und Fleisch warm sind. Bestelle immer nur wenig auf einmal, damit keiner kalt wird, während er auf seinen Einsatz wartet.\n\nWenn dir etwas zu scharf ist, keine Sorge. Iss ein wenig Tortilla pur oder bestelle etwas zu trinken. Nimm beim nächsten Mal weniger Salsa."
+    },
+    "retos_observacion": {
+      "hash": "ddb09aecc8ee261a",
+      "texto": [
+        "Probiere einen Tropfen von jeder Salsa",
+        "Achte darauf, ob der Stand einen Molcajete hat",
+        "Presse die Limette zum Schluss aus und achte auf den Unterschied"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6654463e01af155a",
+      "texto": {
+        "Rote Salsa": "enthält meist Tomate oder getrocknete Chilis",
+        "Grüne Salsa": "enthält meist Tomatillo, säuerlicher",
+        "Avocadosalsa": "grüne Salsa mit Avocado, cremiger",
+        "Pico de gallo": "gehackte Tomate, Zwiebel, Chili und Koriander",
+        "Molcajete": "Steinmörser zum Zubereiten und Servieren von Salsas"
+      }
+    },
+    "faq_mito": {
+      "hash": "dd0a70c5259f679a",
+      "texto": {
+        "pregunta": "Mythos: Die grüne Salsa ist immer schärfer als die rote.",
+        "respuesta": "Realität: Das hängt von den Chilis des jeweiligen Stands ab; deshalb lohnt es sich, einen Tropfen zu probieren."
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "tac-b-tipos",
+  "tipo": "sala",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "nombre_oficial": {
+      "hash": "1dfc22c7c2a3a307",
+      "texto": "Par type de taco"
+    },
+    "frase_gancho": {
+      "hash": "565654429197b363",
+      "texto": "Pastor, bœuf, panier, carnitas, barbacoa et tacos d’auteur : la carte des types de tacos."
+    },
+    "introduccion_narrativa": {
+      "hash": "c841220df4f4342c",
+      "texto": "Cinq étapes pour comprendre les grandes familles du taco. Chacune explique de quoi il s’agit et se termine par les adresses de notre liste où le goûter."
+    }
+  }
+}

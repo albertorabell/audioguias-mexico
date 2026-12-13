@@ -1,0 +1,35 @@
+{
+  "id": "taco_26_los_especiales",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d9199f948caa85f7",
+      "texto": "Tacos de Canasta Los Especiales"
+    },
+    "frase_gancho": {
+      "hash": "964804c6fcf415eb",
+      "texto": "Basket tacos on a pedestrian street."
+    },
+    "guion_corto": {
+      "hash": "701cf01266d05972",
+      "texto": "Los Especiales is a basket taco stand in the Center. These are tortillas filled with simple stews, dipped in oil and kept in a covered basket. You pay first and exchange your payment for tokens. Order the potato, bean and chicharrón ones, and compare them. They are served with pickled chiles and guacamole. It is a great way to begin a walk through the Center."
+    },
+    "especificaciones": {
+      "hash": "b5f4837c8e3244d0",
+      "texto": {
+        "What to order": "basket tacos with potato, beans and chicharrón; pickled chiles",
+        "Who it's for": "classic street food, in the morning",
+        "How to eat": "you pay first at the register and they give you tokens",
+        "Payment": "cash only",
+        "Meatless": "potato and bean; ask about the lard",
+        "Days": "open every day; the tacos run out toward evening",
+        "Recognition": "recommended by the Michelin guide 2026",
+        "Nearby": "audio guides to the Historic Center and to Templo Mayor and the Cathedral"
+      }
+    }
+  }
+}

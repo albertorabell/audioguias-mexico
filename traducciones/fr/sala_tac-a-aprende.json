@@ -1,0 +1,22 @@
+{
+  "id": "tac-a-aprende",
+  "tipo": "sala",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "nombre_oficial": {
+      "hash": "80e46cebbb51a20c",
+      "texto": "Apprenez à commander et à manger"
+    },
+    "frase_gancho": {
+      "hash": "3ec2913b890ee51c",
+      "texto": "Avant de choisir une taquería, mieux vaut savoir comment commander un taco et comment le manger."
+    },
+    "introduccion_narrativa": {
+      "hash": "a3841aee1d57fd46",
+      "texto": "Deux étapes pour partir du bon pied : ce qu’est un taco, comment le commander, comment le payer, comment utiliser les sauces et comment le manger."
+    }
+  }
+}

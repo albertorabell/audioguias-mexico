@@ -1,0 +1,34 @@
+{
+  "id": "taco_16_los_parados",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c4ac5f1a8312d907",
+      "texto": "Taquería Los Parados"
+    },
+    "frase_gancho": {
+      "hash": "da8c52831f771570",
+      "texto": "Sans chaises, au charbon."
+    },
+    "guion_corto": {
+      "hash": "abc2b7d18196c151",
+      "texto": "Ici, il n’y a pas de chaises. Il y a des tablettes en métal à hauteur du comptoir et de la viande cuite à la braise. C’est une taquería ouverte depuis mille neuf cent soixante-cinq. Tout est cuisiné à la minute. Commandez le bistec, qui arrive avec une légère fumée du gril, la côte, fine et bien cuite, et le pastor, qui est aussi un bon choix. Mangez debout, sur le côté, et répartissez la sauce sans vous presser."
+    },
+    "especificaciones": {
+      "hash": "c2959524af79ee8d",
+      "texto": {
+        "Quoi commander": "bistec, côte, pastor",
+        "Pour qui": "classique de la rue",
+        "Comment on mange": "debout, sur des tablettes près du comptoir",
+        "Paiement": "carte généralement acceptée",
+        "Sans viande": "presque tout est à base de viande",
+        "Jours": "ouverte tous les jours jusqu’au petit matin",
+        "Distinction": "recommandée par le guide Michelin 2026"
+      }
+    }
+  }
+}

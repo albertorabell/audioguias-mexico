@@ -1,0 +1,33 @@
+{
+  "id": "taco_20_el_hidalguense",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d9fab465e45aa9f4",
+      "texto": "El Hidalguense"
+    },
+    "frase_gancho": {
+      "hash": "a902737ea7d0ff5d",
+      "texto": "Barbacoa de buraco, com a tradição de Hidalgo."
+    },
+    "guion_corto": {
+      "hash": "c8450c06fc8f62ca",
+      "texto": "El Hidalguense é o lugar da barbacoa de buraco ao estilo de Hidalgo. A carne de carneiro é cozida envolta em folhas de agave, em um forno de terra, durante muitas horas. Come-se com caldo e tortillas quentes. Pergunte antes de ir em quais dias eles têm barbacoa. Peça a barbacoa e deixe que recomendem o caldo para você. Não é um taco para comer de passagem: é uma refeição para se demorar à mesa."
+    },
+    "especificaciones": {
+      "hash": "f5ef00e200cba08f",
+      "texto": {
+        "O que pedir": "barbacoa de buraco com caldo",
+        "Para quem": "clássico de rua, para se demorar à mesa",
+        "Como se come": "refeição com calma, não é taco de passagem",
+        "Pagamento": "costumam aceitar cartão",
+        "Sem carne": "não",
+        "Dias": "somente de sexta a domingo; chegue cedo, acaba"
+      }
+    }
+  }
+}

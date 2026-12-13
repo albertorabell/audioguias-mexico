@@ -1,0 +1,33 @@
+{
+  "id": "taco_15_tizne",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d9ab0a2f5b00c722",
+      "texto": "Tizne Tacomotora"
+    },
+    "frase_gancho": {
+      "hash": "e3ce75786da4026d",
+      "texto": "Tacos aus Holzrauch, mitten in der Roma."
+    },
+    "guion_corto": {
+      "hash": "4f9a996810bebe5d",
+      "texto": "Tizne hat sich auf geräucherte Tacos spezialisiert. Das Fleisch zieht durch den Holzrauch und kommt als Taco mit Rinderbrust, mit Rippchen nach koreanischer Art oder mit Schweinebauch auf den Tisch. Eine Option ohne Fleisch gibt es auch: Shawarma aus Pilzen. Zum Abschluss gibt es einen Eis-Taco. Du findest Tizne im selben Block wie Cariñito, bei der Hausnummer siebenundzwanzig B, nicht siebenundzwanzig. Bestell einen mit Rinderbrust und einen mit Rippchen, und frag, was es an dem Tag sonst noch gibt."
+    },
+    "especificaciones": {
+      "hash": "b50f45871381fa44",
+      "texto": {
+        "Qué pedir": "geräucherte Rinderbrust, Rippchen nach koreanischer Art, Schweinebauch",
+        "Para quién": "Neugierige, geräucherte Tacos",
+        "Cómo se come": "im selben Block wie Cariñito; die Hausnummer ist 27-B",
+        "Pago": "Kartenzahlung wird in der Regel akzeptiert",
+        "Sin carne": "Shawarma aus Pilzen",
+        "Días": "täglich geöffnet"
+      }
+    }
+  }
+}

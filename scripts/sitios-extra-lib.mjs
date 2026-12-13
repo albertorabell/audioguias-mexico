@@ -7,6 +7,7 @@ export const partirRutas = (valor) => String(valor || '').split('|').map((x) => 
 /**
  * Definiciones de recorridos desde la pestaña RUTAS del Sheet del sitio.
  * Columnas: ruta (clave), nombre, duracion, minutos, descripcion (opcionales: nombre_en, descripcion_en, …_fr, …_pl).
+ * resumen (opcional, con resumen_en…): una línea que sale bajo el nombre del recorrido en la portada del sitio.
  */
 export function leerDefinicionesRutas(filas) {
   if (!Array.isArray(filas) || filas.length < 2) return [];
@@ -22,9 +23,12 @@ export function leerDefinicionesRutas(filas) {
     if (['tiempo', 'tema', 'completo', 'alta'].includes(String(o.grupo || '').toLowerCase())) def.group = String(o.grupo).toLowerCase();
     // principal = SI: es el recorrido que arranca el botón «Empezar recorrido» de la portada
     if (/^(si|sí|true|verdadero|1|x)$/i.test(String(o.principal || ''))) def.principal = true;
+    // resumen = una línea que dice de qué trata el recorrido; sale en la portada del sitio, bajo el nombre
+    if (o.resumen) def.summary = o.resumen;
     for (const l of ['en', 'fr', 'pl', 'de', 'pt', 'it']) {
       if (o[`nombre_${l}`]) def[`name_${l}`] = o[`nombre_${l}`];
       if (o[`descripcion_${l}`]) def[`description_${l}`] = o[`descripcion_${l}`];
+      if (o[`resumen_${l}`]) def[`summary_${l}`] = o[`resumen_${l}`];
     }
     defs.push(def);
   }

@@ -1,0 +1,57 @@
+{
+  "id": "taco_01_que_es_un_taco_y_como_se_pide",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0b2819322fc593b3",
+      "texto": "Che cos’è un taco e come si ordina"
+    },
+    "frase_gancho": {
+      "hash": "ba0f1cd09b1e16be",
+      "texto": "Un taco non è un piatto: è un formato in cui entra quasi tutto."
+    },
+    "puente_narrativo": {
+      "hash": "03dc3fa6f48e2eb3",
+      "texto": "Ormai sai come ordinare. Ora, la salsa e il modo di mangiare."
+    },
+    "guion_corto": {
+      "hash": "57004bc8506cdf98",
+      "texto": "Un taco non è un piatto. È un formato. Una tortilla, quasi sempre di mais, avvolge qualcosa: carne, uno stufato, una cotenna di maiale fritta in salsa verde. La tortilla si scalda sul comal poco prima di servire. Per ordinare ti bastano tre frasi. Prima, quanti e di che tipo, per esempio due di suadero e uno al pastor. Seconda, rispondi se lo vuoi con tutto. Nel taco di solito significa cipolla e coriandolo. Nel taco al pastor c’è anche l’ananas. Terza, di’ se preferisci una tortilla o due. Se non c’è una fila chiara, saluta e di’ la tua ordinazione a voce chiara, guardando chi prepara i tacos. Alla fine, di’ a chi incassa quanti ne hai mangiati e paga. All’inizio ordinane pochi. Tre è un buon numero. Sullo schermo hai le tre frasi scritte."
+    },
+    "guion_largo": {
+      "hash": "47d3260c962f76be",
+      "texto": "Prima di parlare di carni e di luoghi, conviene capire che cos’è un taco. È una domanda semplice con una bella risposta. Un taco non è un piatto. È un formato. Una tortilla, quasi sempre di mais, piegata o arrotolata attorno a qualcosa. Quel qualcosa può essere carne alla griglia, uno stufato di casseruola, patate con chorizo, strisce di peperoncino con panna o una cotenna di maiale fritta in salsa verde. Per questo la parola copre tutto: dal boccone da due morsi per strada fino a una cena di più portate in un ristorante.\n\nLa tortilla è metà della faccenda. Quella di mais si fa con una pasta di mais nixtamalizzato, cioè mais cotto con la calce e macinato. Si scalda sul comal poco prima di servire. Esistono anche tacos con tortilla di farina di grano e con pane arabo, che vedrai più avanti.\n\nOra, l’ordinazione. La prima frase dice quanti e di che tipo. Due di suadero e uno al pastor. Se non sai che cosa c’è, guarda quello che stanno cucinando o chiedi. La seconda risponde a una domanda che quasi sicuramente sentirai: «con tutto?». Nel taco di solito significa cipolla e coriandolo tritati, quello che molti chiamano il giardino. Nel taco al pastor c’è anche l’ananas. Invece, in un piatto di esquites o in un elote, «con tutto» vuol dire maionese, formaggio e peperoncino. Se hai dubbi, chiedi che cosa contiene. Se non vuoi coriandolo o cipolla, dillo senza timore. È una richiesta molto comune.\n\nLa terza frase riguarda la tortilla. Molti banchetti servono i tacos con due tortillas sovrapposte, la cosiddetta doppia tortilla, perché reggano il sugo. Se ne preferisci una sola, chiedila così.\n\nQuando c’è molta gente, spesso non c’è una fila ordinata ma un gruppo attorno a chi prepara i tacos. Saluta con un buon pomeriggio o un buonasera e chiedi chi è il prossimo. Quando sarà il tuo turno, guarda chi prepara i tacos e di’ la tua ordinazione a voce chiara. Aspettare in silenzio non funziona quasi mai.\n\nOra, il pagamento. In molti banchetti nessuno annota quello che mangi. Ordini, continui a ordinare per giri e, alla fine, dici a chi incassa quanti ne hai mangiati e che cosa hai bevuto. In altri posti si paga prima e ti danno un gettone o un biglietto, che consegni a chi prepara i tacos. Se non sei sicuro, chiedi prima di ordinare.\n\nDue avvisi ancora. In alcuni posti i tacos si vendono a porzioni, e il numero di tacos di una porzione cambia da un banchetto all’altro. Chiedi quanti ne arrivano prima di ordinare. E se hai qualche allergia o qualcosa che non mangi, dillo fin dall’inizio. Se non mangi maiale o sei vegetariano, chiedi se c’è lo strutto, anche nei tacos di fagioli o di patate, perché alcuni stufati e alcune tortillas possono contenerne.\n\nOrdinane tre e osserva come ordinano gli altri. In un banchetto, guardare è il modo migliore per imparare."
+    },
+    "retos_observacion": {
+      "hash": "790d43403e6baf54",
+      "texto": [
+        "Osserva se il banchetto ha comal, spiedo verticale, pentolone o pentole",
+        "Guarda come scaldano la tortilla",
+        "Ordinane tre e decidi se ne vuoi ancora"
+      ]
+    },
+    "especificaciones": {
+      "hash": "663d6e8f40532912",
+      "texto": {
+        "Para pedir": "«Due di suadero e uno al pastor, per favore» · «Con tutto» o «senza cipolla» · «Quanto le devo?»",
+        "Taco": "tortilla, quasi sempre di mais, piegata o arrotolata attorno a un ripieno",
+        "Con todo": "cipolla e coriandolo; nel taco al pastor, anche ananas",
+        "Jardín": "cipolla e coriandolo",
+        "Doble tortilla": "due tortillas per taco",
+        "Orden": "quantità di tacos che varia a seconda del banchetto",
+        "Ficha": "biglietto che si scambia con chi prepara i tacos nei locali con pagamento anticipato"
+      }
+    },
+    "faq_mito": {
+      "hash": "233ffb27945c07c1",
+      "texto": {
+        "pregunta": "Mito: «Con tutto» significa la stessa cosa in tutti i banchetti.",
+        "respuesta": "Realtà: Nel taco di solito sono cipolla e coriandolo, con l’ananas nel taco al pastor, ma negli esquites o negli elote ci sono maionese, formaggio e peperoncino."
+      }
+    }
+  }
+}

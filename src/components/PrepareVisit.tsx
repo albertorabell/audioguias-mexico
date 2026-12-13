@@ -1,10 +1,18 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Clock, MapPin, Navigation, Copy, MessageCircle, ExternalLink, ChevronDown, Ticket, Hourglass, CreditCard, Briefcase, Sun } from 'lucide-react';
+import { Clock, MapPin, Navigation, Copy, MessageCircle, ExternalLink, ChevronDown, Ticket, Hourglass, CreditCard, Briefcase, Sun, BookOpen, ChevronRight } from 'lucide-react';
 import type { SiteVisit, VisitPlanB } from '../types';
 import type { SupportedLanguage } from '../i18n/languages';
 import { visitaText } from '../i18n/visita';
 import { estadoHoy, enlacesLlevame, enlaceWhatsapp, relojLocal, diasDesde, TZ_DEFECTO } from '../utils/visita';
 import { rutaDe, DOMINIO } from '../utils/rutas';
+import guiasPortada from '../config/guias-portada.json';
+
+interface GuiaDestino { carpeta: string; color: string; titulo: Record<string, string>; url: Record<string, string> }
+
+/** Guía práctica del destino: la guía de src/config/guias-portada.json cuya carpeta se llama igual que la región del sitio (cdmx…). */
+export const guiaPracticaDe = (region?: string): GuiaDestino | null =>
+  (region && ((guiasPortada as unknown as Record<string, GuiaDestino[]>)[region] || []).find((g) => g.carpeta === region)) || null;
+const enIdioma = (m: Record<string, string>, l: string) => m[l] || m.en || m.es;
 
 const DIAS_ORDEN = ['lun', 'mar', 'mie', 'jue', 'vie', 'sab', 'dom'] as const;
 
@@ -23,10 +31,12 @@ interface Props {
   siteId: string;
   siteName: string;
   lang: SupportedLanguage;
+  /** Región del sitio (cdmx, morelos…): si tiene guía práctica, se enlaza al final. */
+  region?: string;
 }
 
 /** «Prepara tu visita»: abierto hoy, tiempo, horarios y entradas, Llévame, WhatsApp y Plan B. Todo viene de la ficha del Sheet. */
-export const PrepareVisit: React.FC<Props> = ({ visit, siteId, siteName, lang }) => {
+export const PrepareVisit: React.FC<Props> = ({ visit, siteId, siteName, lang, region }) => {
   const x = visitaText(lang);
   const tz = visit.tz || TZ_DEFECTO;
   const [ahora, setAhora] = useState(() => new Date());
@@ -70,6 +80,8 @@ export const PrepareVisit: React.FC<Props> = ({ visit, siteId, siteName, lang })
       window.setTimeout(() => setCopiado(false), 2500);
     } catch { /* sin portapapeles */ }
   };
+
+  const guia = guiaPracticaDe(region);
 
   const meses = visit.verified_on ? new Date(`${visit.verified_on}T12:00:00Z`) : null;
   const mes = meses ? new Intl.DateTimeFormat(lang, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(meses) : '';
@@ -234,6 +246,23 @@ export const PrepareVisit: React.FC<Props> = ({ visit, siteId, siteName, lang })
             })}
           </ul>
         </div>
+      )}
+
+      {guia && (
+        <a
+          href={enIdioma(guia.url, lang)}
+          data-testid="prepare-guide-link"
+          className="flex items-center gap-3.5 rounded-2xl border border-line bg-surface px-4 py-3.5 active:bg-raised"
+          style={{ borderLeft: `4px solid ${guia.color}` }}
+        >
+          <BookOpen className="w-5 h-5 shrink-0" style={{ color: guia.color }} strokeWidth={1.9} aria-hidden="true" />
+          <span className="min-w-0 flex-1">
+            <span className="block text-[0.8125rem] font-semibold text-ink-3">{x.guideTitle}</span>
+            <span className="block text-[1.0625rem] font-bold text-ink">{enIdioma(guia.titulo, lang)}</span>
+            <span className="block text-[0.9375rem] text-ink-2">{x.guideSub}</span>
+          </span>
+          <ChevronRight className="w-5 h-5 text-ink-3 shrink-0" aria-hidden="true" />
+        </a>
       )}
 
       <p className="text-[0.8125rem] leading-snug text-ink-3">

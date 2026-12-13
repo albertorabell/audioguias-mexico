@@ -1,0 +1,58 @@
+{
+  "id": "taco_03_pastor_y_trompo",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3e451531c3901e1a",
+      "texto": "Pastor et trompo : gringas, costras et alambres"
+    },
+    "frase_gancho": {
+      "hash": "5aba1b6628a80b08",
+      "texto": "Une tour de viande qui tourne, un ananas qui tombe et une tortilla de farine au fromage fondu."
+    },
+    "puente_narrativo": {
+      "hash": "abc9be78183df237",
+      "texto": "Du trompo, nous passons au bœuf, avec des mots que l’on ne trouve sur aucune carte de restaurant."
+    },
+    "guion_corto": {
+      "hash": "0ef62d3d142947f7",
+      "texto": "Le pastor est du porc mariné aux piments et à l’achiote. On l’empile sur un trompo vertical et on le fait rôtir face au feu. Le préparateur de tacos le découpe en fines lamelles directement dans la tortilla et le couronne d’oignon, de coriandre et d’ananas. Dans le nord du pays, on appelle le pastor trompo. Avec la même viande, on prépare d’autres choses. La gringa est une tortilla de farine avec du fromage et de la viande. La costra est une couche de fromage doré sur la plancha, que l’on garnit. Si c’est votre première fois, commencez par un taco de pastor avec tout. Goûtez ensuite une gringa et comparez. À l’écran, vous avez les adresses de notre liste où le goûter."
+    },
+    "guion_largo": {
+      "hash": "6d405dca43c575a2",
+      "texto": "Il y a une image qui se répète à de nombreux coins de rue de la ville : une tour de viande qui tourne face aux braises. C’est le trompo, et c’est de lui que vient la famille la plus reconnaissable du taco de Mexico.\n\nLe pastor est du porc mariné aux piments et à l’achiote. On l’empile sur un trompo vertical et on le fait rôtir face au feu. Le préparateur de tacos le découpe en fines lamelles directement dans la tortilla et le couronne d’oignon, de coriandre et d’ananas. Regardez le trompo : en haut, il porte généralement un ananas, que le préparateur de tacos découpe avec la viande. L’ananas divise les opinions. Certains disent que sans lui, le pastor n’est pas du pastor, et d’autres le demandent à part.\n\nDans le nord du pays, par exemple à Monterrey, on appelle le pastor trompo, et là-bas, il est courant de le commander dans une tortilla de farine. Il existe aussi les tacos arabes, que l’on associe à la ville de Puebla et qui contiennent de la viande de trompo dans du pain arabe, un pain plat semblable à la pita. Parfois, vous verrez de la viande marinée, qui ressemble au pastor mais se cuit sur la plancha ou au gril, et non sur un trompo.\n\nMaintenant, le fromage. La gringa est une tortilla de farine avec du fromage, à laquelle on ajoute de la viande al pastor. On la chauffe sur le comal jusqu’à ce que le fromage fonde. Sa cousine croustillante est la costra : une couche de fromage doré directement sur la plancha, que l’on garnit de viande. Et l’alambre est de la viande hachée sur la plancha avec du poivron et de l’oignon, nappée de fromage fondu, que l’on mange avec des tortillas, souvent de farine.\n\nPour commencer, commandez un taco de pastor avec tout. Ensuite, une gringa. Et si vous arrivez avec une grosse faim, un alambre à partager."
+    },
+    "retos_observacion": {
+      "hash": "05199eb6a801d0d4",
+      "texto": [
+        "Regardez comment le préparateur de tacos découpe la viande",
+        "Cherchez l’ananas tout en haut du trompo",
+        "Commandez un pastor et une gringa et comparez"
+      ]
+    },
+    "especificaciones": {
+      "hash": "10b651aa0bc697e9",
+      "texto": {
+        "Pastor": "porc mariné aux piments et à l’achiote, rôti sur un trompo, avec oignon, coriandre et ananas",
+        "Trompo": "dans le nord du pays, le pastor",
+        "Viande marinée": "porc mariné, à la plancha ou au gril",
+        "Taco arabe": "viande de trompo dans du pain arabe",
+        "Gringa": "tortilla de farine avec fromage et viande al pastor",
+        "Costra": "fromage doré sur la plancha, garni de viande",
+        "Alambre": "viande avec poivron, oignon et fromage fondu",
+        "Où le goûter (notre liste)": "El Vilsito (pastor, gringa, sandwich mexicain) ; Taquería Orinoco (trompo à la façon du nord, gringa, costras) ; Taquería Los Parados (pastor, ainsi que du gril) ; Taquería El Paisa (pastor en deuxième choix) ; Tacos del Valle (trompos de porc et de bœuf) ; Por Siempre Vegana (pastor végan)"
+      }
+    },
+    "faq_mito": {
+      "hash": "1887926fbe5538a3",
+      "texto": {
+        "pregunta": "Mythe : « Gringa » signifie que le taco vient d’un autre pays.",
+        "respuesta": "Réalité : C’est une tortilla de farine avec du fromage et de la viande al pastor, chauffée jusqu’à ce que le fromage fonde."
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "taco_12_el_jarocho",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6d9817c393fd6fba",
+      "texto": "Taquería El Jarocho"
+    },
+    "frase_gancho": {
+      "hash": "56da37315f5e76a8",
+      "texto": "Il campechano con fagioli e chicharrón pressato."
+    },
+    "guion_corto": {
+      "hash": "bfda32a69059207a",
+      "texto": "El Jarocho è un locale di guisados, e il suo taco più richiesto è il campechano. Ha sopra fagioli e chicharrón pressato. Sai già che campechano vuol dire misto, quindi qui hai una bella occasione per provare un taco dalle diverse consistenze. È una taquería a conduzione familiare del quartiere. Ordina un campechano e un altro con uno stufato del giorno per confrontarli. Guarda quali pentole ci sono quel giorno e lascia che sia il taquero a consigliarti."
+    },
+    "especificaciones": {
+      "hash": "a08b074703f31b90",
+      "texto": {
+        "Cosa ordinare": "campechano con fagioli e chicharrón pressato; guisados del giorno",
+        "Per chi": "street food Classico",
+        "Come si mangia": "taquería a conduzione familiare del quartiere",
+        "Pagamento": "di solito accettano la carta",
+        "Senza carne": "chiedi quali guisados ci sono quel giorno",
+        "Giorni": "aperto tutti i giorni fin dal mattino",
+        "Riconoscimento": "Bib Gourmand della guida Michelin 2026"
+      }
+    }
+  }
+}

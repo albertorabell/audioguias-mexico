@@ -1,0 +1,55 @@
+{
+  "id": "taco_07_fuera_del_molde",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bfbd8413bb4f6c7b",
+      "texto": "Raus aus der Form: der Norden, der Mais und die Autorentacos"
+    },
+    "frase_gancho": {
+      "hash": "b8d2c1da321e5648",
+      "texto": "Der Taco erfindet sich neu, ohne aufzuhören, ein Taco zu sein."
+    },
+    "puente_narrativo": {
+      "hash": "8e90a98ed04a5bd6",
+      "texto": "Du kennst jetzt die Landkarte der Sorten. Betritt nun das Tacolokal."
+    },
+    "guion_corto": {
+      "hash": "4bbfa36660e2d9ea",
+      "texto": "Jenseits der Klassiker gibt es einen Taco, der sich neu erfindet. Aus dem Norden kommt das Tacolokal im Stil von Monterrey, mit wenigen, sorgfältig zubereiteten Fleischsorten: Fleisch vom Drehspieß, Rind und knusprige Schweineschwarte, in einer Tortilla aus Mais oder Weizenmehl, dazu die Käsekrusten. Eine andere Strömung stellt den Mais in den Mittelpunkt. Dabei verwendet man einheimischen Mais und nixtamalisiert ihn sorgfältig, denn die Tortilla ist nicht mehr der Hintergrund, sondern der Star. Und es gibt Autorentacos, bei denen ein Koch jedes Stück so durchdenkt wie in einem Restaurant. Alle bleiben Tacos. Was sich ändert, ist die Sorgfalt, die in jedes einzelne Stück fließt. Bestell von jeder Familie einen und vergleiche in Ruhe. Auf dem Bildschirm findest du die Orte aus unserer Liste, an denen du sie probieren kannst."
+    },
+    "guion_largo": {
+      "hash": "d961db5c0be2bd88",
+      "texto": "Wenn du die Klassiker schon kennst, taucht eine andere Frage auf: Was kann man sonst noch mit einer Tortilla machen? Die Antwort lautet: sehr viel, und in der Stadt gibt es drei Strömungen, die man unterscheiden sollte.\n\nDie erste kommt aus dem Norden. Es gibt Tacolokale im Stil von Monterrey mit wenigen, gut zubereiteten Proteinen: Fleisch vom Drehspieß, Rind und knusprige Schweineschwarte. Man bestellt sie in einer Tortilla aus Mais oder Weizenmehl oder auf einer knusprig frittierten Tortilla, und auch in Käsekrusten. Es gibt einzelne Tacos und Kombinationen wie die Gringa, die Campechana und die Norteña. Andere Häuser aus dem Norden bereiten Grillfleisch auf Holzkohle zu, im Stil von Mexiko-Stadt.\n\nDie zweite Strömung stellt den Mais in den Mittelpunkt. Es gibt Orte, die als Mühle und Tortillabäckerei begonnen haben und die den einheimischen Mais wiederentdecken, den Mais der lokalen Sorten, der jahrelang gegenüber der industriellen Tortilla an Boden verloren hat. Sie nixtamalisieren sorgfältig, machen ihre Tortillas von Hand und bauen den Taco von ihnen aus auf. Die Tortilla ist nicht länger der Hintergrund, sondern wird zum Star.\n\nDie dritte Strömung ist die der Autorentacos. Manche mischen Techniken aus anderen Küchen, etwa die Tacos mit asiatischer Inspiration. Andere räuchern das Fleisch. Wieder andere bringen den Taco in ein Menü mit mehreren Gängen, mit Reservierung, und es gibt ein Lokal, dessen Name auf die Postleitzahl des Stadtviertels verweist, in dem es liegt. Der Guide Michelin hat in der Stadt alles ausgezeichnet, von Imbissständen im Viertel bis zu Tacolokalen mit Stern.\n\nKeine dieser Strömungen ersetzt die anderen. Sie existieren nebeneinander in derselben Stadt, und sie zu kennen hilft dir, je nach Gelüst zu wählen."
+    },
+    "retos_observacion": {
+      "hash": "07dec2da90294cce",
+      "texto": [
+        "Vergleiche eine Maistortilla mit einer Weizentortilla",
+        "Frag nach, welchen Mais sie verwenden",
+        "Bestell einen Taco, den du noch nie in deinem Leben probiert hast"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9e0f47e4954ad212",
+      "texto": {
+        "Stil von Monterrey": "Fleisch vom Drehspieß, Rind und Schweineschwarte, in Tortilla aus Mais, Weizenmehl oder als knusprig frittierte Tortilla, und Käsekrusten",
+        "Einheimischer Mais": "lokale Maissorten",
+        "Nixtamal": "mit Kalk gekochter und gemahlener Mais",
+        "Autorentaco": "Taco, gedacht als Gericht eines Restaurants",
+        "Wo du es probieren kannst (unsere Liste)": "Taquería Orinoco (Stil von Monterrey); Tacos Los Alexis (Grillfleisch auf Holzkohle im Stil von Mexiko-Stadt); Maizajo (einheimischer Mais); Cariñito Tacos (asiatische Inspiration); Tizne Tacomotora (geräucherte Tacos); El Parnita (kreative Kombinationen); La Once Mil (Roma und Stammhaus); Ricos Tacos Toluca (Wurstwaren nach Art von Toluca); La 89 (Birria und Quesabirria); La Pezciosa (Fisch- und Garnelentacos nach Sonora-Art); Por Siempre Vegana (hundertprozentig vegane Tacos)"
+      }
+    },
+    "faq_mito": {
+      "hash": "ca051ccd38e3c89f",
+      "texto": {
+        "pregunta": "Mythos: Ein Autorentaco ist kein Taco mehr.",
+        "respuesta": "Realität: Er ist weiterhin eine Tortilla, die etwas umhüllt; es ändert sich die Sorgfalt, die in jedes einzelne Stück fließt."
+      }
+    }
+  }
+}

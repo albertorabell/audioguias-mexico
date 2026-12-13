@@ -1,0 +1,35 @@
+{
+  "id": "taco_11_hola_el_guero",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "688ce18e53c411d3",
+      "texto": "Tacos Hola El Güero"
+    },
+    "frase_gancho": {
+      "hash": "9bef9bf774ee6c56",
+      "texto": "Inna potrawka w każdym tacos."
+    },
+    "guion_corto": {
+      "hash": "726a6acf90984e82",
+      "texto": "To przystanek z potrawkami. W każdym garnku jest inna potrawka, a ty wybierasz, wskazując palcem. Jeśli jesteś tu po raz pierwszy, zamów trzy różne potrawki, żeby je porównać: jedną z chrupiącej skórki wieprzowej, jedną z ziemniakami i jedną z kurczakiem. Nie trzeba się długo zastanawiać, bo cały urok tkwi w różnorodności. Poproś o salsę osobno i spróbuj jej, zanim nałożysz ją sobie na tacos. To dobre miejsce na początek spaceru po dzielnicy Condesa."
+    },
+    "especificaciones": {
+      "hash": "a150d574f8d8cc6c",
+      "texto": {
+        "Co zamówić": "trzy różne potrawki do porównania",
+        "Dla kogo": "spokojna opcja na początek",
+        "Jak się je": "potrawki w rondlach; zamawia się, wskazując garnek",
+        "Płatność": "przyjmują karty debetowe; weź gotówkę na wszelki wypadek",
+        "Bez mięsa": "są potrawki bez mięsa, na przykład z paskami papryki, dzikimi warzywami liściastymi, kalafiorem lub opuncją; zapytaj o smalec",
+        "Dni": "otwarte codziennie od rana; w niedzielę zamykają wcześniej",
+        "Wyróżnienie": "polecana przez przewodnik Michelin 2026",
+        "W pobliżu": "audioprzewodniki po Zamku Chapultepec i po Narodowym Muzeum Antropologii"
+      }
+    }
+  }
+}

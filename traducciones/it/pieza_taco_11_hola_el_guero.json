@@ -1,0 +1,35 @@
+{
+  "id": "taco_11_hola_el_guero",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "688ce18e53c411d3",
+      "texto": "Tacos Hola El Güero"
+    },
+    "frase_gancho": {
+      "hash": "9bef9bf774ee6c56",
+      "texto": "Un stufato diverso in ogni taco."
+    },
+    "guion_corto": {
+      "hash": "726a6acf90984e82",
+      "texto": "Questa è una tappa dedicata agli stufati. Ogni pentola contiene un piatto diverso, e tu scegli indicandolo con il dito. Se vieni per la prima volta, ordina tre stufati diversi per confrontarli: uno di chicharrón, uno di patate e uno di pollo. Non serve pensarci troppo, perché il bello è la varietà. Chiedi la salsa a parte e assaggiala prima di servirti. È un ottimo posto per iniziare il giro della Condesa."
+    },
+    "especificaciones": {
+      "hash": "a150d574f8d8cc6c",
+      "texto": {
+        "Cosa ordinare": "tre stufati diversi da confrontare",
+        "Per chi": "tranquillo, per iniziare",
+        "Come si mangia": "stufati in casseruola, si ordina indicando la pentola",
+        "Pagamento": "accettano carte di debito; porta del contante per sicurezza",
+        "Senza carne": "ci sono stufati senza carne, come rajas, quelites, cavolfiore o nopales; chiedi del grasso di maiale",
+        "Giorni": "apre tutti i giorni dal mattino; la domenica chiude presto",
+        "Riconoscimento": "consigliata dalla guida Michelin 2026",
+        "Qui vicino": "audioguide del Castello di Chapultepec e del Museo Nazionale di Antropologia"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "taco_07_fuera_del_molde",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bfbd8413bb4f6c7b",
+      "texto": "Hors du moule : le nord, le maïs et les tacos d’auteur"
+    },
+    "frase_gancho": {
+      "hash": "b8d2c1da321e5648",
+      "texto": "Le taco se réinvente sans cesser d’être un taco."
+    },
+    "puente_narrativo": {
+      "hash": "8e90a98ed04a5bd6",
+      "texto": "Vous avez maintenant la carte des types. À présent, entrez dans la taquería."
+    },
+    "guion_corto": {
+      "hash": "4bbfa36660e2d9ea",
+      "texto": "Au-delà des classiques, il existe un taco qui se réinvente. Du nord arrive la taquería à la manière de Monterrey, avec peu de viandes, mais bien travaillées : la viande à la broche, le bœuf et la couenne de porc frite, dans une tortilla de maïs ou de farine, et les croûtes. Un autre courant place le maïs au centre. Il s’agit d’utiliser du maïs créole et de le nixtamaliser avec soin, car la tortilla n’est plus le fond, elle est la vedette. Et il y a les tacos d’auteur, où un cuisinier conçoit chaque pièce comme dans un restaurant. Tous restent des tacos. Ce qui change, c’est le soin apporté à chaque pièce. Commandez-en un de chaque famille et comparez tranquillement. Sur l’écran, vous avez les adresses de notre liste où les goûter."
+    },
+    "guion_largo": {
+      "hash": "d961db5c0be2bd88",
+      "texto": "Quand vous connaissez déjà les classiques, une autre question apparaît : que peut-on faire d’autre avec une tortilla ? La réponse, c’est beaucoup de choses, et dans la ville il y a trois courants qui méritent d’être distingués.\n\nLe premier vient du nord. Il y a des taquerías de style Monterrey, avec peu de protéines, mais bien travaillées : la viande à la broche, le bœuf et la couenne de porc frite. On les commande dans une tortilla de maïs, de farine ou sur une tostada, et aussi en croûtes. Il y a des tacos à l’unité et des combinaisons comme la gringa, la campechana et la norteña. D’autres maisons du nord travaillent la viande grillée au charbon de bois à la manière de Mexico.\n\nLe deuxième courant place le maïs au centre. Certains lieux ont commencé comme moulin et fabrique de tortillas, et remettent à l’honneur le maïs créole, le maïs des variétés locales qui, pendant des années, a perdu du terrain face à la tortilla industrielle. Ils nixtamalisent avec soin, font leurs tortillas à la main et construisent le taco à partir d’elles. La tortilla cesse d’être le fond et devient la vedette.\n\nLe troisième est celui des tacos d’auteur. Certains mêlent les techniques d’autres cuisines, comme les tacos d’inspiration asiatique. D’autres fument les viandes. D’autres encore portent le taco dans un menu en plusieurs services, sur réservation, et il y a même un lieu dont le nom renvoie au code postal du quartier où il se trouve. Le guide Michelin a distingué dans la ville aussi bien des étals de quartier que des taquerías étoilées.\n\nAucun de ces courants ne remplace les autres. Ils cohabitent dans la même ville, et les connaître aide à choisir selon l’envie."
+    },
+    "retos_observacion": {
+      "hash": "07dec2da90294cce",
+      "texto": [
+        "Comparez une tortilla de maïs avec une tortilla de farine",
+        "Demandez quel maïs ils utilisent",
+        "Commandez un taco que vous n’avez jamais goûté de votre vie"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9e0f47e4954ad212",
+      "texto": {
+        "Style de Monterrey": "viande à la broche, bœuf et couenne de porc frite, dans une tortilla de maïs, de farine ou sur une tostada, et croûtes",
+        "Maïs créole": "variétés locales de maïs",
+        "Nixtamal": "maïs cuit avec de la chaux et moulu",
+        "Taco d’auteur": "taco conçu comme un plat de restaurant",
+        "Où le goûter (notre liste)": "Taquería Orinoco (style Monterrey) ; Tacos Los Alexis (viande grillée au charbon de bois à la manière de Mexico) ; Maizajo (maïs créole) ; Cariñito Tacos (inspiration asiatique) ; Tizne Tacomotora (tacos fumés) ; El Parnita (combinaisons créatives) ; La Once Mil (Roma et maison mère) ; Ricos Tacos Toluca (charcuteries façon Toluca) ; La 89 (birria et quesabirria) ; La Pezciosa (tacos de poisson et de crevette façon Sonora) ; Por Siempre Vegana (tacos cent pour cent végans)"
+      }
+    },
+    "faq_mito": {
+      "hash": "ca051ccd38e3c89f",
+      "texto": {
+        "pregunta": "Mythe : Un taco d’auteur n’est plus un taco.",
+        "respuesta": "Réalité : Il reste une tortilla qui enveloppe quelque chose ; ce qui change, c’est le soin apporté à chaque pièce."
+      }
+    }
+  }
+}

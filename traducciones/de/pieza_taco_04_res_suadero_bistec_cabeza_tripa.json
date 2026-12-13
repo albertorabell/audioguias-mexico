@@ -1,0 +1,61 @@
+{
+  "id": "taco_04_res_suadero_bistec_cabeza_tripa",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "61a1eec066481a93",
+      "texto": "Rind: Suadero, Bistec, Cabeza, Tripa und Campechano"
+    },
+    "frase_gancho": {
+      "hash": "8a1844df0d4eac49",
+      "texto": "Wörter, die in keinem Restaurant auf der Karte stehen: das Wörterbuch des Rinds."
+    },
+    "puente_narrativo": {
+      "hash": "516777f9f829dbed",
+      "texto": "Bis hierher gab es Tacos für den Nachmittag und den Abend. Jetzt kommen die vom Morgen."
+    },
+    "guion_corto": {
+      "hash": "a6959d6a0e80caba",
+      "texto": "An einem Rindfleischstand wird fast das ganze Tier verwertet. Suadero ist das fette Fleisch, das an der Innenseite der Haut haftet, aus dem unteren Bereich zwischen Brust und Bauch. Es gart langsam in Schmalz und wird dadurch zart und bekommt goldene Ränder. Bistec sind dünne Scheiben von der Grillplatte. Die Costilla ist ähnlich, aber mit Knochen. Der Kopf wird gedämpft und liefert Zunge, Cachete und Maciza. Tripa ist Rinderdarm. Und ein Campechano mischt mehr als eine Fleischsorte. Bestell von jedem nur einen und frag, was drin ist. Auf dem Bildschirm findest du die Orte aus unserer Liste, an denen du es probieren kannst."
+    },
+    "guion_largo": {
+      "hash": "089ce1051c9e3b26",
+      "texto": "Schlag die Karte eines Rindfleischstands auf, und du siehst Namen, die in keinem Restaurant vorkommen. In Mexiko wird fast das ganze Tier verwertet, und die Tacos sind das beste Beispiel dafür. Diese Station ist ein gesprochenes Wörterbuch.\n\nDer Suadero ist der berühmteste. Laut dem Enzyklopädischen Wörterbuch der Mexikanischen Gastronomie ist er das fette Fleisch, das an der Innenseite der Rinderhaut haftet. Er stammt aus dem unteren Bereich, zwischen Brust und Bauch. Er gart langsam in Schmalz und wird dadurch zart, mit goldenen Rändern. Die Taco-Köche, die Suadero zubereiten, benutzen eine konkave Pfanne namens Choricera. Am Boden werden die Fleischstücke im Fett confiert, im oberen Teil werden die Tortillas erwärmt. Manche zünden ihr Feuer schon um acht Uhr morgens an, damit es zur Mittagszeit Suadero gibt.\n\nBistec ist Rindfleisch in dünnen Scheiben, von der Grillplatte. Die Costilla ist ähnlich, aber mit Knochen. Der Kopf ist eine ganze Familie. Er wird gedämpft, und du wirst sehen, wie der Taco-Koch eine Plastikfolie über dem Comal anhebt, damit der Dampf entweichen kann. Davon stammen die Zunge, die am häufigsten bestellt wird, der Cachete, das ist die Wange, und die Maciza, das ist das kompakte Fleisch vom Kopf.\n\nTripa ist Rinderdarm. Viele bestellen sie schön goldbraun, damit sie knusprig wird. Campechano bedeutet gemischt: ein Taco mit mehr als einer Fleischsorte. Die häufigste Kombination vereint Suadero mit Longaniza und manchmal Chicharrón. Jeder Stand hat seine eigene Version, also frag, welche die des Hauses ist.\n\nUnd es gibt rätselhaftere Wörter. Machitos sind Rinderdarm, gefüllt mit anderen Innereien. Immer wieder heißt es, sie bestünden aus Stierpenis, und das ist falsch. Die Nana ist die Gebärmutter. Bofe, das sind die Lungen. Wenn du zum ersten Mal Innereien probierst, bestell nur einen Taco und probier ihn, bevor du weitermachst."
+    },
+    "retos_observacion": {
+      "hash": "540e3dedf56e3f35",
+      "texto": [
+        "Such nach einer konkaven Pfanne für den Suadero",
+        "Frag, welche Teile vom Kopf es heute gibt",
+        "Finde auf der Speisekarte ein Wort aus dieser Liste"
+      ]
+    },
+    "especificaciones": {
+      "hash": "fb22ef005f29f50d",
+      "texto": {
+        "Suadero": "fettes Rindfleisch, das an der Innenseite der Haut haftet, aus dem unteren Bereich zwischen Brust und Bauch",
+        "Bistec": "Rindfleisch in dünnen Scheiben, von der Grillplatte",
+        "Costilla": "wie der Bistec, mit Knochen",
+        "Cabeza": "Zunge, Cachete, Maciza; wird gedämpft",
+        "Tripa": "Rinderdarm",
+        "Campechano": "Mischung aus Fleischsorten in einem Taco",
+        "Machitos": "Rinderdarm, gefüllt mit anderen Innereien",
+        "Nana": "Gebärmutter",
+        "Bofe": "Lungen",
+        "Choricera": "konkave Pfanne des Suadero-Taco-Kochs",
+        "Wo man es probieren kann (unsere Liste)": "Los Cocuyos (Suadero, Cabeza, Campechano); Taquería El Paisa (Suadero); Taquería Los Parados (Bistec, Costilla vom Holzkohlegrill); Taquería El Gran Abanico (Rinder-Costilla); Taquería El Jarocho (Campechano mit Bohnen und gepresstem Chicharrón); Taquería El Califa de León (Gaonera: feines Rinderfilet mit Salz und Limette); La 89 (Birria und Carne asada)"
+      }
+    },
+    "faq_mito": {
+      "hash": "c6575fbf559712a0",
+      "texto": {
+        "pregunta": "Mythos: Machitos bestehen aus Stierpenis.",
+        "respuesta": "Realität: Es ist Rinderdarm, gefüllt mit anderen Innereien."
+      }
+    }
+  }
+}

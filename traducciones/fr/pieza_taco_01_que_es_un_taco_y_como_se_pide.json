@@ -1,0 +1,57 @@
+{
+  "id": "taco_01_que_es_un_taco_y_como_se_pide",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0b2819322fc593b3",
+      "texto": "Qu’est-ce qu’un taco et comment en commander"
+    },
+    "frase_gancho": {
+      "hash": "ba0f1cd09b1e16be",
+      "texto": "Un taco n’est pas un plat : c’est un format où presque tout peut tenir."
+    },
+    "puente_narrativo": {
+      "hash": "03dc3fa6f48e2eb3",
+      "texto": "Vous savez déjà commander. Place maintenant à la sauce et à la manière de manger."
+    },
+    "guion_corto": {
+      "hash": "57004bc8506cdf98",
+      "texto": "Un taco n’est pas un plat. C’est un format. Une tortilla, presque toujours de maïs, enveloppe quelque chose : de la viande, un ragoût, un chicharrón en sauce verte. La tortilla est chauffée sur le comal juste avant d’être servie. Pour commander, trois phrases vous suffisent. D’abord, combien et de quoi, par exemple deux de suadero et un de pastor. Ensuite, répondez si vous le voulez avec tout. Pour un taco, cela signifie généralement oignon et coriandre. Pour le pastor, il y a aussi de l’ananas. Enfin, dites si vous préférez une tortilla ou deux. S’il n’y a pas de file claire, saluez et dites votre commande d’une voix claire, en regardant le taquero. Une fois terminé, dites à la personne qui encaisse combien vous en avez mangé. Commandez-en peu au début. Trois, c’est un bon chiffre. Sur l’écran, vous avez les trois phrases écrites."
+    },
+    "guion_largo": {
+      "hash": "47d3260c962f76be",
+      "texto": "Avant de parler des viandes et des lieux, il convient de comprendre ce qu’est un taco. C’est une question simple, avec une belle réponse. Un taco n’est pas un plat. C’est un format. Une tortilla, presque toujours de maïs, pliée ou roulée autour de quelque chose. Ce quelque chose peut être de la viande grillée, un ragoût mijoté, des pommes de terre au chorizo, des rajas à la crème ou un chicharrón en sauce verte. C’est pourquoi le mot recouvre aussi bien un en-cas de deux bouchées dans la rue qu’un dîner de plusieurs services au restaurant.\n\nLa tortilla, c’est la moitié de l’affaire. Celle de maïs se fait avec une pâte de maïs nixtamalisé, c’est-à-dire du maïs cuit avec de la chaux puis moulu. Elle est chauffée sur le comal juste avant d’être servie. Il existe aussi des tacos en tortilla de farine de blé et en pain arabe, que vous verrez plus loin.\n\nPassons à la commande. La première phrase dit combien et de quoi. Deux de suadero et un de pastor. Si vous ne savez pas ce qu’il y a, regardez ce qu’on est en train de cuisiner ou posez la question. La deuxième répond à une question que vous entendrez presque certainement : avec tout ? Pour un taco, cela signifie généralement oignon et coriandre hachés, ce que beaucoup appellent le jardin. Pour le pastor, il y a aussi de l’ananas. Pour des esquites ou un elote, en revanche, avec tout veut dire mayonnaise, fromage et piment. Si vous avez un doute, demandez ce que cela comprend. Si vous ne voulez pas de coriandre ou d’oignon, dites-le sans gêne. C’est une demande très courante.\n\nLa troisième phrase concerne la tortilla. Beaucoup d’étals servent les tacos avec deux tortillas superposées, ce qu’on appelle la double tortilla, pour qu’ils tiennent le jus. Si vous en préférez une seule, demandez-la ainsi.\n\nQuand il y a beaucoup de monde, il n’y a souvent pas de file bien ordonnée, mais un groupe autour du taquero. Saluez d’un bonjour ou d’un bonsoir et demandez qui est le suivant. Quand ce sera votre tour, regardez le taquero et dites votre commande d’une voix claire. Attendre en silence ne marche presque jamais.\n\nVoyons maintenant le paiement. Dans beaucoup d’étals, personne ne note ce que vous mangez. Vous commandez, vous continuez à commander par tournées, et à la fin vous dites à la personne qui encaisse combien vous en avez mangé et ce que vous avez bu. Ailleurs, vous payez d’abord et on vous donne un jeton ou un ticket, que vous remettez au taquero. Si vous n’êtes pas sûr, demandez avant de commander.\n\nDeux dernières remarques. Dans certains endroits, les tacos se vendent par portion, et le nombre de tacos d’une portion change d’un étal à l’autre. Demandez combien il y en a avant de commander. Et si vous avez une allergie ou quelque chose que vous ne mangez pas, dites-le dès le début. Si vous ne mangez pas de porc ou si vous êtes végétarien, demandez s’il y a du saindoux, même dans les tacos aux haricots ou aux pommes de terre, car certains ragoûts et certaines tortillas peuvent en contenir.\n\nCommandez-en trois et observez comment commandent les autres. Dans un étal, regarder est la meilleure manière d’apprendre."
+    },
+    "retos_observacion": {
+      "hash": "790d43403e6baf54",
+      "texto": [
+        "Observez si l’étal a un comal, une broche verticale, un chaudron ou des marmites",
+        "Regardez comment on chauffe la tortilla",
+        "Commandez-en trois et décidez si vous en reprenez"
+      ]
+    },
+    "especificaciones": {
+      "hash": "663d6e8f40532912",
+      "texto": {
+        "Pour commander": "« Deux de suadero et un de pastor, s’il vous plaît » · « Avec tout » ou « sans oignon » · « Combien je vous dois ? »",
+        "Taco": "tortilla, presque toujours de maïs, pliée ou roulée autour d’une garniture",
+        "Avec tout": "oignon et coriandre ; pour le pastor, aussi de l’ananas",
+        "Jardin": "oignon et coriandre",
+        "Double tortilla": "deux tortillas par taco",
+        "Portion": "quantité de tacos qui varie selon l’étal",
+        "Jeton": "ticket que l’on échange auprès du taquero dans les lieux où l’on paie d’avance"
+      }
+    },
+    "faq_mito": {
+      "hash": "233ffb27945c07c1",
+      "texto": {
+        "pregunta": "Mythe : « Avec tout » signifie la même chose dans tous les étals.",
+        "respuesta": "Réalité : Pour un taco, c’est généralement oignon et coriandre, avec de l’ananas pour le pastor, mais pour les esquites ou les elotes, cela comprend mayonnaise, fromage et piment."
+      }
+    }
+  }
+}

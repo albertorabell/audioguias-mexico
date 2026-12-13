@@ -1,0 +1,22 @@
+{
+  "id": "tac-b-tipos",
+  "tipo": "sala",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "nombre_oficial": {
+      "hash": "1dfc22c7c2a3a307",
+      "texto": "By Type of Taco"
+    },
+    "frase_gancho": {
+      "hash": "565654429197b363",
+      "texto": "Al pastor, beef, basket tacos, carnitas, barbacoa and signature tacos: a map of the types of taco."
+    },
+    "introduccion_narrativa": {
+      "hash": "c841220df4f4342c",
+      "texto": "Five stops to understand the great families of the taco. Each one explains what it is all about and closes with the places on our list where you can try it."
+    }
+  }
+}

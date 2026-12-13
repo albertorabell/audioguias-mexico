@@ -1,0 +1,55 @@
+{
+  "id": "taco_07_fuera_del_molde",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bfbd8413bb4f6c7b",
+      "texto": "Out of the Mold: The North, Corn, and Signature Tacos"
+    },
+    "frase_gancho": {
+      "hash": "b8d2c1da321e5648",
+      "texto": "The taco reinvents itself without ever ceasing to be a taco."
+    },
+    "puente_narrativo": {
+      "hash": "8e90a98ed04a5bd6",
+      "texto": "You already have the map of the types. Now, step into the taco shop."
+    },
+    "guion_corto": {
+      "hash": "4bbfa36660e2d9ea",
+      "texto": "Beyond the classics, there is a taco that reinvents itself. From the north comes the Monterrey-style taco shop, with a few well-crafted meats: spit-roasted meat, beef, and crispy pork rind, on a corn or flour tortilla, plus the cheese crusts. Another current puts corn at the center. It means using heirloom corn and nixtamalizing it with care, because the tortilla is no longer the background but the star. And there are signature tacos, where a cook thinks of each piece as they would in a restaurant. They are all still tacos. What changes is the care that goes into each piece. Order one from each family and compare at your leisure. On the screen you have the places from our list where you can try it."
+    },
+    "guion_largo": {
+      "hash": "d961db5c0be2bd88",
+      "texto": "Once you know the classics, another question appears: what else can be done with a tortilla? The answer is a lot, and in the city there are three currents worth telling apart.\n\nThe first comes from the north. There are Monterrey-style taco shops with a few well-crafted proteins: spit-roasted meat, beef, and crispy pork rind. They are ordered on a corn tortilla, a flour tortilla, or a crisp fried tortilla, and also in cheese crusts. There are single tacos and combinations like the gringa, the campechana, and the norteña. Other houses from the north work charcoal-grilled carne asada in the Mexico City style.\n\nThe second current puts corn at the center. Some places began as a mill and tortilla shop, and they bring back heirloom corn, the corn of local varieties that for years lost ground to the industrial tortilla. They nixtamalize with care, make their tortillas by hand, and build the taco starting from them. The tortilla stops being the background and becomes the star.\n\nThe third is that of signature tacos. Some mix techniques from other cuisines, like the tacos with Asian inspiration. Others smoke the meats. Others take the taco to a multicourse menu, by reservation, and there is a place whose name refers to the postal code of the neighborhood where it stands. The Michelin Guide has recognized in the city everything from neighborhood stands to starred taco shops.\n\nNone of these currents replaces the others. They live side by side in the same city, and knowing them helps you choose according to your craving."
+    },
+    "retos_observacion": {
+      "hash": "07dec2da90294cce",
+      "texto": [
+        "Compare a corn tortilla with a flour one",
+        "Ask which corn they use",
+        "Order a taco you have never tried in your life"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9e0f47e4954ad212",
+      "texto": {
+        "Monterrey style": "spit-roasted meat, beef, and crispy pork rind, on a corn tortilla, flour tortilla, or crisp fried tortilla, and cheese crusts",
+        "Heirloom corn": "local varieties of corn",
+        "Nixtamal": "corn cooked with lime and ground",
+        "Signature taco": "taco conceived as a restaurant dish",
+        "Where to try it (our list)": "Taquería Orinoco (Monterrey style); Tacos Los Alexis (charcoal-grilled carne asada in the Mexico City style); Maizajo (heirloom corn); Cariñito Tacos (Asian inspiration); Tizne Tacomotora (smoked tacos); El Parnita (creative combinations); La Once Mil (Roma and main location); Ricos Tacos Toluca (Toluca-style sausages); La 89 (birria and quesabirria); La Pezciosa (fish and shrimp tacos in the Sonora style); Por Siempre Vegana (one hundred percent vegan tacos)"
+      }
+    },
+    "faq_mito": {
+      "hash": "ca051ccd38e3c89f",
+      "texto": {
+        "pregunta": "Myth: A signature taco is no longer a taco.",
+        "respuesta": "Reality: It is still a tortilla wrapped around something; what changes is the care that goes into each piece."
+      }
+    }
+  }
+}

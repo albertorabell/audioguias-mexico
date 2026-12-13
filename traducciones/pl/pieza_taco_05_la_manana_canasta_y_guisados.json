@@ -1,0 +1,56 @@
+{
+  "id": "taco_05_la_manana_canasta_y_guisados",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c9d44cc027a32f09",
+      "texto": "Poranek: koszyk i potrawki"
+    },
+    "frase_gancho": {
+      "hash": "e008b5285784415a",
+      "texto": "Zanim na ulice wyjdzie pastor, miasto zjada na śniadanie tacos zrobione przed świtem."
+    },
+    "puente_narrativo": {
+      "hash": "1e0bfbf02d1f146a",
+      "texto": "Od potraw przechodzimy do wielkich garnków: kotła i dołu."
+    },
+    "guion_corto": {
+      "hash": "44d93170de011cc2",
+      "texto": "Tacos z koszyka to kukurydziane tortille nadziewane prostymi potrawkami, jak ziemniaki, fasola, prasowane skwarki wieprzowe albo adobo. Moczy się je w oleju, często zabarwionym chili guajillo. Potem układa się je w koszyku przykrytym płótnem, żeby pozostały gorące i miękkie. Dlatego nazywa się je też spoconymi. Zwykle sprzedaje się je rano, a po południu już ich nie ma. Taco z potrawką jest inne: to potrawka z rondla podana w tortilli, a ty widzisz kilka garnków w rzędzie, każdy z inną potrawą. Wskaż ten, który cię zainteresuje. Na ekranie masz miejsca z naszej listy, gdzie możesz tego spróbować."
+    },
+    "guion_largo": {
+      "hash": "ac29ce4c6b994a55",
+      "texto": "Poranek tacos wcale nie przypomina nocy. Nie ma kręcącego się trompo ani dymu z węgla. Są koszyki przykryte płótnem i garnki parujących potraw. To tacos jedzone w drodze do pracy i na szybkie śniadanie.\n\nZacznijmy od koszyka. To kukurydziane tortille nadziewane prostymi potrawkami. Tradycyjne nadzienia to ziemniaki, fasola, prasowane skwarki wieprzowe i adobo. Po nadzianiu tacos układa się w koszyku, polewa olejem albo smalcem, często zabarwionym chili guajillo, i przykrywa płótnem. Ta kąpiel tłumaczy pomarańczowy kolor niektórych tortilli. Uwięziona para sprawia, że pozostają miękkie, i dlatego nazywa się je także spoconymi tacos. Kojarzy się je ze stanem Tlaxcala, a wielu sprzedawców rozwozi je rowerami po ulicach miasta. Zwykle pojawiają się rano, a po południu już ich nie ma. Jeśli przyjdziesz późno, koszyk może być pusty.\n\nKażde nadzienie ma swój charakter. To z ziemniakami jest delikatne. To z fasolą jest kremowe. To ze skwarkami jest intensywniejsze. A to z adobo zawiera mięso w sosie chili. Podaje się je z salsą, chili w occie, a w niektórych miejscach także z guacamole.\n\nPrzejdźmy do potrawek. Potrawka to danie gotowane w rondlu, które podaje się w tortilli. To stoiska z kilkoma garnkami w rzędzie, a w każdym jest inna potrawa. Do najpopularniejszych należą skwarki w zielonym sosie, ziemniaki z chorizo, paski chili ze śmietaną, tinga z kurczaka, picadillo i kurczak z mole. Urok polega na różnorodności. Z dwoma lub trzema tacos próbujesz zupełnie różnych potraw, a żeby je zamówić, wystarczy wskazać garnek. Potrawy zmieniają się z dnia na dzień, bo zależą od tego, co stoisko ugotowało tego ranka."
+    },
+    "retos_observacion": {
+      "hash": "b20cf82aa4f16426",
+      "texto": [
+        "Poszukaj koszyka przykrytego płótnem",
+        "Policz, ile jest różnych potraw",
+        "Spróbuj jednego z ziemniakami i jednego ze skwarkami i porównaj"
+      ]
+    },
+    "especificaciones": {
+      "hash": "8e826b73138189e2",
+      "texto": {
+        "Taco z koszyka": "tortilla nadziewana potrawką, zanurzona w oleju i przykryta, aby pozostała gorąca i miękka",
+        "Tradycyjne nadzienia": "ziemniaki, fasola, prasowane skwarki wieprzowe, adobo",
+        "Nazywane też": "spocone tacos",
+        "Taco z potrawką": "potrawka z rondla podana w tortilli",
+        "Popularne potrawki": "skwarki w zielonym sosie, ziemniaki z chorizo, paski chili ze śmietaną, tinga, picadillo, kurczak z mole",
+        "Gdzie spróbować (nasza lista)": "Tacos de Canasta Los Especiales (koszyk); Tacos Hola El Güero (potrawki z rondla); Taquería El Jarocho (potrawki)"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7d7e0ed3bed4e90",
+      "texto": {
+        "pregunta": "Mit: Tacos z koszyka to zimne tacos.",
+        "respuesta": "Rzeczywistość: Koszyk przykrywa się, aby zachować ciepło i wilgoć, i dlatego nazywa się je spoconymi."
+      }
+    }
+  }
+}

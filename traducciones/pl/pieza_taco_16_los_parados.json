@@ -1,0 +1,34 @@
+{
+  "id": "taco_16_los_parados",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c4ac5f1a8312d907",
+      "texto": "Taquería Los Parados"
+    },
+    "frase_gancho": {
+      "hash": "da8c52831f771570",
+      "texto": "Bez krzeseł, na węglu."
+    },
+    "guion_corto": {
+      "hash": "abc2b7d18196c151",
+      "texto": "Tu nie ma krzeseł. Są metalowe półki na wysokości lady i mięso z rusztu. To taquería otwarta od tysiąca dziewięciuset sześćdziesiątego piątego roku. Wszystko przyrządza się na bieżąco. Zamów bistec, który wychodzi z lekkim dymkiem z rusztu, costillę, cienką i dobrze wysmażoną, oraz pastor, który też jest dobrym wyborem. Jedz na stojąco, z boku, i polej wszystko salsą bez pośpiechu."
+    },
+    "especificaciones": {
+      "hash": "c2959524af79ee8d",
+      "texto": {
+        "Co zamówić": "bistec, costilla, pastor",
+        "Dla kogo": "klasyk street foodu",
+        "Jak się je": "na stojąco, przy półkach obok lady",
+        "Płatność": "zwykle przyjmują karty",
+        "Bez mięsa": "prawie wszystko jest z mięsem",
+        "Dni": "otwarta codziennie do późnej nocy",
+        "Wyróżnienie": "polecana przez przewodnik Michelin 2026"
+      }
+    }
+  }
+}
