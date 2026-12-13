@@ -1,0 +1,53 @@
+{
+  "id": "chc_03_edificio_24",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "72ebda0aa3773e5e",
+      "texto": "Gebäude vierundzwanzig: die Spur des Petén"
+    },
+    "frase_gancho": {
+      "hash": "d2261dd1f1024ff6",
+      "texto": "Diese Pyramide spricht eine Sprache aus Stein, die weit von hier entstanden ist."
+    },
+    "puente_narrativo": {
+      "hash": "8bd853ced9203aa7",
+      "texto": "Folge dem Pfad. Weiter vorn verändert die Stadt ihren Maßstab."
+    },
+    "guion_corto": {
+      "hash": "d7f19ae1b56968e3",
+      "texto": "Achte auf die Form dieses Gebäudes. Es ist eine Pyramide mit gestuften Baukörpern, geneigten Mauern und sehr sorgfältig gearbeiteten Ecken. Diese Bauweise stammt aus dem Petén, einer Region im Norden Guatemalas. Hier vermischte sie sich mit Merkmalen zweier weiterer Traditionen, Río Bec und Chenes. Deshalb ist Chacchoben eine Stadt am Kreuzungspunkt. Der Name des Gebäudes ist nur eine Nummer, die Archäologen ihm bei der Erfassung gegeben haben. Auch wissen wir nicht, wer diese Stadt regierte. Es wird vorgeschlagen, dass sie von einer größeren Hauptstadt abhing, vielleicht im Einflussbereich von Dzibanché und Kohunlich, aber das ist eine Hypothese. Was wir dagegen sehen, ist die Hand von Baumeistern, die ihr Handwerk beherrschten."
+    },
+    "guion_largo": {
+      "hash": "7fd9a9d95ab21aeb",
+      "texto": "Achte auf die Ecken dieses Gebäudes. Was wie ein kleines Detail aussieht, ist ein riesiger Hinweis. Im Stil des Petén haben die ältesten Gebäude eingezogene Ecken, als hätte man ihnen ein Stück herausgenommen. Die späteren haben abgerundete Ecken. Allein durch den Blick auf eine Ecke kann ein Archäologe die Entstehungszeit eines Gebäudes eingrenzen.\n\nDer Petén ist eine Region im Norden Guatemalas. Dort liegen Städte wie Tikal, die über Jahrhunderte vorgaben, wie man eine Pyramide baute. Diese Bauweise gelangte bis hierher. Chacchoben folgt in seinen ältesten Gebäuden der Tradition des Petén. Seine Materialien ähneln eher denen aus Guatemala und dem Norden von Belize als denen aus dem Norden von Yucatán.\n\nSieh dir jetzt die Mauer an. Sie ist in drei Teile gegliedert: einen Sockel, einen Wandstreifen und einen geneigten Abschnitt, der Böschung genannt wird. Diese Kombination wiederholt sich im Stil des Petén. Sie ist eine Art, einer gewaltigen Steinmasse Ordnung und Maßstab zu geben. Es gibt keine Fassaden voller Figuren. Die Linien sind schlicht, und die Kraft entsteht aus den Proportionen.\n\nEine wichtige Erinnerung: Was du siehst, ist nackt. Zu seiner Zeit war ein Gebäude wie dieses mit Stuck überzogen und bemalt. Es wird von Resten roter Farbe an der Stätte berichtet. Stell dir diese glatten Wände vor, weiß oder rot, leuchtend inmitten des Grüns.\n\nNun zur Mischung der Stile. Etwa fünfhundert Jahre lang wuchs die Stadt weiter. In dieser Zeit war der Petén nicht ihr einziger Einfluss. Es kamen auch Merkmale zweier Traditionen hinzu, die weiter westlich blühten, Río Bec und Chenes. Die Architektur von Río Bec ist berühmt für ihre Türme. Die der Chenes für ihre Portale in Form von Ungeheuerrachen. Die Archäologen erkennen diese Mischungen in den Details der Gebäude von Chacchoben.\n\nWarum vermischt sich eine Stadt auf diese Weise? Weil sie an einem Kreuzungspunkt der Wege lag. Die Lagunen dieser Region öffnen sich zur Bucht von Chetumal und zur Karibik hin. Wahrscheinlich reisten die Ideen mit den Menschen und mit den Waren.\n\nEine Frage bleibt: Wer herrschte hier? Die Hieroglyphen können es nicht sagen, denn die Stelen sind verwittert. Die Fachleute schlagen vor, dass Chacchoben von einer größeren regionalen Hauptstadt abhing. Genannt werden Dzibanché und Kohunlich, zwei große Städte im Süden von Quintana Roo. Das ist eine Hypothese, und die Verbindung kann sich im Lauf der Zeit verändert haben.\n\nNoch etwas zum Namen. Dieses Gebäude heißt vierundzwanzig, weil die Archäologen das, was sie erfassen, nummerieren. Es ist eine Erfassungsbezeichnung, kein antiker Name.\n\nWenn du Zeit hast, geh langsam einmal um die Pyramide herum. Vergleiche die eine Seite mit der anderen. Achte darauf, wie das Licht jede Stufe hervorhebt und wie die Baukörper nach oben hin kleiner werden. Diese Proportion ist die Frucht eines Handwerks, das von Generation zu Generation weitergegeben wurde.\n\nBevor du weitergehst, nimm drei Dinge mit: die Ecke, die Böschung und die Proportion. Mit ihnen kannst du schon einen guten Teil dieser Stadt lesen."
+    },
+    "retos_observacion": {
+      "hash": "8696b206de891fc8",
+      "texto": [
+        "Sieh dir die Ecken an: Sind sie gerade, eingezogen oder abgerundet?",
+        "Suche die Mauer, die in drei Streifen geteilt ist: Sockel, Wand und geneigte Böschung",
+        "Stell dir das Gebäude mit weißem oder rotem Stuck überzogen vor"
+      ]
+    },
+    "especificaciones": {
+      "hash": "da2c9ea4981c90df",
+      "texto": {
+        "Gebäude": "Struktur 24, neben dem Platz B",
+        "Stil": "Petén, mit Merkmalen von Río Bec und Chenes",
+        "Ecken": "bei den frühen Gebäuden des Stils eingezogen, bei den späten abgerundet"
+      }
+    },
+    "faq_mito": {
+      "hash": "aab146076e350620",
+      "texto": {
+        "pregunta": "Warum heißt es Gebäude vierundzwanzig und hat keinen Maya-Namen?",
+        "respuesta": "Es ist eine archäologische Erfassungsnummer; der antike Name des Gebäudes ist nicht bekannt."
+      }
+    }
+  }
+}

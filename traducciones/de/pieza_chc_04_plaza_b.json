@@ -1,0 +1,53 @@
+{
+  "id": "chc_04_plaza_b",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c1ff3f066cc97a4c",
+      "texto": "Die Plaza B: die Hügel, die warten"
+    },
+    "frase_gancho": {
+      "hash": "ba42085e22f449b9",
+      "texto": "Du stehst auf einem Platz, umgeben von Gebäuden, die unter der Erde weiterschlafen."
+    },
+    "puente_narrativo": {
+      "hash": "dc207617383bc9fe",
+      "texto": "Folge dem Pfad. Die Viertel der Stadt liegen weiter vorn."
+    },
+    "guion_corto": {
+      "hash": "0a3372b23dbb9dff",
+      "texto": "Warum ist ein so freier Platz von baumbewachsenen Erhebungen umgeben? Diese Erhebungen sind Gebäude, die diesen Raum einfassten und bis heute nicht ausgegraben sind. Ein Maya-Platz war die Bühne der Stadt: Dort kamen die Menschen zusammen, dort fanden Zeremonien statt, und dort wurden die Ankommenden empfangen. Dieser hier hat in der Mitte einen niedrigen Altar. Stell dir diesen Platz frisch gefegt vor, mit weißem Boden und voller Stimmen. Zähle die Erhebungen, die du erkennen kannst. Heute bedeckt der Wald fast alles, was den Platz umgibt. Das ist keine Nachlässigkeit. Eine Ausgrabung ist nicht rückgängig zu machen, und einige Gebäude unter der Erde zu lassen ist eine Art, sie für diejenigen zu bewahren, die später kommen, mit besseren Methoden und besseren Fragen."
+    },
+    "guion_largo": {
+      "hash": "be663940ad0afcde",
+      "texto": "Warum ist ein so freier Platz von baumbewachsenen Erhebungen umgeben? Sieh dich um. Diese Erhebungen sind keine natürlichen Hügel. Es sind die Gebäude, die diesen Raum einfassten, und sie liegen weiter unter der Erde und der Vegetation.\n\nDas hier heißt Plaza B. Es ist ein offener Hof, umgeben von Bauten. Auf der einen Seite hast du die große Pyramide, die du gerade gesehen hast. Auf den anderen Seiten stehen Hügel. Und in der Mitte liegt ein niedriger, schlichter Altar, fast auf Bodenhöhe.\n\nEin Platz war die Bühne einer Maya-Stadt. Dort versammelten sich die Menschen zu den Zeremonien. Dort wurden die Ankommenden empfangen. Dort wurden Neuigkeiten verkündet und Feste gefeiert. Der Boden bestand aus weißem, glattem Stuck und glänzte in der Sonne.\n\nDenk an den Klang. Ein offener Raum, umgeben von Steinmauern, lässt Stimmen und Trommeln widerhallen. Eine Schneckenhorntrompete, die von der Spitze einer Pyramide geblasen wird, wäre auf dem ganzen Platz zu hören.\n\nNun zu den Erhebungen. Für eine Archäologin oder einen Archäologen ist eine regelmäßig geformte Erhebung, aus der ausgerichtete Steine aus der Erde ragen, fast immer ein verschüttetes Gebäude. Hier umgeben die Hügel den Platz wie ein Ring. Deshalb wissen wir, dass dieser Raum auf allen Seiten bebaut war, auch wenn du heute nur Grün siehst.\n\nWarum werden sie nicht ausgegraben? Weil eine Ausgrabung nicht rückgängig zu machen ist. Wenn man die Erde abträgt, verändert man für immer den Kontext dessen, was darunter liegt. Die Archäologen von heute meinen, dass das, was nicht ausgegraben wird, unversehrt für diejenigen erhalten bleibt, die später kommen, mit besseren Techniken und besseren Fragen. Außerdem braucht ein freigelegtes Gebäude ständige Pflege, gegen Regen, Sonne und Wurzeln.\n\nIn anderen Maya-Regionen kann man heute Gebäude, die unter dem Wald verborgen sind, sehen, ohne einen einzigen Stein zu bewegen, und zwar mit Laservermessungen aus der Luft. So lässt sich eine ganze Stadt untersuchen, ohne sie auszugraben. Das ist eine andere Art der Fürsorge.\n\nStell dich in die Mitte des Platzes und dreh dich langsam. Schätze mit dem Blick ab, wie viel Raum zwischen den Gebäuden frei bleibt. Ein solcher Platz ist keine übrig gebliebene Lücke. Er wurde als Mittelpunkt der Bewegung geplant, mit Orten, von denen aus man sehen und gesehen werden konnte.\n\nDenk auch an die tägliche Pflege. In der Regenzeit füllt sich eine Esplanade dieser Größe mit Wasser und Schlamm, wenn sie nicht gut eingeebnet ist. Sie instand zu halten war eine Arbeit, die jedes Jahr anfiel: fegen, den Stuck ausbessern und neu bemalen. Eine Stadt wurde täglich gepflegt.\n\nDeshalb ist Chacchoben in zwei Hälften erhalten: die, die man sieht, und die, die man bewahrt. Was du durchschreitest, ist der Teil, der gezeigt wurde. Der andere ist noch da, zwischen den Wurzeln, mit seinen Treppen und seinen Höfen, unversehrt.\n\nZähle die Erhebungen, die du von hier aus erkennen kannst. Jede ist ein Gebäude, das jemand Stein für Stein errichtet hat. Und keine hat sich in mehr als tausend Jahren von der Stelle bewegt."
+    },
+    "retos_observacion": {
+      "hash": "2c832cf3c63f7618",
+      "texto": [
+        "Zähle die Erhebungen, die du rund um den Platz erkennen kannst",
+        "Suche den niedrigen Altar in der Mitte",
+        "Achte darauf, ob aus den Erhebungen irgendwo ein Stein hervorragt"
+      ]
+    },
+    "especificaciones": {
+      "hash": "fbfcd47e7123c2b9",
+      "texto": {
+        "Raum": "Plaza B",
+        "Umgebende Gebäude": "nicht ausgegrabene Hügel",
+        "Zentrales Element": "niedriger Altar"
+      }
+    },
+    "faq_mito": {
+      "hash": "9a93a37e8a9e9218",
+      "texto": {
+        "pregunta": "Warum werden nicht alle Gebäude ausgegraben?",
+        "respuesta": "Weil eine Ausgrabung nicht rückgängig zu machen ist und ein freigelegtes Gebäude ständige Pflege braucht; viele werden für die Zukunft aufgespart."
+      }
+    }
+  }
+}

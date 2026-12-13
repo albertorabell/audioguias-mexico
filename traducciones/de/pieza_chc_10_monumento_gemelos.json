@@ -1,0 +1,56 @@
+{
+  "id": "chc_10_monumento_gemelos",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "0ee40fe2cf705eca",
+      "texto": "Monument eins und die beiden Gebäude am Durchgang"
+    },
+    "frase_gancho": {
+      "hash": "c5674d9d25dcb5d3",
+      "texto": "Ein Stein, der den Kalender markierte, und zwei Gebäude, die entschieden, wer passieren durfte."
+    },
+    "puente_narrativo": {
+      "hash": "f6237b403958f7e6",
+      "texto": "Geh weiter zur Mitte der Plattform. Dort erhebt sich das Hauptgebäude."
+    },
+    "guion_corto": {
+      "hash": "82293911695bb3fb",
+      "texto": "Du hast soeben eine Schwelle überschritten. Auf einer der Treppen dieser Plattform steht ein Monument, das die Archäologen Monument eins nennen. Es scheint dazu gedient zu haben, Kalenderdaten zu markieren, vor allem Tagundnachtgleichen und Sonnenwenden, und damit den Beginn der landwirtschaftlichen Zeitabschnitte. Oben schließen zwei kleine Gebäude die Treppe ab. Ihre Funktion war es, den Zugang zum Tempel zwei und zum heiligen Bereich der Plattform zu beschränken. Um dorthin zu gelangen, muss man hinaufsteigen, und auch diese Höhe zählt. Von der Höhe einer Plattform aus sieht man den Himmel besser. Hier berührten sich Himmel und Macht. Ein Stein, der das Jahr zählt. Zwei Gebäude, die entscheiden, wer eintritt."
+    },
+    "guion_largo": {
+      "hash": "6d58073f8e885bba",
+      "texto": "Es gibt eine Geschichte, die auf dieser Plattform oft erzählt wird: ein Loch in einem Stein, durch das die Sonne der Sonnenwende einen Lichtstrahl auf die Plaza zeichnet. Das ist eine schöne Geschichte. Aber was tatsächlich belegt ist, ist noch interessanter.\n\nDu stehst am oberen Rand der Treppe des Großen Sockelbaus. Du hast soeben eine Schwelle überschritten. Schau zuerst zurück: Dort unten liegt die Große Plaza. Und achte jetzt auf die Seiten des Durchgangs.\n\nAuf einer der Treppen des Großen Sockelbaus ist ein Monument erhalten geblieben, das die Archäologen Monument eins nennen. Laut dem Datenblatt des Nationalen Instituts für Anthropologie und Geschichte (INAH) scheint es als Marker für Kalenderdaten gedient zu haben. Es ging vor allem um Tagundnachtgleichen und Sonnenwenden. Man glaubt, dass es den Beginn der landwirtschaftlichen Zeitabschnitte anzeigte.\n\nWarum diese Daten wichtig waren. Tagundnachtgleichen und Sonnenwenden sind die Momente, in denen die Sonne die Extreme und den Mittelpunkt des Jahres markiert. Für eine Gesellschaft, die vom Mais lebte, bedeutete es zu wissen, an welchem Punkt des Jahres man stand, zu wissen, wann das Feld gerodet werden musste. Auch, wann man den Regen erwarten konnte und wann gesät werden musste. Ein gut vermessener Kalender war Essen auf dem Tisch.\n\nNun zu den zwei kleinen Gebäuden, die die Treppe abschließen. Es waren schlichte Bauten. Aber ihre Lage sagte alles: Sie standen genau am oberen Ende der Treppe, zu beiden Seiten des Durchgangs. Ihre Funktion war laut dem Institut, den Zugang zum Tempel zwei und zum heiligen Bereich der Plattform zu beschränken.\n\nDas ist Architektur der Macht. Es braucht weder eine Mauer noch eine Tür. Es genügen zwei Gebäude, die den Weg verengen und dazu zwingen, nur in kleinen Gruppen hindurchzugehen. Wahrscheinlich sah die Menge von unten nur den Rauch und die Silhouetten, und oben näherten sich nur wenige den Altären.\n\nKehren wir zur Geschichte vom Loch zurück. Manche Quellen erzählen, einer der Pfeiler auf dem Gipfel habe eine Durchbohrung, durch die die untergehende Sonne der Wintersonnenwende hereinfiel. Dieser Strahl habe einen Punkt der Großen Plaza beleuchtet. Das ist ein sehr reizvolles Bild. Aber die offiziellen Datenblätter erwähnen es nicht. Solange keine Studie es bestätigt, sollte man es als das erzählen, was es ist: eine Geschichte, die unter Besuchern kursiert.\n\nAchte auch auf den Ort, an dem du stehst. Ein Kalendermarker braucht einen Punkt zum Beobachten und einen freien Horizont. Eine hohe Plattform half dabei, weit zu sehen. Die Kalenderspezialisten der Maya konnten den Lauf der Sonne von einer Sonnenwende zur nächsten verfolgen. Das ist eine allgemeine Erklärung dazu, wie die Maya arbeiteten. Wir wissen nicht genau, wie dieses Monument im Besonderen verwendet wurde.\n\nBleib bei dem, was sicher ist. Hier berührten sich Himmel und Macht. Ein Stein, der das Jahr zählt. Zwei Gebäude, die entscheiden, wer eintritt. Weiter vorn erzählt dir der [Tempel zwei](chc_13_templo_2), was auf der anderen Seite des Durchgangs lag."
+    },
+    "retos_observacion": {
+      "hash": "26bbbd611c797a52",
+      "texto": [
+        "Suche einen Stein, der in eine Treppe eingelassen ist",
+        "Achte auf die zwei kleinen Gebäude, die den Durchgang verengen",
+        "Schau zurück und vergleiche die Höhe mit der der Großen Plaza"
+      ]
+    },
+    "especificaciones": {
+      "hash": "bf2bbf43444c7647",
+      "texto": {
+        "Elemente": "Monument 1, Kalendermarker, und zwei kleine Gebäude, die den Zugang beschränkten",
+        "Zugehörige Daten": "Tagundnachtgleichen und Sonnenwenden"
+      }
+    },
+    "faq_mito": {
+      "hash": "f150139f6ba47aa2",
+      "texto": {
+        "pregunta": "Mythos: „Einer der Pfeiler hat ein Loch, das die Sonne der Sonnenwende auf die Große Plaza projiziert.“",
+        "respuesta": "Realität: Das Datenblatt des INAH erwähnt es nicht; dokumentiert ist das Monument eins als Marker für Tagundnachtgleichen und Sonnenwenden sowie die zwei Gebäude, die den Durchgang beschränkten."
+      }
+    }
+  }
+}

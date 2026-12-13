@@ -1,0 +1,57 @@
+{
+  "id": "chc_13_templo_2",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "8900700cd53213ca",
+      "texto": "Tempel zwei: der abgeschiedenste Ort"
+    },
+    "frase_gancho": {
+      "hash": "f7c47d39c2ffa2cc",
+      "texto": "Jenseits des bewachten Durchgangs liegt ein Tempel, der für nur wenige Menschen gebaut wurde."
+    },
+    "puente_narrativo": {
+      "hash": "d7277de2f80b6afc",
+      "texto": "Folge dem Pfad. Das Größte dieser Stadt liegt nicht auf dieser Plattform."
+    },
+    "guion_corto": {
+      "hash": "ace36d8a2ed8bd71",
+      "texto": "Du stehst vor Tempel zwei, dem zweiten großen Gebäude der Plattform. Um hierher zu gelangen, musste man zwischen zwei kleinen Gebäuden hindurchgehen, die die Freitreppe bewachten. Es ist ein schlichter Bau: Stufen, niedrige Mauern, oben ein kleiner Tempel und ein Altar. Doch der Ort, an dem er steht, sagt alles. Er war der abgeschiedenste Raum der Stadt. Sieh dir in Ruhe die Freitreppe und die niedrigen Mauern an. Es ist ein Ort weniger Schritte, gemacht für wenige Menschen. In den Haupttempeln wurden sehr viele Räuchergefäße geborgen, und mit ihnen verbrannte man Weihrauch, dessen Rauch zum Himmel stieg. Je höher du in Chacchoben kamst, desto weniger Menschen waren bei dir. Und hier oben muss die Stille vollkommen gewesen sein."
+    },
+    "guion_largo": {
+      "hash": "e83ce24937efcfc0",
+      "texto": "Jenseits des bewachten Durchgangs liegt ein Tempel, der für nur wenige Menschen gebaut wurde. Du stehst vor Tempel zwei.\n\nEs ist das zweite große Gebäude der Plattform, neben Tempel eins. Nach der Beschreibung des Nationalen Instituts für Anthropologie und Geschichte (INAH) ist es ein rechteckiger Bau mit drei abgestuften Abschnitten und einer Freitreppe, die von niedrigen Mauern flankiert wird. Im oberen Teil befinden sich ein kleiner Tempel mit rechteckigem Grundriss und ein niedriger Altar.\n\nEin kleiner Tempel, ein niedriger Altar, eine von Mauern flankierte Treppe. Alles ist schlicht. Doch der Ort, an dem er steht, sagt alles. Um hierher zu gelangen, musste man zwischen den beiden Gebäuden hindurchgehen, die die Freitreppe bewachten. Dies ist der heilige Raum, den sie schützten.\n\nIn einem solchen Tempel brachten die Menschen Opfergaben dar. Die Maya opferten Weihrauch, Speisen, Gegenstände und Gebete. Von alldem sind am besten die Gefäße erhalten, in denen der Weihrauch verbrannt wurde. Die Archäologen bargen eine große Menge an Räuchergefäßen im oberen Teil des Großen Sockels und in den Haupttempeln. Viele stammen aus der letzten Nutzungsphase der Stadt.\n\nIm Räuchergefäß brannte der Copal, ein aromatisches Harz. Der Rauch stieg zum Himmel, und für die Maya war dieser Rauch eine Art, mit dem Heiligen in Verbindung zu treten. Manche Räuchergefäße haben die Form von Gesichtern. Man glaubt, dass sie die Gottheiten darstellen, die angerufen wurden.\n\nSieh dir an, wie der Raum gegliedert ist. Unten der große Platz, für alle. Weiter oben der bewachte Durchgang. Und am Ende dieser Tempel, der abgeschiedenste Ort der Stadt. Je höher du kamst, desto weniger Menschen waren bei dir. Jeder Schritt der Freitreppe war ein Grad größerer Nähe zum Heiligen.\n\nStell dir den ganzen Weg vor. Zuerst überquerst du den großen Platz, der allen offen steht. Dann steigst du die Freitreppe hinauf. Danach gehst du zwischen den beiden kleinen Gebäuden hindurch, wo dich jemand aufhalten konnte. Zuletzt gelangst du hierher.\n\nJeder Abschnitt verlangt mehr: mehr Anstrengung, mehr Erlaubnis, mehr Stille. Es ist eine Art, den Raum zu denken, die man in vielen Maya-Städten sieht. Die Architektur beschränkte sich nicht darauf, einen Altar zu umschließen. Sie ordnete den Weg dorthin. Wenn du diese Ordnung mit deinem eigenen Körper abschreitest, verstehst du etwas, das keine Erklärung ganz vermittelt: Das Ankommen war Teil des Rituals.\n\nZwischen den Jahren zwölfhundert und vierzehnhundertfünfzig, als Chacchoben wieder zu einem Wallfahrtsort wurde, muss dies der am meisten verehrte Punkt gewesen sein. Die Stille, der Rauch, die Höhe, der Schatten der Tempel. Wenn du hier bist, bleib einen Moment lang ohne zu sprechen. Es ist der beste Weg zu verstehen, wozu dieser Ort geschaffen wurde.\n\nBevor du gehst, richte den Blick noch einmal auf die Freitreppe und denke daran, wie viele Schritte diesen Ort vom Platz trennen. So nah war das Heilige, und so fern für fast alle.\n\nUnd denke an das, was du nicht siehst. Alles, was du durchwandert hast, ist das, was erforscht und gezeigt wurde. Was du nicht siehst, ist noch größer. Dieser Teil hat einen Namen: die [Gruppe Zwei](chc_14_grupo_2)."
+    },
+    "retos_observacion": {
+      "hash": "f4300d6a5a0a963e",
+      "texto": [
+        "Suche die Freitreppe, die von niedrigen Mauern flankiert wird",
+        "Achte auf den kleinen Tempel, der das Gebäude krönt",
+        "Sieh nach, ob du einen niedrigen Altar erkennen kannst"
+      ]
+    },
+    "especificaciones": {
+      "hash": "5c4616bac6dd5c85",
+      "texto": {
+        "Gebäude": "Tempel 2, auf dem Großen Sockel",
+        "Zugang": "durch zwei kleine Gebäude beschränkt",
+        "Elemente": "Freitreppe mit niedrigen Mauern, kleiner Tempel und niedriger Altar"
+      }
+    },
+    "faq_mito": {
+      "hash": "e2e6ce12a49850d1",
+      "texto": {
+        "pregunta": "Warum heißt er Tempel zwei und hat keinen Maya-Namen?",
+        "respuesta": "Es ist eine archäologische Registriernummer; das Datenblatt des INAH nennt ihn so, weil sein antiker Name nicht bekannt ist."
+      }
+    }
+  }
+}

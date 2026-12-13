@@ -1,0 +1,66 @@
+{
+  "id": "chc_11_templo_1",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Späte Postklassik\" para \"Posclásico Tardío\" y no aparece",
+      "el glosario pide \"Frühe Klassik\" para \"Clásico Temprano\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Späte Postklassik\" para \"Posclásico Tardío\" y no aparece",
+      "el glosario pide \"Frühe Klassik\" para \"Clásico Temprano\" y no aparece"
+    ],
+    "especificaciones": [
+      "el glosario pide \"Späte Postklassik\" para \"Posclásico Tardío\" y no aparece",
+      "el glosario pide \"Frühe Klassik\" para \"Clásico Temprano\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "7d60a70c8f89dd8e",
+      "texto": "Tempel eins und der Kalender am Horizont"
+    },
+    "frase_gancho": {
+      "hash": "b44c7e0e1dc15e26",
+      "texto": "Dieser Tempel wurde in drei Etappen errichtet, mit Jahrhunderten zwischen der ersten und der letzten."
+    },
+    "puente_narrativo": {
+      "hash": "9ef9e58fbc6682dd",
+      "texto": "Sieh dir den Fuß der Freitreppe an. Dort steht ein viel kleinerer Bau."
+    },
+    "guion_corto": {
+      "hash": "b2f589f121e4e59f",
+      "texto": "Du stehst vor der Hauptpyramide des Gran Basamento, dem Tempel eins. Seine Fassade blickt nach Westen. Er wurde nicht in einem Zug gebaut: Er entstand in drei Etappen, von der Frühen Klassik bis zur Späten Postklassik, mit Jahrhunderten dazwischen. Aus Gründen der Erhaltung darf man ihn nicht besteigen, deshalb sieht man ihn von hier aus am besten. Die Maya richteten ihre wichtigen Gebäude häufig auf Punkte am Horizont aus, an denen die Sonne zu bestimmten Zeitpunkten auf- oder untergeht. Es ist möglich, dass dieser Tempel eine solche Ausrichtung hat, wie in vielen Maya-Städten. Er ist ein Bauwerk aus Schichten, eine über der anderen. Jede erzählt von einer anderen Epoche. Sicher ist: Es war ein Werk von Jahrhunderten."
+    },
+    "guion_largo": {
+      "hash": "136043766ac1325c",
+      "texto": "Dieses Gebäude wurde in drei Etappen errichtet, und zwischen der ersten und der letzten vergingen Jahrhunderte. Du stehst vor dem Tempel eins, der Hauptpyramide des Gran Basamento.\n\nSieh dir seine Silhouette an. Es ist eine Stufenpyramide mit einer großen zentralen Freitreppe, die an der Vorderseite hinaufführt. Seine Fassade blickt nach Westen. Aus Gründen der Erhaltung darf dieses Gebäude nicht bestiegen werden, deshalb sieht man es von hier aus am besten.\n\nEin Gebäude aus drei Etappen ist für Maya-Tempel sehr typisch. Jede Generation oder jeder neue Herrscher bedeckte den vorherigen Tempel häufig mit einem größeren, so als würde man eine Schicht hinzufügen. Archäologen können diese Schichten unterscheiden. In diesem Fall reichen die Etappen von der Frühen Klassik bis zur Späten Postklassik. Das heißt: Sehr, sehr lange Zeit kümmerte sich jemand weiter um diesen Ort und vergrößerte ihn.\n\nDiese Kontinuität ist das stärkste Merkmal von Chacchoben. Obwohl sich die Stadt etwa um das Jahr siebenhundert fast vollständig leerte, geriet dieser Tempel nicht in Vergessenheit. Fünf Jahrhunderte später wurde er noch verehrt.\n\nOben, auf der Plattform und in den Haupttempeln, bargen die Archäologen eine große Menge an Räuchergefäßfragmenten. Das sind Gefäße zum Verbrennen von Weihrauch. Die späteren haben die Form von Gesichtern. Von ihnen erzähle ich dir später mehr, beim [Angebauten Tempel](chc_12_templo_adosado).\n\nJetzt richte den Blick zum Himmel. Die Maya richteten ihre wichtigen Gebäude häufig auf Punkte am Horizont aus, an denen die Sonne an bestimmten Tagen auf- oder untergeht. Eine systematische Untersuchung des Maya-Tieflands ergab, dass sich diese Regel in sehr vielen Städten wiederholt. Chacchoben gehört zu den Stätten, die in diese Untersuchung einbezogen wurden. Das lässt vermuten, dass dieser Tempel, wie so viele andere, mit einer kalendarischen Absicht ausgerichtet gewesen sein könnte.\n\nMan erzählt sich, dass zur Sommersonnenwende die aufgehende Sonne über der Spitze dieses Tempels erscheint. Fünf Minuten lang beleuchtet sie einen Punkt auf der Plaza. Es ist eine sehr oft wiederholte Geschichte. Doch die offiziellen Dokumentationen erwähnen sie nicht, deshalb sollte man sie als das erzählen, was sie ist: etwas, das unter Besuchern kursiert.\n\nÜberlege, wie lange es dauerte, einen solchen Tempel zu bauen. Zuerst musste man den Stein zusammentragen, behauen und bewegen. Danach wurde das Innere aufgefüllt, die Mauern wurden hochgezogen, und alles wurde mit Stuck überzogen. Jede Etappe erforderte Jahre an Organisation und gemeinschaftlicher Arbeit.\n\nUnd jedes Mal, wenn ein Tempel erweitert wurde, wurde der vorherige nicht zerstört. Er blieb im Inneren, wie der Kern einer Zwiebel. Deshalb sind diese Gebäude Archive aus Stein: Sie bewahren Schichten von Zeit, die man nur sieht, wenn man sie von innen untersucht.\n\nBehalte, was sicher ist. Dieser Tempel war ein Werk von Jahrhunderten. Jede Schicht, die hinzukam, erzählt von einer anderen Epoche von Chacchoben. Und zusammen erzählen sie die Geschichte einer Stadt, die immer wieder auf sich selbst gebaut wurde.\n\nDirekt an seinen Stufen steht ein kleinerer und viel späterer Bau. Er ist der beste Beweis dafür, dass die Stadt wieder zum Leben erwachte."
+    },
+    "retos_observacion": {
+      "hash": "d905b200812e2b6a",
+      "texto": [
+        "Zähle die Stufenkörper der Pyramide",
+        "Suche die zentrale Freitreppe",
+        "Achte darauf, ob du Unterschiede im Stein von einer Epoche zur nächsten erkennen kannst"
+      ]
+    },
+    "especificaciones": {
+      "hash": "5c925cbc16d52dc4",
+      "texto": {
+        "Gebäude": "Tempel 1, auch Pyramide 1 oder Gebäude 1 genannt",
+        "Fassade": "nach Westen",
+        "Bauetappen": "drei, von der Frühen Klassik bis zur Späten Postklassik"
+      }
+    },
+    "faq_mito": {
+      "hash": "66f370c8438cf165",
+      "texto": {
+        "pregunta": "Mythos: „Zur Sommersonnenwende beleuchtet die aufgehende Sonne fünf Minuten lang durch die Spitze von Tempel 1 einen Punkt auf der Plaza.“",
+        "respuesta": "Realität: Die konsultierten offiziellen Dokumentationen erwähnen das nicht; belegt ist die Geschichte der drei Bauetappen des Gebäudes."
+      }
+    }
+  }
+}
