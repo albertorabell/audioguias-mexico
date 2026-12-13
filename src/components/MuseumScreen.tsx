@@ -533,7 +533,7 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
             </h2>
             {manifest?.visit && (
               <div className="mt-4">
-                <PrepareVisit visit={manifest.visit} siteId={site.id} siteName={site.name} lang={currentLanguage} />
+                <PrepareVisit visit={manifest.visit} siteId={site.id} siteName={site.name} lang={currentLanguage} region={site.region} />
               </div>
             )}
             {before.length > 0 && <ul className="mt-5 border-t border-line">

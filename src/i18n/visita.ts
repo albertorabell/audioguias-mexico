@@ -39,6 +39,9 @@ export interface VisitaText {
   planBSub: string;
   planBAudio: string;
   planBPlace: string;
+  /** Enlace a la guía práctica del destino (sale de src/config/guias-portada.json). */
+  guideTitle: string;
+  guideSub: string;
   verified: (month: string) => string;
   stale: string;
   confirm: string;
@@ -76,6 +79,8 @@ const es: VisitaText = {
   planBSub: 'Si está cerrado o te sobra tiempo',
   planBAudio: 'Con audioguía de Xolotli',
   planBPlace: 'Sin audioguía, pero vale la pena',
+  guideTitle: 'Antes de salir',
+  guideSub: 'Moverte, dinero, seguridad y emergencias',
   verified: (m) => `Datos verificados en ${m}`,
   stale: 'Este dato tiene más de 3 meses; confírmalo antes de ir.',
   confirm: 'Confirma siempre en el sitio oficial antes de ir.',
@@ -113,6 +118,8 @@ const en: VisitaText = {
   planBSub: 'If it is closed, or you have time to spare',
   planBAudio: 'With a Xolotli audio guide',
   planBPlace: 'No audio guide, but worth it',
+  guideTitle: 'Before you go',
+  guideSub: 'Getting around, money, safety and emergencies',
   verified: (m) => `Details checked in ${m}`,
   stale: 'This information is more than 3 months old; please double-check it.',
   confirm: 'Always confirm on the official site before you go.',
@@ -150,6 +157,8 @@ const fr: VisitaText = {
   planBSub: 'S’il est fermé ou s’il vous reste du temps',
   planBAudio: 'Avec un audioguide Xolotli',
   planBPlace: 'Sans audioguide, mais ça vaut le coup',
+  guideTitle: 'Avant de partir',
+  guideSub: 'Se déplacer, argent, sécurité et urgences',
   verified: (m) => `Informations vérifiées en ${m}`,
   stale: 'Cette information date de plus de 3 mois ; vérifiez-la.',
   confirm: 'Vérifiez toujours sur le site officiel avant d’y aller.',
@@ -187,6 +196,8 @@ const pl: VisitaText = {
   planBSub: 'Gdy zamknięte lub zostaje czas',
   planBAudio: 'Z audioprzewodnikiem Xolotli',
   planBPlace: 'Bez audioprzewodnika, ale warto',
+  guideTitle: 'Zanim wyjdziesz',
+  guideSub: 'Transport, pieniądze, bezpieczeństwo i nagłe wypadki',
   verified: (m) => `Dane sprawdzone: ${m}`,
   stale: 'Te dane mają ponad 3 miesiące; sprawdź je przed wizytą.',
   confirm: 'Przed wizytą zawsze sprawdź oficjalną stronę.',
@@ -224,6 +235,8 @@ const de: VisitaText = {
   planBSub: 'Falls geschlossen oder Zeit übrig ist',
   planBAudio: 'Mit Xolotli-Audioguide',
   planBPlace: 'Ohne Audioguide, aber lohnend',
+  guideTitle: 'Bevor du losgehst',
+  guideSub: 'Unterwegs sein, Geld, Sicherheit und Notfälle',
   verified: (m) => `Angaben geprüft im ${m}`,
   stale: 'Diese Angaben sind über 3 Monate alt; bitte vorher prüfen.',
   confirm: 'Prüfe vor dem Besuch immer die offizielle Website.',
@@ -261,6 +274,8 @@ const pt: VisitaText = {
   planBSub: 'Se estiver fechado ou sobrar tempo',
   planBAudio: 'Com audioguia da Xolotli',
   planBPlace: 'Sem audioguia, mas vale a pena',
+  guideTitle: 'Antes de sair',
+  guideSub: 'Como se locomover, dinheiro, segurança e emergências',
   verified: (m) => `Dados verificados em ${m}`,
   stale: 'Estes dados têm mais de 3 meses; confirme antes de ir.',
   confirm: 'Confirme sempre no site oficial antes de ir.',
@@ -298,6 +313,8 @@ const it: VisitaText = {
   planBSub: 'Se è chiuso o ti avanza tempo',
   planBAudio: 'Con audioguida Xolotli',
   planBPlace: 'Senza audioguida, ma ne vale la pena',
+  guideTitle: 'Prima di partire',
+  guideSub: 'Spostarsi, soldi, sicurezza ed emergenze',
   verified: (m) => `Dati verificati a ${m}`,
   stale: 'Questi dati hanno più di 3 mesi; controllali prima di andare.',
   confirm: 'Controlla sempre il sito ufficiale prima di andare.',
