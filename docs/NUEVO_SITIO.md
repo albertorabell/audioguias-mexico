@@ -1,5 +1,7 @@
 # Cómo se agrega un sitio nuevo (leer primero en una conversación nueva)
 
+> **Aviso (13-dic-2026):** partes de este archivo están atrasadas (4 idiomas, `sites.json` a mano, precio de 79 MXN). La receta vigente está en «Xolotli 1 · Reglas de trabajo», en la carpeta privada de Drive que indica `CLAUDE.md`.
+
 Este archivo es la memoria compartida entre conversaciones. No contiene secretos ni textos privados.
 Quien lo lea (persona o Claude) debe tratar lo marcado «sin verificar» como pendiente de confirmar.
 
