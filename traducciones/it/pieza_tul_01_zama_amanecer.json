@@ -3,7 +3,7 @@
   "tipo": "pieza",
   "idioma": "it",
   "modelo": "claude-sonnet-5-5",
-  "fecha": "2026-12-12",
+  "fecha": "2026-12-13",
   "avisos": {},
   "campos": {
     "titulo": {
@@ -43,10 +43,10 @@
       }
     },
     "faq_mito": {
-      "hash": "40e375f527b64bae",
+      "hash": "965d4dee6e22f7a4",
       "texto": {
-        "pregunta": "Tulum era una città enorme?",
-        "respuesta": "Il recinto murato era solo il centro del potere; la maggior parte della gente viveva fuori, in mezzo alla foresta."
+        "pregunta": "Tulum era una città enorme, come Chichén Itzá o Cobá?",
+        "respuesta": "No. Il recinto fortificato era solo il centro del potere; la maggior parte della gente viveva fuori, nella giungla."
       }
     }
   }
