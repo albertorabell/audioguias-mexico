@@ -1,0 +1,53 @@
+{
+  "id": "chc_13_templo_2",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "8900700cd53213ca",
+      "texto": "Temple Two: The Most Restricted Place"
+    },
+    "frase_gancho": {
+      "hash": "f7c47d39c2ffa2cc",
+      "texto": "On the far side of the guarded passage stands a temple built for only a few people."
+    },
+    "puente_narrativo": {
+      "hash": "d7277de2f80b6afc",
+      "texto": "Follow the path. The biggest part of this city is not on this platform."
+    },
+    "guion_corto": {
+      "hash": "ace36d8a2ed8bd71",
+      "texto": "You are standing in front of Temple Two, the second great building on the platform. To get here, you had to pass between two small buildings that guarded the stairway. It is a sober construction: steps, low walls, a small temple on top, and an altar. But where it stands says everything. It was the most restricted space in the city. Take a calm look at its stairway and its low walls. It is a place of few steps, made for few people. In the main temples, a great many incense burners were recovered, and with them incense was burned, its smoke rising toward the sky. The higher you climbed in Chacchoben, the fewer people were with you. And up here, the silence must have been total."
+    },
+    "guion_largo": {
+      "hash": "e83ce24937efcfc0",
+      "texto": "On the far side of the guarded passage stands a temple built for only a few people. You are standing in front of Temple Two.\n\nIt is the second great building on the platform, next to Temple One. According to the description by the National Institute of Anthropology and History (INAH), it is a rectangular structure with three stepped sections and a stairway flanked by low walls. At the top there is a small temple with a rectangular floor plan and a low altar.\n\nA small temple, a low altar, a stairway flanked by walls. Everything is sober. But where it stands says everything. To get here, you had to pass between the two buildings that guarded the stairway. This is the sacred space they protected.\n\nIn a temple like this, people made offerings. The Maya offered incense, food, objects, and prayers. Of all that, what survives best are the vessels where the incense was burned. Archaeologists recovered a large number of incense burners from the upper part of the Great Base and from the main temples. Many date from the last period of use of the city.\n\nIn the incense burner, copal burned, an aromatic resin. The smoke rose toward the sky, and for the Maya that smoke was a way of communicating with the sacred. Some incense burners are shaped like faces. They are believed to represent the deities that were invoked.\n\nLook at how the space is organized. Below, the great plaza, for everyone. Higher up, the guarded passage. And at the end, this temple, the most restricted place in the city. The higher you climbed, the fewer people were with you. Each step of the stairway was a degree of closeness to the sacred.\n\nImagine the complete journey. First you cross the great plaza, open to all. Then you climb the stairway. Afterward you pass between the two small buildings, where someone could stop you from going on. Finally you arrive here.\n\nEach stretch demands more: more effort, more permission, more silence. It is a way of thinking about space that can be seen in many Maya cities. Architecture was not limited to holding an altar. It organized the path toward it. When you walk that order with your own body, you understand something that no explanation fully gives: arriving was part of the ritual.\n\nBetween the years one thousand two hundred and one thousand four hundred fifty, when Chacchoben became a place of pilgrimage again, this must have been the most venerated spot. The silence, the smoke, the height, the shade of the temples. When you are here, stay a moment without speaking. It is the best way to understand what this place was made for.\n\nBefore you leave, turn your gaze back to the stairway and think about how few steps separate this place from the plaza. That is how close the sacred was, and how far away for almost everyone.\n\nAnd think about what you do not see. Everything you have walked through is what has been studied and shown. What you do not see is still greater. That part has a name: [Group Two](chc_14_grupo_2)."
+    },
+    "retos_observacion": {
+      "hash": "f4300d6a5a0a963e",
+      "texto": [
+        "Find the stairway flanked by low walls",
+        "Notice the small temple that crowns the building",
+        "See if you can make out a low altar"
+      ]
+    },
+    "especificaciones": {
+      "hash": "5c4616bac6dd5c85",
+      "texto": {
+        "Building": "Temple 2, on the Great Base",
+        "Access": "restricted by two small buildings",
+        "Elements": "stairway with low walls, small temple, and low altar"
+      }
+    },
+    "faq_mito": {
+      "hash": "e2e6ce12a49850d1",
+      "texto": {
+        "pregunta": "Why is it called Temple Two and not given a Maya name?",
+        "respuesta": "It is an archaeological registry number; the INAH record calls it that because its ancient name is not known."
+      }
+    }
+  }
+}
