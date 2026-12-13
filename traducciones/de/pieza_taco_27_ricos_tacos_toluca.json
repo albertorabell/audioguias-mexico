@@ -1,0 +1,40 @@
+{
+  "id": "taco_27_ricos_tacos_toluca",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "el glosario pide \"Historisches Zentrum\" para \"Centro Histórico\" y no aparece",
+      "el glosario pide \"Klassik\" para \"Clásico\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "704a5fbd27b6d005",
+      "texto": "Ricos Tacos Toluca"
+    },
+    "frase_gancho": {
+      "hash": "38222d7ee3665580",
+      "texto": "Grüne Chorizo, Obispo und Wurstwaren nach Art von Toluca."
+    },
+    "guion_corto": {
+      "hash": "22f07e1998d52fa7",
+      "texto": "Ricos Tacos Toluca setzt auf Wurstwaren nach Art von Toluca. Es gibt grüne Chorizo, rote Chorizo, Longaniza, Obispo, Cecina und Schweinskopfsülze. Der Obispo ist eine dicke Schweinswurst, leicht goldbraun gebraten. Die Tacos werden mit frittierten Kartoffeln und gegrillten Frühlingszwiebeln serviert, dazu gibt es Soßen. Das Lokal ist klein, mit nur wenigen Hockern, und viele essen im Stehen. Bestell einen Taco mit grüner Chorizo und einen mit Obispo, und probiere die Soße nach und nach. Das Lokal liegt in der Nähe des Marktes San Juan."
+    },
+    "especificaciones": {
+      "hash": "e0f0a71dc7aa035b",
+      "texto": {
+        "Was bestellen": "grüne Chorizo, Obispo, Cecina, rote Chorizo",
+        "Für wen": "ein Klassiker der Straßenküche",
+        "Wie man isst": "kleines Lokal, wenige Hocker, viele essen im Stehen",
+        "Zahlung": "Debitkarte wird akzeptiert; nimm sicherheitshalber Bargeld mit",
+        "Fleischlos": "nein",
+        "Tage": "tagsüber geöffnet; sonntags geschlossen",
+        "Auszeichnung": "vom Guide Michelin 2026 empfohlen",
+        "In der Nähe": "Audioguides zum Historischen Zentrum sowie zum Templo Mayor und zur Kathedrale"
+      }
+    }
+  }
+}

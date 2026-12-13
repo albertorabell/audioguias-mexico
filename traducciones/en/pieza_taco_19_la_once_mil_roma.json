@@ -1,0 +1,34 @@
+{
+  "id": "taco_19_la_once_mil_roma",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7cfca962bd5d03c5",
+      "texto": "La Once Mil (Roma)"
+    },
+    "frase_gancho": {
+      "hash": "2855edbfd3fe808f",
+      "texto": "High-end tacos with a Michelin star at the original location."
+    },
+    "guion_corto": {
+      "hash": "82094e3f126c32f4",
+      "texto": "La Once Mil takes the taco to another level of care. Its name refers to the postal code of the Lomas neighborhood, where the original location is, the only taquería in the city with a Michelin star, according to the guide. This Roma branch lets you try its approach without going so far. It is a place with higher prices than a street stand. Order the house taco and compare it with one from a street stand. The difference is in the detail."
+    },
+    "especificaciones": {
+      "hash": "7bc52762b6f960f2",
+      "texto": {
+        "What to order": "the house taco",
+        "Who it's for": "the curious, luxury taco",
+        "How to eat it": "on weekends the wait can be long",
+        "Payment": "they usually accept cards",
+        "Meatless": "ask if there is an option that day",
+        "Days": "open every day",
+        "Recognition": "the 2026 Michelin star belongs to the original location, in Lomas de Chapultepec; this is the Roma branch"
+      }
+    }
+  }
+}

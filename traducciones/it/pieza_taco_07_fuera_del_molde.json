@@ -1,0 +1,55 @@
+{
+  "id": "taco_07_fuera_del_molde",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bfbd8413bb4f6c7b",
+      "texto": "Fuori dagli schemi: il nord, il mais e i tacos d’autore"
+    },
+    "frase_gancho": {
+      "hash": "b8d2c1da321e5648",
+      "texto": "Il taco si reinventa senza smettere di essere taco."
+    },
+    "puente_narrativo": {
+      "hash": "8e90a98ed04a5bd6",
+      "texto": "Hai già la mappa dei tipi. Ora entra nella taqueria."
+    },
+    "guion_corto": {
+      "hash": "4bbfa36660e2d9ea",
+      "texto": "Oltre ai classici c’è un taco che si reinventa. Dal nord arriva la taqueria di Monterrey, con poche carni lavorate bene: spiedo verticale, manzo e cotenna fritta, in tortilla di mais o di farina, e le croste. Un’altra corrente mette il mais al centro. Si usa mais autoctono e lo si nixtamalizza con cura, perché la tortilla non è più lo sfondo ma la stella. E ci sono i tacos d’autore, dove un cuoco pensa ogni pezzo come in un ristorante. Restano tutti tacos. Ciò che cambia è la cura che si mette in ogni pezzo. Ordinane uno per ogni famiglia e confronta con calma. Sullo schermo trovi i locali della nostra lista dove assaggiarlo."
+    },
+    "guion_largo": {
+      "hash": "d961db5c0be2bd88",
+      "texto": "Quando ormai conosci i classici, arriva un’altra domanda: che cos’altro si può fare con una tortilla? La risposta è: molto, e in città ci sono tre correnti che vale la pena distinguere.\n\nLa prima viene dal nord. Ci sono taquerie in stile di Monterrey con poche proteine lavorate bene: spiedo verticale, manzo e cotenna fritta. Si ordinano in tortilla di mais, di farina o in tortilla croccante, e anche nelle croste. Ci sono tacos singoli e combinazioni come la gringa, la campechana e la norteña. Altre case del nord lavorano la carne alla griglia a carbone in stile di Città del Messico.\n\nLa seconda corrente mette il mais al centro. Ci sono locali nati come mulino e tortilleria, che recuperano il mais autoctono, il mais delle varietà locali che per anni ha perso terreno di fronte alla tortilla industriale. Nixtamalizzano con cura, fanno le loro tortillas a mano e costruiscono il taco a partire da esse. La tortilla smette di essere lo sfondo e diventa la stella.\n\nLa terza è quella dei tacos d’autore. Alcuni mescolano tecniche di altre cucine, come i tacos di ispirazione asiatica. Altri affumicano le carni. Altri portano il taco in un menu a più portate, con prenotazione, e c’è un locale il cui nome rimanda al codice postale del quartiere in cui si trova. La guida Michelin ha riconosciuto in città dalle bancarelle di quartiere fino alle taquerie con stella.\n\nNessuna di queste correnti sostituisce le altre. Convivono nella stessa città, e conoscerle aiuta a scegliere secondo la voglia del momento."
+    },
+    "retos_observacion": {
+      "hash": "07dec2da90294cce",
+      "texto": [
+        "Confronta una tortilla di mais con una di farina",
+        "Chiedi che mais usano",
+        "Ordina un taco che non hai mai assaggiato in vita tua"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9e0f47e4954ad212",
+      "texto": {
+        "Stile di Monterrey": "spiedo verticale, manzo e cotenna fritta, in tortilla di mais, di farina o croccante, e croste",
+        "Mais autoctono": "varietà locali di mais",
+        "Nixtamal": "mais cotto con calce e macinato",
+        "Taco d’autore": "taco pensato come piatto da ristorante",
+        "Dove assaggiarlo (la nostra lista)": "Taquería Orinoco (stile di Monterrey); Tacos Los Alexis (carne alla griglia a carbone in stile di Città del Messico); Maizajo (mais autoctono); Cariñito Tacos (ispirazione asiatica); Tizne Tacomotora (tacos affumicati); El Parnita (combinazioni creative); La Once Mil (Roma e sede principale); Ricos Tacos Toluca (insaccati in stile Toluca); La 89 (birria e quesabirria); La Pezciosa (tacos di pesce e gamberi in stile Sonora); Por Siempre Vegana (tacos al cento per cento vegani)"
+      }
+    },
+    "faq_mito": {
+      "hash": "ca051ccd38e3c89f",
+      "texto": {
+        "pregunta": "Mito: Un taco d’autore non è più un taco.",
+        "respuesta": "Realtà: Resta una tortilla che avvolge qualcosa; cambia la cura che si mette in ogni pezzo."
+      }
+    }
+  }
+}

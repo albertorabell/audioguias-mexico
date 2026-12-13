@@ -1,0 +1,35 @@
+{
+  "id": "taco_11_hola_el_guero",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "688ce18e53c411d3",
+      "texto": "Tacos Hola El Güero"
+    },
+    "frase_gancho": {
+      "hash": "9bef9bf774ee6c56",
+      "texto": "Un plat mijoté différent dans chaque taco."
+    },
+    "guion_corto": {
+      "hash": "726a6acf90984e82",
+      "texto": "Ici, c’est une halte pour les plats mijotés. Chaque marmite contient un plat différent, et vous choisissez du doigt. Si vous venez pour la première fois, commandez trois plats différents pour comparer : un de couenne de porc, un de pommes de terre et un de poulet. Inutile de trop réfléchir, car tout le charme est dans la variété. Demandez la sauce à part et goûtez-la avant de vous servir. C’est un bon endroit pour commencer le parcours de la Condesa."
+    },
+    "especificaciones": {
+      "hash": "a150d574f8d8cc6c",
+      "texto": {
+        "Quoi commander": "trois plats mijotés différents pour comparer",
+        "Pour qui": "tranquille, pour commencer",
+        "Comment se mange": "plats mijotés en casserole ; on commande en désignant la marmite",
+        "Paiement": "carte de débit acceptée ; prévoyez des espèces au cas où",
+        "Sans viande": "il y a des plats sans viande, comme les lanières de piment, les herbes sauvages comestibles, le chou-fleur ou les feuilles de cactus ; renseignez-vous sur le saindoux",
+        "Jours": "ouvert tous les jours dès le matin ; le dimanche, ferme tôt",
+        "Distinction": "recommandée par le guide Michelin 2026",
+        "À proximité": "audioguides du château de Chapultepec et du Musée national d’anthropologie"
+      }
+    }
+  }
+}

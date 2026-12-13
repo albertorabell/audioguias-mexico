@@ -1,0 +1,58 @@
+{
+  "id": "taco_03_pastor_y_trompo",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3e451531c3901e1a",
+      "texto": "Pastor e trompo: gringas, costras e alambres"
+    },
+    "frase_gancho": {
+      "hash": "5aba1b6628a80b08",
+      "texto": "Una torre di carne che gira, un ananas che cade e una tortilla di farina con formaggio fuso."
+    },
+    "puente_narrativo": {
+      "hash": "abc9be78183df237",
+      "texto": "Dal trompo passiamo al manzo, con parole che non trovi in nessun ristorante."
+    },
+    "guion_corto": {
+      "hash": "0ef62d3d142947f7",
+      "texto": "Il pastor è carne di maiale marinata con peperoncini e achiote. Si impila su un trompo verticale e si cuoce davanti al fuoco. Il cuoco la taglia a lamelle sottili direttamente sulla tortilla e la completa con cipolla, coriandolo e ananas. Nel nord del paese il pastor viene chiamato trompo. Con la stessa carne si preparano altre cose. La gringa è una tortilla di farina con formaggio e carne. La costra è uno strato di formaggio dorato sulla piastra, che si farcisce. Se è la tua prima volta, comincia con un taco di pastor con tutto. Poi assaggia una gringa e confronta. Sullo schermo trovi i locali della nostra lista dove assaggiarlo."
+    },
+    "guion_largo": {
+      "hash": "6d405dca43c575a2",
+      "texto": "C’è un’immagine che si ripete in tanti angoli della città: una torre di carne che gira davanti alle braci. È il trompo, e da lui nasce la famiglia più riconoscibile dei tacos della capitale.\n\nIl pastor è carne di maiale marinata con peperoncini e achiote. Si impila su un trompo verticale e si cuoce davanti al fuoco. Il cuoco la taglia a lamelle sottili direttamente sulla tortilla e la completa con cipolla, coriandolo e ananas. Guarda il trompo: in cima di solito c’è un ananas, che il cuoco taglia insieme alla carne. L’ananas divide le opinioni. C’è chi dice che senza di essa il pastor non è pastor, e c’è chi lo chiede a parte.\n\nNel nord del paese, per esempio a Monterrey, il pastor viene chiamato trompo, e lì è comune ordinarlo in tortilla di farina. Esistono anche i tacos arabes, che si associano alla città di Puebla e hanno carne di trompo nel pane arabo, un pane piatto simile alla pita. A volte vedrai la carne marinata, che somiglia al pastor ma si cuoce sulla piastra o sulla griglia e non sul trompo.\n\nOra, il formaggio. La gringa è una tortilla di farina con formaggio, a cui si aggiunge carne al pastor. Si scalda sul comal finché il formaggio si scioglie. La sua parente croccante è la costra: uno strato di formaggio dorato direttamente sulla piastra, che si farcisce di carne. E l’alambre è carne tritata sulla piastra con peperone e cipolla, coperta di formaggio fuso, che si mangia con tortillas, spesso di farina.\n\nPer cominciare, ordina un taco di pastor con tutto. Poi, una gringa. E se arrivi con molta fame, un alambre da condividere."
+    },
+    "retos_observacion": {
+      "hash": "05199eb6a801d0d4",
+      "texto": [
+        "Guarda come il cuoco taglia la carne",
+        "Cerca l’ananas in cima al trompo",
+        "Ordina un pastor e una gringa e confronta"
+      ]
+    },
+    "especificaciones": {
+      "hash": "10b651aa0bc697e9",
+      "texto": {
+        "Pastor": "maiale marinato con peperoncini e achiote, cotto sul trompo, con cipolla, coriandolo e ananas",
+        "Trompo": "nel nord del paese, il pastor",
+        "Carne marinata": "maiale marinato, alla piastra o alla griglia",
+        "Taco arabe": "carne di trompo nel pane arabo",
+        "Gringa": "tortilla di farina con formaggio e carne al pastor",
+        "Costra": "formaggio dorato sulla piastra, farcito di carne",
+        "Alambre": "carne con peperone, cipolla e formaggio fuso",
+        "Dove assaggiarlo (la nostra lista)": "El Vilsito (pastor, gringa, panino); Taquería Orinoco (trompo in stile del nord, gringa, costras); Taquería Los Parados (pastor, oltre alla griglia); Taquería El Paisa (pastor come seconda opzione); Tacos del Valle (trompos di maiale e di manzo); Por Siempre Vegana (pastor vegano)"
+      }
+    },
+    "faq_mito": {
+      "hash": "1887926fbe5538a3",
+      "texto": {
+        "pregunta": "Mito: «Gringa» significa che il taco è di un altro paese.",
+        "respuesta": "Realtà: È una tortilla di farina con formaggio e carne al pastor, scaldata finché il formaggio si scioglie."
+      }
+    }
+  }
+}

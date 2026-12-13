@@ -1,0 +1,56 @@
+{
+  "id": "taco_05_la_manana_canasta_y_guisados",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c9d44cc027a32f09",
+      "texto": "A manhã: cesta e guisados"
+    },
+    "frase_gancho": {
+      "hash": "e008b5285784415a",
+      "texto": "Antes que o pastor saia, a cidade toma café da manhã com tacos feitos de madrugada."
+    },
+    "puente_narrativo": {
+      "hash": "1e0bfbf02d1f146a",
+      "texto": "Dos guisados passamos às panelas grandes: o tacho e o buraco."
+    },
+    "guion_corto": {
+      "hash": "44d93170de011cc2",
+      "texto": "Os tacos de cesta são tortilhas de milho recheadas com guisados simples, como batata, feijão, torresmo prensado ou adobo. São banhados em óleo, muitas vezes tingido com chile guajillo. Depois são guardados em uma cesta coberta com pano, para que se mantenham quentes e macios. Por isso também são chamados de suados. Costumam ser vendidos pela manhã e acabam perto da tarde. O taco de guisado é diferente: é um guisado de caçarola servido na tortilha, e você vê várias panelas alinhadas, cada uma com um guisado. Aponte a que mais interessar a você. Na tela você encontra os lugares da nossa lista onde provar."
+    },
+    "guion_largo": {
+      "hash": "ac29ce4c6b994a55",
+      "texto": "A manhã taqueira não se parece com a noite. Não há espeto giratório nem fumaça de carvão. Há cestas cobertas com pano e panelas de guisados fumegantes. São os tacos de quem está a caminho do trabalho e do café da manhã rápido.\n\nComecemos pela cesta. São tortilhas de milho recheadas com guisados simples. Os recheios tradicionais são batata, feijão, torresmo prensado e adobo. Depois de recheados, os tacos são acomodados em uma cesta, banhados com óleo ou banha, muitas vezes tingido com chile guajillo, e cobertos com pano. Esse banho explica a cor alaranjada de algumas tortilhas. O vapor preso os mantém macios, e por isso também são chamados de tacos suados. Associam-se ao estado de Tlaxcala, e muitos de seus vendedores os distribuem de bicicleta pelas ruas da cidade. Costumam aparecer pela manhã e acabam perto da tarde. Se você chegar tarde, a cesta pode estar vazia.\n\nCada recheio tem seu caráter. O de batata é suave. O de feijão é cremoso. O de torresmo prensado é mais intenso. E o de adobo leva carne em um molho de chile. Acompanham molho, chiles em vinagre e, em alguns lugares, guacamole.\n\nPassemos aos guisados. Um guisado é um prato cozido em caçarola, que é servido dentro de uma tortilha. São as barracas com várias panelas alinhadas, cada uma com um guisado diferente. Alguns dos mais comuns são o torresmo em molho verde, a batata com chouriço, as tiras de chile com creme, a tinga de frango, o picadinho e o frango com mole. A graça é a variedade. Com dois ou três tacos você experimenta guisados completamente diferentes, e para pedi-los basta apontar a panela. Os guisados mudam de um dia para o outro, porque dependem do que a barraca cozinhou naquela manhã."
+    },
+    "retos_observacion": {
+      "hash": "b20cf82aa4f16426",
+      "texto": [
+        "Procure uma cesta coberta com pano",
+        "Conte quantos guisados diferentes há",
+        "Prove um de batata e um de torresmo e compare"
+      ]
+    },
+    "especificaciones": {
+      "hash": "8e826b73138189e2",
+      "texto": {
+        "Taco de cesta": "tortilha recheada com guisado, banhada em óleo e coberta para se manter quente e macia",
+        "Recheios tradicionais": "batata, feijão, torresmo prensado, adobo",
+        "Também chamados": "tacos suados",
+        "Taco de guisado": "guisado de caçarola servido na tortilha",
+        "Guisados comuns": "torresmo em molho verde, batata com chouriço, tiras de chile com creme, tinga, picadinho, frango com mole",
+        "Onde provar (nossa lista)": "Tacos de Canasta Los Especiales (cesta); Tacos Hola El Güero (guisados em caçarola); Taquería El Jarocho (guisados)"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7d7e0ed3bed4e90",
+      "texto": {
+        "pregunta": "Mito: Os tacos de cesta são tacos frios.",
+        "respuesta": "Realidade: A cesta é coberta para conservar o calor e a umidade, e por isso eles são chamados de suados."
+      }
+    }
+  }
+}

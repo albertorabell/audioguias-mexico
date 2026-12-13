@@ -1,0 +1,34 @@
+{
+  "id": "taco_30_el_vilsito",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0ed6131d9043649e",
+      "texto": "El Vilsito"
+    },
+    "frase_gancho": {
+      "hash": "1e82d48cc7954fe6",
+      "texto": "Officina meccanica di giorno, taqueria di notte."
+    },
+    "guion_corto": {
+      "hash": "2dea40a2b51cf4fe",
+      "texto": "El Vilsito è una taqueria che condivide il locale con un’officina meccanica. Quello che si ordina è il pastor, in taco, in gringa o in torta. Il trompo gira in bella vista e puoi vedere come cade l’ananas. Non aspettarti un posto comodo: il richiamo sono i tacos e il servizio veloce. Ordina due di pastor e una gringa, e confrontali. È una delle tappe più riconosciute per capire il pastor."
+    },
+    "especificaciones": {
+      "hash": "e5096f65ecc5a77c",
+      "texto": {
+        "Cosa ordinare": "pastor in taco, gringa o torta",
+        "Per chi": "classico da strada",
+        "Come si mangia": "in piedi; di giorno il locale è un’officina meccanica",
+        "Pagamento": "di solito accettano la carta",
+        "Senza carne": "no",
+        "Giorni": "aperto tutti i giorni; l’atmosfera del trompo è serale",
+        "Riconoscimento": "Bib Gourmand della guida Michelin 2026"
+      }
+    }
+  }
+}

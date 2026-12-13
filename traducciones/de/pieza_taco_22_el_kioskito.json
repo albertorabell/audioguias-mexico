@@ -1,0 +1,40 @@
+{
+  "id": "taco_22_el_kioskito",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "no encuentro estos números del español: 8",
+      "el glosario pide \"Nationalmuseum für Anthropologie\" para \"Museo Nacional de Antropología\" y no aparece",
+      "el glosario pide \"Schloss Chapultepec\" para \"Castillo de Chapultepec\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "94b9d74269418311",
+      "texto": "El Kioskito"
+    },
+    "frase_gancho": {
+      "hash": "b3f2520691a98151",
+      "texto": "Carnitas nach Art von Michoacán mitten in der Roma."
+    },
+    "guion_corto": {
+      "hash": "794b733192fa48ed",
+      "texto": "El Kioskito serviert Carnitas nach Art von Michoacán und bietet auch Frühstück an. Carnitas sind Schweinefleisch, das langsam im eigenen Fett gegart wird, außen goldbraun und innen zart. Man bestellt sie als Taco mit Zwiebel, Koriander und Salsa. Bestell dir Tacos mit Carnitas und achte auf das Gleichgewicht zwischen Fleisch und Fett. Wenn du etwas Abwechslung möchtest, probiere ein Frühstücksgericht. Es ist ein guter Halt für alle, die Carnitas suchen, ohne das Viertel zu verlassen."
+    },
+    "especificaciones": {
+      "hash": "74ec1847972157be",
+      "texto": {
+        "Was du bestellen solltest": "Carnitas nach Art von Michoacán; Frühstücksgerichte",
+        "Für wen": "ruhig, familienfreundlich und gut für einen Besuch mit Kindern",
+        "Wie man isst": "Restaurant mit Tischen",
+        "Zahlung": "in der Regel wird Kartenzahlung akzeptiert",
+        "Ohne Fleisch": "frag bei den Frühstücksgerichten nach",
+        "Öffnungstage": "täglich von 9 bis 21 Uhr geöffnet; sonntags schließt es um 20 Uhr",
+        "In der Nähe": "Audioguides des Schlosses Chapultepec und des Nationalmuseums für Anthropologie"
+      }
+    }
+  }
+}

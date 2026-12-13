@@ -1,0 +1,38 @@
+{
+  "id": "taco_23_los_panchos",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "no encuentro estos números del español: 10"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "68d1e4fdbc3f589c",
+      "texto": "Los Panchos"
+    },
+    "frase_gancho": {
+      "hash": "c786a0b495b8b0ef",
+      "texto": "Carnitas del Michoacán, fuori dal quartiere."
+    },
+    "guion_corto": {
+      "hash": "2e121d8c68b1d4ac",
+      "texto": "Los Panchos è un ristorante di carnitas del Michoacán che da decenni si trova ad Anzures. Resta fuori dalla Roma e dalla Condesa, ma è una buona tappa se passi dalle parti di Chapultepec. Le carnitas sono maiale cotto nel proprio grasso. Qui si ordinano di maciza, di cuerito o di buche, oppure miste per assaggiare un po’ di tutto. Il campechano unisce costine, cuerito e cicharrón. Ordina un piatto misto e fai attenzione a ogni consistenza."
+    },
+    "especificaciones": {
+      "hash": "e8258c1c9c869542",
+      "texto": {
+        "Cosa ordinare": "maciza, cuerito, buche, mista, campechano",
+        "Per chi": "tranquillo, per mangiare seduti",
+        "Come si mangia": "ristorante con tavoli",
+        "Pagamento": "di solito accettano la carta",
+        "Senza carne": "quesadillas con fiori di zucca e con funghi",
+        "Giorni": "aperto tutti i giorni dalle 9:00 alle 22:00",
+        "Qui vicino": "audioguide del Castello di Chapultepec e del Museo Nazionale di Antropologia"
+      }
+    }
+  }
+}

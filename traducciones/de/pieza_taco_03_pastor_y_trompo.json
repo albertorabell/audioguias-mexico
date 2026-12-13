@@ -1,0 +1,58 @@
+{
+  "id": "taco_03_pastor_y_trompo",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3e451531c3901e1a",
+      "texto": "Pastor und Trompo: Gringas, Costras und Alambres"
+    },
+    "frase_gancho": {
+      "hash": "5aba1b6628a80b08",
+      "texto": "Ein Turm aus Fleisch, der sich dreht, eine Ananas, die fällt, und eine Weizentortilla mit geschmolzenem Käse."
+    },
+    "puente_narrativo": {
+      "hash": "abc9be78183df237",
+      "texto": "Vom Drehspieß kommen wir zum Rind, mit Wörtern, die man in keinem Restaurant findet."
+    },
+    "guion_corto": {
+      "hash": "0ef62d3d142947f7",
+      "texto": "Der Pastor ist Schweinefleisch, das mit Chili und Achiote mariniert wird. Es wird auf einem senkrechten Drehspieß gestapelt und vor dem Feuer gegart. Der Tacokoch schneidet es in dünnen Scheiben direkt auf die Tortilla und krönt es mit Zwiebel, Koriander und Ananas. Im Norden des Landes nennt man den Pastor Trompo. Mit demselben Fleisch entstehen noch andere Gerichte. Die Gringa ist eine Weizentortilla mit Käse und Fleisch. Die Costra ist eine auf der Grillplatte goldbraun gebackene Käseschicht, die gefüllt wird. Wenn du zum ersten Mal probierst, beginne mit einem Taco al Pastor mit allem. Probiere danach eine Gringa und vergleiche. Auf dem Bildschirm findest du die Orte unserer Liste, an denen du ihn probieren kannst."
+    },
+    "guion_largo": {
+      "hash": "6d405dca43c575a2",
+      "texto": "Es gibt ein Bild, das sich an vielen Straßenecken der Stadt wiederholt: ein Turm aus Fleisch, der sich vor der Glut dreht. Das ist der Drehspieß, und aus ihm geht die bekannteste Familie des Tacos von Mexiko-Stadt hervor.\n\nDer Pastor ist Schweinefleisch, das mit Chili und Achiote mariniert wird. Es wird auf einem senkrechten Drehspieß gestapelt und vor dem Feuer gegart. Der Tacokoch schneidet es in dünnen Scheiben direkt auf die Tortilla und krönt es mit Zwiebel, Koriander und Ananas. Sieh dir den Drehspieß an: Oben steckt meist eine Ananas, die der Tacokoch zusammen mit dem Fleisch abschneidet. Die Ananas spaltet die Meinungen. Manche sagen, ohne sie sei der Pastor kein Pastor, andere bestellen sie extra.\n\nIm Norden des Landes, zum Beispiel in Monterrey, nennt man den Pastor Trompo, und dort bestellt man ihn gern auf einer Weizentortilla. Es gibt auch die arabischen Tacos, die man mit der Stadt Puebla verbindet und die Fleisch vom Drehspieß in arabischem Fladenbrot enthalten, einem flachen Brot, ähnlich dem Pita. Manchmal siehst du Adobada, mariniertes Fleisch, das dem Pastor ähnelt, aber auf der Grillplatte oder dem Rost gegart wird und nicht am Drehspieß.\n\nNun zum Käse. Die Gringa ist eine Weizentortilla mit Käse, zu der Pastor-Fleisch hinzukommt. Sie wird auf der heißen Platte erhitzt, bis der Käse schmilzt. Ihre knusprige Verwandte ist die Costra: eine Schicht goldbraun gebackener Käse direkt auf der Grillplatte, die mit Fleisch gefüllt wird. Und der Alambre ist auf der Grillplatte gebratenes Hackfleisch mit Paprika und Zwiebel, bedeckt mit geschmolzenem Käse, das man mit Tortillas isst, oft mit Weizentortillas.\n\nBestelle zum Einstieg einen Taco al Pastor mit allem. Danach eine Gringa. Und wenn du mit großem Hunger kommst, einen Alambre zum Teilen."
+    },
+    "retos_observacion": {
+      "hash": "05199eb6a801d0d4",
+      "texto": [
+        "Sieh zu, wie der Tacokoch das Fleisch schneidet",
+        "Suche die Ananas oben auf dem Drehspieß",
+        "Bestelle einen Pastor und eine Gringa und vergleiche"
+      ]
+    },
+    "especificaciones": {
+      "hash": "10b651aa0bc697e9",
+      "texto": {
+        "Pastor": "Schweinefleisch, mit Chili und Achiote mariniert, am Drehspieß gegart, mit Zwiebel, Koriander und Ananas",
+        "Trompo": "im Norden des Landes der Pastor",
+        "Adobada": "mariniertes Schweinefleisch, auf der Grillplatte oder dem Rost",
+        "Arabischer Taco": "Fleisch vom Drehspieß in arabischem Fladenbrot",
+        "Gringa": "Weizentortilla mit Käse und Pastor-Fleisch",
+        "Costra": "auf der Grillplatte goldbraun gebackener Käse, mit Fleisch gefüllt",
+        "Alambre": "Fleisch mit Paprika, Zwiebel und geschmolzenem Käse",
+        "Wo du ihn probieren kannst (unsere Liste)": "El Vilsito (Pastor, Gringa, Sandwich); Taquería Orinoco (Trompo nach nordmexikanischer Art, Gringa, Costras); Taquería Los Parados (Pastor, außerdem vom Grill); Taquería El Paisa (Pastor als zweite Wahl); Tacos del Valle (Drehspieße mit Schweine- und Rindfleisch); Por Siempre Vegana (veganer Pastor)"
+      }
+    },
+    "faq_mito": {
+      "hash": "1887926fbe5538a3",
+      "texto": {
+        "pregunta": "Mythos: „Gringa“ bedeutet, dass der Taco aus einem anderen Land stammt.",
+        "respuesta": "Realität: Sie ist eine Weizentortilla mit Käse und Pastor-Fleisch, die erhitzt wird, bis der Käse schmilzt."
+      }
+    }
+  }
+}

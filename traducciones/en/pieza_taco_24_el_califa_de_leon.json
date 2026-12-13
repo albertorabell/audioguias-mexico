@@ -1,0 +1,34 @@
+{
+  "id": "taco_24_el_califa_de_leon",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bdbb7f783d9556c3",
+      "texto": "Taquería El Califa de León"
+    },
+    "frase_gancho": {
+      "hash": "b73ee1dd4104c5b6",
+      "texto": "The first taquería with a Michelin star."
+    },
+    "guion_corto": {
+      "hash": "49fbf8b5de754c15",
+      "texto": "El Califa de León was the first taquería to receive a star from the Michelin Guide. In two thousand twenty-six it lost the star, but the guide still recommends it. Its best-known taco is the gaonera, a thinly cut beef fillet, seared to order and seasoned only with salt and lime. There is room for only a few people standing at the counter, so there may be a wait. If it is your first time, order the gaonera and one more taco to compare it with. Eating them here is understanding why people cross the city for a taco."
+    },
+    "especificaciones": {
+      "hash": "b889cb9358ce9fb6",
+      "texto": {
+        "What to order": "gaonera; pork chop and rib",
+        "Who it's for": "Classic street food",
+        "How to eat": "standing at the counter; there is usually a line",
+        "Payment": "cash only",
+        "Meat-free": "no",
+        "Days": "open every day until the early hours of the morning",
+        "Recognition": "lost its star in 2026; still recommended by the Michelin Guide"
+      }
+    }
+  }
+}

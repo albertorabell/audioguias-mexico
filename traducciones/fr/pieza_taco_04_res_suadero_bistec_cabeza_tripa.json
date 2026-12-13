@@ -1,0 +1,61 @@
+{
+  "id": "taco_04_res_suadero_bistec_cabeza_tripa",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "61a1eec066481a93",
+      "texto": "Bœuf : suadero, bistec, cabeza, tripa et campechano"
+    },
+    "frase_gancho": {
+      "hash": "8a1844df0d4eac49",
+      "texto": "Des mots qui ne figurent dans aucun restaurant : le dictionnaire du bœuf."
+    },
+    "puente_narrativo": {
+      "hash": "516777f9f829dbed",
+      "texto": "Jusqu’ici, des tacos de l’après-midi et du soir. Voici maintenant ceux du matin."
+    },
+    "guion_corto": {
+      "hash": "a6959d6a0e80caba",
+      "texto": "Dans une échoppe de bœuf, on utilise presque tout l’animal. Le suadero est la viande grasse collée à la face intérieure de la peau, dans la partie basse entre la poitrine et le ventre. Il cuit lentement dans le saindoux, et c’est pourquoi il est tendre, avec des bords dorés. Le bistec, ce sont de fines tranches cuites à la plancha. La costilla est semblable, mais elle contient un os. La cabeza cuit à la vapeur et donne la langue, le cachete et la maciza. La tripa est de l’intestin de bœuf. Et un campechano mélange plus d’une viande. Commandez-en un seul de chaque et demandez ce qu’il contient. Sur l’écran, vous avez les adresses de notre liste où le goûter."
+    },
+    "guion_largo": {
+      "hash": "089ce1051c9e3b26",
+      "texto": "Ouvrez le menu d’une échoppe de bœuf et vous verrez des noms qui ne figurent dans aucun restaurant. Au Mexique, on utilise presque tout l’animal, et les tacos en sont le meilleur exemple. Cet arrêt est un dictionnaire parlé.\n\nLe suadero est le plus célèbre. Selon le Dictionnaire encyclopédique de la gastronomie mexicaine, c’est la viande grasse collée à la face intérieure de la peau du bœuf. Elle provient de la partie basse, entre la poitrine et le ventre. Elle cuit lentement dans le saindoux, et c’est pourquoi elle est tendre, avec des bords dorés. Les vendeurs de tacos de suadero utilisent un chaudron concave appelé choricera. Au fond, les viandes confisent, et sur le haut on réchauffe les tortillas. Certains allument leur feu dès huit heures du matin, pour qu’il y ait du suadero à l’heure du déjeuner.\n\nLe bistec, c’est du bœuf en fines tranches, cuit à la plancha. La costilla est semblable, mais elle contient un os. La cabeza est toute une famille. Elle cuit à la vapeur, et vous verrez le vendeur soulever un plastique au-dessus du comal pour laisser échapper la vapeur. On en tire la langue, qui est la plus demandée, le cachete, qui est la joue, et la maciza, qui est la viande compacte de la tête.\n\nLa tripa est de l’intestin de bœuf. Beaucoup de gens la demandent bien dorée, pour qu’elle soit croustillante. Le campechano signifie mélangé : un taco avec plus d’une viande. La combinaison la plus courante réunit du suadero avec de la longaniza, et parfois du chicharrón. Chaque échoppe a sa version, alors demandez laquelle est celle de la maison.\n\nEt il y a des mots plus mystérieux. Les machitos sont de l’intestin de bœuf farci avec d’autres abats. On répète qu’ils sont faits de pénis de taureau, et c’est faux. La nana est l’utérus. Le bofe, ce sont les poumons. Si c’est votre première fois avec des abats, commandez un seul taco et goûtez-le avant de continuer."
+    },
+    "retos_observacion": {
+      "hash": "540e3dedf56e3f35",
+      "texto": [
+        "Cherchez un chaudron concave pour le suadero",
+        "Demandez quelles parties de la tête il y a aujourd’hui",
+        "Trouvez sur le menu un mot de cette liste"
+      ]
+    },
+    "especificaciones": {
+      "hash": "fb22ef005f29f50d",
+      "texto": {
+        "Suadero": "viande grasse de bœuf collée à la face intérieure de la peau, dans la partie basse entre la poitrine et le ventre",
+        "Bistec": "bœuf en fines tranches, cuit à la plancha",
+        "Costilla": "comme le bistec, avec un os",
+        "Cabeza": "langue, cachete, maciza ; cuite à la vapeur",
+        "Tripa": "intestin de bœuf",
+        "Campechano": "mélange de viandes dans un taco",
+        "Machitos": "intestin de bœuf farci avec d’autres abats",
+        "Nana": "utérus",
+        "Bofe": "poumons",
+        "Choricera": "chaudron concave du vendeur de tacos de suadero",
+        "Où le goûter (notre liste)": "Los Cocuyos (suadero, cabeza, campechano) ; Taquería El Paisa (suadero) ; Taquería Los Parados (bistec, costilla au charbon) ; Taquería El Gran Abanico (costilla de bœuf) ; Taquería El Jarocho (campechano avec haricots et chicharrón pressé) ; Taquería El Califa de León (gaonera : fin filet de bœuf au sel et au citron vert) ; La 89 (birria et viande grillée)"
+      }
+    },
+    "faq_mito": {
+      "hash": "c6575fbf559712a0",
+      "texto": {
+        "pregunta": "Mythe : Les machitos sont faits de pénis de taureau.",
+        "respuesta": "Réalité : C’est de l’intestin de bœuf farci avec d’autres abats."
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "taco_10_los_alexis",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4263be24fca04906",
+      "texto": "Tacos Los Alexis"
+    },
+    "frase_gancho": {
+      "hash": "71f0f3dffb8a1561",
+      "texto": "Cucina del nord alla brace, con un accento chilango."
+    },
+    "guion_corto": {
+      "hash": "36338cdb47b6aba8",
+      "texto": "Qui è la griglia a comandare. È una cucina del nord alla brace, con stile chilango, e quello che si ordina è la carne asada, i volcanes e le costras. Il locale è piccolo e di solito c’è gente in attesa. Il modo migliore è arrivare con calma, ordinare pochi tacos e ripetere. Se ti piace la carne affumicata, questo è un buon primo posto per capire lo stile del nord dentro la Roma."
+    },
+    "especificaciones": {
+      "hash": "056295ea57016f37",
+      "texto": {
+        "Cosa ordinare": "carne asada, volcanes, costras",
+        "Per chi": "street food classico",
+        "Come si mangia": "locale piccolo, di solito c’è attesa",
+        "Pagamento": "di solito accettano la carta",
+        "Senza carne": "hanno una sezione vegetariana, come il taco di huitlacoche",
+        "Giorni": "chiude il lunedì",
+        "Riconoscimento": "Bib Gourmand della guida Michelin 2026"
+      }
+    }
+  }
+}

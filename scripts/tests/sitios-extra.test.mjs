@@ -186,3 +186,16 @@ test('conteos de MNA y Teotihuacán salen de lo publicado; otros sitios no se to
   assert.deepEqual(r[1], lista[1]);
   assert.deepEqual(r[2], lista[2]);
 });
+
+test('sitios genéricos: la columna resumen de RUTAS llega al recorrido (con su traducción)', () => {
+  const d = leerDefinicionesRutas([
+    ['ruta', 'nombre', 'resumen', 'resumen_en'],
+    ['noche', 'De noche', 'Trompo hasta la madrugada', 'Late-night trompo'],
+    ['dia', 'De día', '', ''],
+  ]);
+  assert.equal(d[0].summary, 'Trompo hasta la madrugada');
+  assert.equal(d[0].summary_en, 'Late-night trompo');
+  assert.equal(d[1].summary, undefined);
+  const r = construirRutasSitio('x', piezas, salas, d, new Map([['x_b', ['noche']]]));
+  assert.equal(r[0].summary, 'Trompo hasta la madrugada');
+});

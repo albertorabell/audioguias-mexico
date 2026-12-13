@@ -1,0 +1,34 @@
+{
+  "id": "taco_23_los_panchos",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "68d1e4fdbc3f589c",
+      "texto": "Los Panchos"
+    },
+    "frase_gancho": {
+      "hash": "c786a0b495b8b0ef",
+      "texto": "Michoacán-style carnitas, outside the neighborhood."
+    },
+    "guion_corto": {
+      "hash": "2e121d8c68b1d4ac",
+      "texto": "Los Panchos is a Michoacán-style carnitas restaurant that has been in Anzures for decades. It sits outside Roma and Condesa, but it makes a good stop if you are headed toward Chapultepec. Carnitas are pork cooked in its own fat. Here you can order them as maciza, which is lean meat, as cuerito, which is skin, or as buche, which is stomach, or as a mixed plate to try a bit of everything. The campechano mixes rib with skin and crackling. Order a mixed plate and notice each texture."
+    },
+    "especificaciones": {
+      "hash": "e8258c1c9c869542",
+      "texto": {
+        "What to order": "maciza, cuerito, buche, mixed plate, campechano",
+        "Who it's for": "relaxed, for a sit-down meal",
+        "How to eat": "restaurant with tables",
+        "Payment": "they usually accept cards",
+        "Meatless": "squash blossom and mushroom quesadillas",
+        "Days": "open every day from 9 am to 10 pm",
+        "Nearby": "audio guides for Chapultepec Castle and the National Museum of Anthropology"
+      }
+    }
+  }
+}

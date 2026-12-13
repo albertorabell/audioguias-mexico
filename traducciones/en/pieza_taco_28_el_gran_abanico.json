@@ -1,0 +1,34 @@
+{
+  "id": "taco_28_el_gran_abanico",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "78609d7c89e507d5",
+      "texto": "Taquería El Gran Abanico"
+    },
+    "frase_gancho": {
+      "hash": "8b7a8fcb161f6d9b",
+      "texto": "Carnitas on a double tortilla."
+    },
+    "guion_corto": {
+      "hash": "9ffff1999d514197",
+      "texto": "El Gran Abanico is a neighborhood taco shop. What you order here is the carnitas, piled on a double soft corn tortilla, with red and green salsa. There is also beef rib, tender and on the bone. The portions are generous and the line moves quickly. Order an assorted carnitas and a rib, and take your time choosing the salsa. It is a stop with a true neighborhood feel."
+    },
+    "especificaciones": {
+      "hash": "9b0d0d28b6b5c77c",
+      "texto": {
+        "What to order": "assorted carnitas, beef rib",
+        "Who it's for": "street-food Classic",
+        "How to eat": "neighborhood taco shop, the line moves quickly",
+        "Payment": "cash only",
+        "Meatless": "no",
+        "Days": "open during the day and closes early",
+        "Recognition": "recommended by the 2026 Michelin Guide"
+      }
+    }
+  }
+}

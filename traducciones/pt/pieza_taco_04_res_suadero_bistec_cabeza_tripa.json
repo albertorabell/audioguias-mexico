@@ -1,0 +1,61 @@
+{
+  "id": "taco_04_res_suadero_bistec_cabeza_tripa",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "61a1eec066481a93",
+      "texto": "Carne bovina: suadero, bistec, cabeça, tripa e campechano"
+    },
+    "frase_gancho": {
+      "hash": "8a1844df0d4eac49",
+      "texto": "Palavras que não aparecem em nenhum restaurante: o dicionário da carne bovina."
+    },
+    "puente_narrativo": {
+      "hash": "516777f9f829dbed",
+      "texto": "Até aqui, tacos da tarde e da noite. Agora, os da manhã."
+    },
+    "guion_corto": {
+      "hash": "a6959d6a0e80caba",
+      "texto": "Em uma barraca de carne bovina, aproveita-se quase todo o animal. O suadero é a carne gordurosa colada à parte interior da pele, da região baixa entre o peito e a barriga. Ele é cozido devagar na banha, e por isso fica macio e com bordas douradas. O bistec são fatias finas na chapa. A costela é parecida, mas tem osso. A cabeça é cozida no vapor e rende língua, cachete e maciza. A tripa é intestino de boi. E um campechano mistura mais de uma carne. Peça só um de cada coisa e pergunte o que leva. Na tela você encontra os lugares da nossa lista onde provar."
+    },
+    "guion_largo": {
+      "hash": "089ce1051c9e3b26",
+      "texto": "Abra o cardápio de uma barraca de carne bovina e você verá nomes que não aparecem em nenhum restaurante. No México, aproveita-se quase todo o animal, e os tacos são o melhor exemplo. Esta parada é um dicionário falado.\n\nO suadero é o mais famoso. Segundo o Dicionário enciclopédico da Gastronomia Mexicana, é a carne gordurosa colada à parte interior da pele do boi. Sai da região baixa, entre o peito e a barriga. É cozido devagar na banha, e por isso fica macio, com bordas douradas. Os taqueiros do suadero usam um tacho côncavo chamado choricera. No fundo, as carnes são confitadas e, na parte alta, as tortilhas são aquecidas. Alguns acendem o fogo às oito da manhã, para que haja suadero na hora do almoço.\n\nO bistec é carne bovina em fatias finas, na chapa. A costela é parecida, mas tem osso. A cabeça é uma família inteira. É cozida no vapor, e você verá o taqueiro levantar um plástico sobre o comal para deixar o vapor sair. Dela saem a língua, que é a mais pedida, o cachete, que é a bochecha, e a maciza, que é a carne compacta da cabeça.\n\nA tripa é intestino de boi. Muita gente pede bem douradinha, para ficar crocante. O campechano significa misturado: um taco com mais de uma carne. A combinação mais comum junta suadero com linguiça, e às vezes torresmo. Cada barraca tem a sua versão, então pergunte qual é a da casa.\n\nE há palavras mais misteriosas. Os machitos são intestino de boi recheado com outras vísceras. Repete-se que são feitos de pênis de touro, e isso é falso. A nana é o útero. O bofe são os pulmões. Se é a sua primeira vez com vísceras, peça um único taco e prove antes de continuar."
+    },
+    "retos_observacion": {
+      "hash": "540e3dedf56e3f35",
+      "texto": [
+        "Procure um tacho côncavo para o suadero",
+        "Pergunte quais partes da cabeça há hoje",
+        "Encontre no cardápio uma palavra desta lista"
+      ]
+    },
+    "especificaciones": {
+      "hash": "fb22ef005f29f50d",
+      "texto": {
+        "Suadero": "carne gordurosa de boi colada à parte interior da pele, da região baixa entre o peito e a barriga",
+        "Bistec": "carne bovina em fatias finas, na chapa",
+        "Costela": "como o bistec, com osso",
+        "Cabeça": "língua, cachete, maciza; é cozida no vapor",
+        "Tripa": "intestino de boi",
+        "Campechano": "mistura de carnes em um taco",
+        "Machitos": "intestino de boi recheado com outras vísceras",
+        "Nana": "útero",
+        "Bofe": "pulmões",
+        "Choricera": "tacho côncavo do taqueiro de suadero",
+        "Onde provar (nossa lista)": "Los Cocuyos (suadero, cabeça, campechano); Taquería El Paisa (suadero); Taquería Los Parados (bistec, costela na brasa); Taquería El Gran Abanico (costela de boi); Taquería El Jarocho (campechano com feijão e torresmo prensado); Taquería El Califa de León (gaonera: filé de boi fino com sal e limão); La 89 (birria e carne grelhada)"
+      }
+    },
+    "faq_mito": {
+      "hash": "c6575fbf559712a0",
+      "texto": {
+        "pregunta": "Mito: Os machitos são de pênis de touro.",
+        "respuesta": "Realidade: São intestino de boi recheado com outras vísceras."
+      }
+    }
+  }
+}

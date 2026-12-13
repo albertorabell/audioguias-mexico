@@ -43,6 +43,7 @@ export const RouteListRow: React.FC<RouteListRowProps> = ({ route, duration, sto
             <p className="mt-0.5 text-cap text-ink-2 tabular-nums">
               {duration} · {stopsText}
             </p>
+            {route.summary && <p className="route-summary mt-1 text-cap leading-[1.4] text-ink-3 text-pretty">{route.summary}</p>}
           </div>
           <div className="flex flex-col items-stretch gap-1.5 shrink-0 w-[7.25rem] sm:w-auto sm:flex-row sm:items-center">
             <button

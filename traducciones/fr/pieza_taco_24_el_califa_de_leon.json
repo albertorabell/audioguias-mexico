@@ -1,0 +1,34 @@
+{
+  "id": "taco_24_el_califa_de_leon",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bdbb7f783d9556c3",
+      "texto": "Taquería El Califa de León"
+    },
+    "frase_gancho": {
+      "hash": "b73ee1dd4104c5b6",
+      "texto": "La première taquería à avoir décroché une étoile Michelin."
+    },
+    "guion_corto": {
+      "hash": "49fbf8b5de754c15",
+      "texto": "El Califa de León a été la première taquería à recevoir une étoile du guide Michelin. En deux mille vingt-six, elle l’a perdue, mais le guide continue de la recommander. Son taco le plus célèbre est la gaonera, un filet de bœuf coupé fin, saisi à la minute et assaisonné seulement de sel et de citron vert. Il y a de la place pour peu de personnes debout au comptoir, aussi il peut y avoir de l’attente. Si c’est votre première fois, commandez la gaonera et un autre taco pour la comparer. Les déguster ici, c’est comprendre pourquoi les gens traversent la ville pour un taco."
+    },
+    "especificaciones": {
+      "hash": "b889cb9358ce9fb6",
+      "texto": {
+        "Qué pedir": "gaonera ; côtelette et travers",
+        "Para quién": "classique de la street food",
+        "Cómo se come": "debout au comptoir ; il y a souvent la queue",
+        "Pago": "espèces uniquement",
+        "Sin carne": "non",
+        "Días": "ouvert tous les jours jusque tard dans la nuit",
+        "Reconocimiento": "a perdu son étoile en 2026 ; toujours recommandée par le guide Michelin"
+      }
+    }
+  }
+}

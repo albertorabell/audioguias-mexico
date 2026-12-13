@@ -1,0 +1,57 @@
+{
+  "id": "taco_01_que_es_un_taco_y_como_se_pide",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0b2819322fc593b3",
+      "texto": "Was ein Taco ist und wie man ihn bestellt"
+    },
+    "frase_gancho": {
+      "hash": "ba0f1cd09b1e16be",
+      "texto": "Ein Taco ist kein Gericht, sondern ein Format, in das fast alles hineinpasst."
+    },
+    "puente_narrativo": {
+      "hash": "03dc3fa6f48e2eb3",
+      "texto": "Du weißt jetzt, wie man bestellt. Jetzt kommen die Salsa und die Art zu essen."
+    },
+    "guion_corto": {
+      "hash": "57004bc8506cdf98",
+      "texto": "Ein Taco ist kein Gericht. Er ist ein Format. Eine Tortilla, fast immer aus Mais, umhüllt etwas: Fleisch, ein Schmorgericht, Schweineschwarte in grüner Salsa. Die Tortilla wird direkt vor dem Servieren auf dem Comal erhitzt. Zum Bestellen genügen dir drei Sätze. Erstens: wie viele und welche, zum Beispiel zwei Suadero und einen Pastor. Zweitens: Antworte, ob du ihn mit allem möchtest. Beim Taco bedeutet das meist Zwiebel und Koriander. Beim Pastor kommt auch Ananas dazu. Drittens: Sag, ob du lieber eine Tortilla oder zwei möchtest. Wenn es keine klare Schlange gibt, grüß und nenne deine Bestellung mit klarer Stimme, mit Blick zum Tacokoch. Am Ende sagst du demjenigen, der kassiert, wie viele du gegessen hast, und bezahlst. Bestell am Anfang nur wenige. Drei sind eine gute Zahl. Auf dem Bildschirm stehen die drei Sätze geschrieben."
+    },
+    "guion_largo": {
+      "hash": "47d3260c962f76be",
+      "texto": "Bevor wir über Fleischsorten und Orte sprechen, lohnt es sich zu verstehen, was ein Taco überhaupt ist. Es ist eine einfache Frage mit einer schönen Antwort. Ein Taco ist kein Gericht. Er ist ein Format. Eine Tortilla, fast immer aus Mais, gefaltet oder gerollt um etwas herum. Dieses Etwas kann gegrilltes Fleisch sein, ein Schmorgericht aus dem Topf, Kartoffeln mit Chorizo, Chilestreifen mit Sahne oder Schweineschwarte in grüner Salsa. Deshalb umfasst das Wort alles, vom Happen aus zwei Bissen auf der Straße bis zum mehrgängigen Abendessen im Restaurant.\n\nDie Tortilla ist die Hälfte der Sache. Die aus Mais wird aus Teig von nixtamalisiertem Mais gemacht, also aus mit Kalk gekochtem und gemahlenem Mais. Sie wird direkt vor dem Servieren auf dem Comal erhitzt. Es gibt auch Tacos auf Tortillas aus Weizenmehl und auf arabischem Fladenbrot, die du später noch sehen wirst.\n\nNun zur Bestellung. Der erste Satz sagt, wie viele und welche. Zwei Suadero und einen Pastor. Wenn du nicht weißt, was es gibt, schau, was gerade gekocht wird, oder frag nach. Der zweite antwortet auf eine Frage, die du fast sicher hören wirst: mit allem? Beim Taco bedeutet das meist gehackte Zwiebel und Koriander, was viele den Garten nennen. Beim Pastor kommt auch Ananas dazu. Bei Esquites oder einem Maiskolben dagegen heißt „mit allem“ Mayonnaise, Käse und Chili. Wenn du unsicher bist, frag, was dabei ist. Wenn du keinen Koriander oder keine Zwiebel willst, sag es ohne Scheu. Das ist ein sehr gewöhnlicher Wunsch.\n\nDer dritte Satz hat mit der Tortilla zu tun. Viele Stände servieren die Tacos mit zwei übereinandergelegten Tortillas, der sogenannten doppelten Tortilla, damit sie den Saft aushalten. Wenn du lieber nur eine möchtest, bestell sie so.\n\nWenn viele Leute da sind, gibt es oft keine geordnete Schlange, sondern eine Gruppe rund um den Tacokoch. Grüß mit einem guten Tag oder guten Abend und frag, wer als Nächstes dran ist. Wenn du an der Reihe bist, schau den Tacokoch an und nenne deine Bestellung mit klarer Stimme. Schweigend zu warten funktioniert fast nie.\n\nNun zum Bezahlen. An vielen Ständen schreibt niemand mit, was du isst. Du bestellst, bestellst weiter, Runde für Runde, und am Ende sagst du demjenigen, der kassiert, wie viele du gegessen und was du getrunken hast. An anderen Orten zahlst du zuerst und bekommst eine Marke oder einen Bon, den du dem Tacokoch gibst. Wenn du unsicher bist, frag, bevor du bestellst.\n\nNoch zwei Hinweise. An manchen Orten werden die Tacos als Portion verkauft, und die Zahl der Tacos in einer Portion ist von Stand zu Stand verschieden. Frag, wie viele es sind, bevor du bestellst. Und wenn du eine Allergie hast oder etwas nicht isst, sag es gleich zu Beginn. Wenn du kein Schweinefleisch isst oder Vegetarier bist, frag, ob Schweineschmalz drin ist, auch bei Tacos mit Bohnen oder Kartoffeln, denn manche Schmorgerichte und Tortillas können es enthalten.\n\nBestell drei und beobachte, wie die anderen bestellen. An einem Stand ist Zuschauen der beste Weg zu lernen."
+    },
+    "retos_observacion": {
+      "hash": "790d43403e6baf54",
+      "texto": [
+        "Achte darauf, ob der Stand ein Comal, einen Drehspieß, einen Kessel oder Töpfe hat",
+        "Schau, wie sie die Tortilla erhitzen",
+        "Bestell drei und entscheide, ob du nachbestellst"
+      ]
+    },
+    "especificaciones": {
+      "hash": "663d6e8f40532912",
+      "texto": {
+        "Zum Bestellen": "„Zwei Suadero und einen Pastor, bitte“ · „Mit allem“ oder „ohne Zwiebel“ · „Was schulde ich Ihnen?“",
+        "Taco": "Tortilla, fast immer aus Mais, gefaltet oder gerollt um eine Füllung",
+        "Mit allem": "Zwiebel und Koriander; beim Pastor auch Ananas",
+        "Garten": "Zwiebel und Koriander",
+        "Doppelte Tortilla": "zwei Tortillas pro Taco",
+        "Portion": "Anzahl der Tacos, die von Stand zu Stand variiert",
+        "Marke": "Bon, der an Orten mit Vorauszahlung beim Tacokoch eingelöst wird"
+      }
+    },
+    "faq_mito": {
+      "hash": "233ffb27945c07c1",
+      "texto": {
+        "pregunta": "Mythos: „Mit allem“ bedeutet an jedem Stand dasselbe.",
+        "respuesta": "Realität: Beim Taco sind es meist Zwiebel und Koriander, beim Pastor mit Ananas, aber bei Esquites oder Maiskolben gehören Mayonnaise, Käse und Chili dazu."
+      }
+    }
+  }
+}

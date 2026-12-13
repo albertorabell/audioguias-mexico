@@ -1,0 +1,34 @@
+{
+  "id": "taco_21_barbacoa_gonzalitos",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "8cdd2b97c079878d",
+      "texto": "Barbacoa Gonzalitos"
+    },
+    "frase_gancho": {
+      "hash": "ca4eaf20b4d1e1e7",
+      "texto": "Another kind of barbacoa: the beef version from the north."
+    },
+    "guion_corto": {
+      "hash": "3a5c8e663be5d8bc",
+      "texto": "Gonzalitos makes beef barbacoa in the style of Monterrey, which is not the lamb barbacoa of Hidalgo. It is closer to the tradition of the north. You can order it on a corn or flour tortilla, and some people ask for it crispy. It is a good comparison if you have already tried the pit-cooked kind: the meat is different, and so is the flavor. Ask what they have that day and order one taco of each texture."
+    },
+    "especificaciones": {
+      "hash": "41e44873bcd8a2e3",
+      "texto": {
+        "What to order": "beef barbacoa, on a corn or flour tortilla",
+        "Who it's for": "the curious, to compare with lamb barbacoa",
+        "How it's eaten": "it is northern-style beef barbacoa; it does not replace the lamb barbacoa at El Hidalguense",
+        "Payment": "they usually accept cards",
+        "Meatless": "no",
+        "Days": "closed on Mondays",
+        "Recognition": "recommended by the 2026 Michelin Guide"
+      }
+    }
+  }
+}

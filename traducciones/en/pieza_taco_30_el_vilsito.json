@@ -1,0 +1,34 @@
+{
+  "id": "taco_30_el_vilsito",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0ed6131d9043649e",
+      "texto": "El Vilsito"
+    },
+    "frase_gancho": {
+      "hash": "1e82d48cc7954fe6",
+      "texto": "A mechanic’s workshop by day, a taquería by night."
+    },
+    "guion_corto": {
+      "hash": "2dea40a2b51cf4fe",
+      "texto": "El Vilsito is a taquería that shares its space with a mechanic’s workshop. What you order here is the pastor, as a taco, as a gringa, or in a torta. The trompo, the vertical spit, turns in plain view, and you can watch the pineapple fall. Don’t expect a comfortable place: the appeal is the tacos and the fast service. Order two pastor tacos and one gringa, and compare them. It is one of the most renowned stops for understanding the pastor."
+    },
+    "especificaciones": {
+      "hash": "e5096f65ecc5a77c",
+      "texto": {
+        "What to order": "pastor taco, gringa, or torta",
+        "Who it’s for": "Classic street food",
+        "How to eat": "standing up; by day the space is a mechanic’s workshop",
+        "Payment": "they usually accept cards",
+        "Meatless": "no",
+        "Days": "open every day; the trompo atmosphere is at night",
+        "Recognition": "Bib Gourmand in the 2026 Michelin Guide"
+      }
+    }
+  }
+}

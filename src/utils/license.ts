@@ -67,6 +67,13 @@ export function setFreeSites(ids: string[]): void {
 
 export const isFreeSite = (siteId: string): boolean => freeSites.has(siteId.toLowerCase());
 
+/** Sitio abierto en pantalla (lo fija la app al entrar a un sitio). Sirve para no mostrar nada del pase en un sitio gratis. */
+let currentSite = '';
+export function setCurrentSite(siteId?: string): void {
+  currentSite = (siteId || '').toLowerCase();
+}
+export const isCurrentSiteFree = (): boolean => !!currentSite && freeSites.has(currentSite);
+
 /** El pase guardado con esa clave, si sigue vigente (si venció, se borra). */
 function readStored(siteId: string): SiteLicense | null {
   const raw = localStorage.getItem(keyFor(siteId));

@@ -1,0 +1,55 @@
+{
+  "id": "taco_02_salsas_y_como_se_come",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a422c9b97875ec6a",
+      "texto": "As molhos e como se come"
+    },
+    "frase_gancho": {
+      "hash": "904114dccedad9dd",
+      "texto": "Um taco sem molho parece incompleto, mas é preciso saber provar o molho."
+    },
+    "puente_narrativo": {
+      "hash": "7388cd34a0862f51",
+      "texto": "Com isso você já sabe pedir e comer. Agora, os tipos de taco, começando pelo de trompo."
+    },
+    "guion_corto": {
+      "hash": "2051244e57be8f56",
+      "texto": "Quase todas as barracas têm um molho vermelho e um verde. O vermelho costuma levar tomate ou pimentas secas. O verde leva tomatillo e tende a ser mais ácido. Qual arde mais depende de cada barraca, então experimente uma gota na ponta do taco antes de se servir. Se você gostar, banhe o taco. O limão se espreme no final. Pegue o taco com os dedos, incline-se sobre o prato e coma logo, enquanto a tortilla está quente. Um taco suculento faz parte da brincadeira. Se algo arder demais, coma um pouco de tortilla pura ou peça algo para beber, e da próxima vez sirva-se de menos."
+    },
+    "guion_largo": {
+      "hash": "9cc585bc1fdd7429",
+      "texto": "Há um ditado muito repetido no México: um taco sem molho não é taco. Tem algo de verdade, porque o molho é a terceira peça, junto com a tortilla e o recheio.\n\nQuase todas as barracas oferecem pelo menos um molho vermelho e um verde, em molheiras, em recipientes pequenos ou em molcajetes de pedra. A divisão básica é pelo ingrediente principal. Os vermelhos costumam levar tomate ou pimentas secas. Os verdes levam tomatillo, aquele que vem envolto em casca, e seu sabor tende a ser mais ácido. Depois vem todo o resto: pimentas frescas ou secas, alho, cebola, coentro e, às vezes, abacate, que deixa o molho mais cremoso.\n\nQual arde mais depende de cada barraca. Por isso o conselho é provar antes de se servir. Ponha uma gota na ponta do taco, morda e decida. Tem quem misture o vermelho e o verde no mesmo taco, e tem quem jamais faria isso. Também existem combinações clássicas que muita gente aprecia, como um molho vermelho de pimentas secas com a barbacoa. Não são mandamentos, são pistas para começar.\n\nO limão se espreme no final, logo antes da primeira mordida.\n\nAgora, como se come. Com os dedos, sem talheres. Segure o taco com as pontas dos dedos e encontre a posição que não deixe o recheio escapar. Incline-se sobre o prato e aproxime-se do taco, e não o contrário. O que escorrer cai no prato e não na sua camisa. Um taco suculento faz parte da brincadeira.\n\nComa logo, enquanto a tortilla e a carne estão quentes. Peça aos poucos, para que nenhum esfrie esperando a vez.\n\nSe algo arder demais, não se preocupe. Coma um pouco de tortilla pura ou peça algo para beber. No próximo, sirva-se de menos molho."
+    },
+    "retos_observacion": {
+      "hash": "ddb09aecc8ee261a",
+      "texto": [
+        "Experimente uma gota de cada molho",
+        "Repare se a barraca tem molcajete",
+        "Espreme o limão no final e perceba a diferença"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6654463e01af155a",
+      "texto": {
+        "Molho vermelho": "costuma levar tomate ou pimentas secas",
+        "Molho verde": "costuma levar tomatillo, mais ácido",
+        "Molho de abacate": "molho verde com abacate, mais cremoso",
+        "Pico de gallo": "tomate, cebola, pimenta e coentro picados",
+        "Molcajete": "almofariz de pedra para preparar e servir molhos"
+      }
+    },
+    "faq_mito": {
+      "hash": "dd0a70c5259f679a",
+      "texto": {
+        "pregunta": "Mito: O molho verde sempre arde mais que o vermelho.",
+        "respuesta": "Realidade: Depende das pimentas de cada barraca; por isso convém experimentar uma gota."
+      }
+    }
+  }
+}

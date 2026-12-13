@@ -1,0 +1,40 @@
+{
+  "id": "taco_26_los_especiales",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "especificaciones": [
+      "el glosario pide \"Historisches Zentrum\" para \"Centro Histórico\" y no aparece",
+      "el glosario pide \"Klassik\" para \"Clásico\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "d9199f948caa85f7",
+      "texto": "Korbtacos Los Especiales"
+    },
+    "frase_gancho": {
+      "hash": "964804c6fcf415eb",
+      "texto": "Ein Korb in einer Fußgängerstraße."
+    },
+    "guion_corto": {
+      "hash": "701cf01266d05972",
+      "texto": "Los Especiales ist ein Stand für Korbtacos im Zentrum. Das sind Tortillas, gefüllt mit einfachen Schmorgerichten, in Öl getränkt und in einem abgedeckten Korb aufbewahrt. Man bezahlt zuerst und tauscht das Ganze gegen Marken ein. Bestell dir die mit Kartoffeln, die mit Bohnen und die mit Schweineschwarte, und vergleiche sie. Dazu gibt es in Essig eingelegte Chilis und Guacamole. Das ist ein guter Einstieg in einen Rundgang durch das Zentrum."
+    },
+    "especificaciones": {
+      "hash": "b5f4837c8e3244d0",
+      "texto": {
+        "Was bestellen": "Korbtacos mit Kartoffeln, Bohnen und Schweineschwarte; in Essig eingelegte Chilis",
+        "Für wen": "Straßenklassiker für den Morgen",
+        "So wird gegessen": "Man bezahlt zuerst an der Kasse und bekommt Marken",
+        "Bezahlung": "nur Bargeld",
+        "Ohne Fleisch": "mit Kartoffeln und mit Bohnen; frag nach dem Schmalz",
+        "Tage": "täglich geöffnet; die Tacos sind gegen Abend ausverkauft",
+        "Auszeichnung": "vom Guide Michelin 2026 empfohlen",
+        "In der Nähe": "Audioguides zum Historischen Zentrum sowie zu Templo Mayor und Kathedrale"
+      }
+    }
+  }
+}

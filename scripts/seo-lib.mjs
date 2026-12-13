@@ -79,6 +79,11 @@ export const PAGINAS = {
     slugs: { es: 'centro-de-coyoacan', en: 'coyoacan-centre', fr: 'centre-de-coyoacan', pl: 'centrum-coyoacan', de: 'zentrum-von-coyoacan', pt: 'centro-de-coyoacan', it: 'centro-di-coyoacan' },
     nombres: { en: 'Coyoacán Centre', fr: 'Centre de Coyoacán', pl: 'Centrum Coyoacán', de: 'Zentrum von Coyoacán', pt: 'Centro de Coyoacán', it: 'Centro di Coyoacán' },
   },
+  TACOS: {
+    articulo: '',
+    slugs: { es: 'tacos-de-la-ciudad-de-mexico', en: 'mexico-city-tacos', fr: 'tacos-de-mexico', pl: 'tacos-w-miescie-meksyk', de: 'tacos-in-mexiko-stadt', pt: 'tacos-da-cidade-do-mexico', it: 'tacos-di-citta-del-messico' },
+    nombres: { en: 'Tacos of Mexico City', fr: 'Tacos de Mexico', pl: 'Tacos w Mieście Meksyk', de: 'Tacos in Mexiko-Stadt', pt: 'Tacos da Cidade do México', it: 'Tacos di Città del Messico' },
+  },
   BASILICA_GUADALUPE: {
     articulo: 'la',
     slugs: { es: 'basilica-de-guadalupe', en: 'basilica-of-guadalupe', fr: 'basilique-de-guadalupe', pl: 'bazylika-matki-bozej-z-guadalupe', de: 'basilika-von-guadalupe', pt: 'basilica-de-guadalupe', it: 'basilica-di-guadalupe' },

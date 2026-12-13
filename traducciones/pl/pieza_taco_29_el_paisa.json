@@ -1,0 +1,34 @@
+{
+  "id": "taco_29_el_paisa",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "2cedb40b45bbd2ec",
+      "texto": "Taquería El Paisa"
+    },
+    "frase_gancho": {
+      "hash": "47e372ecb9d92e02",
+      "texto": "Blaszany kiosk na rogu ulicy."
+    },
+    "guion_corto": {
+      "hash": "cb6e9a577fb1b446",
+      "texto": "El Paisa to blaszany kiosk na rogu w dzielnicy San Rafael, który działa jak dobrze naoliwiona maszyna. Wszyscy przychodzą tu po suadero, ale pastor też warto spróbować. Tacos są małe, więc zwykle zamawia się trzy albo cztery na osobę. Tutaj najpierw się płaci, a potem rozkoszuje jedzeniem. Ludzie jedzą, gdzie się da: na chodniku, oparci o mur albo na masce samochodu."
+    },
+    "especificaciones": {
+      "hash": "3283131485f23087",
+      "texto": {
+        "Qué pedir": "suadero, pastor",
+        "Para quién": "dla żądnych przygód: uliczny kiosk",
+        "Cómo se come": "najpierw się płaci; je się na stojąco albo na chodniku",
+        "Pago": "lepiej weź gotówkę",
+        "Sin carne": "nie",
+        "Días": "w dni powszednie otwarte tylko wieczorem; w sobotę i niedzielę od rana",
+        "Reconocimiento": "polecana przez przewodnik Michelin 2026"
+      }
+    }
+  }
+}

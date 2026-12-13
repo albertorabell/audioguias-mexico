@@ -1,0 +1,34 @@
+{
+  "id": "taco_18_el_parnita",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "94f70547e7f7f567",
+      "texto": "El Parnita"
+    },
+    "frase_gancho": {
+      "hash": "39d5ae04dd1000e9",
+      "texto": "Ein Imbiss mit Nachbarschaftsflair, in dem man Tacos in aller Ruhe genießt."
+    },
+    "guion_corto": {
+      "hash": "31b7954ae9320fbb",
+      "texto": "El Parnita ist eine „Antojería“ in der Roma, ein Lokal mit lebhafter Atmosphäre, in dem man sich ohne Eile zum Essen hinsetzt. Der bekannteste Taco ist der Viajero, gefüllt mit Schweinelende und Schweinekeule, dazu rote Zwiebel oder Avocado. Ein weiterer, der oft bestellt wird, ist der Carmelita, mit panierten Garnelen, Salat und Salsa Costeña. Bestell von jedem einen und frag nach den Empfehlungen des Tages."
+    },
+    "especificaciones": {
+      "hash": "bfb3fcd08c5da276",
+      "texto": {
+        "Was bestellen": "Taco Viajero, Taco Carmelita, Empfehlungen des Tages",
+        "Für wen": "entspannt, zum Essen im Sitzen",
+        "Wie man isst": "Imbiss mit Tischen",
+        "Bezahlung": "Kartenzahlung wird in der Regel akzeptiert",
+        "Ohne Fleisch": "der Carmelita ist mit Garnelen",
+        "Tage": "täglich geöffnet; sonntags schließt es früher",
+        "Achtung beim Eingang": "teilt sich die Nummer 84 mit Expendio de Maíz und Páramo; such den Eingang von El Parnita"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "taco_20_el_hidalguense",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d9fab465e45aa9f4",
+      "texto": "El Hidalguense"
+    },
+    "frase_gancho": {
+      "hash": "a902737ea7d0ff5d",
+      "texto": "Barbacoa de hoyo, avec la tradition de Hidalgo."
+    },
+    "guion_corto": {
+      "hash": "c8450c06fc8f62ca",
+      "texto": "El Hidalguense est l’adresse de la barbacoa de hoyo à la façon de Hidalgo. La viande de mouton cuit enveloppée dans des feuilles de maguey, dans un four en terre, pendant de longues heures. On la mange avec du bouillon et des tortillas chaudes. Renseignez-vous avant d’y aller sur les jours où ils servent la barbacoa. Commandez la barbacoa et laissez-vous conseiller pour le bouillon. Ce n’est pas un taco avalé en passant : c’est un repas où l’on s’attarde à table."
+    },
+    "especificaciones": {
+      "hash": "f5ef00e200cba08f",
+      "texto": {
+        "À commander": "barbacoa de hoyo avec bouillon",
+        "Pour qui": "classique de la cuisine de rue, pour s’attarder à table",
+        "Comment la manger": "un repas tranquille, pas un taco avalé en passant",
+        "Paiement": "carte généralement acceptée",
+        "Sans viande": "non",
+        "Jours": "uniquement du vendredi au dimanche ; arrivez tôt, il n’y en a plus ensuite"
+      }
+    }
+  }
+}

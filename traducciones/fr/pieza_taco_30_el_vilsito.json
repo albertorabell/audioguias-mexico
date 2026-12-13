@@ -1,0 +1,34 @@
+{
+  "id": "taco_30_el_vilsito",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0ed6131d9043649e",
+      "texto": "El Vilsito"
+    },
+    "frase_gancho": {
+      "hash": "1e82d48cc7954fe6",
+      "texto": "Garage le jour, taquería la nuit."
+    },
+    "guion_corto": {
+      "hash": "2dea40a2b51cf4fe",
+      "texto": "El Vilsito est une taquería qui partage son local avec un garage. Ce que l’on commande, c’est le pastor, en taco, en gringa ou en torta. Le trompo tourne à la vue de tous et vous pouvez voir tomber l’ananas. Ne vous attendez pas à un endroit confortable : l’attrait, ce sont les tacos et le service rapide. Commandez deux pastor et une gringa, et comparez-les. C’est l’une des adresses les plus réputées pour comprendre le pastor."
+    },
+    "especificaciones": {
+      "hash": "e5096f65ecc5a77c",
+      "texto": {
+        "Qué pedir": "pastor en taco, gringa ou torta",
+        "Para quién": "classique de la cuisine de rue",
+        "Cómo se come": "debout ; en journée, le local est un garage",
+        "Pago": "la carte bancaire est généralement acceptée",
+        "Sin carne": "non",
+        "Días": "ouvert tous les jours ; l’ambiance du trompo est celle de la nuit",
+        "Reconocimiento": "Bib Gourmand du guide Michelin 2026"
+      }
+    }
+  }
+}

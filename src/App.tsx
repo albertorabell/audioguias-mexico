@@ -3,7 +3,7 @@ import { computePlan } from './config/mnaGeo';
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { X } from 'lucide-react';
 import { SiteSummary, SiteManifest, SiteRoute, PieceData, SiteLicense, Room } from './types';
-import { getSiteLicense, activatePass, revokePass, hasActivePass, isFreeAccess, setFreeAccess, setFreeSites } from './utils/license';
+import { getSiteLicense, activatePass, revokePass, hasActivePass, isFreeAccess, setFreeAccess, setFreeSites, setCurrentSite } from './utils/license';
 import { fetchAccessMode, readPaymentReturn, redeemPendingSession, refreshPendingPasses, RETRYABLE_ERRORS, capturePromoFromUrl, capturePassFromUrl, redeemCode, fetchAliado } from './utils/payments';
 import { PASS_HOURS, PASS_DAYS } from './config/pass';
 import { Home } from './components/Home';
@@ -376,6 +376,8 @@ export default function App() {
   useEffect(() => {
     setAnalyticsSite(selectedSite?.id);
   }, [selectedSite]);
+  // El sitio abierto: en un sitio gratis no se muestra nada del pase (botón «Pase», «Probar gratis», «Desbloquear»)
+  setCurrentSite(selectedSite?.id);
   const hasPass = selectedSite ? hasActivePass(selectedSite.id) : false;
 
   // Con pase: se piden los textos de pago del idioma (primero lo guardado, para que aparezcan al instante). Sin pase: se borran.

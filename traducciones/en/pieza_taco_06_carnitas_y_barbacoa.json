@@ -1,0 +1,55 @@
+{
+  "id": "taco_06_carnitas_y_barbacoa",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6166311b0295be47",
+      "texto": "The Cazo and the Pit: Carnitas and Barbacoa"
+    },
+    "frase_gancho": {
+      "hash": "ea2f60b3a797ff14",
+      "texto": "Some tacos aren’t made, they’re waited for."
+    },
+    "puente_narrativo": {
+      "hash": "7940e19013838d07",
+      "texto": "You already know the classic tacos. Now let’s look at the ones that break the mold."
+    },
+    "guion_corto": {
+      "hash": "8e363f68ca2a66a8",
+      "texto": "Barbacoa and carnitas need hours of cooking, and that is why they keep their own calendar. Barbacoa is lamb, sometimes goat, wrapped in maguey leaves and cooked in an earth oven. It comes with consomé, the broth from its cooking. It is a weekend dish, especially in the morning. Carnitas are pork cooked slowly in its own fat, golden on the outside and tender on the inside. They are served with onion, cilantro, and salsa. Barbacoa is steamed, while carnitas are cooked submerged in fat. On the screen you have the places on our list where you can try them."
+    },
+    "guion_largo": {
+      "hash": "aeca98e0605c8e1e",
+      "texto": "Some tacos are made on the spot, and some tacos are waited for. These are the second kind. Barbacoa and carnitas need hours of cooking, and that is why they keep their own calendar.\n\nLet’s start with barbacoa. This is the name given to lamb, sometimes goat, wrapped in maguey leaves and cooked in an earth oven. Tradition calls for digging a pit, lighting a wood fire, and placing hot stones at the bottom. Over the fire goes a pot with water, chickpeas, and other ingredients, which catches the juices of the meat. The meat is wrapped in the leaves, the pit is covered, and it is left to cook for many hours. When it is opened, it is so tender that it almost falls off the bone by itself.\n\nThat pot is the origin of the consomé, the broth that goes with the barbacoa. It is served hot, with chickpeas, onion, cilantro, and lime. Many consider it the prelude to the taco, and it is drunk before the tacos or alongside them. And then there is the calendar: barbacoa is a weekend dish, especially on Saturday and Sunday mornings. Some places open only on those days, so it is wise to check before you go.\n\nNow let’s move on to the cazo. Carnitas are pork cooked slowly in its own fat, in a large cazo. They turn out tender on the inside and golden on the outside. The best known are Michoacán style. They are served in tacos with onion, cilantro, and salsa.\n\nThe difference is in the cooking. Barbacoa is steamed, underground, wrapped in maguey. Carnitas are cooked submerged in fat. Both require patience."
+    },
+    "retos_observacion": {
+      "hash": "1651a46ece7e0a59",
+      "texto": [
+        "Ask whether the barbacoa is cooked in a pit",
+        "Try the consomé before the taco",
+        "Notice whether the tortillas are handmade"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9b68be89082f08f8",
+      "texto": {
+        "Barbecue": "lamb, sometimes goat, wrapped in maguey leaves and cooked in an earth oven",
+        "Consommé": "broth from the cooking, with chickpeas, onion, cilantro, and lime",
+        "Carnitas": "pork cooked slowly in its own fat",
+        "Michoacán style": "a very well-known variety of carnitas",
+        "Where to try it (our list)": "Barbacoa: El Hidalguense (pit-cooked barbacoa; weekends); Barbacoa Gonzalitos (beef, northern style: it is a different tradition and does not replace the lamb one). Carnitas: Taquería El Gran Abanico; El Kioskito (Michoacán style); Los Panchos (carnitas, outside the neighborhood; optional)"
+      }
+    },
+    "faq_mito": {
+      "hash": "f74fbe02ae313a46",
+      "texto": {
+        "pregunta": "Myth: Barbacoa is made on the grill.",
+        "respuesta": "Reality: Traditionally it is cooked wrapped in maguey, in an earth oven, for many hours."
+      }
+    }
+  }
+}

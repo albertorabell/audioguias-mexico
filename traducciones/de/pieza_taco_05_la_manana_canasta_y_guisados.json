@@ -1,0 +1,56 @@
+{
+  "id": "taco_05_la_manana_canasta_y_guisados",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c9d44cc027a32f09",
+      "texto": "Der Morgen: Korbtacos und Schmorgerichte"
+    },
+    "frase_gancho": {
+      "hash": "e008b5285784415a",
+      "texto": "Bevor der Pastor-Spieß auftaucht, frühstückt die Stadt Tacos, die schon im Morgengrauen gemacht wurden."
+    },
+    "puente_narrativo": {
+      "hash": "1e0bfbf02d1f146a",
+      "texto": "Von den Schmorgerichten kommen wir zu den großen Töpfen: dem Kessel und der Erdgrube."
+    },
+    "guion_corto": {
+      "hash": "44d93170de011cc2",
+      "texto": "Korbtacos sind Maistortillas, gefüllt mit einfachen Schmorgerichten, etwa mit Kartoffeln, Bohnen, gepresster Schweineschwarte oder Chili-Marinade. Sie werden in Öl getaucht, das oft mit Guajillo-Chili gefärbt ist. Danach kommen sie in einen mit Tuch abgedeckten Korb, damit sie warm und weich bleiben. Deshalb nennt man sie auch geschwitzte Tacos. Sie werden meist am Morgen verkauft und sind gegen Nachmittag ausverkauft. Der Taco mit Schmorgericht ist etwas anderes: Es ist ein Topfgericht, das in einer Tortilla serviert wird, und du siehst mehrere aufgereihte Töpfe, jeweils mit einem anderen Gericht. Zeig auf den Topf, der dich interessiert. Auf dem Bildschirm findest du die Orte unserer Liste, an denen du sie probieren kannst."
+    },
+    "guion_largo": {
+      "hash": "ac29ce4c6b994a55",
+      "texto": "Der Taco-Morgen ist ganz anders als die Taco-Nacht. Kein Drehspieß dreht sich, kein Holzkohlerauch steigt auf. Es gibt Körbe, die mit Tuch abgedeckt sind, und Töpfe mit dampfenden Schmorgerichten. Das sind die Tacos für den Weg zur Arbeit und fürs schnelle Frühstück.\n\nBeginnen wir mit dem Korb. Das sind Maistortillas, gefüllt mit einfachen Schmorgerichten. Die traditionellen Füllungen sind Kartoffeln, Bohnen, gepresste Schweineschwarte und Chili-Marinade. Nach dem Füllen werden die Tacos in einen Korb gelegt, mit Öl oder Schmalz übergossen, das oft mit Guajillo-Chili gefärbt ist, und mit einem Tuch abgedeckt. Dieses Bad erklärt die orangefarbene Tönung mancher Tortillas. Der eingeschlossene Dampf hält sie weich, und deshalb heißen sie auch geschwitzte Tacos. Man verbindet sie mit dem Bundesstaat Tlaxcala, und viele ihrer Verkäufer liefern sie mit dem Fahrrad durch die Straßen der Stadt aus. Sie tauchen meist am Morgen auf und sind gegen Nachmittag ausverkauft. Wenn du spät kommst, kann der Korb leer sein.\n\nJede Füllung hat ihren eigenen Charakter. Die mit Kartoffeln ist mild. Die mit Bohnen ist cremig. Die mit gepresster Schweineschwarte ist intensiver. Und die mit Chili-Marinade enthält Fleisch in einer Chilisauce. Dazu gibt es Salsa, in Essig eingelegte Chilis und, an manchen Orten, Guacamole.\n\nKommen wir zu den Schmorgerichten. Ein Schmorgericht ist ein im Topf gegartes Gericht, das in einer Tortilla serviert wird. Das sind die Stände mit mehreren aufgereihten Töpfen, jeweils mit einem anderen Gericht. Zu den häufigsten gehören Schweineschwarte in grüner Sauce, Kartoffeln mit Chorizo, Chilistreifen mit Sahne, Hähnchen-Tinga, Picadillo und Hähnchen mit Mole. Der Reiz liegt in der Vielfalt. Mit zwei oder drei Tacos probierst du völlig verschiedene Gerichte, und zum Bestellen zeigst du einfach auf den Topf. Die Gerichte wechseln von Tag zu Tag, denn sie hängen davon ab, was der Stand an diesem Morgen gekocht hat."
+    },
+    "retos_observacion": {
+      "hash": "b20cf82aa4f16426",
+      "texto": [
+        "Suche einen mit Tuch abgedeckten Korb",
+        "Zähle, wie viele verschiedene Schmorgerichte es gibt",
+        "Probiere einen mit Kartoffeln und einen mit Schweineschwarte und vergleiche"
+      ]
+    },
+    "especificaciones": {
+      "hash": "8e826b73138189e2",
+      "texto": {
+        "Korbtaco": "Tortilla, gefüllt mit einem Schmorgericht, in Öl getaucht und abgedeckt, damit sie warm und weich bleibt",
+        "Traditionelle Füllungen": "Kartoffeln, Bohnen, gepresste Schweineschwarte, Chili-Marinade",
+        "Auch genannt": "geschwitzte Tacos",
+        "Taco mit Schmorgericht": "Topfgericht, serviert in einer Tortilla",
+        "Häufige Schmorgerichte": "Schweineschwarte in grüner Sauce, Kartoffeln mit Chorizo, Chilistreifen mit Sahne, Tinga, Picadillo, Hähnchen mit Mole",
+        "Wo man sie probieren kann (unsere Liste)": "Tacos de Canasta Los Especiales (Korbtacos); Tacos Hola El Güero (Schmorgerichte im Topf); Taquería El Jarocho (Schmorgerichte)"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7d7e0ed3bed4e90",
+      "texto": {
+        "pregunta": "Mythos: Korbtacos sind kalte Tacos.",
+        "respuesta": "Realität: Der Korb wird abgedeckt, um Wärme und Feuchtigkeit zu halten, und deshalb nennt man sie geschwitzte Tacos."
+      }
+    }
+  }
+}

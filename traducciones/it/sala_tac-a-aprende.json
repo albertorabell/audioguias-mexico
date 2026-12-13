@@ -1,0 +1,22 @@
+{
+  "id": "tac-a-aprende",
+  "tipo": "sala",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "nombre_oficial": {
+      "hash": "80e46cebbb51a20c",
+      "texto": "Impara a ordinare e a mangiare"
+    },
+    "frase_gancho": {
+      "hash": "3ec2913b890ee51c",
+      "texto": "Prima di scegliere una taquería, conviene sapere come si ordina un taco e come si mangia."
+    },
+    "introduccion_narrativa": {
+      "hash": "a3841aee1d57fd46",
+      "texto": "Due tappe per iniziare con il piede giusto: che cos’è un taco, come si ordina, come si paga, come si usano le salse e come si mangia."
+    }
+  }
+}

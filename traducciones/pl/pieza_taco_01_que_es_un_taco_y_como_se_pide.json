@@ -1,0 +1,57 @@
+{
+  "id": "taco_01_que_es_un_taco_y_como_se_pide",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0b2819322fc593b3",
+      "texto": "Czym jest taco i jak je zamówić"
+    },
+    "frase_gancho": {
+      "hash": "ba0f1cd09b1e16be",
+      "texto": "Taco to nie danie: to format, w którym zmieści się prawie wszystko."
+    },
+    "puente_narrativo": {
+      "hash": "03dc3fa6f48e2eb3",
+      "texto": "Już umiesz zamawiać. Teraz czas na salsę i sposób jedzenia."
+    },
+    "guion_corto": {
+      "hash": "57004bc8506cdf98",
+      "texto": "Taco to nie danie. To format. Tortilla, prawie zawsze kukurydziana, owija coś w środku: mięso, potrawkę, chicharrón w zielonej salsie. Tortillę podgrzewa się na comal tuż przed podaniem. Do zamawiania wystarczą ci trzy zdania. Po pierwsze, ile i z czym, na przykład dwa suadero i jeden pastor. Po drugie, odpowiedz, czy chcesz ze wszystkim. W przypadku taco zwykle oznacza to cebulę i kolendrę. W pastor dochodzi też ananas. Po trzecie, powiedz, czy wolisz jedną tortillę, czy dwie. Jeśli nie ma wyraźnej kolejki, przywitaj się i wyraźnym głosem powiedz, co zamawiasz, patrząc na sprzedawcę tacos. Na koniec powiedz osobie, która pobiera należność, ile zjadłeś. Na początku zamawiaj niewiele. Trzy to dobra liczba. Na ekranie masz te trzy zdania zapisane."
+    },
+    "guion_largo": {
+      "hash": "47d3260c962f76be",
+      "texto": "Zanim zaczniemy mówić o mięsach i miejscach, warto zrozumieć, czym jest taco. To proste pytanie z piękną odpowiedzią. Taco to nie danie. To format. Tortilla, prawie zawsze kukurydziana, złożona lub zwinięta wokół czegoś. Tym czymś może być grillowane mięso, potrawka z garnka, ziemniaki z chorizo, rajas ze śmietaną albo chicharrón w zielonej salsie. Dlatego to słowo obejmuje wszystko: od przekąski na dwa gryzy na ulicy po kolację złożoną z kilku dań w restauracji.\n\nTortilla to połowa sprawy. Kukurydziana powstaje z masy z kukurydzy nixtamalizowanej, czyli kukurydzy ugotowanej z wapnem i zmielonej. Podgrzewa się ją na comal tuż przed podaniem. Są też tacos na tortilli z mąki pszennej i w chlebie arabskim, które poznasz później.\n\nTeraz zamówienie. Pierwsze zdanie mówi, ile i z czym. Dwa suadero i jeden pastor. Jeśli nie wiesz, co jest do wyboru, popatrz, co akurat przyrządzają, albo zapytaj. Drugie odpowiada na pytanie, które prawie na pewno usłyszysz: ze wszystkim? W przypadku taco zwykle oznacza to posiekaną cebulę i kolendrę, to, co wielu nazywa ogrodem. W pastor dochodzi też ananas. Przy esquites albo elote ze wszystkim oznacza natomiast majonez, ser i chili. Jeśli masz wątpliwości, zapytaj, co jest w środku. Jeśli nie chcesz kolendry albo cebuli, powiedz to bez skrępowania. To bardzo częsta prośba.\n\nTrzecie zdanie dotyczy tortilli. Wiele stoisk podaje tacos na dwóch ułożonych jedna na drugiej tortillach, zwanych podwójną tortillą, żeby wytrzymały sok. Jeśli wolisz jedną, poproś o jedną.\n\nGdy jest dużo ludzi, często nie ma uporządkowanej kolejki, tylko grupa skupiona wokół sprzedawcy tacos. Przywitaj się słowami dzień dobry albo dobry wieczór i zapytaj, kto jest następny. Kiedy przyjdzie twoja kolej, spójrz na sprzedawcę tacos i wyraźnym głosem powiedz, co zamawiasz. Czekanie w milczeniu prawie nigdy nie działa.\n\nTeraz płatność. W wielu stoiskach nikt nie zapisuje, co jesz. Zamawiasz, zamawiasz dalej rundami, a na koniec mówisz osobie, która pobiera należność, ile zjadłeś i co wypiłeś. W innych miejscach płacisz najpierw i dostajesz żeton albo bilecik, który oddajesz sprzedawcy tacos. Jeśli nie jesteś pewien, zapytaj przed zamówieniem.\n\nJeszcze dwie uwagi. W niektórych miejscach tacos sprzedaje się na porcje, a liczba tacos w porcji zmienia się z jednego stoiska na drugie. Zapytaj, ile ich jest, zanim zamówisz. A jeśli masz jakąś alergię albo czegoś nie jesz, powiedz o tym od początku. Jeśli nie jesz wieprzowiny albo jesteś wegetarianinem, zapytaj, czy jest w środku smalec, także w tacos z fasolą czy z ziemniakami, bo niektóre potrawki i tortille mogą go zawierać.\n\nZamów trzy i obserwuj, jak zamawiają inni. Przy stoisku patrzenie to najlepszy sposób nauki."
+    },
+    "retos_observacion": {
+      "hash": "790d43403e6baf54",
+      "texto": [
+        "Sprawdź, czy stoisko ma comal, pionowy rożen, kocioł albo garnki",
+        "Zwróć uwagę, jak podgrzewają tortillę",
+        "Zamów trzy i zdecyduj, czy weźmiesz jeszcze"
+      ]
+    },
+    "especificaciones": {
+      "hash": "663d6e8f40532912",
+      "texto": {
+        "Jak zamawiać": "„Dwa suadero i jeden pastor, poproszę” · „Ze wszystkim” albo „bez cebuli” · „Ile płacę?”",
+        "Taco": "tortilla, prawie zawsze kukurydziana, złożona lub zwinięta wokół nadzienia",
+        "Ze wszystkim": "cebula i kolendra; w pastor także ananas",
+        "Ogród": "cebula i kolendra",
+        "Podwójna tortilla": "dwie tortille na jedno taco",
+        "Porcja": "liczba tacos, która zmienia się w zależności od stoiska",
+        "Żeton": "bilecik, który oddaje się sprzedawcy tacos w miejscach z płatnością z góry"
+      }
+    },
+    "faq_mito": {
+      "hash": "233ffb27945c07c1",
+      "texto": {
+        "pregunta": "Mit: „Ze wszystkim” oznacza to samo w każdym stoisku.",
+        "respuesta": "Rzeczywistość: W przypadku taco zwykle oznacza cebulę i kolendrę, a w pastor także ananas, ale w esquites albo elote oznacza majonez, ser i chili."
+      }
+    }
+  }
+}

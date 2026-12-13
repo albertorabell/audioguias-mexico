@@ -1,0 +1,34 @@
+{
+  "id": "taco_12_el_jarocho",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6d9817c393fd6fba",
+      "texto": "Taquería El Jarocho"
+    },
+    "frase_gancho": {
+      "hash": "56da37315f5e76a8",
+      "texto": "Campechano z fasolą i prasowanym chicharrónem."
+    },
+    "guion_corto": {
+      "hash": "bfda32a69059207a",
+      "texto": "El Jarocho słynie z guisados, czyli potraw duszonych, a jego najczęściej zamawiane taco to campechano. Z wierzchu ma fasolę i prasowany chicharrón. Wiesz już, że campechano znaczy „mieszany”, więc to dobra okazja, żeby spróbować taco o wielu teksturach. To rodzinna taquería w dzielnicy. Zamów jedno campechano i jedno z potrawą dnia, żeby porównać. Zobacz, jakie garnki stoją tego dnia, i pozwól, żeby taquero ci coś polecił."
+    },
+    "especificaciones": {
+      "hash": "a08b074703f31b90",
+      "texto": {
+        "Co zamówić": "campechano z fasolą i prasowanym chicharrónem; potrawy dnia",
+        "Dla kogo": "klasyk street foodu",
+        "Jak się je": "rodzinna taquería w dzielnicy",
+        "Płatność": "zwykle przyjmują kartę",
+        "Bez mięsa": "zapytaj, jakie potrawy są danego dnia",
+        "Dni": "otwarte codziennie od rana",
+        "Wyróżnienie": "Bib Gourmand w przewodniku Michelin 2026"
+      }
+    }
+  }
+}
