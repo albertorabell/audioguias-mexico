@@ -223,7 +223,7 @@ const pl: PortadaTexts = {
 };
 
 const de: PortadaTexts = {
-  promesa: "Verstehen Sie, was Sie sehen.",
+  promesa: "Versteh, was du siehst.",
   promesaSub: "Audioguides für Museen und archäologische Stätten, dazu Guides zum Unterwegssein und Essen, in 7 Sprachen und offline.",
   beneficios: [["Mehr als 400 sorgfältig recherchierte Stationen", "Vom Sonnenstein bis zu den Pyramiden von Teotihuacan und Chichén Itzá."], ["Du bestimmst die Route", "Wähle einen Raum oder Bereich oder folge einer fertigen Tour. Pausieren, überspringen oder wiederholen, wann du willst."], ["Funktioniert ohne Internet", "Lade den Guide vor dem Eintritt herunter und hör ihn auch ohne Empfang."], ["In 7 Sprachen", "Spanisch, Englisch, Französisch, Deutsch, Italienisch, Portugiesisch und Polnisch."]],
   muestra: '30 Sekunden anhören',
@@ -260,7 +260,7 @@ const de: PortadaTexts = {
   leer: "Lesen",
   caminoEtiqueta: "Geschenk · Audio für die Fahrt",
   caminoTitulo: "Unterwegs nach Teotihuacán",
-  caminoTexto: "Hören Sie es im Bus oder im Uber und kommen Sie an, wissend, was Sie sehen werden.",
+  caminoTexto: "Hör es im Bus oder im Uber: So weißt du schon bei der Ankunft, was dich erwartet.",
 };
 
 const pt: PortadaTexts = {
