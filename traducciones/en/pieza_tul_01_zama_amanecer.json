@@ -3,7 +3,7 @@
   "tipo": "pieza",
   "idioma": "en",
   "modelo": "claude-sonnet-5-5",
-  "fecha": "2026-12-12",
+  "fecha": "2026-12-13",
   "avisos": {},
   "campos": {
     "titulo": {
@@ -43,10 +43,10 @@
       }
     },
     "faq_mito": {
-      "hash": "40e375f527b64bae",
+      "hash": "965d4dee6e22f7a4",
       "texto": {
-        "pregunta": "Was Tulum an enormous city?",
-        "respuesta": "Myth: Tulum was an enormous city. Reality: The walled enclosure was only the center of power; most people lived outside, in the jungle."
+        "pregunta": "Myth: Tulum was a huge city, like Chichén Itzá or Cobá.",
+        "respuesta": "Reality: No. The walled enclosure was only the center of power; most people lived outside it, in the jungle."
       }
     }
   }
