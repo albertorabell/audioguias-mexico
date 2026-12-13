@@ -484,6 +484,9 @@ a{color:var(--acento)}
 .muestra-btn[aria-pressed=true]{background:var(--acento);color:#fff}
 ul.otras{list-style:none;padding:0}
 .tabla{overflow-x:auto;margin:1rem 0}
+.foto{margin:1.25rem 0}
+.foto img{display:block;width:100%;height:auto;max-height:30rem;object-fit:cover;border-radius:12px;background:var(--linea)}
+.foto figcaption{font-size:.875rem;color:var(--ink2);margin-top:.4rem}
 table{width:100%;border-collapse:collapse;font:.9375rem/1.45 system-ui,sans-serif}
 th,td{text-align:left;vertical-align:top;padding:.5rem .45rem;border-bottom:1px solid var(--linea)}
 th{color:var(--ink2);font-weight:600}
@@ -1404,7 +1407,7 @@ export function armarPortadaIdioma({ lang, sitios = [], hubs = [], idiomas = IDI
 // ───────────── Guías de destino (páginas editoriales: contenido/destinos/<destino>/<idioma>.md) ─────────────
 // Formato: cabecera entre «---» con slug, titulo, descripcion, h1, lead y revisado; luego un Markdown sencillo:
 // «## » y «### » títulos, párrafos, listas «- » y «1. », tablas con «|», **negritas**, [texto](https://…) y
-// {{guia:SITIO}}, que se vuelve un enlace a la audioguía de ese sitio en el mismo idioma (o su nombre, sin enlace, si no existe).
+// fotos en su propia línea ![Pie](/images/… "Autor | Licencia | URL") y {{guia:SITIO}}, que se vuelve un enlace a la audioguía de ese sitio en el mismo idioma (o su nombre, sin enlace, si no existe).
 
 /** Separa la cabecera (clave: valor) del cuerpo. */
 export function leerGuiaDestino(texto) {
@@ -1465,8 +1468,11 @@ export function separarGlosario(md) {
   return { cuerpo: texto.slice(0, m.index), glosario };
 }
 
+const CREDITO_FOTO = { es: 'Foto:', en: 'Photo:', fr: 'Photo :', pl: 'Fot.', de: 'Foto:', pt: 'Foto:', it: 'Foto:' };
+const FOTO_MD = /^!\[([^\]]*)\]\((\/images\/[^)\s]+)(?:\s+"([^"]*)")?\)\s*$/;
+
 /** Markdown sencillo a HTML. Devuelve { html, indice: [{ id, texto }] } con los títulos «## ». */
-export function mdEnHtml(md, { enlaceGuia } = {}) {
+export function mdEnHtml(md, { enlaceGuia, lang = 'es' } = {}) {
   const { cuerpo, glosario } = separarGlosario(md);
   const ctx = { enlaceGuia, glosario, usados: new Set() };
   const ctxTitulo = { ...ctx, sinTerminos: true };
@@ -1480,7 +1486,15 @@ export function mdEnHtml(md, { enlaceGuia } = {}) {
     const l = lineas[i];
     if (!l.trim()) { i++; continue; }
     let m;
-    if ((m = l.match(/^(#{2,3})\s+(.+)$/))) {
+    if ((m = l.match(FOTO_MD))) {
+      // Foto con crédito: ![Pie](/images/…  "Autor | Licencia | https://página-de-la-foto")
+      const [, pie, src, credito = ''] = m;
+      const [autor, licencia, fuente] = credito.split('|').map((c) => c.trim());
+      const nombreAutor = autor ? (fuente && /^https:\/\//.test(fuente) ? `<a href="${esc(fuente)}">${esc(autor)}</a>` : esc(autor)) : '';
+      const cred = nombreAutor ? ` <small>${CREDITO_FOTO[lang] || 'Foto:'} ${nombreAutor}${licencia ? `, ${esc(licencia)}` : ''}</small>` : '';
+      out.push(`<figure class="foto"><img src="${esc(src)}" alt="${esc(pie)}" loading="lazy">\n<figcaption>${esc(pie)}${cred}</figcaption></figure>`);
+      i++;
+    } else if ((m = l.match(/^(#{2,3})\s+(.+)$/))) {
       const nivel = m[1].length;
       const texto = m[2].trim();
       if (nivel === 2) {
@@ -1505,7 +1519,7 @@ export function mdEnHtml(md, { enlaceGuia } = {}) {
       out.push(`<${tag}>\n${items.map((it) => `<li>${enLinea(it, ctx)}</li>`).join('\n')}\n</${tag}>`);
     } else {
       const parrafo = [];
-      while (i < lineas.length && lineas[i].trim() && !/^(#{2,3}\s|\s*\||\s*(-|\d+\.)\s+)/.test(lineas[i])) parrafo.push(lineas[i++].trim());
+      while (i < lineas.length && lineas[i].trim() && !/^(#{2,3}\s|\s*\||\s*(-|\d+\.)\s+)/.test(lineas[i]) && !FOTO_MD.test(lineas[i])) parrafo.push(lineas[i++].trim());
       out.push(`<p>${enLinea(parrafo.join(' '), ctx)}</p>`);
     }
   }
@@ -1531,7 +1545,7 @@ export function armarGuiaDestino({ lang, versiones, enlaceGuia, hub = null }) {
   const alternativas = idiomas.map((l) => ({ l, href: `${DOMINIO}${direccionDestino(versiones[l].meta, l)}` }));
   const hreflang = [...alternativas.map((a) => `<link rel="alternate" hreflang="${a.l}" href="${a.href}">`), `<link rel="alternate" hreflang="x-default" href="${alternativas.find((a) => a.l === 'es')?.href || url}">`].join('\n');
   const selector = idiomas.length > 1 ? `<nav class="idiomas" data-nosnippet aria-label="Idioma">${alternativas.map((a) => (a.l === lang ? `<span aria-current="true">${a.l.toUpperCase()}</span>` : `<a href="${a.href}" hreflang="${a.l}" lang="${a.l}">${a.l.toUpperCase()}</a>`)).join('')}</nav>` : '';
-  const { html, indice } = mdEnHtml(cuerpo, { enlaceGuia });
+  const { html, indice } = mdEnHtml(cuerpo, { enlaceGuia, lang });
   const descripcion = elegirCompleta([meta.descripcion]);
   const migas = [{ name: 'Xolotli', item: `${DOMINIO}${lang === 'es' ? '/' : `/${lang}/`}` }];
   if (hub) migas.push({ name: hub.nombre, item: `${DOMINIO}${hub.url}` });
