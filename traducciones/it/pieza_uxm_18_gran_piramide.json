@@ -1,0 +1,54 @@
+{
+  "id": "uxm_18_gran_piramide",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c63e02dc512f1eb6",
+      "texto": "La Grande Piramide e il Tempio delle Are"
+    },
+    "frase_gancho": {
+      "hash": "dc23c832e8e8a8dd",
+      "texto": "La piramide più grande per volume di Uxmal custodisce sulla sua cima un tempio di are."
+    },
+    "puente_narrativo": {
+      "hash": "1740a14ece69d204",
+      "texto": "Dalla base della piramide, cerca il sentiero verso ovest, in direzione dei muri con triangoli della Colombaia."
+    },
+    "guion_corto": {
+      "hash": "e489e21726e6f469",
+      "texto": "Sei ai piedi della Grande Piramide, a sudovest della piattaforma del palazzo. Ha nove corpi a gradoni e una scalinata sul lato nord. È più antica di quanto sembri: l’INAH la data al settimo secolo, e probabilmente custodisce al suo interno costruzioni ancora più vecchie. La sua forma ricorda la tradizione del Petén, in Guatemala, da dove vennero le prime idee monumentali di Uxmal. In cima c’è un tempio chiamato delle Are, per gli uccelli scolpiti sulla sua facciata. Le are erano legate al sole. Se oggi è permesso salire, la vista della città dall’alto è la migliore del percorso. Se no, la guida funziona ugualmente da qui. Guarda la scalinata e conta i corpi della piramide."
+    },
+    "guion_largo": {
+      "hash": "5ca04a14e853c504",
+      "texto": "Sei ai piedi della Grande Piramide, a sudovest della piattaforma del palazzo. Mettiti di fronte alla sua scalinata, sul lato nord.\n\nÈ una piramide a base quadrata, con nove corpi a gradoni, uno sopra l’altro. Non è alta come l’Indovino, ma è molto più grande in volume. Per questo si chiama la Grande Piramide.\n\nPrima di tutto, una sorpresa sull’età. Anche se si trova accanto al palazzo, non è della sua epoca. L’INAH la data al settimo secolo, circa duecento anni prima del Signore Chaak. Ed è probabile che al suo interno custodisca costruzioni ancora più antiche.\n\nGuarda la sua forma. Corpi massicci, scalinata larga, nessun mosaico raffinato sui muri. L’INAH spiega che la Grande Piramide e il Gruppo Nord mostrano l’impronta del Petén. È la regione della foresta del Guatemala dove fiorirono le grandi città maya del periodo Classico. Le prime idee di architettura monumentale di Uxmal arrivarono da lì. Poi la città sviluppò il suo stile, il Puuc.\n\nOra alza lo sguardo fino alla cima. Lì c’è un tempio. Si chiama il Tempio delle Are, per gli uccelli che furono scolpiti sulla sua facciata. Cerca, se riesci a vederli, dei rilievi con becchi ricurvi.\n\nLe are rosse, con le loro piume di fuoco, erano legate al sole. Sono uccelli che volano alto e gridano forte. Per un popolo che guardava il cielo in ogni momento, erano un’immagine naturale della luce.\n\nC’è ancora un dettaglio. Sul lato ovest della piramide c’era una decorazione dell’anno ottocentocinquanta, più o meno. Poi rimase coperta da una nuova fase di costruzione. È un altro esempio di qualcosa che già conosci: a Uxmal gli edifici crescevano sopra se stessi.\n\nQuanto alla salita. Negli ultimi anni è stato permesso salire su questa piramide, a differenza dell’Indovino. Ma le regole possono cambiare. Se oggi è aperta e te la senti, sali lentamente, di lato, con attenzione ai gradini. Dall’alto si vede tutta la città: l’Indovino a nord, Las Monjas, il palazzo e la foresta fino all’orizzonte. È la vista migliore del percorso.\n\nSe è chiusa, o se fa molto caldo, non preoccuparti. Da qui si capisce ugualmente.\n\nDalla base, un esercizio. Guarda verso il palazzo e poi verso questa piramide. L’uno è raffinato, orizzontale, ricoperto di mosaici. L’altra è massiccia e verticale. Sono due momenti della stessa città, separati da due secoli. Se ricordi la camminata dell’inizio, ormai puoi riconoscere la differenza.\n\nOra pensa a coloro che salirono qui prima di te. Sacerdoti con offerte, in giorni segnati dal calendario. In alto, nel tempio delle are, accendevano il copale e guardavano sorgere il sole.\n\nDalla base della piramide, cerca il sentiero verso ovest, in direzione dei muri con triangoli della Colombaia."
+    },
+    "retos_observacion": {
+      "hash": "5cf8a7bc17250158",
+      "texto": [
+        "Conta i nove corpi della piramide",
+        "Cerca nel tempio in cima dei rilievi di uccelli",
+        "Confronta la sua forma con quella del Palazzo del Governatore"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6d364ac3c0c4439d",
+      "texto": {
+        "Forma": "piramide a base quadrata con nove corpi a gradoni",
+        "Scalinata": "lato nord",
+        "Data": "settimo secolo dopo Cristo, con probabili fasi precedenti",
+        "Tempio superiore": "delle Are"
+      }
+    },
+    "faq_mito": {
+      "hash": "9c624101e82ec598",
+      "texto": {
+        "pregunta": "Si può salire sulla Grande Piramide?",
+        "respuesta": "Negli ultimi anni è stato permesso, ma le regole cambiano senza preavviso. Chiedi all’ingresso lo stesso giorno."
+      }
+    }
+  }
+}

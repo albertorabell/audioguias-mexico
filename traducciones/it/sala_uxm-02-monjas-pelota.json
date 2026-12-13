@@ -1,0 +1,29 @@
+{
+  "id": "uxm-02-monjas-pelota",
+  "tipo": "sala",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "nombre_oficial": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ],
+    "introduccion_narrativa": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "nombre_oficial": {
+      "hash": "f980cf0160734530",
+      "texto": "Il Quadrilatero delle Monache e il Gioco della palla"
+    },
+    "frase_gancho": {
+      "hash": "43b1804697fef3dc",
+      "texto": "Quattro palazzi attorno a un cortile, e un campo a pochi passi."
+    },
+    "introduccion_narrativa": {
+      "hash": "916f45e10499e481",
+      "texto": "Percorri i quattro edifici del Quadrilatero delle Monache, uno per uno, ed esci dal suo arco verso il Gioco della palla. Qui compare per la prima volta il sovrano che fece costruire quasi tutto ciò che stai per vedere: il Signore Chaak."
+    }
+  }
+}

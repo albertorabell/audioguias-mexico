@@ -1,0 +1,53 @@
+{
+  "id": "uxm_22_casa_vieja",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a43b9a5f07767681",
+      "texto": "La Casa della Vecchia"
+    },
+    "frase_gancho": {
+      "hash": "0e6181373683351c",
+      "texto": "Un angolo appartato a sud di Uxmal, dove la leggenda colloca la madre del nano."
+    },
+    "puente_narrativo": {
+      "hash": "dc88a7aae700c4db",
+      "texto": "Torna indietro lungo lo stesso sentiero e prosegui verso nord, in direzione dell’uscita, dal lato occidentale della città."
+    },
+    "guion_corto": {
+      "hash": "e66126e32354ebea",
+      "texto": "Questa è una tappa facoltativa. Sei alla Casa della Vecchia, un piccolo gruppo di costruzioni a sud della città, fuori dal percorso principale. Arrivare fin qui richiede qualche minuto in più, e di solito c’è poca gente. Il nome deriva dalla leggenda del nano dell’Indovino. Secondo la tradizione, qui viveva l’anziana che trovò l’uovo da cui nacque il nano. È un racconto, ma la gente della regione associa questo luogo a lei da molto tempo. Lì vicino c’è un altro complesso, noto per alcune sculture di pietra a forma di fallo, simboli di fertilità. Guardati intorno: così era quasi tutta Uxmal prima dei restauri, con la giungla sopra le pietre."
+    },
+    "guion_largo": {
+      "hash": "9151135d8867f632",
+      "texto": "Questa è una tappa facoltativa. Se sei arrivato fin qui, congratulazioni: ti trovi in una delle parti meno visitate di Uxmal.\n\nSei alla Casa della Vecchia, un piccolo gruppo di costruzioni a sud della città, in disparte rispetto al percorso principale. Guardati intorno. Le pietre sono più ricoperte di vegetazione, i muri meno restaurati. Così appariva quasi tutta Uxmal prima che gli archeologi iniziassero a lavorare qui, nel ventesimo secolo.\n\nIl nome deriva dalla leggenda che ti ho raccontato all’Indovino. Ricordi l’anziana che trovò un uovo, da cui nacque il nano? Secondo la tradizione della regione, questa era la sua casa. Qui viveva, qui si prese cura del bambino e da qui lo mandò a sfidare il governante.\n\nIn alcune versioni del racconto, l’anziana è una strega dotata di poteri. In altre, una nonna saggia. Ci sono versioni in cui è lei stessa a provocare la sfida, e altre in cui si limita a proteggere il nano con la sua magia. Come tutte le leggende che si tramandano a voce, cambia a seconda di chi la racconta.\n\nQuello che conta è questo: le persone che vissero per secoli intorno a queste rovine diedero loro un senso. Non sapevano chi le avesse costruite né a quale scopo, ma le arricchirono di storie. La Piramide dell’Indovino fu la casa del nano. Questo angolo, la casa di sua madre. Così, le rovine rimasero vive nella memoria.\n\nC’è una curiosità che potrebbe piacerti. Quando Stephens e Catherwood visitarono Uxmal nel diciannovesimo secolo, disegnarono una pianta. Vi segnarono i resti di una muraglia che correva dalla zona davanti all’Indovino fino alla Casa della Vecchia. Cioè, questo luogo si trovava al margine della città fortificata. Ti parlo di più di quella muraglia in una prossima tappa.\n\nLì vicino c’è un altro complesso, noto per alcune sculture di pietra a forma di fallo. Nel mondo maya, quelle immagini erano associate alla fertilità, alla terra che dà frutto. In una città che viveva in attesa della pioggia e del raccolto, non c’è da stupirsi di trovarle.\n\nC’è un’altra cosa che vale la pena notare. Le leggende tendono a nascere dove c’è qualcosa che non si comprende. Un cumulo di pietre ricoperte di giungla, lontano dal centro, era il luogo perfetto per una strega. Così ha funzionato l’immaginazione della gente per secoli, prima dell’arrivo degli archeologi.\n\nOra, un consiglio pratico. Questa zona ha più ombra, ma anche più zanzare. Se hai con te un repellente, è il momento giusto per usarlo. E fai attenzione a dove metti i piedi: il sentiero è più irregolare.\n\nPrima di andare, resta un momento in silenzio. Senza gruppi, senza voci. Ascolta gli uccelli e il vento tra gli alberi. Così suonava Uxmal quando arrivò Stephens, ricoperta dalla giungla. E così suonò per i secoli in cui solo la gente dei paesi vicini veniva a raccontare storie del nano e di sua madre.\n\nTorna indietro lungo lo stesso sentiero e prosegui verso nord, in direzione dell’uscita, dal lato occidentale della città."
+    },
+    "retos_observacion": {
+      "hash": "0f61efd8e485d455",
+      "texto": [
+        "Confronta quanta vegetazione c’è qui con quella che hai visto nel centro",
+        "Cerca i resti di muri tra gli alberi"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ac5d9b8ffdb3a9f5",
+      "texto": {
+        "Tipo": "tappa facoltativa, fuori dal percorso principale",
+        "Ubicazione": "sud della città",
+        "Leggenda": "casa dell’anziana, madre del nano dell’Indovino",
+        "Nelle vicinanze": "complesso con sculture di pietra a forma di fallo"
+      }
+    },
+    "faq_mito": {
+      "hash": "0c0649b12f05600b",
+      "texto": {
+        "pregunta": "Mito: la madre del nano visse davvero qui?",
+        "respuesta": "Realtà: è una leggenda. Il nome della Casa della Vecchia deriva dalla tradizione orale della regione, non dall’archeologia."
+      }
+    }
+  }
+}

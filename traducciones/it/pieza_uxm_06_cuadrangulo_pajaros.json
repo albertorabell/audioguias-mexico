@@ -1,0 +1,58 @@
+{
+  "id": "uxm_06_cuadrangulo_pajaros",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "puente_narrativo": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "4ca56b27482b459d",
+      "texto": "Il Quadrilatero degli Uccelli"
+    },
+    "frase_gancho": {
+      "hash": "d489eea1d0d450fd",
+      "texto": "Un piccolo cortile che quasi tutti oltrepassano senza fermarsi, e che forse fu la casa del grande signore di Uxmal."
+    },
+    "puente_narrativo": {
+      "hash": "e410fc3a098a5d9a",
+      "texto": "Prosegui verso ovest. Dietro queste stanze si apre il grande cortile del Quadrilatero delle Monache."
+    },
+    "guion_corto": {
+      "hash": "902f2b5ca65bbb2b",
+      "texto": "Ti trovi nel Quadrilatero degli Uccelli, un cortile addossato ai piedi dell’Indovino. Molti lo oltrepassano senza fermarsi, ed è un peccato. Quattro edifici circondano il cortile. Quello a nord ha un portico con tre ingressi. Quello a sud ha un altare al centro. Cerca in alto sui muri il fregio con uccelli e piume scolpiti: da lì viene il nome. E cerca sopra l’ingresso principale una nicchia. L’INAH dice che lì si trovava la figura del Signore Chaak, il governante più famoso di Uxmal. Secondo l’INAH, questo complesso potrebbe essere stato la sua residenza. Hai già sentito il suo nome nel museo. Ora ti trovi, forse, a casa sua. Nelle prossime tappe vedrai ciò che fece costruire."
+    },
+    "guion_largo": {
+      "hash": "eea2340a2b39b078",
+      "texto": "Ti trovi nel Quadrilatero degli Uccelli, un cortile addossato ai piedi della Piramide dell’Indovino, sul lato ovest. Molti lo attraversano senza fermarsi, diretti a Las Monjas. Fermati qualche minuto.\n\nQuattro edifici formano il cortile. Sul lato orientale, la piramide stessa. Sul lato nord, un piccolo portico con tre ingressi. Sul lato sud, un altro portico con un altare al centro. Osserva come si chiude lo spazio. È un cortile intimo, niente a che vedere con le grandi piazze che vedrai più avanti.\n\nOra alza lo sguardo verso la parte alta dei muri. Nel fregio ci sono uccelli e piume scolpiti nella pietra. Da qui viene il nome del complesso. Gli uccelli erano messaggeri tra il cielo e la terra. E le piume pregiate, soprattutto quelle verdi del quetzal, erano un lusso riservato ai signori.\n\nUn altro dettaglio di costruzione. Nell’edificio a nord, le stanze sono disposte in tandem: una dietro l’altra, in due corpi paralleli. È un modo di costruire che vedrai ripetersi nei palazzi di Uxmal.\n\nE adesso, la cosa più importante. Cerca sopra l’ingresso principale una nicchia, un incavo nel muro. Secondo l’INAH, lì c’era una scultura del governante che gli archeologi chiamano il Signore Chaak. L’INAH propone che questo complesso fosse la sua residenza.\n\nTi presento questo personaggio, perché lo sentirai nominare per tutto il percorso. È l’unico governante di Uxmal che conosciamo per nome grazie alle iscrizioni della sua epoca. Governò agli inizi del decimo secolo, proprio nel momento di maggior splendore.\n\nIl suo nome completo, secondo i glifi, era K'ahk' Pulaj Chan Chaahk. Significa più o meno il dio della pioggia che brucia il cielo con il fuoco. Per molto tempo fu chiamato Chan Chak K'ak'nal Ajaw. Quest’ultima parte, K'ahk'nal Ajaw, potrebbe essere un titolo: signore di K'ahk'nal. E K'ahk'nal potrebbe essere l’antico nome di Uxmal.\n\nFai attenzione al nome del re. Porta dentro di sé il nome di Chaak, il dio della pioggia. In una città che viveva della pioggia, avere quel nome era una dichiarazione di potere.\n\nSotto il suo governo furono innalzati, in appena una generazione, il Quadrilatero delle Monache, il Gioco della palla e il Palazzo del Governatore. Sono le tre opere più grandi della città, e le vedrai in questo ordine.\n\nUna domanda su cui riflettere mentre osservi. Perché un re avrebbe vissuto ai piedi della piramide più sacra della città? Probabilmente proprio per questo. Vivere accanto alla montagna degli dèi lo poneva, agli occhi di tutti, vicino al cielo e alla pioggia.\n\nPrima di andare, immagina questo cortile al suo tempo. I muri dipinti. Le stanze con tende di stoffa sulle porte. Servitori che entrano e escono. E forse, in una di quelle porte, il signore in persona, che guarda verso l’Indovino.\n\nOra prosegui verso ovest. Dietro queste stanze si apre un cortile molto più grande. È il Quadrilatero delle Monache, la prima grande opera del Signore Chaak."
+    },
+    "retos_observacion": {
+      "hash": "9ee6da90fcd076a4",
+      "texto": [
+        "Trova nel fregio un uccello o una piuma scolpita",
+        "Cerca la nicchia sopra l’ingresso principale",
+        "Osserva l’altare del portico sud"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e51c7ef9c5957a80",
+      "texto": {
+        "Complesso": "quattro edifici attorno a un cortile, ai piedi del lato ovest dell’Indovino",
+        "Fregio": "uccelli e piume",
+        "Nicchia": "figura del Signore Chaak sopra l’ingresso principale",
+        "Funzione proposta dall’INAH": "residenza del governante"
+      }
+    },
+    "faq_mito": {
+      "hash": "65f48773885a3578",
+      "texto": {
+        "pregunta": "Si conosce il nome di qualche re di Uxmal?",
+        "respuesta": "Sì, di uno: quello che gli archeologi chiamano il Signore Chaak. Il suo nome completo nei glifi è K'ahk' Pulaj Chan Chaahk."
+      }
+    }
+  }
+}

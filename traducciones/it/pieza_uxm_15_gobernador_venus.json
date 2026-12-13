@@ -1,0 +1,54 @@
+{
+  "id": "uxm_15_gobernador_venus",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "26b0aa715d0ee821",
+      "texto": "Il Palazzo del Governatore: la linea di Venere"
+    },
+    "frase_gancho": {
+      "hash": "c4729dcbeb55630f",
+      "texto": "Un palazzo ruotato di proposito per seguire Venere, l’astro che annunciava le piogge."
+    },
+    "puente_narrativo": {
+      "hash": "0045ff435967770d",
+      "texto": "Ora voltati e guarda la piccola piattaforma che hai davanti, a oriente. Sopra c’è un giaguaro di pietra con due teste."
+    },
+    "guion_corto": {
+      "hash": "dd6d1571d9563eec",
+      "texto": "Sei ancora davanti alla porta centrale del Palazzo del Governatore. Quasi tutti gli edifici di Uxmal condividono uno stesso orientamento. Questo no. È ruotato verso sud-est, come se fosse uscito dalla fila. Non è un errore. Se tracci una linea dalla porta centrale verso sud-est, punta a una piramide lontana, in un luogo chiamato Cehtzuc, a circa cinque chilometri. Su quel punto dell’orizzonte sorgeva Venere quando raggiungeva la sua posizione più a sud. Per i Maya, Venere era fondamentale: i loro sacerdoti la seguivano per annunciare l’inizio delle piogge. Per questo nel fregio, sotto gli occhi di molti volti di Chaak, vedrai un piccolo segno di Venere. Il palazzo unisce, in una sola opera, il re, la pioggia e il cielo."
+    },
+    "guion_largo": {
+      "hash": "58c4ce999834e174",
+      "texto": "Sei ancora davanti alla porta centrale del Palazzo del Governatore. Mettiti con le spalle alla porta e guarda verso l’orizzonte, di fronte a te e un po’ a destra. È il sud-est.\n\nVedrai la selva, e forse qualche bassa collina. Nient’altro. Ma stai guardando lungo una delle linee astronomiche più studiate dell’America antica.\n\nPartiamo da un indizio. Quasi tutti gli edifici del centro di Uxmal condividono un orientamento simile. L’Indovino, Las Monjas, il campo del gioco della palla. Questo palazzo, invece, è ruotato verso sud-est. Se lo guardi su una mappa, sembra uscire dalla fila.\n\nPer molto tempo nessuno ne sapeva il motivo. Poi gli astronomi che studiano le culture antiche hanno fatto delle misurazioni. Hanno scoperto che una linea tracciata da questa porta verso sud-est punta dritta a una piramide lontana. Si trova in un luogo chiamato Cehtzuc, a circa cinque chilometri da qui.\n\nE il dettaglio più interessante: su quel punto dell’orizzonte sorgeva il pianeta Venere quando raggiungeva la sua posizione più a sud. Visto al contrario, da Cehtzuc guardando verso qui, la stessa linea segna dove tramontava Venere nel suo punto più a nord.\n\nPerché tanto interesse per Venere?\n\nVenere è l’astro più brillante dopo il sole e la luna. A volte compare all’alba, altre volte al crepuscolo, e poi scompare per settimane. I Maya lo seguirono per secoli con enorme precisione. L’INAH spiega che i loro sacerdoti usavano i movimenti di Venere per annunciare l’inizio delle piogge e la durata della stagione secca.\n\nL’archeoastronomo Ivan Šprajc ha studiato questa relazione. Ha scoperto che gli estremi di Venere all’orizzonte coincidono, ogni otto anni, con l’inizio della stagione delle piogge in Mesoamerica. Venere, pioggia e mais erano uniti in un unico ciclo.\n\nOra alza lo sguardo al fregio. Cerca un volto di Chaak e osserva sotto i suoi occhi. In molti di essi c’è un piccolo segno, come una stella o un semicerchio con dei punti. È il glifo di Venere. Si ripete più e più volte nel palazzo.\n\nPensa a ciò che il Signore Chaak stava dicendo con questo edificio. Il mio palazzo guarda verso Venere. La mia facciata è piena del dio della pioggia, segnato con il segno di Venere. Io controllo il calendario del cielo, e per questo so quando arriverà l’acqua. In una città senza fiumi, questo era il messaggio più potente che un re potesse dare.\n\nL’INAH aggiunge che il palazzo registra anche le posizioni estreme del sole nei solstizi. Cioè, non era soltanto un palazzo. Era anche uno strumento per leggere il cielo.\n\nUn ultimo dettaglio. Davanti a te, sulla piattaforma, c’è il trono del giaguaro a due teste. Alcuni studi propongono che faccia parte della stessa linea verso Venere. Il trono, la porta e l’orizzonte, allineati.\n\nPrima di andare, fermati un momento a guardare verso sud-est. Se sei qui prima dell’alba nella stagione giusta, Venere potrebbe apparire proprio su quella linea. Di rado l’architettura e il cielo sono così vicini.\n\nOra voltati e guarda la piccola piattaforma che hai davanti, a oriente. Sopra c’è un giaguaro di pietra con due teste."
+    },
+    "retos_observacion": {
+      "hash": "225056bc367bea38",
+      "texto": [
+        "Dalla porta centrale, guarda verso sud-est e cerca qualche collina all’orizzonte",
+        "Cerca sotto gli occhi di un volto di Chaak il segno di Venere",
+        "Confronta l’orientamento del palazzo con quello di Las Monjas"
+      ]
+    },
+    "especificaciones": {
+      "hash": "85d4b7bad5e90f69",
+      "texto": {
+        "Orientamento": "ruotato verso sud-est, di circa centodiciotto gradi",
+        "Riferimento": "piramide di Cehtzuc, a circa cinque chilometri",
+        "Astro": "Venere nel suo sorgere più a sud e nel suo tramonto più a nord",
+        "Registra anche": "i solstizi del sole"
+      }
+    },
+    "faq_mito": {
+      "hash": "182881aac2c9575a",
+      "texto": {
+        "pregunta": "Il palazzo è storto per un errore?",
+        "respuesta": "No. È ruotato di proposito per allinearsi con un estremo di Venere all’orizzonte, verso la piramide di Cehtzuc."
+      }
+    }
+  }
+}

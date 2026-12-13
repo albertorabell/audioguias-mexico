@@ -1,0 +1,53 @@
+{
+  "id": "uxm_19_caminata_palomar",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4341c8de84e28dec",
+      "texto": "Passeggiata: verso l’Uxmal più recente"
+    },
+    "frase_gancho": {
+      "hash": "6a542247714483e2",
+      "texto": "Cammini verso la parte di Uxmal che è rimasta nascosta più a lungo."
+    },
+    "puente_narrativo": {
+      "hash": "9a8d6d88b7aed6d2",
+      "texto": "Quando arrivi a una piazza bassa circondata da stanze di pietra, avvia la tappa successiva."
+    },
+    "guion_corto": {
+      "hash": "59a9356579c58de4",
+      "texto": "Questa è una passeggiata. Ascolta mentre avanzi verso ovest, verso i muri con i triangoli che vedi in lontananza. Quella è la Colombaia. Per decenni i visitatori l’hanno solo fotografata da lontano. Dietro c’erano complessi coperti dalla selva. Tra il duemilaventidue e il duemilaventitré, una squadra dell’INAH ha esplorato e restaurato questa parte della città. L’ha diretta l’archeologo José Huchim, con gente dei paesi vicini. Il diciassette novembre duemilaventitré è stata aperta al pubblico. Con questo, la zona visitabile è cresciuta di un quinto. Entrerai in una delle aree più antiche di Uxmal e, allo stesso tempo, in quella più nuova per i visitatori."
+    },
+    "guion_largo": {
+      "hash": "228e518cc1bfa5a3",
+      "texto": "Questa è una passeggiata. Non c’è bisogno di fermarsi. Lascia che l’audio ti accompagni mentre avanzi verso ovest, in direzione dei muri con i triangoli che vedi tra gli alberi.\n\nQuello che spunta là è la Colombaia. Per molto tempo è stata una sagoma famosa, ma lontana. I visitatori la fotografavano da qui e facevano dietrofront. Ciò che c’era dietro era coperto dalla selva.\n\nQuesto è cambiato da pochissimo.\n\nTra il duemilaventidue e il duemilaventitré, l’INAH ha lavorato in questa zona. Era parte di un programma per migliorare le zone archeologiche vicine al percorso del Treno Maya. La squadra è stata diretta dall’archeologo José Huchim, che da decenni è a capo di Uxmal.\n\nC’è un dettaglio importante. Il lavoro non lo hanno fatto soltanto archeologi. Donne e uomini dei paesi circostanti, come Santa Elena, San Simón e Muna, hanno ripulito, scavato e restaurato gli edifici. Molti di loro sono discendenti di chi visse qui. L’INAH ha sottolineato quel lavoro come parte essenziale del progetto.\n\nIl diciassette novembre duemilaventitré, il complesso è stato aperto al pubblico. Con questo, lo spazio visitabile a Uxmal è cresciuto di circa un quinto.\n\nCosa troverai? Prima di tutto, un cortile incassato, una piazza più bassa del terreno, circondata da stanze. Poi la Colombaia, con la sua cresta decorativa. Dopo, un altro quadrilatero. E alla fine, un tempio su una base, con tre costruzioni sopra, alla maniera delle antiche città del Petén.\n\nL’aspetto interessante è l’età. Mentre il palazzo che hai appena visto risale al decimo secolo, qui ci sono fasi molto più antiche. Una parte di questo complesso è anteriore al grande splendore di Uxmal e allo stesso stile Puuc. È come camminare all’indietro nel tempo.\n\nE c’è un ritrovamento che ha reso famoso questo luogo. Alla tappa successiva ti racconto di una pietra scolpita su entrambi i lati, trovata qui alla fine del duemilaventidue. Oggi ne esiste una replica monumentale nella città di Mérida.\n\nMentre cammini, guarda il suolo. In alcuni punti calpesterai un sacbé, una strada bianca interna che collegava questo gruppo con il centro della città. I Maya pavimentavano le loro strade con pietra e stucco bianco. Di notte, con la luna, brillavano.\n\nUna nota su come si lavora oggi. Insieme allo scavo, l’INAH ha usato scanner laser e droni per registrare Uxmal in tre dimensioni. Così si documentano gli edifici prima e dopo il restauro. Se un giorno una tempesta danneggiasse un muro, quella registrazione aiuterebbe a ripararlo esattamente com’era.\n\nE un invito. Fai caso a come cambia l’atmosfera. Il centro di Uxmal è aperto, soleggiato, pieno di gente. Questa parte è più silenziosa e più chiusa. Così si sentiva buona parte della città antica: piccoli cortili, stanze, sentieri tra gli alberi.\n\nCammina al tuo ritmo sotto gli alberi. Qui di solito c’è più ombra e meno gente.\n\nQuando arrivi a una piazza bassa circondata da stanze di pietra, avvia la tappa successiva."
+    },
+    "retos_observacion": {
+      "hash": "cb7ded456134e45d",
+      "texto": [
+        "Mentre cammini, cerca la cresta di triangoli tra gli alberi",
+        "Fai caso se il suolo del sentiero è più piatto e rialzato, come un sacbé"
+      ]
+    },
+    "especificaciones": {
+      "hash": "1a7af0f90b44ebd8",
+      "texto": {
+        "Tipo": "passeggiata, da ascoltare mentre si cammina",
+        "Complesso": "Gruppo della Colombaia, con Cortile Incassato, Colombaia, quadrilatero e Tempio Sud",
+        "Aperto al pubblico": "diciassette novembre duemilaventitré",
+        "Lavori": "INAH, diretti da José Huchim, con gente di Santa Elena, San Simón e Muna"
+      }
+    },
+    "faq_mito": {
+      "hash": "567d364e3deac9fc",
+      "texto": {
+        "pregunta": "Questa parte è sempre stata visitabile?",
+        "respuesta": "No. Il Cortile Incassato e il Gruppo Tardivo sono stati aperti a novembre duemilaventitré, dopo i lavori del Promeza."
+      }
+    }
+  }
+}

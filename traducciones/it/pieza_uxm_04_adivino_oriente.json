@@ -1,0 +1,53 @@
+{
+  "id": "uxm_04_adivino_oriente",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "8a6a1994eeca5771",
+      "texto": "L’Indovino: cinque templi e la leggenda del nano"
+    },
+    "frase_gancho": {
+      "hash": "6df27634ccb7b8de",
+      "texto": "Una piramide che, secondo la leggenda, fu innalzata in una sola notte, e che in realtà ci mise secoli."
+    },
+    "puente_narrativo": {
+      "hash": "33d79a985a6b3705",
+      "texto": "Ora gira intorno alla piramide dal lato sud fino alla sua faccia occidentale. Lì la piramide ha un altro volto."
+    },
+    "guion_corto": {
+      "hash": "91672d69bf0e8a52",
+      "texto": "Sei davanti alla Piramide dell’Indovino, dal lato orientale, quello che vedi entrando. È la struttura più alta di Uxmal, con più di trenta metri. Guarda i suoi angoli: non sono retti, sono arrotondati. Vista dall’alto, la piramide è quasi un ovale, qualcosa di molto raro nel mondo maya. Non fu costruita tutta in una volta. Al suo interno custodisce almeno cinque templi, costruiti uno sopra l’altro nell’arco di circa quattro secoli. La leggenda racconta un’altra storia. Dice che la innalzò in una notte un nano nato da un uovo, per vincere una scommessa con il sovrano. Per questo viene chiamata anche la Piramide del Nano. Oggi non si può salire. Guarda la scalinata e pensa che da lì salivano i sacerdoti fino al tempio più alto."
+    },
+    "guion_largo": {
+      "hash": "56e53d38a1afd5b5",
+      "texto": "Sei davanti alla Piramide dell’Indovino, dal lato orientale, quello che si vede entrando. Fermati dove puoi abbracciarla tutta con lo sguardo.\n\nÈ la struttura più alta di Uxmal. Misura più di trenta metri, più di un edificio di dieci piani. Guarda i suoi angoli. Non sono angoli retti. Sono curve. Vista dall’alto, la piramide ha una forma quasi ovale. Nel mondo maya ce ne sono pochissime così.\n\nOra guarda la scalinata. È molto ripida e sale dritta fino a un tempio in cima. Da anni non è permesso salire, per proteggere la struttura e le persone. Ma immagina un sacerdote che sale da lì, gradino dopo gradino, con il sole del mattino alle spalle.\n\nQuello che hai davanti non fu costruito in una sola volta. È come una cipolla di pietra. All’interno ci sono almeno cinque templi, innalzati uno sopra l’altro. I lavori durarono circa quattro secoli, più o meno tra l’anno seicento e il mille. Ogni nuova fase avvolgeva la precedente o si appoggiava a essa. Gli archeologi hanno aperto dei tunnel per conoscerle, ma non sono aperti al pubblico.\n\nNella prossima tappa, dall’altro lato, vedrai affacciarsi due di quei templi antichi. Ti anticipo un trucco dei costruttori. Invece di coprire del tutto la parte vecchia, spesso spostavano un po’ di lato quella nuova. Così, sulla facciata occidentale si vedono ancora le fasi precedenti.\n\nL’INAH mette in relazione questa piramide con i livelli del cielo maya, che erano tredici. Salire i suoi gradini significava salire simbolicamente dalla terra al cielo.\n\nE ora, la leggenda. Quando l’esploratore John Lloyd Stephens visitò Uxmal nel milleottocentoquaranta, la gente della regione gli raccontò questa storia. Ce ne sono molte versioni. Ti racconto la più conosciuta.\n\nUna anziana che viveva sola, che alcuni chiamano strega, trovò un uovo. Lo curò e ne nacque un bambino piccolo, che non crebbe mai. Quel nano si rivelò dotato di poteri magici, e sua madre lo incoraggiò a sfidare il sovrano di Uxmal.\n\nIl sovrano accettò, ma gli impose prove impossibili. La prima fu costruire in una sola notte un edificio più alto di qualsiasi altro della città. All’alba, la piramide era terminata.\n\nLa prova finale fu la più crudele. Ciascuno doveva sopportare che gli si spezzasse sulla testa un mazzo di cocoyoles, frutti dal guscio durissimo. Il nano, protetto dalla magia di sua madre, resistette. Il sovrano no. Così il nano diventò signore di Uxmal, e questa piramide rimase come la sua casa.\n\nPer questo la chiamano Piramide dell’Indovino, o del Nano. È una favola, certo. Ma si racconta ancora nei villaggi della regione. E dice qualcosa di vero: per la gente di qui, questa piramide era il cuore della città.\n\nPrima di andare, un’ultima idea. Alcuni studi propongono che la faccia occidentale guardi verso il punto dell’orizzonte in cui il sole tramonta nel solstizio d’estate. È la faccia che vedrai ora.\n\nGira intorno alla piramide dal lato sud. Quando arrivi alla faccia occidentale, passa alla tappa successiva."
+    },
+    "retos_observacion": {
+      "hash": "6fa7a02d8a453e07",
+      "texto": [
+        "Cerca la curva degli angoli e confrontala con qualsiasi altro edificio che vedrai",
+        "Conta quanti corpi distingui nella scalinata"
+      ]
+    },
+    "especificaciones": {
+      "hash": "8b9d126b1638f0f0",
+      "texto": {
+        "Altezza": "più di trenta metri",
+        "Pianta": "quasi ovale, con angoli arrotondati",
+        "Fasi": "almeno cinque templi sovrapposti, tra l’anno seicento e il mille",
+        "Salita": "non consentita"
+      }
+    },
+    "faq_mito": {
+      "hash": "47927383c3694d68",
+      "texto": {
+        "pregunta": "L’ha costruita un nano in una sola notte?",
+        "respuesta": "È la leggenda che si racconta nella regione da secoli. L’archeologia mostra che fu costruita in più fasi nell’arco di circa quattrocento anni."
+      }
+    }
+  }
+}

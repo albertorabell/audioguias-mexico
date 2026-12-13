@@ -1,0 +1,58 @@
+{
+  "id": "uxm_07_monjas_norte",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "667102042d59b814",
+      "texto": "Las Monjas: il patio e l’Edificio Nord"
+    },
+    "frase_gancho": {
+      "hash": "30b9a2ab5b37dfeb",
+      "texto": "Quattro palazzi a quattro altezze diverse: il più alto dominava tutti gli altri."
+    },
+    "puente_narrativo": {
+      "hash": "c0e5bfba96a19a03",
+      "texto": "Ora gira a sinistra, verso il lato occidentale del patio. Lì due serpenti di pietra corrono lungo un intero edificio."
+    },
+    "guion_corto": {
+      "hash": "bf9d7244f7d1cd6f",
+      "texto": "Ti trovi nel patio del Quadrilatero delle Monache. Quattro edifici lo chiudono, e nessuno è alla stessa altezza. Quello a nord, davanti a te se guardi in quella direzione, è il più alto. Si innalza su una piattaforma di sette metri, con una scalinata larga trenta metri. Quello a sud è il più basso. Questa differenza non è casuale: segna una gerarchia. Il nome di monache lo diedero gli spagnoli, che immaginarono qui un convento. In realtà era un complesso di potere, costruito all’epoca del Signore Chaak. Nel fregio dell’Edificio Nord cerca delle piccole case scolpite, con il loro tetto di palma. Sono le case comuni dei Maya, scolpite nella pietra sopra il palazzo. E negli angoli, file di volti di Chaak."
+    },
+    "guion_largo": {
+      "hash": "294fa7eb6ac9caa0",
+      "texto": "Ti trovi nel patio del Quadrilatero delle Monache. Mettiti al centro, se puoi, e gira lentamente su te stesso. Vedrai quattro edifici che racchiudono un patio enorme, di quasi cento metri di lato.\n\nFai attenzione prima di tutto a qualcosa che a prima vista non si nota. Nessuno dei quattro edifici è alla stessa altezza. Quello a sud, da dove uscirai, è il più basso. Quello a est e quello a ovest sono nel mezzo. E quello a nord è il più alto di tutti. Si innalza su una piattaforma di circa sette metri, con una scalinata larga trenta metri.\n\nPer i Maya, il nord era legato all’alto, al cielo e agli antenati. Chi saliva a quell’edificio saliva anche di rango. Molti archeologi vedono in questo patio una mappa del mondo fatta di edifici, con ogni lato al suo posto.\n\nOra, il nome. Gli spagnoli che arrivarono nel sedicesimo secolo videro così tante stanze piccole attorno a un patio che pensarono a un convento. Per questo lo chiamarono Las Monjas. È un nome sbagliato, ma è rimasto. Quello che hai davanti era un complesso di governo e di cerimonie, costruito all’epoca del Signore Chaak. Un’iscrizione sulla scalinata dell’Edificio Nord riporta una data dell’anno novecentonove.\n\nGuarda l’Edificio Nord. Misura più di ottanta metri di lunghezza e ha ventidue stanze disposte su due file. Ora alza lo sguardo al fregio. Cerca delle figure che sembrano casette, con muri dritti e un tetto alto e appuntito. Sono le case di palma che ancora si vedono nei villaggi dello Yucatán. Le scolpirono nella pietra, sopra le porte del palazzo.\n\nPerché un palazzo porta case semplici sulla facciata? Un’ipotesi è che ricordasse l’origine: la casa maya di sempre, trasformata in tempio. Un’altra è che ogni porta fosse l’ingresso a una casa sacra. Entrambe le ipotesi possono essere vere allo stesso tempo.\n\nOra guarda gli angoli dell’edificio. Lì ci sono di nuovo i volti di Chaak, sovrapposti l’uno sull’altro, con il naso rivolto verso l’esterno. Ormai sai perché: in questa città, la pioggia era la prima preoccupazione.\n\nAlle estremità dell’Edificio Nord, gli studiosi hanno riconosciuto anche dei volti diversi. Hanno grandi anelli intorno agli occhi. Ricordano Tláloc, il dio della pioggia del Messico centrale. L’INAH propone che intorno all’anno ottocentosettantaquattro siano arrivate a Uxmal persone legate a Chichén Itzá. Queste persone avrebbero portato alcune di quelle immagini. È un tema ancora dibattuto. Quello che è certo è che Uxmal non viveva isolata.\n\nUn ultimo dettaglio. Davanti alla scalinata dell’Edificio Nord ci sono i resti di un piccolo tempio più antico, rimasto da un lato quando fu costruito il palazzo. È un altro indizio che questo patio si sia formato per tappe.\n\nPrima di proseguire, pensa al patio pieno di gente. Musicisti, dignitari con le piume, il signore in cima alla scalinata. Dall’Edificio Nord, chiunque parlasse si vedeva e si sentiva in tutto il patio. Era un palcoscenico del potere.\n\nOra gira a sinistra, verso il lato occidentale del patio. Lì due serpenti di pietra corrono lungo un intero edificio."
+    },
+    "retos_observacion": {
+      "hash": "b9ba17b241b9cb42",
+      "texto": [
+        "Confronta l’altezza dei quattro edifici e ordinali dal più alto al più basso",
+        "Cerca nel fregio dell’Edificio Nord le casette con il tetto di palma",
+        "Cerca alle estremità i volti con anelli intorno agli occhi"
+      ]
+    },
+    "especificaciones": {
+      "hash": "231814aa07f6b610",
+      "texto": {
+        "Complesso": "quattro edifici su una piattaforma artificiale, a diverse altezze",
+        "Edificio Nord": "più di ottanta metri di lunghezza, ventidue stanze su due file",
+        "Piattaforma nord": "circa sette metri di altezza, scalinata di trenta metri",
+        "Data sulla scalinata nord": "novecentonove dopo Cristo"
+      }
+    },
+    "faq_mito": {
+      "hash": "52faca503394ce40",
+      "texto": {
+        "pregunta": "Qui vivevano monache o sacerdotesse?",
+        "respuesta": "No. Il nome lo diedero gli spagnoli. Era un complesso di governo e di cerimonie dell’epoca del Signore Chaak."
+      }
+    }
+  }
+}
