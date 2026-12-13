@@ -20,8 +20,8 @@ enlace: jak dojechać autobusem, bilet, godziny i wskazówki do zwiedzania Teoti
 
 1. Dojedź na **Terminal Central de Autobuses del Norte**, który ma własną stację metra o tej samej nazwie.
 2. W **hali 8** poszukaj kas **Autobuses Teotihuacán** i poproś o bilet do „Pirámides”.
-3. Autobusy odjeżdżają często w ciągu dnia, a podróż trwa około godziny. Kierowca zapowiada przyjazd do piramid i zatrzymuje się w pobliżu jednej z bram.
-4. Kup bilet powrotny albo sprawdź godzinę ostatniego autobusu, zanim wejdziesz na teren.
+3. Autobusy odjeżdżają co 15–30 minut od wczesnego rana, a podróż trwa od 50 minut do godziny. Bilet kosztuje około 55–65 pesos w jedną stronę; potwierdź to w kasie. Autobus zatrzymuje się w pobliżu jednej z bram.
+4. W drodze powrotnej autobus zatrzymuje się przy bramie 1, najbliższej Piramidy Słońca. Ostatnie odjeżdżają około 18:00 lub 18:30: potwierdź godzinę u kierowcy.
 
 ## Inne sposoby dojazdu
 
@@ -32,7 +32,7 @@ enlace: jak dojechać autobusem, bilet, godziny i wskazówki do zwiedzania Teoti
 ## Na miejscu
 
 - **Prawie nie ma cienia.** Weź wodę, kapelusz, krem z filtrem i wygodne buty. Lepiej przyjechać wcześnie.
-- **Nie wchodzi się na Piramidę Słońca ani na inne budowle.** W 2026 roku Piramida Księżyca bywała tymczasowo zamknięta: sprawdź, co jest otwarte w dniu wizyty.
+- **Nie wchodzi się na Piramidę Słońca ani na inne budowle.** W 2026 roku Piramida Księżyca bywała tymczasowo zamknięta; dziś jest otwarta, ale sprawdź, co jest otwarte w dniu wizyty.
 - **Przy wejściu mogą sprawdzić twój plecak.** Weź niewiele rzeczy.
 - **Audioprzewodnik.** Przejdź strefę przystanek po przystanku z {{guia:TEOTIHUACAN}}. W drodze możesz posłuchać darmowego audio „W drodze do Teotihuacán” na stronie głównej Xolotli.
 

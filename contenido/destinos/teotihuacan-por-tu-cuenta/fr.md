@@ -20,8 +20,8 @@ enlace: comment y aller en autocar, entrée, horaires et conseils pour visiter T
 
 1. Rendez-vous à la **Terminal Central de Autobuses del Norte**, qui a sa propre station de métro du même nom.
 2. Dans la **salle 8**, cherchez les guichets d’**Autobuses Teotihuacán** et demandez un billet pour « Pirámides ».
-3. Les autocars partent souvent dans la journée et le trajet dure environ une heure. Le conducteur annonce l’arrivée aux pyramides et vous dépose près de l’une des portes.
-4. Achetez le billet retour ou confirmez l’horaire du dernier retour avant d’entrer sur le site.
+3. Les autocars partent toutes les 15 à 30 minutes dès le petit matin et le trajet dure de 50 minutes à une heure. Le billet coûte environ 55 à 65 pesos par trajet ; confirmez-le au guichet. L’autocar vous dépose près de l’une des portes.
+4. Pour le retour, l’autocar passe par la porte 1, la plus proche de la pyramide du Soleil. Les derniers partent vers 18 h ou 18 h 30 : confirmez l’horaire avec le conducteur.
 
 ## Autres façons d’y aller
 
@@ -32,7 +32,7 @@ enlace: comment y aller en autocar, entrée, horaires et conseils pour visiter T
 ## Sur le site
 
 - **Il n’y a presque pas d’ombre.** Emportez de l’eau, un chapeau, de la crème solaire et de bonnes chaussures. Mieux vaut arriver tôt.
-- **On ne monte pas sur la pyramide du Soleil ni sur d’autres structures.** En 2026, la pyramide de la Lune a connu des fermetures temporaires : vérifiez ce qui est ouvert le jour de votre visite.
+- **On ne monte pas sur la pyramide du Soleil ni sur d’autres structures.** En 2026, la pyramide de la Lune a connu des fermetures temporaires ; elle est ouverte aujourd’hui, mais vérifiez ce qui est ouvert le jour de votre visite.
 - **Votre sac peut être contrôlé** à l’entrée. Emportez peu de choses.
 - **Audioguide.** Parcourez le site étape par étape avec {{guia:TEOTIHUACAN}}. Pendant le trajet, vous pouvez écouter l’audio gratuit « En route vers Teotihuacán », sur la page d’accueil de Xolotli.
 

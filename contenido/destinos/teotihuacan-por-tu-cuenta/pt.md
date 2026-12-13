@@ -20,8 +20,8 @@ enlace: como chegar de ônibus, ingresso, horário e dicas para conhecer Teotihu
 
 1. Vá até o **Terminal Central de Autobuses del Norte**, que tem sua própria estação de metrô com o mesmo nome.
 2. Na **sala 8**, procure as bilheterias da **Autobuses Teotihuacán** e peça um bilhete para “Pirámides”.
-3. Os ônibus saem com frequência durante o dia e a viagem dura cerca de uma hora. O motorista avisa quando você chega às pirâmides e deixa você perto de um dos portões.
-4. Compre a volta ou confirme o horário do último ônibus de retorno antes de entrar na zona.
+3. Os ônibus saem a cada 15 a 30 minutos desde cedo e a viagem dura de 50 minutos a uma hora. O bilhete custa cerca de 55 a 65 pesos por trecho; confirme na bilheteria. O ônibus deixa você perto de um dos portões.
+4. Na volta, o ônibus passa pelo portão 1, o mais próximo da Pirâmide do Sol. Os últimos saem por volta das 18:00 ou 18:30: confirme o horário com o motorista.
 
 ## Outras formas de chegar
 
@@ -32,7 +32,7 @@ enlace: como chegar de ônibus, ingresso, horário e dicas para conhecer Teotihu
 ## Na zona
 
 - **Quase não há sombra.** Leve água, chapéu, protetor solar e sapatos confortáveis. É melhor chegar cedo.
-- **Não se sobe na Pirâmide do Sol nem em outras estruturas.** Em 2026 a Pirâmide da Lua teve fechamentos temporários: confirme o que está aberto no dia da visita.
+- **Não se sobe na Pirâmide do Sol nem em outras estruturas.** Em 2026 a Pirâmide da Lua teve fechamentos temporários; hoje está aberta, mas confirme o que está aberto no dia da visita.
 - **Podem revistar sua mochila** na entrada. Leve pouca coisa.
 - **Audioguia.** Percorra a zona parada por parada com {{guia:TEOTIHUACAN}}. No caminho você pode ouvir o áudio gratuito “A caminho de Teotihuacán”, na página inicial do Xolotli.
 

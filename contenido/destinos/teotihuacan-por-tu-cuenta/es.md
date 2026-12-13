@@ -20,8 +20,8 @@ enlace: cómo llegar en autobús, entrada, horario y consejos para recorrer Teot
 
 1. Llega a la **Terminal Central de Autobuses del Norte**, que tiene su propia estación del Metro con el mismo nombre.
 2. Busca en la **sala 8** las taquillas de **Autobuses Teotihuacán** y pide el boleto a «Pirámides».
-3. Los autobuses salen con frecuencia durante el día y el trayecto dura cerca de una hora. El conductor avisa cuando llegas a las pirámides, y te deja cerca de una de las puertas.
-4. Compra el regreso o confirma el último horario de vuelta antes de entrar a la zona.
+3. Los autobuses salen cada 15 a 30 minutos desde la mañana temprano y el trayecto dura de 50 minutos a una hora. El boleto cuesta alrededor de 55 a 65 pesos por trayecto; confírmalo en la taquilla. El autobús te deja cerca de una de las puertas.
+4. Para volver, el autobús pasa por la puerta 1, la más cercana a la Pirámide del Sol. Los últimos salen hacia las 18:00 o 18:30: confirma el horario con el conductor.
 
 ## Otras formas de llegar
 
@@ -32,7 +32,7 @@ enlace: cómo llegar en autobús, entrada, horario y consejos para recorrer Teot
 ## En la zona
 
 - **Casi no hay sombra.** Lleva agua, sombrero, protector solar y zapatos cómodos. Es mejor llegar temprano.
-- **No se sube a la Pirámide del Sol ni a otras estructuras.** En 2026 la Pirámide de la Luna tuvo cierres temporales: confirma qué está abierto el día que vayas.
+- **No se sube a la Pirámide del Sol ni a otras estructuras.** En 2026 la Pirámide de la Luna tuvo cierres temporales; hoy está abierta, pero confirma qué está abierto el día que vayas.
 - **Pueden revisar tu mochila** en la entrada. Lleva poco.
 - **Audioguía.** Recorre la zona parada por parada con {{guia:TEOTIHUACAN}}. En el trayecto puedes escuchar el audio gratuito «De camino a Teotihuacán», en la portada de Xolotli.
 

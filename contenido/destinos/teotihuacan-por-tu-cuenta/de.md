@@ -20,8 +20,8 @@ enlace: wie Sie mit dem Bus hinkommen, Eintritt, Öffnungszeiten und Tipps für 
 
 1. Fahren Sie zum **Terminal Central de Autobuses del Norte**, der eine eigene Metrostation gleichen Namens hat.
 2. Suchen Sie in **Halle 8** die Schalter von **Autobuses Teotihuacán** und verlangen Sie ein Ticket nach „Pirámides“.
-3. Die Busse fahren tagsüber häufig, und die Fahrt dauert etwa eine Stunde. Der Fahrer sagt an, wenn Sie bei den Pyramiden sind, und setzt Sie in der Nähe eines Eingangs ab.
-4. Kaufen Sie das Rückticket oder klären Sie die letzte Rückfahrt, bevor Sie das Gelände betreten.
+3. Die Busse fahren ab dem frühen Morgen alle 15 bis 30 Minuten, und die Fahrt dauert 50 Minuten bis eine Stunde. Ein Ticket kostet etwa 55 bis 65 Pesos pro Fahrt; bestätigen Sie es am Schalter. Der Bus setzt Sie in der Nähe eines Eingangs ab.
+4. Für die Rückfahrt hält der Bus an Eingang 1, der der Sonnenpyramide am nächsten liegt. Die letzten fahren gegen 18:00 oder 18:30 Uhr: Bestätigen Sie die Zeit beim Fahrer.
 
 ## Andere Anreisemöglichkeiten
 
@@ -32,7 +32,7 @@ enlace: wie Sie mit dem Bus hinkommen, Eintritt, Öffnungszeiten und Tipps für 
 ## Auf dem Gelände
 
 - **Es gibt fast keinen Schatten.** Nehmen Sie Wasser, Hut, Sonnenschutz und bequeme Schuhe mit. Am besten kommen Sie früh.
-- **Die Sonnenpyramide und andere Bauwerke dürfen nicht bestiegen werden.** 2026 war die Mondpyramide zeitweise geschlossen: Prüfen Sie, was an Ihrem Besuchstag geöffnet ist.
+- **Die Sonnenpyramide und andere Bauwerke dürfen nicht bestiegen werden.** 2026 war die Mondpyramide zeitweise geschlossen; heute ist sie geöffnet, doch prüfen Sie, was an Ihrem Besuchstag geöffnet ist.
 - **Am Eingang kann Ihr Rucksack kontrolliert werden.** Nehmen Sie wenig mit.
 - **Audioguide.** Erkunden Sie die Stätte Station für Station mit {{guia:TEOTIHUACAN}}. Unterwegs können Sie das kostenlose Audio „Auf dem Weg nach Teotihuacán“ auf der Xolotli-Startseite hören.
 

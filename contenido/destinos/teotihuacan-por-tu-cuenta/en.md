@@ -20,8 +20,8 @@ enlace: how to get there by bus, admission, hours and tips for visiting Teotihua
 
 1. Go to the **Terminal Central de Autobuses del Norte**, which has its own Metro station of the same name.
 2. In **hall 8**, look for the **Autobuses Teotihuacán** ticket windows and ask for a ticket to "Pirámides".
-3. Buses leave frequently during the day and the trip takes about an hour. The driver tells you when you reach the pyramids, and drops you near one of the gates.
-4. Buy the return ticket or confirm the last bus back before you go into the site.
+3. Buses leave every 15 to 30 minutes from early morning and the trip takes 50 minutes to an hour. A ticket costs about 55 to 65 pesos each way; confirm it at the window. The bus drops you near one of the gates.
+4. For the return, the bus stops at gate 1, the closest to the Pyramid of the Sun. The last ones leave around 18:00 or 18:30: confirm the time with the driver.
 
 ## Other ways to get there
 
@@ -32,7 +32,7 @@ enlace: how to get there by bus, admission, hours and tips for visiting Teotihua
 ## At the site
 
 - **There is almost no shade.** Bring water, a hat, sunscreen and comfortable shoes. It is better to arrive early.
-- **You cannot climb the Pyramid of the Sun or other structures.** In 2026 the Pyramid of the Moon had temporary closures: check what is open on the day you go.
+- **You cannot climb the Pyramid of the Sun or other structures.** In 2026 the Pyramid of the Moon had temporary closures; it is open today, but check what is open on the day you go.
 - **They may check your bag** at the entrance. Carry little.
 - **Audio guide.** Walk the site stop by stop with {{guia:TEOTIHUACAN}}. On the way you can listen to the free audio "On the way to Teotihuacán" on the Xolotli home page.
 

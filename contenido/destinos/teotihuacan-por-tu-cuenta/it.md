@@ -20,8 +20,8 @@ enlace: come arrivare in autobus, biglietto, orari e consigli per visitare Teoti
 
 1. Vai al **Terminal Central de Autobuses del Norte**, che ha una propria stazione della metro con lo stesso nome.
 2. Nella **sala 8** cerca le biglietterie di **Autobuses Teotihuacán** e chiedi un biglietto per «Pirámides».
-3. Gli autobus partono spesso durante il giorno e il viaggio dura circa un’ora. L’autista avvisa quando arrivi alle piramidi e ti lascia vicino a una delle porte.
-4. Compra il ritorno o conferma l’orario dell’ultimo autobus prima di entrare nell’area.
+3. Gli autobus partono ogni 15-30 minuti fin dal mattino presto e il viaggio dura da 50 minuti a un’ora. Il biglietto costa circa 55-65 pesos a tratta; confermalo allo sportello. L’autobus ti lascia vicino a una delle porte.
+4. Per il ritorno, l’autobus passa dalla porta 1, la più vicina alla Piramide del Sole. Gli ultimi partono verso le 18:00 o le 18:30: conferma l’orario con l’autista.
 
 ## Altri modi per arrivare
 
@@ -32,7 +32,7 @@ enlace: come arrivare in autobus, biglietto, orari e consigli per visitare Teoti
 ## Nell’area archeologica
 
 - **Quasi non c’è ombra.** Porta acqua, cappello, crema solare e scarpe comode. È meglio arrivare presto.
-- **Non si sale sulla Piramide del Sole né su altre strutture.** Nel 2026 la Piramide della Luna ha avuto chiusure temporanee: controlla cosa è aperto il giorno della visita.
+- **Non si sale sulla Piramide del Sole né su altre strutture.** Nel 2026 la Piramide della Luna ha avuto chiusure temporanee; oggi è aperta, ma controlla cosa è aperto il giorno della visita.
 - **Possono controllare lo zaino** all’ingresso. Porta poco.
 - **Audioguida.** Percorri l’area tappa per tappa con {{guia:TEOTIHUACAN}}. Lungo il tragitto puoi ascoltare l’audio gratuito «Verso Teotihuacán», nella pagina iniziale di Xolotli.
 
