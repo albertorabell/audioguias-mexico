@@ -1,0 +1,53 @@
+{
+  "id": "chc_04_plaza_b",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c1ff3f066cc97a4c",
+      "texto": "A Praça B: os montículos que esperam"
+    },
+    "frase_gancho": {
+      "hash": "ba42085e22f449b9",
+      "texto": "Você está em uma praça cercada de edifícios que continuam adormecidos sob a terra."
+    },
+    "puente_narrativo": {
+      "hash": "dc207617383bc9fe",
+      "texto": "Siga a trilha. Os bairros da cidade estão mais adiante."
+    },
+    "guion_corto": {
+      "hash": "0a3372b23dbb9dff",
+      "texto": "Por que uma praça tão desimpedida está cercada por elevações cobertas de árvores? Essas elevações são edifícios que emolduravam este espaço e continuam sem ser escavados. Uma praça maia era o palco da cidade: ali o povo se reunia, faziam-se cerimônias e recebiam-se os que chegavam. Esta tem no centro um altar baixo. Imagine esta praça varrida, com o piso branco e cheia de vozes. Conte as elevações que você consegue ver. Hoje a mata cobre quase tudo o que a rodeia. Isso não é descuido. Escavar é irreversível, e deixar alguns edifícios sob a terra é uma maneira de cuidar deles para quem vier depois, com métodos melhores e perguntas melhores."
+    },
+    "guion_largo": {
+      "hash": "be663940ad0afcde",
+      "texto": "Por que uma praça tão desimpedida está cercada por elevações cobertas de árvores? Olhe ao seu redor. Essas elevações não são colinas naturais. São os edifícios que emolduravam este espaço, e continuam sob a terra e a vegetação.\n\nIsto se chama Praça B. É um pátio aberto, rodeado de construções. De um lado você tem a grande pirâmide que acabou de ver. Pelos outros lados há montículos. E no centro há um altar baixo, simples, quase rente ao chão.\n\nUma praça era o palco de uma cidade maia. Ali o povo se reunia para as cerimônias. Ali se recebiam os que chegavam. Ali se anunciavam as notícias e se celebravam as festas. O piso era de estuque branco e liso, e brilhava com o sol.\n\nPense no som. Um espaço aberto, rodeado de muros de pedra, faz ressoar as vozes e os tambores. Uma concha tocada do alto de uma pirâmide seria ouvida em toda a praça.\n\nAgora, as elevações. Para um arqueólogo, uma elevação de forma regular, com pedras alinhadas que despontam da terra, quase sempre é um edifício coberto. Aqui os montículos rodeiam a praça como um anel. Por isso sabemos que este espaço era construído por todos os lados, embora hoje você veja apenas verde.\n\nPor que não são escavados? Porque escavar é irreversível. Ao retirar a terra, muda-se para sempre o contexto do que está embaixo. Os arqueólogos de hoje pensam que o que não se escava se conserva intacto para quem vier depois, com técnicas melhores e perguntas melhores. Além disso, um edifício descoberto precisa de manutenção constante, contra a chuva, o sol e as raízes.\n\nEm outras regiões maias, hoje é possível ver edifícios ocultos sob a mata sem mover uma única pedra, com medições a laser feitas do ar. Isso permite estudar uma cidade inteira sem escavá-la. É outra forma de cuidar.\n\nFique no meio da praça e gire devagar. Meça com o olhar quanto espaço fica livre entre os edifícios. Uma praça assim não é um vazio sobrante. Foi planejada como centro de movimento, com lugares de onde ver e ser visto.\n\nPense também no cuidado diário. Na estação das chuvas, uma esplanada deste tamanho se enche de água e de lama se não estiver bem nivelada. Mantê-la era um trabalho de todos os anos: varrer, reparar o estuque e pintar de novo. Uma cidade era cuidada todos os dias.\n\nPor isso Chacchoben se conserva em duas metades: a que se vê e a que se guarda. O que você percorre é a parte que foi mostrada. A outra continua ali, entre as raízes, com suas escadarias e seus pátios intactos.\n\nConte as elevações que você consegue ver daqui. Cada uma é um edifício que alguém levantou pedra por pedra. E nenhuma saiu do lugar em mais de mil anos."
+    },
+    "retos_observacion": {
+      "hash": "2c832cf3c63f7618",
+      "texto": [
+        "Conte as elevações que você consegue ver ao redor da praça",
+        "Procure o altar baixo no centro",
+        "Observe se alguma pedra desponta das elevações"
+      ]
+    },
+    "especificaciones": {
+      "hash": "fbfcd47e7123c2b9",
+      "texto": {
+        "Espaço": "Praça B",
+        "Edifícios que a rodeiam": "montículos sem escavar",
+        "Elemento central": "altar baixo"
+      }
+    },
+    "faq_mito": {
+      "hash": "9a93a37e8a9e9218",
+      "texto": {
+        "pregunta": "Por que nem todos os edifícios são escavados?",
+        "respuesta": "Mito: Todos os edifícios deveriam ser escavados. Realidade: Escavar é irreversível e um edifício descoberto precisa de manutenção constante; muitos são deixados para o futuro."
+      }
+    }
+  }
+}

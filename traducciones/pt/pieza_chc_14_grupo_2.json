@@ -1,0 +1,53 @@
+{
+  "id": "chc_14_grupo_2",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "51371595967ee263",
+      "texto": "O Grupo Dois: o edifício mais alto, sob as árvores"
+    },
+    "frase_gancho": {
+      "hash": "a69cb5e6b0963b0b",
+      "texto": "O edifício mais alto de Chacchoben não é nenhum dos que você viu."
+    },
+    "puente_narrativo": {
+      "hash": "3a7756956f197cd3",
+      "texto": "Siga a trilha. Falta pouco para terminar o percurso."
+    },
+    "guion_corto": {
+      "hash": "90d95f4f6e737d7e",
+      "texto": "O edifício mais alto de Chacchoben não é nenhum dos que você viu. Ele está em um conjunto chamado Grupo Dois, e continua em grande parte sem ser explorado. Os arqueólogos presumem que teve usos administrativos e de moradia. Talvez da trilha você não o veja, e isso faz parte do ponto: o maior edifício desta cidade continua sob as árvores. Isso quer dizer que o mapa da cidade ainda está incompleto. O que hoje se conta pode mudar com novos estudos. É uma boa razão para voltar. Olhar para uma selva espessa e saber que ela guarda uma grande pirâmide é uma forma de entender quanto ainda resta a aprender."
+    },
+    "guion_largo": {
+      "hash": "8af84a60bbf1d865",
+      "texto": "O edifício mais alto de Chacchoben não é nenhum dos que você viu hoje. Nem o Edifício vinte e quatro, nem o Templo um. Ele está em outro conjunto, chamado Grupo Dois.\n\nSegundo a ficha oficial do Instituto Nacional de Antropologia e História (INAH), esse grupo contém o edifício de maior altura de todo o sítio. Os arqueólogos presumem que ele cumpriu funções administrativas e de moradia. Isso é o que se sabe. O resto é uma pergunta aberta.\n\nTalvez da trilha você não o veja. Olhe a selva que rodeia a plataforma. Pense que, além das árvores, há uma pirâmide enorme, ainda coberta de vegetação, da qual sabemos muito pouco.\n\nComo sabemos, então, que ela existe? Pelo mapa. Nos anos setenta, o arqueólogo Peter Harrison desenhou as primeiras plantas do sítio. Uma planta mostra as elevações, suas formas e sua altura. Quando uma elevação é mais alta e mais regular que as demais, um arqueólogo sabe que há algo grande embaixo, mesmo que ninguém a tenha escavado.\n\nHá outras formas de estudar sem escavar. Percorre-se o terreno e anotam-se os fragmentos de cerâmica que aparecem na superfície. Medem-se as inclinações. Comparam-se as formas com as de outras cidades. Cada dado ajuda a imaginar o que há embaixo, sem tocar em nada.\n\nPor que esperar? Uma regra da arqueologia moderna diz que não se deve abrir o que não se pode cuidar. Um edifício escavado precisa de limpeza, consolidação e vigilância para sempre. Enquanto o Instituto cuida dos conjuntos que já são mostrados ao público, o Grupo Dois continua onde estava. Está sob a mata, protegido pelas mesmas raízes que o cobrem.\n\nIsso pode mudar. A cada poucos anos surgem novos projetos, novos orçamentos e novas técnicas. Dentro de uma geração, talvez se mostre mais de Chacchoben. Talvez se descubra que o Grupo Dois teve uma função que hoje nem imaginamos.\n\nPense no que acontece quando se escava. Retiram-se a terra e as raízes, desenha-se cada pedra, anota-se cada fragmento e decide-se o que reforçar. Depois é preciso cuidar do edifício todos os anos, porque a chuva e a vegetação sempre voltam.\n\nUm conjunto extenso como este exige muito pessoal e muito dinheiro. Não é raro que uma parte fique em pausa durante décadas. Essa pausa não é um esquecimento. É uma maneira de dizer que o que importa não se esgota com o que já se vê.\n\nEnquanto isso, fica uma pergunta que qualquer pessoa pode se fazer. Se o edifício mais alto da cidade não está no centro cerimonial, onde ficava o verdadeiro centro da vida de Chacchoben? Talvez não haja uma única resposta.\n\nSe o percurso permitir, faça uma pausa aqui e escute a selva.\n\nAntes de seguir, volte a olhar as árvores. Há algo belo em saber que uma selva espessa pode guardar uma grande pirâmide, e que ainda nos restam coisas a aprender."
+    },
+    "retos_observacion": {
+      "hash": "217ee0ba373729c6",
+      "texto": [
+        "Olhe a selva dos lados da plataforma e procure uma elevação muito alta entre as árvores",
+        "Repare na silhueta do horizonte: alguma forma regular se destaca?"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f672e22caa3fcbe6",
+      "texto": {
+        "Conjunto": "Grupo II",
+        "Contém": "o edifício mais alto do sítio",
+        "Estado": "pouco explorado",
+        "Uso presumido": "administrativo e residencial"
+      }
+    },
+    "faq_mito": {
+      "hash": "5bdf59bb38dc1475",
+      "texto": {
+        "pregunta": "É possível visitar o Grupo Dois?",
+        "respuesta": "O INAH o descreve como um conjunto pouco explorado; confirme no local se o percurso chega até ele."
+      }
+    }
+  }
+}

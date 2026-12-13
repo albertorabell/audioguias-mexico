@@ -1,0 +1,54 @@
+{
+  "id": "chc_01_maiz_colorado",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1f8e18673d95d24b",
+      "texto": "O lugar do milho vermelho"
+    },
+    "frase_gancho": {
+      "hash": "ab53551268d80417",
+      "texto": "Ninguém sabe como se chamava esta cidade, e as pedras que poderiam dizê-lo foram apagadas."
+    },
+    "puente_narrativo": {
+      "hash": "e33a6f1b9d61f4bc",
+      "texto": "Siga a trilha. Entre as árvores, a cidade começa a surgir."
+    },
+    "guion_corto": {
+      "hash": "ced9545eadee3af3",
+      "texto": "Ninguém sabe como se chamava esta cidade. As estelas com hieróglifos que foram encontradas aqui estão tão erodidas que não é possível lê-las. Por isso o nome atual é moderno: Chacchoben, que em maia quer dizer lugar do milho vermelho, o nome do ejido onde fica o sítio. O que conhecemos é a sua longa história. As primeiras aldeias apareceram junto às lagoas há mais de dois mil anos. Por volta do ano duzentos e cinquenta da nossa era, a cidade cresceu e foi traçado o núcleo que você percorre hoje. Por volta do ano setecentos, parou-se de construir. E cinco séculos depois, as pessoas voltaram. Uma cidade sem nome, com duas vidas."
+    },
+    "guion_largo": {
+      "hash": "6654f3c8a1039615",
+      "texto": "Ninguém sabe como se chamava esta cidade. Quem viveu aqui tinha um nome para ela, mas esse nome não chegou até nós.\n\nNormalmente, o nome de uma cidade maia aparece escrito. Os governantes mandavam entalhar estelas com datas, nomes e façanhas. Aqui também houve estelas com hieróglifos. Mas as que foram encontradas estão tão desgastadas que já não se pode ler o que diziam. A umidade, a chuva e os séculos apagaram a voz desta cidade.\n\nPortanto, o nome que usamos é moderno. Quando o arqueólogo Peter Harrison registrou o sítio, em mil novecentos e setenta e dois, deu-lhe o nome do ejido onde ele se encontra. Chacchoben quer dizer lugar do milho vermelho. Não sabemos se esse nome tem alguma relação com o que se cultivava aqui há séculos. É apenas o nome que ficou.\n\nO que sabemos é bastante. As pesquisas sistemáticas do Instituto Nacional de Antropologia e História (INAH) começaram em mil novecentos e noventa e quatro. Desde então, a cidade vem saindo da selva. Com elas, os arqueólogos puderam organizar a sua história em cinco momentos.\n\nO primeiro acontece entre os séculos três e dois antes da nossa era. Eram aldeias pequenas, junto às lagoas de água doce. Ainda não havia pirâmides. Havia gente que plantava, pescava e se reunia em torno da água.\n\nO segundo chega por volta do ano duzentos e cinquenta da nossa era. É o grande salto. Alguém decidiu traçar uma cidade com praças e edifícios públicos, e boa parte do que você vê nasceu nessa época.\n\nO terceiro é um longo período de crescimento, de uns quinhentos anos. A cidade tornou-se grande e abriu-se a ideias de regiões vizinhas. Mais adiante você vai ver como isso aparece na pedra.\n\nO quarto é o silêncio. Por volta do ano setecentos, a atividade construtiva maior diminuiu. O Instituto adverte que o retrocesso talvez não tenha sido total em toda a região, mas a cidade deixou de crescer e quase se esvaziou.\n\nO quinto é o regresso. Entre os anos mil e duzentos e mil quatrocentos e cinquenta, outras comunidades voltaram aos templos antigos e os usaram para o culto. Os incensários que deixaram contam essa segunda vida.\n\nEssa lista de cinco momentos não sai de um texto antigo. Sai de camadas de construção, de restos de cerâmica e dos incensários deixados pelos últimos visitantes. É uma história reconstruída com o que restou no solo e nos muros.\n\nPense no que isso significa. Esta cidade acumulou cerca de dezessete séculos de história, com longas pausas. E de todo esse tempo, o que melhor se conserva não são os textos, e sim a arquitetura.\n\nUm nome perdido não quer dizer uma cidade esquecida. Quer dizer que é preciso lê-la de outra maneira: na forma das escadarias, na ordem das praças, no que mudou de uma época para outra. É isso que vamos fazer."
+    },
+    "retos_observacion": {
+      "hash": "8fb7e3754f41c882",
+      "texto": [
+        "Procure ao longo do percurso alguma pedra entalhada muito desgastada",
+        "Repare se você vê edifícios com duas épocas distintas de construção"
+      ]
+    },
+    "especificaciones": {
+      "hash": "0db677035110b2d3",
+      "texto": {
+        "Nome atual": "Chacchoben, «lugar do milho vermelho»",
+        "Nome antigo": "desconhecido",
+        "Registro": "Peter Harrison, 1972",
+        "Pesquisa sistemática do INAH": "desde 1994",
+        "Ocupação": "Pré-clássico Tardio a Pós-clássico Tardio"
+      }
+    },
+    "faq_mito": {
+      "hash": "34dd8eb70f7024ce",
+      "texto": {
+        "pregunta": "Chacchoben é o nome antigo desta cidade?",
+        "respuesta": "Não. É um nome moderno; como não há inscrições legíveis, o nome original é desconhecido."
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "chc_00_vistazo",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "43e99ed19c223b2d",
+      "texto": "Chacchoben num relance"
+    },
+    "frase_gancho": {
+      "hash": "d92be7c50622a6aa",
+      "texto": "Uma enorme cidade maia, quase toda sob as árvores, e uma trilha para percorrer o seu coração."
+    },
+    "puente_narrativo": {
+      "hash": "ebec3620c7aa4ec1",
+      "texto": "Quando estiver pronto, siga a trilha. A cidade começa por uma pergunta: como ela se chamava."
+    },
+    "guion_corto": {
+      "hash": "8e8243ee5e561797",
+      "texto": "Você está prestes a entrar na maior cidade maia da Região dos Lagos, no sul de Quintana Roo. O curioso é que quase toda ela continua sob a selva. A trilha percorre apenas o seu coração: umas setenta hectares com praças, templos e casas. Você vai passar de uma pirâmide de estilo Petén a uma praça cercada por montículos. Dali, subirá a uma grande plataforma com os templos principais. Quase todo o caminho passa entre árvores, mas a umidade se faz sentir, então leve água. Esta cidade teve duas vidas: uma antes do ano setecentos e outra, bem diferente, quinhentos anos depois. Quando estiver pronto, vá para a próxima parada."
+    },
+    "guion_largo": {
+      "hash": "227f18bf1d98ab25",
+      "texto": "Você está prestes a entrar na maior cidade maia que se conhece na Região dos Lagos. E o mais surpreendente é que quase toda ela continua escondida sob a selva.\n\nAntes de dar o primeiro passo, vou deixar um mapa na sua cabeça. Estamos no sul de Quintana Roo, numa região de lagoas de água doce. Nesta península quase não há rios, então essas lagoas tinham enorme importância. A água foi uma das razões pelas quais aqui nasceu uma cidade.\n\nO que você vai percorrer é o coração dessa cidade: umas setenta hectares de praças, templos e casas. Mas os arqueólogos sabem que há muito mais. Muitas das colinas cobertas de árvores que você verá ao lado do caminho são edifícios que não foram escavados. E o edifício mais alto de todo o assentamento está em outro conjunto, chamado Grupo Dois, do qual falarei mais adiante.\n\nA trilha faz uma volta ampla e vai do público ao sagrado. Primeiro você encontra uma grande pirâmide escalonada e uma praça cercada por montículos. Depois passa por umas plataformas baixas onde viviam os que governavam. Em seguida chega a uma grande praça cívica. E, ao fundo, uma enorme plataforma de três corpos sustenta os templos principais. Essa é a parte mais alta do percurso.\n\nUm dado fundamental: esta cidade teve duas vidas. A primeira começou há mais de dois mil anos, com pequenas aldeias junto às lagoas. Chegou ao seu melhor momento no período Clássico. Por volta do ano setecentos, deixou-se de construir e a cidade ficou quase completamente vazia. Cinco séculos depois, entre os anos mil e duzentos e mil quatrocentos e cinquenta, as pessoas voltaram. Não reconstruíram a cidade. Voltaram aos templos antigos para queimar incenso e prestar-lhes culto. Você vai ver vestígios das duas épocas, às vezes uma sobre a outra.\n\nSobre a arquitetura. Os edifícios mais antigos seguem a tradição do Petén, a região da Guatemala onde fica Tikal. Com os séculos, misturaram-se traços de outras duas tradições, Río Bec e Chenes, que floresceram mais a oeste, rumo ao centro da península. Por isso os arqueólogos falam de Chacchoben como uma cidade de encruzilhada. Não espere fachadas cobertas de figuras. Aqui as linhas são simples, e a beleza está nas proporções, nas escadarias e na maneira como o espaço se organiza.\n\nUm detalhe que talvez surpreenda você: não sabemos como se chamava esta cidade. Na próxima parada eu conto por quê.\n\nAlgumas dicas simples. O caminho passa quase todo entre árvores, então há sombra, mas a umidade se faz sentir. Beba água antes de começar e leve-a com você. Caminhe com calma: a pressa não ajuda a entender um lugar como este.\n\nSobre o tempo. Se você tem só quarenta e cinco minutos, escolha a rota Chacchoben em quarenta e cinco minutos. Se tem pouco mais de uma hora, a rota O essencial de Chacchoben leva você ao melhor. E se não quer perder nada, faça o percurso completo.\n\nUma última dica. Esta cidade se entende melhor se você imaginar o que falta. As pirâmides eram cobertas de estuque e pintadas. As praças tinham pisos brancos. A selva estava limpa. Hoje é o contrário, e quem manda é a selva. Isso também faz parte da história.\n\nQuando estiver pronto, vá para a próxima parada. Começamos pelo nome perdido desta cidade."
+    },
+    "retos_observacion": {
+      "hash": "e870c20c7983687c",
+      "texto": [
+        "Enquanto caminha, procure colinas arredondadas cobertas de árvores",
+        "Conte quantas vezes você vê pedra calcária clara surgindo do chão"
+      ]
+    },
+    "especificaciones": {
+      "hash": "4ccdfd50a655191a",
+      "texto": {
+        "Região": "Região dos Lagos, sul de Quintana Roo",
+        "Núcleo escavado": "cerca de 70 hectares",
+        "Ocupação": "de cerca de 300 a.C. até 1450 d.C., com uma longa pausa",
+        "Estilos": "Petén, com traços de Río Bec e Chenes"
+      }
+    },
+    "faq_mito": {
+      "hash": "c78684151f83e0ef",
+      "texto": {
+        "pregunta": "Vamos ver a cidade inteira?",
+        "respuesta": "Não. A trilha percorre o núcleo escavado; a maior parte da cidade continua coberta pela selva."
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "chc_10_monumento_gemelos",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "0ee40fe2cf705eca",
+      "texto": "O Monumento um e os dois edifícios da passagem"
+    },
+    "frase_gancho": {
+      "hash": "c5674d9d25dcb5d3",
+      "texto": "Uma pedra que marcava o calendário e dois edifícios que decidiam quem podia passar."
+    },
+    "puente_narrativo": {
+      "hash": "f6237b403958f7e6",
+      "texto": "Siga em direção ao centro da plataforma. Ali se ergue o edifício principal."
+    },
+    "guion_corto": {
+      "hash": "82293911695bb3fb",
+      "texto": "Você acabou de cruzar um umbral. Em uma das escadarias desta plataforma há um monumento que os arqueólogos chamam de Monumento um. Parece ter servido para marcar datas do calendário, sobretudo equinócios e solstícios, e com elas o início dos períodos agrícolas. No alto, dois pequenos edifícios arrematam a escadaria. Sua função era restringir a passagem para o Templo dois e para o espaço sagrado da plataforma. Para chegar até lá é preciso subir, e essa altura também conta. Do alto de uma plataforma se vê melhor o céu. Aqui, o céu e o poder se tocavam. Uma pedra que conta o ano. Dois edifícios que decidem quem entra."
+    },
+    "guion_largo": {
+      "hash": "6d58073f8e885bba",
+      "texto": "Há uma história muito contada nesta plataforma: um buraco em uma pedra, por onde o sol do solstício desenha um raio de luz sobre a praça. É uma boa história. Mas o que está documentado é ainda mais interessante.\n\nVocê está na borda superior da escadaria do Grande Embasamento. Acabou de cruzar um umbral. Olhe primeiro para trás: lá embaixo fica a Grande Praça. E agora repare nos lados da passagem.\n\nEm uma das escadarias do Grande Embasamento ficou um monumento que os arqueólogos chamam de Monumento um. Segundo a ficha do Instituto Nacional de Antropologia e História (INAH), parece ter servido como marcador de datas do calendário. Eram sobretudo equinócios e solstícios. Acredita-se que assinalava o início dos períodos agrícolas.\n\nPor que essas datas importavam? Os equinócios e os solstícios são os momentos em que o Sol marca os extremos e o ponto médio do ano. Para uma sociedade que vivia do milho, saber em que ponto do ano estava era saber quando limpar o terreno. Também quando esperar as chuvas e quando semear. Um calendário bem medido era comida na mesa.\n\nAgora, os dois pequenos edifícios que arrematam a escadaria. Eram construções simples. Mas sua posição dizia tudo: ficavam bem na cabeceira da escada, de cada lado da passagem. Sua função, segundo o INAH, era restringir o acesso ao Templo dois e ao espaço sagrado da plataforma.\n\nIsso é arquitetura do poder. Não é preciso um muro nem uma porta. Bastam dois edifícios que estreitam o caminho e obrigam a passar aos poucos. É provável que, de baixo, a multidão visse apenas a fumaça e as silhuetas, e que, no alto, somente alguns poucos se aproximassem dos altares.\n\nVoltemos à história do buraco. Algumas fontes contam que um dos pilares do topo tem uma perfuração por onde entrava o sol poente do solstício de inverno. Esse raio iluminava um ponto da Grande Praça. É uma imagem muito atraente. Mas as fichas oficiais não a mencionam. Enquanto não houver um estudo que a confirme, convém contá-la como o que é: uma história que circula entre os visitantes.\n\nRepare também no lugar onde você está. Um marcador do calendário precisa de um ponto de onde olhar e de um horizonte desimpedido. Uma plataforma alta ajudava a ver longe. Os especialistas maias no calendário podiam acompanhar o percurso do Sol de um solstício a outro. Isso é uma explicação geral sobre como trabalhavam os maias. Não sabemos com exatidão como este monumento em particular era usado.\n\nFique com o que é seguro. Aqui o céu e o poder se tocavam. Uma pedra que conta o ano. Dois edifícios que decidem quem entra. Mais adiante, o [Templo dois](chc_13_templo_2) conta o que havia do outro lado da passagem."
+    },
+    "retos_observacion": {
+      "hash": "26bbbd611c797a52",
+      "texto": [
+        "Procure uma pedra embutida em uma escadaria",
+        "Repare nos dois pequenos edifícios que estreitam a passagem",
+        "Olhe para trás e compare a altura com a da Grande Praça"
+      ]
+    },
+    "especificaciones": {
+      "hash": "bf2bbf43444c7647",
+      "texto": {
+        "Elementos": "Monumento 1, marcador calendárico, e dois pequenos edifícios que restringiam o acesso",
+        "Fechas asociadas": "equinócios e solstícios"
+      }
+    },
+    "faq_mito": {
+      "hash": "f150139f6ba47aa2",
+      "texto": {
+        "pregunta": "Mito: “Um dos pilares tem um buraco que projeta o sol do solstício sobre a Grande Praça.”",
+        "respuesta": "Realidade: a ficha do INAH não menciona isso; o que ela documenta é o Monumento um como marcador de equinócios e solstícios e os dois edifícios que restringiam a passagem."
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "chc_05_caminata_vias",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d5d9b9fa2f4c3933",
+      "texto": "Caminhada: rumo ao bairro da elite"
+    },
+    "frase_gancho": {
+      "hash": "2c30ac607d81aca5",
+      "texto": "Você deixa as praças públicas e se aproxima das casas de quem mandava."
+    },
+    "puente_narrativo": {
+      "hash": "67e43b94eeeb3f66",
+      "texto": "Você chegou às plataformas baixas. Faça a próxima parada."
+    },
+    "guion_corto": {
+      "hash": "b9aaf80ed91ab153",
+      "texto": "Esta é uma caminhada. Não é preciso parar. Siga a trilha e deixe para trás os espaços públicos. Você vai em direção ao bairro onde viviam aqueles que governavam Chacchoben. Uma cidade maia era uma sociedade em camadas: governantes e linhagens dirigentes, artesãos e construtores, e as famílias que cultivavam a milpa. Todos dependiam das mesmas lagoas, das mesmas chuvas e dos mesmos deuses. Nem todos tinham a mesma casa nem as mesmas tarefas. Essa diferença se reflete na arquitetura, e você vai vê-la logo adiante. Caminhe com calma. Quando vir plataformas baixas e alongadas, uma ao lado da outra, faça a próxima parada."
+    },
+    "guion_largo": {
+      "hash": "40fae28865f56e6e",
+      "texto": "Esta é uma caminhada. Não é preciso parar. Siga a trilha e deixe que o áudio acompanhe você.\n\nVocê acaba de deixar um espaço público: uma praça onde a cidade se reunia. Agora você se aproxima de um lugar mais íntimo. É o bairro onde viviam aqueles que governavam.\n\nUma cidade maia não era um bloco. Era uma sociedade em camadas. No alto estavam as linhagens dirigentes, que mandavam e conduziam os rituais. Com elas trabalhavam escribas, artesãos, construtores e especialistas. E embaixo, sustentando tudo, as famílias que cultivavam milho, feijão e abóbora na milpa, e pescavam nas lagoas.\n\nEm Chacchoben, essas camadas compartilhavam o mesmo entorno. A Região dos Lagos oferecia água doce o ano inteiro, algo valioso em uma península sem rios. As chuvas marcavam quando plantar. E os templos marcavam quando rezar. A vida dos governantes e a dos camponeses dependia das mesmas coisas.\n\nHá uma diferença que se nota na pedra. Os templos eram construídos para durar séculos. As casas, em contrapartida, eram erguidas para se viver nelas. Por isso, dos templos resta muito, e das casas restam apenas as bases. Isso não significa que as casas importassem menos. Significa que foram feitas com materiais que o tempo não perdoa.\n\nPense em quem caminhava por esta mesma trilha há muitos séculos. Alguém que levava água, alguém que levava cargas, alguém que voltava da milpa. E também, de vez em quando, alguém que ia a caminho do centro da cidade, para uma cerimônia.\n\nEnquanto avança, repare em como a paisagem muda. Os espaços se tornam mais fechados e mais domésticos. Os edifícios ficam mais baixos. Você está entrando em um lugar pensado para morar.\n\nSiga no seu ritmo. Quando vir plataformas baixas e alongadas, uma ao lado da outra, faça a próxima parada."
+    },
+    "retos_observacion": {
+      "hash": "38169faceda256f2",
+      "texto": [
+        "Repare como a altura dos edifícios muda à medida que você avança",
+        "Procure as plataformas baixas e alongadas que anunciam o bairro"
+      ]
+    },
+    "especificaciones": {
+      "hash": "484a5e1982a38787",
+      "texto": {
+        "Tipo": "caminhada, sem parada fixa",
+        "Destino": "conjunto Las Vías"
+      }
+    },
+    "faq_mito": {
+      "hash": "c9bfe20a20fb53e0",
+      "texto": {
+        "pregunta": "Mito: todos na cidade viviam do mesmo jeito?",
+        "respuesta": "Realidade: não. Havia governantes, especialistas e camponeses, com casas e tarefas diferentes, embora compartilhassem o mesmo entorno e as mesmas crenças."
+      }
+    }
+  }
+}

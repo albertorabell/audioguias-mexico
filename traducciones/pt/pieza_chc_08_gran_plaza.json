@@ -1,0 +1,57 @@
+{
+  "id": "chc_08_gran_plaza",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "0c059eadf52ace68",
+      "texto": "A Grande Praça e as estelas sem voz"
+    },
+    "frase_gancho": {
+      "hash": "98e533e8d78bd0b3",
+      "texto": "Uma praça feita para ver e ser visto, e umas estelas que já não podem falar."
+    },
+    "puente_narrativo": {
+      "hash": "ee0528500adf1cdb",
+      "texto": "À sua frente está a escadaria. Quando estiver pronto, suba em direção aos templos."
+    },
+    "guion_corto": {
+      "hash": "1c0da18fb0cbd9d1",
+      "texto": "Você está na Grande Praça, o espaço cívico de Chacchoben. É uma esplanada aberta, estendida ao pé da grande plataforma. Aqui a cidade se reunia enquanto, no alto, eram celebrados atos religiosos e públicos. Imagine esta esplanada cheia de gente, com o olhar voltado para cima. A praça é a plateia e a plataforma é o palco. Olhe ao fundo: a escadaria sobe até os templos principais. Nesta cidade também houve estelas, essas pedras onde os governantes registravam datas e nomes. As que foram encontradas têm hieróglifos, mas estão tão erodidas que já não podem ser lidas. Por isso conhecemos Chacchoben sobretudo por seus edifícios, e quase nada por suas palavras."
+    },
+    "guion_largo": {
+      "hash": "a24b15814039ee72",
+      "texto": "Imagine que esta praça está cheia. Muita gente, de pé, olhando para cima. Diante dela há uma grande escadaria e, no final, os templos.\n\nVocê está na Grande Praça, o espaço cívico de Chacchoben. É uma esplanada aberta, estendida ao pé da grande plataforma. Se olhar para o fundo, verá a escadaria que sobe até os templos principais.\n\nO Grande Basamento foi, segundo o Instituto Nacional de Antropologia e História (INAH), o principal cenário dos atos religiosos e públicos da cidade. Isso explica a arquitetura. A praça é a plateia. A plataforma é o palco. Quem subia nela ficava acima de todos.\n\nDe baixo, as pessoas acompanhariam a cerimônia com os olhos. Veriam as silhuetas de quem oficiava, a fumaça do incenso e as cores dos edifícios. De cima, os oficiantes veriam toda a cidade reunida. Era uma maneira de ordenar quem olha e quem é olhado.\n\nAgora, as estelas. Uma estela é uma pedra alta e plana, erguida como uma página vertical. Os governantes maias mandavam entalhar nelas seus nomes, suas datas e seus triunfos. Era sua maneira de deixar escrito: aqui estive, isto eu fiz. Eram colocadas nas praças, à vista de todos.\n\nEm Chacchoben também houve estelas. Foram encontrados fragmentos com hieróglifos, mas estão muito erodidos. O calcário é uma pedra macia, a chuva é constante e se passaram muitos séculos. De seus textos resta pouco mais que uma sombra.\n\nPense no que se perdeu. Com uma estela legível saberíamos como se chamava a cidade. Saberíamos quem a governou. Saberíamos com que cidades ela se aliou ou com quais se enfrentou. Na falta dessa voz, os arqueólogos precisam chegar às mesmas perguntas por outro caminho: as escadarias, a cerâmica, a ordem das praças.\n\nIsso muda a forma de contar uma cidade. Em Chacchoben não há um rei com nome a quem seguir. Há um lugar que fala com pedras, e essas pedras dizem coisas diferentes em cada época.\n\nDedique um momento a medir esta praça com seus passos. Uma esplanada deste tamanho exigiu muitas mãos para ser nivelada e mantida. As chuvas da região arrastam terra, e o estuque de um piso se desgasta. De tempos em tempos era preciso renová-lo. Isso quer dizer que a praça não foi feita uma única vez. Foi cuidada durante séculos, assim como os templos.\n\nQuem a varria e a reparava também fazia parte da vida da cidade, embora ninguém se lembre de seus nomes. Talvez a cena que melhor a descreva não seja a de uma grande festa. É a de uma manhã tranquila, com a praça vazia e limpa, esperando a gente.\n\nPor isso importa tanto o que vem mais acima. Há uma pedra que marcava o calendário, há edifícios que controlavam a passagem e há templos maiores. É a parte da cidade onde ainda se ouve mais clara a sua voz."
+    },
+    "retos_observacion": {
+      "hash": "723a7568fdbd8b05",
+      "texto": [
+        "Observe como a praça se abre em direção à escadaria, como um teatro",
+        "Imagine quanta gente cabia de pé nesta esplanada",
+        "Olhe a escadaria e calcule de onde se veria quem estivesse no alto"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea1b887da541fbd0",
+      "texto": {
+        "Espaço": "Grande Praça",
+        "Função": "espaço cívico ao pé do Grande Basamento",
+        "Estelas": "com hieróglifos, muito erodidas"
+      }
+    },
+    "faq_mito": {
+      "hash": "789adbc8a082a588",
+      "texto": {
+        "pregunta": "É possível ler o que dizem as estelas?",
+        "respuesta": "Mito: é possível ler o que dizem as estelas. Realidade: não. Estão tão erodidas que os hieróglifos são ilegíveis; por isso se desconhece o nome original da cidade."
+      }
+    }
+  }
+}

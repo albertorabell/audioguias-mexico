@@ -1,0 +1,57 @@
+{
+  "id": "chc_13_templo_2",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "8900700cd53213ca",
+      "texto": "O Templo dois: o lugar mais reservado"
+    },
+    "frase_gancho": {
+      "hash": "f7c47d39c2ffa2cc",
+      "texto": "Do outro lado da passagem vigiada, um templo feito para poucas pessoas."
+    },
+    "puente_narrativo": {
+      "hash": "d7277de2f80b6afc",
+      "texto": "Siga a trilha. O maior da cidade não está nesta plataforma."
+    },
+    "guion_corto": {
+      "hash": "ace36d8a2ed8bd71",
+      "texto": "Você está diante do Templo dois, o segundo grande edifício da plataforma. Para chegar até aqui, era preciso passar entre dois pequenos edifícios que vigiavam a escadaria. É uma construção sóbria: degraus, muros baixos, um pequeno templo no alto e um altar. Mas o lugar onde ela está diz tudo. Era o espaço mais reservado da cidade. Olhe com calma a escadaria e os muros baixos. É um lugar de poucos passos, feito para poucas pessoas. Nos templos principais foram recuperados muitíssimos incensários, e neles se queimava incenso, cuja fumaça subia em direção ao céu. Quanto mais você subia em Chacchoben, menos gente havia com você. E aqui no alto, o silêncio devia ser total."
+    },
+    "guion_largo": {
+      "hash": "e83ce24937efcfc0",
+      "texto": "Do outro lado da passagem vigiada há um templo feito para poucas pessoas. Você está diante do Templo dois.\n\nÉ o segundo grande edifício da plataforma, ao lado do Templo um. Segundo a descrição do Instituto Nacional de Antropologia e História (INAH), é uma construção retangular, de três seções escalonadas, com uma escadaria ladeada por muros baixos. Na parte superior há um pequeno templo de planta retangular e um altar baixo.\n\nUm templo pequeno, um altar baixo, uma escada ladeada por muros. Tudo é sóbrio. Mas o lugar onde ele está diz tudo. Para chegar aqui, era preciso passar entre os dois edifícios que vigiavam a escadaria. Este é o espaço sagrado que eles protegiam.\n\nEm um templo assim, as pessoas faziam oferendas. Os maias ofereciam incenso, alimentos, objetos e orações. De tudo isso, o que melhor se conserva são os recipientes onde o incenso era queimado. Os arqueólogos recuperaram uma grande quantidade de incensários na parte alta do Grande Embasamento e nos templos principais. Muitos são do último período de uso da cidade.\n\nNo incensário ardia o copal, uma resina aromática. A fumaça subia em direção ao céu, e para os maias essa fumaça era uma maneira de se comunicar com o sagrado. Alguns incensários têm forma de rostos. Acredita-se que representem as divindades que eram invocadas.\n\nOlhe como o espaço está organizado. Embaixo, a grande praça, para todos. Mais acima, a passagem vigiada. E no final, este templo, o lugar mais reservado da cidade. Quanto mais você subia, menos gente havia com você. Cada passo da escadaria era um grau de proximidade com o sagrado.\n\nImagine o trajeto completo. Primeiro você atravessa a grande praça, aberta a todos. Depois sobe a escadaria. Em seguida passa entre os dois pequenos edifícios, onde alguém podia barrar a passagem. Por fim, chega aqui.\n\nCada trecho exige mais: mais esforço, mais permissão, mais silêncio. É uma forma de pensar o espaço que se vê em muitas cidades maias. A arquitetura não se limitava a abrigar um altar. Ela organizava o caminho até ele. Quando você percorre essa ordem com o próprio corpo, entende algo que nenhuma explicação transmite por completo: chegar era parte do ritual.\n\nEntre os anos mil duzentos e mil quatrocentos e cinquenta, quando Chacchoben voltou a ser um lugar de peregrinação, este devia ser o ponto mais venerado. O silêncio, a fumaça, a altura, a sombra dos templos. Quando estiver aqui, fique um momento sem falar. É a melhor maneira de entender para que este lugar foi feito.\n\nAntes de ir embora, volte o olhar para a escadaria e pense em quantos passos separam este lugar da praça. Assim tão perto estava o sagrado, e assim tão longe para quase todos.\n\nE pense no que você não vê. Tudo o que você percorreu é o que foi estudado e mostrado. O que você não vê é ainda maior. Essa parte tem nome: o [Grupo Dois](chc_14_grupo_2)."
+    },
+    "retos_observacion": {
+      "hash": "f4300d6a5a0a963e",
+      "texto": [
+        "Procure a escadaria ladeada por muros baixos",
+        "Repare no pequeno templo que coroa o edifício",
+        "Veja se consegue distinguir um altar baixo"
+      ]
+    },
+    "especificaciones": {
+      "hash": "5c4616bac6dd5c85",
+      "texto": {
+        "Edifício": "Templo 2, sobre o Grande Embasamento",
+        "Acesso": "restrito por dois pequenos edifícios",
+        "Elementos": "escadaria com muros baixos, pequeno templo e altar baixo"
+      }
+    },
+    "faq_mito": {
+      "hash": "e2e6ce12a49850d1",
+      "texto": {
+        "pregunta": "Por que se chama Templo dois e não tem um nome maia?",
+        "respuesta": "É um número de registro arqueológico; a ficha do INAH o chama assim porque seu nome antigo não é conhecido."
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "chc_02_caminata_selva",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ],
+    "faq_mito": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "3f216e1cd5d0ff6c",
+      "texto": "Caminhada: a selva sobre a cidade"
+    },
+    "frase_gancho": {
+      "hash": "0f9b49ac9b0ace4f",
+      "texto": "Esta selva cresceu sobre uma cidade e ainda a guarda quase inteira."
+    },
+    "puente_narrativo": {
+      "hash": "def2f355f78d0207",
+      "texto": "Você chegou à primeira grande pirâmide. Ative a próxima parada."
+    },
+    "guion_corto": {
+      "hash": "c03f33b8bd4d8909",
+      "texto": "Esta é uma caminhada. Não precisa parar. Siga a trilha sob as árvores e escute. Esta selva nem sempre foi assim: cresceu sobre a cidade quando as pessoas foram embora. Hoje cobre quase tudo o que foram bairros, hortas e caminhos. Dos dois lados você vai ver elevações arredondadas. Muitas escondem edifícios maias que ninguém escavou. Se tiver sorte, talvez ouça macacos-bugios. Escute o ar, os insetos e os seus próprios passos. Imagine esse mesmo som há muitos séculos, sob as mesmas árvores. Caminhe no seu ritmo. Quando aparecer à sua frente uma grande pirâmide escalonada junto a uma praça aberta, ative a próxima parada."
+    },
+    "guion_largo": {
+      "hash": "b8445d97da3a8511",
+      "texto": "Esta é uma caminhada. Não precisa parar. Siga a trilha sob as árvores e deixe que o áudio acompanhe você.\n\nEscute um momento. As copas das árvores filtram a luz. Há sombra, umidade e, quase sempre, um zumbido de insetos. Se tiver sorte, ao longe se ouvem macacos-bugios, que vivem nesta região.\n\nOlhe a pedra calcária que aparece entre a terra. É branca e porosa, e é o mesmo material com que a cidade foi construída. Esta península é uma grande laje de calcário. Por isso quase não há rios, e por isso a água importa tanto.\n\nAgora pense no que você pisa. Há mil e quinhentos anos, por aqui passavam caminhos entre praças, pátios e hortas. A selva que você vê cresceu depois, quando a cidade deixou de crescer. Algumas árvores desta região, como o sapotizeiro e o ramón, já eram conhecidas pelos maias. Do sapotizeiro sai o chiclete. Do ramón se aproveitavam os frutos e as sementes.\n\nDos dois lados da trilha você vai notar elevações arredondadas. Parecem colinas, mas muitas escondem edifícios. Os arqueólogos as reconhecem pela forma, pelas pedras que aparecem e pela maneira como se alinham. Quando um edifício é escavado, não é possível recomeçar. Por isso muitos são deixados como estão, sob a mata, que também os protege.\n\nIsso significa algo importante. O que você vai percorrer é apenas uma parte de Chacchoben. O resto continua sob as árvores, esperando.\n\nSiga no seu ritmo. Quando aparecer à sua frente uma grande pirâmide escalonada junto a uma praça aberta, ative a próxima parada."
+    },
+    "retos_observacion": {
+      "hash": "b8bf2670f2eb137e",
+      "texto": [
+        "Procure elevações arredondadas entre as árvores",
+        "Repare na pedra calcária clara que aparece no chão"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f19f91ae49f6c76e",
+      "texto": {
+        "Tipo": "caminhada, sem parada fixa",
+        "Vegetação": "selva média da região"
+      }
+    },
+    "faq_mito": {
+      "hash": "775e8290d30daccb",
+      "texto": {
+        "pregunta": "Essas elevações são colinas naturais?",
+        "respuesta": "Muitas escondem edifícios maias não escavados; nem todas, e só a escavação confirma."
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "chc_12_templo_adosado",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Templo Mayor\" para \"Templo Mayor\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "7f86f8fcdb372f0c",
+      "texto": "O Templo Adosado: a cidade que voltou"
+    },
+    "frase_gancho": {
+      "hash": "5cd5c156bdf9d68e",
+      "texto": "Um templo pequeno colado à escadaria de um grande prova que a cidade não morreu por completo."
+    },
+    "puente_narrativo": {
+      "hash": "64465b790907dd60",
+      "texto": "Levante o olhar para o centro da plataforma. Há outro templo, de acesso ainda mais reservado."
+    },
+    "guion_corto": {
+      "hash": "79d06506b9c64814",
+      "texto": "Olhe a base do Templo um. Colada à sua escadaria há uma construção menor: o Templo Adosado. É uma das construções mais tardias e mais bem conservadas do sítio, erguida sobre os degraus do templo maior. Foi construída quando a cidade já tinha sido quase abandonada, entre os anos mil e duzentos e mil quatrocentos e cinquenta. É a prova de que alguém voltou. É pequena, mas conta muito sobre o retorno das pessoas. Apoia-se em uma história mais antiga que ela. Os especialistas pensam que pode ter servido de umbral para os iniciados e como indicador astronômico. Ao seu redor apareceram muitos incensários em forma de rosto. A cidade já não era a de antes, mas continuava sendo sagrada."
+    },
+    "guion_largo": {
+      "hash": "1eb23fa149efc52b",
+      "texto": "Um templo pequeno, colado à escadaria de um grande. É isso que você tem diante de si: o Templo Adosado. E a sua história diz mais sobre Chacchoben do que qualquer pirâmide.\n\nPor volta do ano setecentos, esta cidade deixou de construir em grande escala. Sua população diminuiu muito, e a selva começou a cobrir as praças. Durante uns quinhentos anos, o Grande Basamento ficou quase em silêncio. Mas entre os anos mil e duzentos e mil quatrocentos e cinquenta, algo mudou. Outras comunidades voltaram a estas ruínas, que já eram antigas, e as usaram de novo.\n\nSegundo o Instituto Nacional de Antropologia e História (INAH), Chacchoben voltou a ser um centro de culto e de peregrinação. A grande cidade não foi reconstruída. O que se reativou foi o sagrado.\n\nEste templo é a melhor testemunha. Foi edificado diretamente sobre os degraus do Templo um, ou seja, sobre uma escadaria que já tinha séculos. É uma das construções mais tardias e mais bem conservadas do sítio.\n\nÉ uma construção pequena, sobre uma plataforma quadrada. Tem uma porta em cada um de seus quatro muros, embora a do lado leste tenha sido fechada depois da construção. Uma porta fechada é uma decisão. Não sabemos por que foi tomada.\n\nOs especialistas propõem dois usos. Pode ter sido um umbral, uma passagem simbólica para quem ia se iniciar. Ou pode ter sido um novo indicador astronômico. Não é preciso escolher. Os maias combinavam com facilidade o ritual e o astronômico.\n\nE há algo mais, que ajuda a imaginar a cena. No topo dos edifícios e na plataforma foram recuperados muitíssimos fragmentos de incensários. Alguns são do tipo efígie ou retrato: vasilhas modeladas com rostos, que representam divindades ou personagens sagrados. Nelas se queimava incenso. Imagine a fumaça subindo por esta escadaria, entre as ruínas da cidade antiga.\n\nCompare este templo com os que você viu antes. Aqui não há grandes dimensões, e elas não são necessárias. Um templo pequeno, bem situado, podia pesar mais do que um grande. O importante era o lugar. Construir justo sobre a escadaria de um templo antigo é uma forma de dizer que se pertence a essa história.\n\nQuem o fez não começou do zero. Apoiou-se, literalmente, no que já existia. É um gesto que se repete em muitas culturas. Talvez buscassem herdar algo da força do antigo, embora isso não possa ser comprovado. O que se vê com clareza é a posição do edifício.\n\nPense no que isso significa. Quem chegou aqui já não era quem levantou a cidade. Eram pessoas que herdaram um lugar sagrado e decidiram continuar honrando-o. Em vez de apagar o velho, construíram junto a ele.\n\nEssa decisão de voltar e de construir aqui merece ser contemplada com calma. Fique um momento diante desta pequena construção e compare-a com o grande edifício que está atrás dela.\n\nO Templo Adosado nos lembra que uma cidade vazia não é uma cidade esquecida. Aqui, cinco séculos depois do silêncio, ela ainda importava."
+    },
+    "retos_observacion": {
+      "hash": "c10d849e155f76b9",
+      "texto": [
+        "Procure a construção pequena colada à escadaria do Templo um",
+        "Conte as portas que você consegue ver em seus muros",
+        "Compare a escala do templo pequeno com a do templo grande"
+      ]
+    },
+    "especificaciones": {
+      "hash": "71461fdb968bd285",
+      "texto": {
+        "Edifício": "Templo Adosado",
+        "Localização": "sobre os degraus do Templo 1",
+        "Época": "Pós-clássico Tardio, entre 1200 e 1450",
+        "Uso proposto": "umbral para iniciados e indicador astronômico"
+      }
+    },
+    "faq_mito": {
+      "hash": "35aa36e8d49dab81",
+      "texto": {
+        "pregunta": "Chacchoben ficou vazia depois do ano setecentos?",
+        "respuesta": "Quase. O INAH adverte que o declínio talvez não tenha sido total em toda a região, e entre 1200 e 1450 o sítio voltou a ser um centro de culto e peregrinação."
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "chc_11_templo_1",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "7d60a70c8f89dd8e",
+      "texto": "O Templo um e o calendário no horizonte"
+    },
+    "frase_gancho": {
+      "hash": "b44c7e0e1dc15e26",
+      "texto": "Este templo foi construído em três etapas, com séculos entre a primeira e a última."
+    },
+    "puente_narrativo": {
+      "hash": "9ef9e58fbc6682dd",
+      "texto": "Olhe a base da escadaria. Ali há uma construção bem menor."
+    },
+    "guion_corto": {
+      "hash": "b2f589f121e4e59f",
+      "texto": "Você está diante da pirâmide principal do Grande Embasamento, o Templo um. Sua fachada está voltada para o poente. Ele não foi construído de uma só vez: foi erguido em três etapas, do Clássico Inicial ao Pós-clássico Tardio, com séculos entre uma e outra. Por conservação, não é permitido subir, então ele é mais bem apreciado daqui. Os maias costumavam orientar seus edifícios importantes para pontos do horizonte onde o Sol nasce ou se põe em datas-chave. É possível que este templo tenha um alinhamento assim, como acontece em muitas cidades maias. É uma construção feita de camadas, uma sobre a outra. Cada uma conta uma época diferente. O certo é que foi uma obra de séculos."
+    },
+    "guion_largo": {
+      "hash": "136043766ac1325c",
+      "texto": "Este edifício foi construído em três etapas, e entre a primeira e a última se passaram séculos. Você está diante do Templo um, a pirâmide principal do Grande Embasamento.\n\nOlhe a silhueta dele. É uma pirâmide de corpos escalonados, com uma grande escadaria central que sobe pela frente. Sua fachada está voltada para o poente. Por conservação, não é permitido subir neste edifício, então ele é mais bem apreciado daqui.\n\nUm edifício de três etapas é muito característico dos templos maias. A cada geração, ou a cada novo governante, costumava-se cobrir o templo anterior com outro maior, como quem acrescenta uma camada. Os arqueólogos conseguem distinguir essas camadas. Neste caso, as etapas abrangem desde o período Clássico Inicial até o Pós-clássico Tardio. Ou seja, durante muitíssimo tempo, alguém continuou cuidando e ampliando este mesmo lugar.\n\nEssa continuidade é a característica mais forte de Chacchoben. Embora a cidade tenha se esvaziado quase por completo por volta do ano setecentos, este templo não foi esquecido. Cinco séculos depois, ainda se prestava culto a ele.\n\nEm cima, na plataforma e nos templos principais, os arqueólogos recuperaram uma grande quantidade de fragmentos de incensários. São recipientes para queimar incenso. Os mais tardios têm forma de rostos. Falo deles mais adiante, junto ao [Templo Adossado](chc_12_templo_adosado).\n\nAgora levante o olhar para o céu. Os maias costumavam alinhar seus edifícios importantes com pontos do horizonte onde o Sol nasce ou se põe em certas datas. Um estudo sistemático sobre as terras baixas maias constatou que essa regra se repete em muitíssimas cidades. Chacchoben aparece entre os sítios incluídos nesse estudo. Isso faz pensar que este templo, como tantos outros, pode ter sido orientado com uma intenção calendárica.\n\nConta-se que, no solstício de verão, o sol nascente aparece sobre o topo deste templo. Ele ilumina, durante cinco minutos, um ponto da praça. É uma história muito repetida. Mas as fichas oficiais não a mencionam, então convém contá-la como o que ela é: algo que circula entre os visitantes.\n\nPense em quanto tempo levou para construir um templo assim. Primeiro era preciso juntar a pedra, cortá-la e transportá-la. Depois se preenchia o interior, erguiam-se os muros e cobria-se tudo com estuque. Cada etapa exigiu anos de organização e de trabalho coletivo.\n\nE cada vez que um templo era ampliado, o anterior não era destruído. Ficava dentro, como o centro de uma cebola. Por isso esses edifícios são arquivos de pedra: guardam camadas de tempo que só se veem quando são estudadas por dentro.\n\nFique com o que é certo. Este templo foi uma obra de séculos. Cada camada que lhe foi acrescentada conta uma época diferente de Chacchoben. E, em conjunto, elas contam a história de uma cidade que foi construída uma e outra vez sobre si mesma.\n\nColada aos degraus dele há uma construção menor e muito mais tardia. É a melhor prova de que a cidade voltou a viver."
+    },
+    "retos_observacion": {
+      "hash": "d905b200812e2b6a",
+      "texto": [
+        "Conte os corpos escalonados da pirâmide",
+        "Procure a escadaria central",
+        "Repare se consegue distinguir diferenças na pedra, de uma época para outra"
+      ]
+    },
+    "especificaciones": {
+      "hash": "5c925cbc16d52dc4",
+      "texto": {
+        "Edifício": "Templo 1, também chamado de Pirâmide 1 ou Edifício 1",
+        "Fachada": "voltada para o poente",
+        "Etapas de construção": "três, do Clássico Inicial ao Pós-clássico Tardio"
+      }
+    },
+    "faq_mito": {
+      "hash": "66f370c8438cf165",
+      "texto": {
+        "pregunta": "Mito: «No solstício de verão, o sol nascente ilumina por cinco minutos um ponto da praça através do topo do Templo 1.»",
+        "respuesta": "Realidade: as fichas oficiais consultadas não o mencionam; o que está documentado é a história de três etapas do edifício."
+      }
+    }
+  }
+}

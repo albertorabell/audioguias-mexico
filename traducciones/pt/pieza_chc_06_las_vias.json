@@ -1,0 +1,57 @@
+{
+  "id": "chc_06_las_vias",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "faq_mito": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "46c7883562f5f9ed",
+      "texto": "As Vias: viver sobre plataformas"
+    },
+    "frase_gancho": {
+      "hash": "fbd64d1173fff3c4",
+      "texto": "Das casas da elite restam apenas as bases, mas elas servem para imaginar o resto."
+    },
+    "puente_narrativo": {
+      "hash": "c0d789fc17d44cd7",
+      "texto": "Siga a trilha. No meio do conjunto há um edifício com um segredo lá dentro."
+    },
+    "guion_corto": {
+      "hash": "0c23ee2b2b5382ff",
+      "texto": "Imagine uma manhã qualquer neste lugar: um pátio varrido, fumaça de cozinha, vozes que se misturam. Aqui não há templos, há casas. Este conjunto se chama As Vias. Tem plataformas baixas de pedra, construídas em paralelo, em vários níveis. Sobre elas se erguiam cômodos feitos de materiais que não duram, como madeira e palma. Por isso hoje você só vê as bases. Olhe como as plataformas se repetem, uma ao lado da outra, como degraus muito largos. Os arqueólogos interpretam que foi a residência do grupo dirigente da cidade. E no meio de tudo há um edifício que mudou de forma para guardar algo muito especial. Essa é a próxima parada."
+    },
+    "guion_largo": {
+      "hash": "b13b8892a1ed891e",
+      "texto": "Imagine uma manhã qualquer neste lugar. Alguém varre um pátio. Sobe fumaça de uma cozinha. Misturam-se vozes, passos e o barulho das tarefas do dia. Aqui não há templos. Há casas.\n\nEste conjunto se chama As Vias. Tem plataformas baixas de pedra, construídas em paralelo, uma ao lado da outra, em vários níveis. Parecem degraus muito largos. Essas plataformas eram as fundações das casas.\n\nSobre elas se erguiam cômodos feitos de materiais que não duram, como madeira e palma. Por isso hoje você só vê as bases. É por isso que custa tanto imaginar uma casa maia: o que sobrevive é o que estava embaixo, não o que era habitado.\n\nOs arqueólogos interpretam que este conjunto foi a residência do grupo dirigente. É uma interpretação, porque as próprias casas desapareceram. O que vemos, sim, é uma zona cuidadosamente construída, a pouca distância do centro da cidade. É lógico pensar que viver aqui era estar perto do poder.\n\nUma casa maia não era um único cômodo. Era um conjunto de construções ao redor de um pátio: dormitórios, cozinha, depósito e, às vezes, um pequeno altar. Grande parte da vida acontecia ao ar livre, nesse pátio. O que hoje você vê como uma plataforma baixa era um cenário cotidiano.\n\nPense no que havia em um pátio como este. Havia fogo para cozinhar, pedras para moer o milho e recipientes de barro para guardar água. Havia crianças, tecidos e ferramentas de trabalho. De tudo isso quase não resta vestígio, porque o que se usa todo dia se quebra, se conserta e se joga fora.\n\nMesmo assim, os arqueólogos conseguem reconstruir muita coisa. Um fragmento de cerâmica pode dar pistas sobre o que se comia. Uma pedra de moer pode indicar quem trabalhava ali. Por isso as casas, embora não chamem a atenção, oferecem dados que nenhum templo dá. Os templos falam do que se queria mostrar. As casas falam de como se vivia.\n\nCompare esta escala com a da pirâmide que você viu antes. Lá, um edifício enorme e quase sem espaço para morar. Aqui, plataformas baixas pensadas para o dia a dia. Uma cidade precisa das duas coisas: o que se admira e o que se habita. Sem as casas, os templos estariam vazios.\n\nMais um detalhe sobre o nome. As Vias é como se chama hoje este conjunto. Não sabemos como o chamavam aqueles que viveram aqui. Contaram-se explicações muito bonitas para o nome, mas nenhuma é respaldada pela ficha oficial.\n\nAgora repare no centro do conjunto. Há um edifício que nem sempre foi como você o vê. Nasceu como uma coisa e acabou sendo outra. Seus construtores o transformaram em um recinto fechado, com uma abóbada, e dentro puseram um altar com uma pintura. É uma das peças mais especiais de Chacchoben, e é o que você vai ouvir em seguida."
+    },
+    "retos_observacion": {
+      "hash": "b8180e24752444a7",
+      "texto": [
+        "Conte os níveis das plataformas baixas",
+        "Imagine onde ficaria o pátio e onde ficaria a cozinha",
+        "Compare o tamanho destas plataformas com o das pirâmides que você já viu"
+      ]
+    },
+    "especificaciones": {
+      "hash": "112639089d6e55ef",
+      "texto": {
+        "Conjunto": "As Vias",
+        "Plataformas": "baixas, de alvenaria, em paralelo e em vários níveis",
+        "Função proposta": "residência do grupo dirigente"
+      }
+    },
+    "faq_mito": {
+      "hash": "bdf1e5b0171e465c",
+      "texto": {
+        "pregunta": "Mito: “As Vias vem dos wayob, os espíritos protetores maias.”",
+        "respuesta": "Realidade: a ficha oficial não explica o nome; apenas descreve o conjunto como residência do grupo dirigente."
+      }
+    }
+  }
+}
