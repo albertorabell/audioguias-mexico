@@ -1,0 +1,62 @@
+{
+  "id": "uxm_06_cuadrangulo_pajaros",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "puente_narrativo": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece",
+      "el glosario pide \"Nonnenviereck\" para \"Cuadrángulo de las Monjas\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Ballspiel\" para \"juego de pelota\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "4ca56b27482b459d",
+      "texto": "Das Viereck der Vögel"
+    },
+    "frase_gancho": {
+      "hash": "d489eea1d0d450fd",
+      "texto": "Ein kleiner Innenhof, an dem fast alle vorbeigehen und der das Haus des großen Herrn von Uxmal gewesen sein könnte."
+    },
+    "puente_narrativo": {
+      "hash": "e410fc3a098a5d9a",
+      "texto": "Geh weiter nach Westen. Hinter diesen Räumen öffnet sich der große Hof des Nonnenvierecks."
+    },
+    "guion_corto": {
+      "hash": "902f2b5ca65bbb2b",
+      "texto": "Du stehst im Viereck der Vögel, einem Hof direkt am Fuß der Pyramide des Wahrsagers. Viele gehen einfach vorbei, und das ist schade. Vier Gebäude umgeben den Hof. Das im Norden hat eine Säulenhalle mit drei Eingängen. Das im Süden hat in der Mitte einen Altar. Such oben an den Mauern den Fries mit eingemeißelten Vögeln und Federn: Daher stammt der Name. Und such über dem Haupteingang eine Nische. Das INAH sagt, dass dort die Figur des Herrn Chaak stand, des berühmtesten Herrschers von Uxmal. Nach Auffassung des INAH könnte diese Anlage seine Residenz gewesen sein. Seinen Namen hast du schon im Museum gehört. Jetzt stehst du vielleicht in seinem Haus. An den nächsten Stationen siehst du, was er errichten ließ."
+    },
+    "guion_largo": {
+      "hash": "eea2340a2b39b078",
+      "texto": "Du stehst im Viereck der Vögel, einem Hof direkt am Fuß der Pyramide des Wahrsagers, auf der Westseite. Viele durchqueren ihn, ohne anzuhalten, auf dem Weg nach Las Monjas. Bleib ein paar Minuten.\n\nVier Gebäude bilden den Hof. Im Osten die Pyramide selbst. Im Norden eine kleine Säulenhalle mit drei Eingängen. Im Süden eine weitere Säulenhalle mit einem Altar in der Mitte. Achte darauf, wie sich der Raum schließt. Es ist ein vertrauter, intimer Hof, ganz anders als die großen Plätze, die du später sehen wirst.\n\nHeb jetzt den Blick zum oberen Teil der Mauern. Am Fries sind Vögel und Federn in Stein gemeißelt. Daher stammt der Name der Anlage. Die Vögel galten als Boten zwischen Himmel und Erde. Und die feinen Federn, vor allem die grünen des Quetzals, waren ein Luxus, der den Herrschern vorbehalten war.\n\nNoch ein Detail der Bauweise. Im Gebäude im Norden sind die Räume hintereinander angeordnet: einer hinter dem anderen, in zwei Raumreihen. Diese Bauweise wirst du an den Palästen von Uxmal immer wieder sehen.\n\nUnd nun das Wichtigste. Such über dem Haupteingang eine Nische, eine Aussparung in der Mauer. Nach Auffassung des INAH stand dort eine Skulptur des Herrschers, den die Archäologen Herr Chaak nennen. Das INAH nimmt an, dass diese Anlage seine Residenz war.\n\nIch stelle dir diese Gestalt vor, denn du wirst ihren Namen auf dem ganzen Rundgang hören. Er ist der einzige Herrscher von Uxmal, den wir aus den Inschriften seiner Zeit mit Namen kennen. Er regierte zu Beginn des zehnten Jahrhunderts, genau in der Zeit der größten Blüte.\n\nSein vollständiger Name lautete nach den Glyphen K'ahk' Pulaj Chan Chaahk. Das bedeutet in etwa: der Regengott, der den Himmel mit Feuer verbrennt. Lange Zeit nannte man ihn Chan Chak K'ak'nal Ajaw. Dieser letzte Teil, K'ahk'nal Ajaw, könnte ein Titel sein: Herr von K'ahk'nal. Und K'ahk'nal könnte der alte Name von Uxmal sein.\n\nAchte auf den Namen des Königs. Er trägt den Namen von Chaak in sich, dem Regengott. In einer Stadt, die vom Regen lebte, war es eine Machtdemonstration, diesen Namen zu tragen.\n\nUnter seiner Herrschaft entstanden in kaum einer Generation das Nonnenviereck, der Ballspielplatz und der Gouverneurspalast. Es sind die drei größten Bauwerke der Stadt, und du wirst sie in dieser Reihenfolge sehen.\n\nEine Frage zum Nachdenken, während du schaust. Warum sollte ein König am Fuß der heiligsten Pyramide der Stadt wohnen? Wahrscheinlich genau deshalb. Neben dem Berg der Götter zu leben rückte ihn in den Augen aller in die Nähe des Himmels und des Regens.\n\nBevor du gehst, stell dir diesen Hof zu seiner Zeit vor. Die Mauern bemalt. Die Räume mit Stoffvorhängen in den Türen. Diener, die ein und aus gehen. Und vielleicht, in einer dieser Türen, der Herr selbst, der hinüber zur Pyramide des Wahrsagers blickt.\n\nGeh jetzt weiter nach Westen. Hinter diesen Räumen öffnet sich ein viel größerer Hof. Es ist das Nonnenviereck, das erste große Bauwerk von Herrn Chaak."
+    },
+    "retos_observacion": {
+      "hash": "9ee6da90fcd076a4",
+      "texto": [
+        "Finde im Fries einen eingemeißelten Vogel oder eine Feder",
+        "Such die Nische über dem Haupteingang",
+        "Achte auf den Altar der südlichen Säulenhalle"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e51c7ef9c5957a80",
+      "texto": {
+        "Anlage": "vier Gebäude um einen Hof, am westlichen Fuß der Pyramide des Wahrsagers",
+        "Fries": "Vögel und Federn",
+        "Nische": "Figur des Herrn Chaak über dem Haupteingang",
+        "Vom INAH vorgeschlagene Funktion": "Residenz des Herrschers"
+      }
+    },
+    "faq_mito": {
+      "hash": "65f48773885a3578",
+      "texto": {
+        "pregunta": "Kennt man den Namen eines Königs von Uxmal?",
+        "respuesta": "Ja, von einem: dem, den die Archäologen Herr Chaak nennen. Sein vollständiger Name in den Glyphen lautet K'ahk' Pulaj Chan Chaahk."
+      }
+    }
+  }
+}

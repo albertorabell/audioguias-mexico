@@ -1,0 +1,58 @@
+{
+  "id": "chc_12_templo_adosado",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Templo Mayor\" para \"Templo Mayor\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "7f86f8fcdb372f0c",
+      "texto": "The Attached Temple: The City That Returned"
+    },
+    "frase_gancho": {
+      "hash": "5cd5c156bdf9d68e",
+      "texto": "A small temple built against the staircase of a larger one proves that the city never fully died."
+    },
+    "puente_narrativo": {
+      "hash": "64465b790907dd60",
+      "texto": "Lift your gaze toward the center of the platform. There is another temple, with even more restricted access."
+    },
+    "guion_corto": {
+      "hash": "79d06506b9c64814",
+      "texto": "Look at the base of Temple One. Built against its staircase is a smaller structure: the Attached Temple. It is one of the latest and best-preserved structures at the site, built over the steps of the main temple. It was built when the city had already been almost abandoned, between the years one thousand two hundred and one thousand four hundred fifty. It is proof that someone came back. It is small, but it tells us a great deal about the return of the people. It rests on a history older than itself. Specialists think it may have served as a threshold for initiates and as an astronomical marker. Around it, many incense burners shaped like faces were found. The city was no longer what it once was, but it was still sacred."
+    },
+    "guion_largo": {
+      "hash": "1eb23fa149efc52b",
+      "texto": "A small temple, built against the staircase of a large one. That is what stands before you: the Attached Temple. And its story says more about Chacchoben than any pyramid.\n\nAround the year seven hundred, this city stopped building on a grand scale. Its population dropped sharply, and the jungle began to cover the plazas. For about five hundred years, the Great Platform lay almost silent. But between the years one thousand two hundred and one thousand four hundred fifty, something changed. Other communities returned to these ruins, which were already ancient, and used them again.\n\nAccording to the National Institute of Anthropology and History (INAH), Chacchoben became a center of worship and pilgrimage once more. The great city was not rebuilt. What was reactivated was the sacred.\n\nThis temple is the best witness. It was built directly over the steps of Temple One, that is, over a staircase that was already centuries old. It is one of the latest and best-preserved structures at the site.\n\nIt is a small structure, set on a square platform. It has a door in each of its four walls, although the one on the east side was closed off after the temple was built. A closed door is a decision. We do not know why it was made.\n\nSpecialists propose two uses. It may have been a threshold, a symbolic passage for those about to be initiated. Or it may have been a new astronomical marker. There is no need to choose. The Maya easily combined the ritual and the astronomical.\n\nAnd there is something more, which helps us imagine the scene. On the summit of the buildings and on the platform, a great many fragments of incense burners were recovered. Some are of the effigy or portrait type: vessels modeled with faces, representing deities or sacred figures. Incense was burned in them. Imagine the smoke rising along this staircase, among the ruins of the ancient city.\n\nCompare this temple with the ones you saw earlier. Here there are no grand dimensions, and none are needed. A small, well-placed temple could weigh more than a large one. What mattered was the place. To build right on the staircase of an ancient temple is a way of saying that one belongs to that history.\n\nThose who built it did not start from zero. They leaned, quite literally, on what already existed. It is a gesture that repeats itself in many cultures. Perhaps they sought to inherit something of the strength of the ancient, although that cannot be proven. What can be seen clearly is the position of the building.\n\nThink about what it means. Those who came here were no longer those who raised the city. They were people who inherited a sacred place and decided to keep honoring it. Instead of erasing the old, they built alongside it.\n\nThat decision to return and to build here deserves to be viewed slowly. Stay a moment in front of this small structure and compare it with the large building behind it.\n\nThe Attached Temple reminds us that an empty city is not a forgotten city. Here, five centuries after the silence, it still mattered."
+    },
+    "retos_observacion": {
+      "hash": "c10d849e155f76b9",
+      "texto": [
+        "Find the small structure built against the staircase of Temple One",
+        "Count the doors you can see in its walls",
+        "Compare the scale of the small temple with that of the large temple"
+      ]
+    },
+    "especificaciones": {
+      "hash": "71461fdb968bd285",
+      "texto": {
+        "Building": "Attached Temple",
+        "Location": "on the steps of Temple 1",
+        "Era": "Late Postclassic, between 1200 and 1450",
+        "Proposed use": "threshold for initiates and astronomical marker"
+      }
+    },
+    "faq_mito": {
+      "hash": "35aa36e8d49dab81",
+      "texto": {
+        "pregunta": "Was Chacchoben empty after the year seven hundred?",
+        "respuesta": "Almost. INAH cautions that the decline may not have been total across the whole area, and between 1200 and 1450 the site became a center of worship and pilgrimage again."
+      }
+    }
+  }
+}

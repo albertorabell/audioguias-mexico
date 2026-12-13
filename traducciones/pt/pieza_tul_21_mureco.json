@@ -1,0 +1,54 @@
+{
+  "id": "tul_21_mureco",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "dff1ac3fd20aaf10",
+      "texto": "O Museu da Costa Oriental"
+    },
+    "frase_gancho": {
+      "hash": "31857d0ba9af896a",
+      "texto": "O que as ruínas não podem lhe ensinar está a poucos minutos daqui."
+    },
+    "puente_narrativo": {
+      "hash": "30bb93c91fbde18f",
+      "texto": "Este é o final do percurso. Obrigado por visitar Tulum com Xolotli."
+    },
+    "guion_corto": {
+      "hash": "be87d7ea0c34502e",
+      "texto": "O Museu Regional da Costa Oriental foi inaugurado em setembro de dois mil e vinte e quatro, dentro do Parque do Jaguar. Ele é administrado pelo Instituto Nacional de Antropologia e História (INAH) e a entrada é gratuita. Tem três salas permanentes e uma sala de imersão com telas curvas. A primeira sala fala das cavernas e dos cenotes, e ali estão expostos dois dentes de megalodonte encontrados em um cenote de Puerto Morelos. A segunda apresenta a cultura maia em geral, com peças como um prato com a figura de uma lagosta. A terceira é dedicada aos maias desta costa e ao seu estilo de construir. Há também uma maquete da zona arqueológica. É o melhor complemento para o que você acabou de ver."
+    },
+    "guion_largo": {
+      "hash": "43cda6220b594e97",
+      "texto": "Se você ainda tiver energia depois do percurso, este museu é a melhor maneira de encerrar o dia. Muitas perguntas que surgem nas ruínas encontram resposta aqui.\n\nO Museu Regional da Costa Oriental foi inaugurado em sete de setembro de dois mil e vinte e quatro. Fica dentro do Parque do Jaguar e é administrado pelo Instituto Nacional de Antropologia e História (INAH). Tem cerca de mil e duzentos metros quadrados de exposição e a entrada é gratuita. O roteiro da exposição foi preparado pela pesquisadora Karina Romero.\n\nO percurso tem três salas permanentes.\n\nA primeira se chama As cavernas: memórias subterrâneas. Ela fala do sistema de cavernas e cenotes da península. Explica como os povos antigos os usaram como refúgio, como lugar para observar o céu e para realizar rituais. Explica também como os imaginavam: como casa dos deuses da água e da morte. Se você ouviu a parada de despedida, aqui verá a outra metade dessa história.\n\nNessa mesma sala há uma peça que surpreende quase todo mundo: dois dentes de megalodonte, o grande tubarão pré-histórico. Foram encontrados a vinte e oito metros de profundidade, no cenote Maravilla, em Puerto Morelos. Um deles foi encontrado por um mergulhador em dois mil e dezenove. O outro, do tamanho da mão de um adulto, foi resgatado pela equipe do Grande Aquífero Maia em dois mil e vinte e um. Têm entre vinte e três e dois milhões e meio de anos. Quando esse tubarão nadava, a península estava debaixo do mar.\n\nDentro desta sala está também a sala de imersão. Com telas curvas de alta definição, ela leva você por paisagens de Quintana Roo, sua flora e sua fauna, seus cenotes e suas zonas arqueológicas.\n\nA segunda sala se chama Maias, uma cultura milenar. Apresenta a maneira de ver o mundo, a organização social e os conhecimentos científicos dos maias em diferentes regiões e épocas. Procure um prato de quatro pés com a figura de uma lagosta, do período Clássico tardio.\n\nA terceira sala, Maias do oriente peninsular, é a que mais se relaciona com o que você acabou de percorrer. Explica o estilo Costa Oriental, do qual Tulum é o melhor exemplo. Ali há uma estela com inscrições de calendário do Clássico inicial. Também há uma réplica da escadaria hieroglífica de El Resbalón, no sul de Quintana Roo, e cópias de dois códices maias. A sala termina com os maias de hoje, sua língua e seus costumes.\n\nHá ainda uma maquete da zona arqueológica de Tulum. Vale a pena procurá-la: de cima, você entende de uma só vez a muralha, a rua dos palácios e o recinto de El Castillo.\n\nRepare também no edifício. Seu desenho se inspira na arquitetura desta costa: linhas horizontais e espaços na escala do corpo, como os templos que você acabou de ver.\n\nO museu continua crescendo. Em dois mil e vinte e seis, recebeu cinquenta e três peças novas de diferentes culturas mesoamericanas. A maioria formará uma nova sala introdutória, que estava em preparação no final daquele ano."
+    },
+    "retos_observacion": {
+      "hash": "249ebdb674eacac8",
+      "texto": [
+        "Procure na maquete o lugar onde você começou o percurso",
+        "Encontre os dentes de megalodonte",
+        "Procure o prato com a lagosta"
+      ]
+    },
+    "especificaciones": {
+      "hash": "1b167f53c6301a9f",
+      "texto": {
+        "Abertura": "sete de setembro de dois mil e vinte e quatro",
+        "Área": "cerca de mil e duzentos metros quadrados",
+        "Salas": "três permanentes e uma de imersão",
+        "Entrada": "gratuita"
+      }
+    },
+    "faq_mito": {
+      "hash": "75ae889f954fa9ec",
+      "texto": {
+        "pregunta": "O museu fica dentro da zona arqueológica?",
+        "respuesta": "Não. Fica dentro do Parque do Jaguar, a poucos minutos das ruínas."
+      }
+    }
+  }
+}

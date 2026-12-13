@@ -1,0 +1,54 @@
+{
+  "id": "chc_12_templo_adosado",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7f86f8fcdb372f0c",
+      "texto": "Świątynia Przyległa: miasto, które wróciło"
+    },
+    "frase_gancho": {
+      "hash": "5cd5c156bdf9d68e",
+      "texto": "Mała świątynia przyklejona do schodów dużej dowodzi, że miasto nie umarło do końca."
+    },
+    "puente_narrativo": {
+      "hash": "64465b790907dd60",
+      "texto": "Unieś wzrok ku środkowi platformy. Stoi tam jeszcze jedna świątynia, o dostępie jeszcze bardziej ograniczonym."
+    },
+    "guion_corto": {
+      "hash": "79d06506b9c64814",
+      "texto": "Spójrz na podstawę Świątyni jeden. Przy jej schodach stoi mniejsza budowla: Świątynia Przyległa. To jedna z najpóźniejszych i najlepiej zachowanych budowli tego miejsca, wzniesiona na stopniach większej świątyni. Zbudowano ją wtedy, gdy miasto było już prawie opuszczone, między rokiem tysiąc dwieście a tysiąc czterysta pięćdziesiąt. To dowód, że ktoś wrócił. Jest niewielka, ale mówi wiele o powrocie ludzi. Opiera się na historii starszej od niej samej. Specjaliści sądzą, że mogła służyć jako próg dla wtajemniczanych oraz jako wskaźnik astronomiczny. Wokół niej znaleziono wiele kadzielnic w kształcie twarzy. Miasto nie było już takie jak dawniej, ale nadal pozostawało święte."
+    },
+    "guion_largo": {
+      "hash": "1eb23fa149efc52b",
+      "texto": "Mała świątynia, przyklejona do schodów dużej. To właśnie masz przed sobą: Świątynię Przyległą. A jej historia mówi o Chacchoben więcej niż jakakolwiek piramida.\n\nOkoło roku siedemsetnego to miasto przestało budować na wielką skalę. Jego ludność mocno się zmniejszyła, a dżungla zaczęła pokrywać place. Przez około pięćset lat Wielka Podstawa trwała prawie w ciszy. Ale między rokiem tysiąc dwieście a tysiąc czterysta pięćdziesiąt coś się zmieniło. Inne społeczności wróciły do tych ruin, które już wtedy były starożytne, i znów ich użyły.\n\nWedług Narodowego Instytutu Antropologii i Historii (INAH) Chacchoben ponownie stało się ośrodkiem kultu i pielgrzymek. Nie odbudowano wielkiego miasta. Ożywiono to, co święte.\n\nTa świątynia jest najlepszym świadkiem. Wzniesiono ją bezpośrednio na stopniach Świątyni jeden, czyli na schodach, które miały już za sobą wieki. To jedna z najpóźniejszych i najlepiej zachowanych budowli tego miejsca.\n\nJest to niewielka budowla na kwadratowej platformie. Ma drzwi w każdej z czterech ścian, choć te od strony wschodniej zamurowano już po jej wzniesieniu. Zamknięte drzwi to decyzja. Nie wiemy, dlaczego ją podjęto.\n\nSpecjaliści proponują dwa zastosowania. Mogła być progiem, symbolicznym przejściem dla tych, którzy mieli zostać wtajemniczeni. Albo mogła być nowym wskaźnikiem astronomicznym. Nie trzeba wybierać. Majowie z łatwością łączyli to, co rytualne, z tym, co astronomiczne.\n\nJest też coś jeszcze, co pomaga wyobrazić sobie tę scenę. Na szczycie budowli i na platformie odnaleziono ogromną liczbę fragmentów kadzielnic. Niektóre są typu efigii, czyli portretowego: to naczynia ukształtowane w twarze, które przedstawiają bóstwa lub postacie święte. Spalano w nich kadzidło. Wyobraź sobie dym unoszący się po tych schodach, wśród ruin starożytnego miasta.\n\nPorównaj tę świątynię z tymi, które widziałeś wcześniej. Nie ma tu wielkich rozmiarów i nie są potrzebne. Mała świątynia, dobrze usytuowana, mogła znaczyć więcej niż duża. Ważne było miejsce. Budować dokładnie na schodach dawnej świątyni to sposób, by powiedzieć, że należy się do tej historii.\n\nTi, którzy to zrobili, nie zaczynali od zera. Oparli się, dosłownie, na tym, co już istniało. To gest, który powtarza się w wielu kulturach. Być może chcieli odziedziczyć cząstkę siły tego, co dawne, choć nie da się tego potwierdzić. To, co widać wyraźnie, to położenie budowli.\n\nPomyśl, co to oznacza. Ludzie, którzy tu przybyli, nie byli już tymi, którzy wznieśli miasto. Byli to ludzie, którzy odziedziczyli święte miejsce i postanowili nadal je czcić. Zamiast zacierać to, co stare, zbudowali obok niego.\n\nTa decyzja, by wrócić i budować tutaj, zasługuje na spokojne przyjrzenie się. Zatrzymaj się na chwilę przed tą małą budowlą i porównaj ją z dużym budynkiem, który stoi za nią.\n\nŚwiątynia Przyległa przypomina nam, że puste miasto nie jest miastem zapomnianym. Tutaj, pięć wieków po początku ciszy, nadal miało znaczenie."
+    },
+    "retos_observacion": {
+      "hash": "c10d849e155f76b9",
+      "texto": [
+        "Znajdź małą budowlę przyklejoną do schodów Świątyni jeden",
+        "Policz drzwi, które uda ci się dostrzec w jej ścianach",
+        "Porównaj skalę małej świątyni ze skalą dużej"
+      ]
+    },
+    "especificaciones": {
+      "hash": "71461fdb968bd285",
+      "texto": {
+        "Budowla": "Świątynia Przyległa",
+        "Lokalizacja": "na stopniach Świątyni 1",
+        "Epoka": "Późny postklasyk, między 1200 a 1450",
+        "Proponowane zastosowanie": "próg dla wtajemniczanych i wskaźnik astronomiczny"
+      }
+    },
+    "faq_mito": {
+      "hash": "35aa36e8d49dab81",
+      "texto": {
+        "pregunta": "Czy Chacchoben było puste po roku siedemsetnym?",
+        "respuesta": "Prawie. INAH zwraca uwagę, że spadek zaludnienia być może nie był całkowity na całym obszarze, a między 1200 a 1450 miejsce ponownie stało się ośrodkiem kultu i pielgrzymek."
+      }
+    }
+  }
+}

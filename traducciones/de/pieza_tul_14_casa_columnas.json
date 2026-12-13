@@ -1,0 +1,53 @@
+{
+  "id": "tul_14_casa_columnas",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "b77360cb76dadce6",
+      "texto": "Das Haus der Säulen"
+    },
+    "frase_gancho": {
+      "hash": "e3161a7984da32c7",
+      "texto": "Der größte Palast von Tulum hat die Form eines L."
+    },
+    "puente_narrativo": {
+      "hash": "f7b145fbaf4140af",
+      "texto": "Geh ein paar Schritte zum Haus des Halach Uinic. Zwischen den beiden Gebäuden wurde eine versiegelte Höhle entdeckt."
+    },
+    "guion_corto": {
+      "hash": "df77f74b139f7b3f",
+      "texto": "Dieses lange Gebäude ist das Haus der Säulen, auch bekannt als der Große Palast. Es ist der größte Wohnbau von Tulum. Es erhebt sich auf einem L-förmigen Sockel. Sein Haupteingang blickt nach Süden und öffnet sich in fünf Türöffnungen, die von vier Säulen getrennt werden. Diese offene Fassade ließ Licht und die Meeresbrise hindurch, etwas sehr Wertvolles in diesem Klima. Hier lebte und regierte wahrscheinlich eine der mächtigsten Familien von Zamá. Ein Palast der Maya war nicht nur ein Wohnhaus. Er diente auch dazu, Besuch zu empfangen, Angelegenheiten zu klären und Güter zu lagern. Stell dir diesen Raum mit einem Balkendach, bemalten Wänden und Menschen vor, die aus dem Schatten in die Sonne und wieder zurück gehen."
+    },
+    "guion_largo": {
+      "hash": "b5234e4a15d641cd",
+      "texto": "Zähle die Säulen am Eingang. Es sind vier, und sie teilen die Front des Gebäudes in fünf Türöffnungen. Es ist eine offene Fassade, fast wie ein Portal. Deshalb heißt dieses Gebäude das Haus der Säulen.\n\nEs ist auch als der Große Palast bekannt. Es ist der größte Wohnbau von Tulum. Es erhebt sich auf einem L-förmigen Sockel, und sein Haupteingang blickt nach Süden.\n\nWarum so viele Säulen? Bei einem Gebäude mit flachem Dach erlauben Säulen große Öffnungen in der Wand, ohne dass das Dach einstürzt. Die Holzbalken ruhen auf ihnen und auf den Mauern. Das Ergebnis ist ein weiter Raum, voller Licht und von der Meeresbrise durchlüftet. An einer heißen, feuchten Küste machte das den Unterschied zwischen einem stickigen und einem bewohnbaren Raum.\n\nNun zum Wort Palast. Wenn wir an einen Palast denken, stellen wir uns einen König auf seinem Thron vor. Für die Maya war ein Palast etwas Alltäglicheres und zugleich Vielschichtigeres. Er war das Haus einer mächtigen Familie, aber auch ihr Büro, ihr Empfangsraum und ihr Lager. Dort wurden Besucher empfangen, Streitigkeiten beigelegt, Tribute aufbewahrt und Zeremonien organisiert.\n\nIn Tulum konzentrieren sich die Paläste entlang einer Straße, die von Norden nach Süden verläuft, parallel zur Küste. Es ist die Straße, auf der du gerade gehst. Auf beiden Seiten reihen sich das Haus der Säulen, das Haus des Halach Uinic und der Tempel der Fresken aneinander. Es ist das wichtigste Viertel der Stadt, nach dem Bezirk von El Castillo.\n\nArchäologen vermuten, dass hier die Familien lebten, die den Handel des Hafens und die religiösen Ämter kontrollierten. Wir kennen ihre Namen nicht. In Tulum gibt es aus dieser Zeit keine Inschriften, die sagen, wer in welchem Haus wohnte, wie es sie in Städten der Klassik durchaus gibt.\n\nWas wir haben, sind die Gegenstände des täglichen Lebens, die bei den Ausgrabungen an der Küste auftauchen: Keramik, Obsidianklingen, Netzgewichte, Muschelperlen. Sie erzählen von einer Elite, die vom Meer lebte.\n\nUnd auch die Architektur spricht. Die Größe des Gebäudes, seine Lage an der Hauptstraße und seine offene Fassade sagen viel aus. Hier gab es Macht, und diese Macht wurde zur Schau gestellt. Die Menschen gingen jeden Tag an diesen Säulen vorbei.\n\nStell dir diesen Ort in seiner Blütezeit vor. Das Balkendach mit Kalkmörtel bedeckt, die Wände verputzt und bemalt, Binsenmatten auf dem Boden, Töpfe und Körbe in den Ecken. Draußen die Mittagssonne. Drinnen Schatten und Brise. Ein Gespräch über ein Kanu, das mit Salz angekommen ist, über ein Fest, das bevorsteht, über den Regen, der einfach nicht fallen will.\n\nEin Detail ist noch wissenswert. Im Jahr zweitausenddreiundzwanzig wurde zwischen diesem Gebäude und dem Haus des Halach Uinic ein neuer Pfad angelegt. Dabei kam etwas zum Vorschein, womit niemand gerechnet hatte. Eine versiegelte Höhle mit Bestattungen. Sie liegt ganz in der Nähe von dem Ort, an dem du gerade stehst."
+    },
+    "retos_observacion": {
+      "hash": "ce9dea68997cad09",
+      "texto": [
+        "Zähle die Säulen und die Türöffnungen am Eingang",
+        "Suche den Knick des L im Sockel",
+        "Stell dir vor, wo das Balkendach war"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea330cfe67f31afe",
+      "texto": {
+        "Gebäude": "Struktur einundzwanzig, auch Großer Palast genannt",
+        "Sockel": "L-förmig",
+        "Haupteingang": "nach Süden, fünf Türöffnungen und vier Säulen"
+      }
+    },
+    "faq_mito": {
+      "hash": "d66f7c5dffdd0e50",
+      "texto": {
+        "pregunta": "Wohnte hier der König von Tulum?",
+        "respuesta": "Man weiß nicht, wer hier lebte; es war die Residenz einer Elitefamilie, doch es gibt keine Inschriften, die sie identifizieren."
+      }
+    }
+  }
+}

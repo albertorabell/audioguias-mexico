@@ -1,0 +1,58 @@
+{
+  "id": "chc_01_maiz_colorado",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "1f8e18673d95d24b",
+      "texto": "Der Ort des roten Maises"
+    },
+    "frase_gancho": {
+      "hash": "ab53551268d80417",
+      "texto": "Niemand weiß, wie diese Stadt hieß, und die Steine, die es hätten verraten können, sind verwittert."
+    },
+    "puente_narrativo": {
+      "hash": "e33a6f1b9d61f4bc",
+      "texto": "Folge dem Pfad. Zwischen den Bäumen taucht allmählich die Stadt auf."
+    },
+    "guion_corto": {
+      "hash": "ced9545eadee3af3",
+      "texto": "Niemand weiß, wie diese Stadt hieß. Die Stelen mit Hieroglyphen, die man hier gefunden hat, sind so stark erodiert, dass man sie nicht lesen kann. Deshalb ist der heutige Name modern: Chacchoben, was auf Maya „Ort des roten Maises“ bedeutet, nach dem Namen des Ejido, auf dem die Stätte liegt. Was wir dagegen kennen, ist ihre lange Geschichte. Die ersten Dörfer entstanden vor mehr als zweitausend Jahren an den Lagunen. Um das Jahr zweihundertfünfzig unserer Zeitrechnung wuchs die Stadt, und der Kern wurde angelegt, den du heute durchwanderst. Um das Jahr siebenhundert hörte man auf zu bauen. Und fünf Jahrhunderte später kehrten die Menschen zurück. Eine Stadt ohne Namen, mit zwei Leben."
+    },
+    "guion_largo": {
+      "hash": "6654f3c8a1039615",
+      "texto": "Niemand weiß, wie diese Stadt hieß. Die Menschen, die hier lebten, hatten einen Namen für sie, aber er ist nicht bis zu uns gelangt.\n\nGewöhnlich steht der Name einer Maya-Stadt geschrieben. Die Herrscher ließen Stelen mit Daten, Namen und Heldentaten meißeln. Auch hier gab es Stelen mit Hieroglyphen. Doch die, die man gefunden hat, sind so abgetragen, dass man nicht mehr lesen kann, was sie sagten. Die Feuchtigkeit, der Regen und die Jahrhunderte haben die Stimme dieser Stadt ausgelöscht.\n\nDer Name, den wir benutzen, ist also modern. Als der Archäologe Peter Harrison die Stätte im Jahr neunzehnhundertzweiundsiebzig erfasste, nannte er sie nach dem Ejido, auf dem sie liegt. Chacchoben bedeutet „Ort des roten Maises“. Wir wissen nicht, ob dieser Name etwas damit zu tun hat, was hier vor Jahrhunderten angebaut wurde. Es ist einfach der Name, der geblieben ist.\n\nWas wir wissen, ist durchaus einiges. Die systematischen Untersuchungen des Nationalen Instituts für Anthropologie und Geschichte (INAH) begannen im Jahr neunzehnhundertvierundneunzig. Seither tritt die Stadt nach und nach aus dem Dschungel hervor. Dank ihnen konnten die Archäologen ihre Geschichte in fünf Abschnitte gliedern.\n\nDer erste liegt zwischen dem dritten und dem zweiten Jahrhundert vor unserer Zeitrechnung. Es waren kleine Dörfer an den Süßwasserlagunen. Pyramiden gab es noch nicht. Es gab Menschen, die säten, fischten und sich am Wasser versammelten.\n\nDer zweite kommt um das Jahr zweihundertfünfzig unserer Zeitrechnung. Das ist der große Sprung. Jemand beschloss, eine Stadt mit Plätzen und öffentlichen Gebäuden anzulegen, und ein guter Teil dessen, was du siehst, entstand in dieser Zeit.\n\nDer dritte ist eine lange Phase des Wachstums von etwa fünfhundert Jahren. Die Stadt wurde groß und öffnete sich für Ideen aus Nachbarregionen. Später wirst du sehen, wie sich das im Stein zeigt.\n\nDer vierte ist das Schweigen. Um das Jahr siebenhundert ging die größere Bautätigkeit zurück. Das Institut weist darauf hin, dass der Rückgang vielleicht nicht in der gesamten Gegend vollständig war, aber die Stadt wuchs nicht mehr und leerte sich fast.\n\nDer fünfte ist die Rückkehr. Zwischen den Jahren zwölfhundert und vierzehnhundertfünfzig kehrten andere Gemeinschaften zu den alten Tempeln zurück und nutzten sie für den Kult. Die Räuchergefäße, die sie hinterließen, erzählen von diesem zweiten Leben.\n\nDiese Aufzählung von fünf Abschnitten stammt nicht aus einem alten Text. Sie stammt aus Bauschichten, aus Keramikresten und aus den Räuchergefäßen, welche die letzten Besucher hinterließen. Es ist eine Geschichte, die aus dem rekonstruiert wurde, was im Boden und in den Mauern übrig blieb.\n\nDenk darüber nach, was das bedeutet. Diese Stadt häufte fast siebzehn Jahrhunderte Geschichte an, mit langen Pausen. Und von all dieser Zeit ist nicht der Text am besten erhalten, sondern die Architektur.\n\nEin verlorener Name bedeutet nicht, dass eine Stadt vergessen ist. Er bedeutet, dass man sie anders lesen muss: in der Form der Treppen, in der Ordnung der Plätze, in dem, was sich von einer Epoche zur nächsten veränderte. Genau das werden wir tun."
+    },
+    "retos_observacion": {
+      "hash": "8fb7e3754f41c882",
+      "texto": [
+        "Suche auf dem Rundgang nach einem stark abgetragenen behauenen Stein",
+        "Achte darauf, ob du Gebäude aus zwei verschiedenen Bauepochen siehst"
+      ]
+    },
+    "especificaciones": {
+      "hash": "0db677035110b2d3",
+      "texto": {
+        "Heutiger Name": "Chacchoben, „Ort des roten Maises“",
+        "Antiker Name": "unbekannt",
+        "Erfassung": "Peter Harrison, 1972",
+        "Systematische Forschung des INAH": "seit 1994",
+        "Besiedlung": "Späte Präklassik bis Späte Postklassik"
+      }
+    },
+    "faq_mito": {
+      "hash": "34dd8eb70f7024ce",
+      "texto": {
+        "pregunta": "Mythos: Chacchoben ist der antike Name dieser Stadt.",
+        "respuesta": "Realität: Nein. Es ist ein moderner Name; da es keine lesbaren Inschriften gibt, ist der ursprüngliche Name unbekannt."
+      }
+    }
+  }
+}

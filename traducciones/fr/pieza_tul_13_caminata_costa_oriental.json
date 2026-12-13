@@ -1,0 +1,54 @@
+{
+  "id": "tul_13_caminata_costa_oriental",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3289d07a351900d2",
+      "texto": "Promenade : comment on construisait sur la Côte orientale"
+    },
+    "frase_gancho": {
+      "hash": "22cae7468273d4b8",
+      "texto": "Toits plats, murs peints et presque pas de voûte."
+    },
+    "puente_narrativo": {
+      "hash": "696dc4c90e670078",
+      "texto": "Vous voici dans la rue des palais. Le premier est le plus grand de Tulum."
+    },
+    "guion_corto": {
+      "hash": "bd0bd74f6fc9005b",
+      "texto": "Ceci est une promenade. Suivez le sentier vers la rue des palais et regardez les édifices sur votre passage. Ils ont un air commun. Ils sont petits, à toit plat, avec des moulures en partie haute et des niches au-dessus des portes. Beaucoup ont des murs légèrement inclinés. En mille neuf cent vingt-quatre, l’archéologue Samuel Lothrop a appelé cette manière de construire le style de la Côte orientale. Les anciens explorateurs le jugeaient grossier, parce que les pierres sont mal taillées. Mais ces pierres ne se voyaient jamais. Tout était recouvert de stuc et peint de couleurs. De plus, la ville suit la ligne de la côte : ses édifices principaux sont orientés presque comme le littoral. Lorsque vous arriverez devant un long palais à colonnes, lancez le prochain arrêt."
+    },
+    "guion_largo": {
+      "hash": "0d66d9cabf0a37b3",
+      "texto": "Ceci est une promenade. Suivez le sentier vers l’ouest, vers la rue des palais, et regardez les édifices à mesure que vous avancez.\n\nSi vous venez de Chichén Itzá ou d’Uxmal, Tulum peut vous sembler petit et simple. Il n’y a ni pyramides énormes ni façades de pierre sculptée comme de la dentelle. Mais ici, on construisait autrement, avec d’autres priorités. Cette manière s’appelle le style de la Côte orientale.\n\nLe nom a été proposé par l’archéologue américain Samuel Lothrop en mille neuf cent vingt-quatre, dans son livre sur Tulum. Lothrop faisait partie des expéditions de l’Institution Carnegie, qui ont étudié cette côte au début du vingtième siècle.\n\nObservez les caractéristiques. Les édifices sont petits, presque à l’échelle humaine. Beaucoup ont un toit plat, fait de poutres de bois recouvertes de pierre et de mortier. La voûte maya, ce toit en forme de triangle si typique d’autres cités, apparaît peu. En haut des façades courent des moulures horizontales. Au-dessus des portes se trouvent des niches, beaucoup avec la figure du Dieu descendant. Et plusieurs murs sont légèrement inclinés vers l’extérieur.\n\nPendant longtemps, les explorateurs ont dit que ces constructions étaient grossières. Les pierres sont mal taillées et les murs ne sont pas tout à fait droits. Mais cette critique oublie quelque chose. Les pierres ne se voyaient jamais. Tout était recouvert d’une épaisse couche de stuc, lissée et peinte. L’essentiel était la surface : les couleurs, les reliefs de stuc et les peintures murales. La pierre n’était que le support.\n\nPensez-y comme à une maison d’aujourd’hui. Personne ne juge une maison d’après les briques qui restent sous l’enduit et la peinture.\n\nL’époque explique aussi le style. Selon l’Institut national d’anthropologie et d’histoire (INAH), la population de Tulum a augmenté à partir de l’an mille deux cents. La plupart des travaux ont commencé vers l’an mille quatre cents. C’était une ville qui construisait vite, pour une élite de marchands et de prêtres, dans un monde de petites seigneuries.\n\nIl y a un autre détail que peu de gens remarquent. Les archéoastronomes ont mesuré l’orientation des édifices principaux de Tulum. Presque tous sont tournés d’environ vingt et un degrés, pratiquement comme la ligne de la côte. La ville n’a pas été tracée en regardant les points cardinaux, mais la mer. Seuls quelques édifices s’écartent de cette règle, et c’est pourquoi ils attirent l’attention. L’un d’eux se trouve dans la rue vers laquelle vous vous dirigez.\n\nUne dernière idée. Le style de la Côte orientale n’est pas propre à Tulum. Vous le trouverez dans des sites voisins comme Tancah, Xelhá, El Meco ou San Gervasio, à Cozumel. C’était la manière de construire de toute une région unie par la mer.\n\nTandis que vous marchez, cherchez ces caractéristiques dans les édifices que vous croisez : toit plat, moulures en haut, niche au-dessus de la porte, murs inclinés. En quelques minutes, vous les reconnaîtrez sans effort.\n\nLorsque vous arriverez devant un long palais à colonnes à son entrée, lancez le prochain arrêt."
+    },
+    "retos_observacion": {
+      "hash": "3d3d3648d9146ef4",
+      "texto": [
+        "Trouvez un toit plat",
+        "Cherchez une moulure horizontale en haut d’une façade",
+        "Trouvez une niche au-dessus d’une porte"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c4bc6921fd7cdbde",
+      "texto": {
+        "Style": "Côte orientale",
+        "Nom proposé par": "Samuel Lothrop, mille neuf cent vingt-quatre",
+        "Période de plus forte construction": "vers l’an mille quatre cents",
+        "Orientation des édifices principaux": "environ vingt et un degrés, presque identique à la côte"
+      }
+    },
+    "faq_mito": {
+      "hash": "7415458d5432d4c3",
+      "texto": {
+        "pregunta": "Pourquoi les édifices de Tulum semblent-ils si simples ?",
+        "respuesta": "Parce qu’ils étaient recouverts de stuc peint ; ce que nous voyons aujourd’hui, c’est la structure, non la finition."
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "uxm_03_caminata_fachada_puuc",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a8600460a6066f51",
+      "texto": "Spacer: jak czytać fasadę w stylu Puuc"
+    },
+    "frase_gancho": {
+      "hash": "7cb074e842650b2f",
+      "texto": "Fasadę w stylu Puuc czyta się jak książkę o dwóch wersach: na dole cisza, u góry cały hałas."
+    },
+    "puente_narrativo": {
+      "hash": "bd70183ced0a471f",
+      "texto": "Kiedy będziesz mieć przed sobą zaokrągloną piramidę, ustaw następny przystanek."
+    },
+    "guion_corto": {
+      "hash": "54cb6dff35d0183f",
+      "texto": "To jest spacer. Nie musisz się zatrzymywać: słuchaj, idąc w stronę piramidy. Podam ci regułę, dzięki której przeczytasz każdą fasadę w tym regionie. Zwróć uwagę na dwa pasy. Na dole mur jest gładki, z dobrze przyciętych kamieni i prawie bez ozdób. Wyżej, nad gzymsem, fryz wybucha: kratami ażurowymi, meandrami, wężami i twarzami Chaaca. Na dole cisza, u góry cały hałas. To znak rozpoznawczy stylu Puuc. Z czasem fryz stawał się bogatszy, a kamienie delikatniejsze. W najstarszych budowlach zobaczysz kamienie bardziej surowe i prostsze ozdoby. W tych z okresu największej świetności, około roku dziewięćsetnego, całe mozaiki z rzeźbionego kamienia. Dzięki tej regule będziesz w stanie datować na oko prawie wszystko, co dziś zobaczysz."
+    },
+    "guion_largo": {
+      "hash": "c2367e5d3afde52a",
+      "texto": "To jest spacer. Nie musisz się zatrzymywać. Pozwól, by audio towarzyszyło ci w drodze do wielkiej zaokrąglonej piramidy, która wyłania się spomiędzy drzew.\n\nDam ci narzędzie na cały dzień. Dzięki niemu spojrzysz na fasadę i odgadniesz jej wiek. Chodzi o czytanie stylu Puuc.\n\nNajpierw podstawowa reguła. Podziel każdy budynek tutaj na dwa poziome pasy.\n\nDolny pas to mur, w którym znajdują się drzwi. Prawie zawsze jest gładki. Jest zbudowany z dobrze przyciętych kamieni, starannie ułożonych, prawie bez ozdób. To spokojna część budynku.\n\nWyżej znajduje się listwa, rodzaj gzymsu biegnącego wzdłuż całej fasady. A nad nią jest fryz. Tam wszystko się zmienia. Kraty ażurowe, które wyglądają, jakby były utkane z kamienia. Meandry zginające się w schodki. Węże. Małe kolumny w rzędzie. I twarze, mnóstwo twarzy Chaaca, z jego zakrzywionym nosem.\n\nNa dole cisza. U góry cały hałas. To znak rozpoznawczy stylu Puuc. Kiedy zobaczysz go w Kabah, w Sayil albo w Labná, będziesz wiedzieć, że jesteś w tym samym regionie.\n\nTeraz drugi krok: wiek. Ten styl nie narodził się w pełni ukształtowany. Zmieniał się przez wieki.\n\nW najstarszych budowlach kamienie murów są bardziej surowe i nierówne. Ozdób we fryzie jest niewiele i są proste. Czasem najbardziej rzuca się w oczy grzebień dachowy, ażurowy mur wznoszący się nad dachem jak ozdobny grzebień. Gołębnik, na południe od miasta, ma jeden taki.\n\nZ czasem mury stały się delikatniejsze. Kamienie cięto precyzyjniej, prawie jak cegły. Pojawiły się kolumienki, małe kolumny w rzędzie, które naśladują pnie z drewnianych domów.\n\nA w wielkim okresie Uxmal, około roku dziewięćsetnego, przyszło to, co archeolodzy nazywają mozaiką. Fryz składano z tysięcy kamieni rzeźbionych jeden po drugim. Każdy element był fragmentem większego wzoru: okiem, piórem, stopniem meandra. Wpasowywano je w mur jak układankę. Efekt zobaczysz w Klasztorze Zakonnic i w Pałacu Gubernatora.\n\nJest jeszcze jedna wskazówka, która może ci się przydać. Spójrz na narożniki fryzów. W okresie największej świetności prawie zawsze mają ułożone jedna na drugiej twarze Chaaca. Nosy wystają w powietrze jak haki.\n\nJeszcze jeden szczegół. To, co widzisz dzisiaj, to szary albo złocisty kamień. Ale te fasady były pokryte stiukiem i malowane. Na czerwono, niebiesko, żółto. Wyobraź sobie, jak lśnią w porannym słońcu.\n\nDzięki tym trzem wskazówkom, kamienie surowe czy delikatne, fryz prosty czy mozaika, narożniki z Chaacem albo bez niego, możesz już bawić się w datowanie budynków. Czasem trafisz, a czasem nie, bo Majowie także używali materiałów ponownie i naprawiali budynki. Ale będziesz patrzeć inaczej.\n\nIdź dalej. Kiedy będziesz mieć piramidę przed sobą, ustaw następny przystanek."
+    },
+    "retos_observacion": {
+      "hash": "da5316cafe9b65f1",
+      "texto": [
+        "Podczas spaceru poszukaj muru, na którym wyraźnie widać granicę między gładką częścią a fryzem",
+        "Kiedy zobaczysz narożnik, sprawdź, czy ma ułożone jedna na drugiej twarze"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c8d37213cdd3c94f",
+      "texto": {
+        "Typ": "spacer, słucha się go w trakcie marszu",
+        "Styl": "Puuc, dolny mur gładki, górny fryz zdobiony",
+        "Etapy": "wczesny Puuc, kolumienki i mozaika",
+        "Mozaika": "około roku dziewięćsetnego"
+      }
+    },
+    "faq_mito": {
+      "hash": "12290f7edb851d3d",
+      "texto": {
+        "pregunta": "Czy budynki były szare?",
+        "respuesta": "Nie. Były pokryte stiukiem i pomalowane na różne kolory. Kamień, który widzisz dzisiaj, to to, co zostało pod spodem."
+      }
+    }
+  }
+}

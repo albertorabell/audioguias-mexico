@@ -1,0 +1,54 @@
+{
+  "id": "uxm_09_monjas_oriente",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "9fd6ef5ea319e3f1",
+      "texto": "Mniszki: Budynek Wschodni i malowane daty"
+    },
+    "frase_gancho": {
+      "hash": "dfbe96c75c79ff14",
+      "texto": "Data namalowana wewnątrz stropu: drugiego października roku dziewięćset szóstego."
+    },
+    "puente_narrativo": {
+      "hash": "a8487cbc77416c3c",
+      "texto": "Teraz spójrz na południową stronę dziedzińca, na najniższy budynek. Przez łuk pośrodku wyjdziesz na Boisko do gry w piłkę."
+    },
+    "guion_corto": {
+      "hash": "b5a6e2a71e172fdd",
+      "texto": "Stoisz przed Budynkiem Wschodnim Mniszek. To najskromniejszy z czterech budynków, i właśnie dlatego jeden z najelegantszych. Ma około czterdziestu ośmiu metrów długości i osiem pomieszczeń w każdym z dwóch rzędów. Spójrz na fryz. Zamiast węży ma poziome belki ułożone jedna na drugiej, które tworzą trójkąty, jak nałożone na siebie dachy. Pośrodku jest głowa sowy, a pod nią ludzka twarz. Ten budynek podarował nam bardzo dokładną datę. Wewnątrz jego sklepień znajdowały się kamienie zamykające, pomalowane glifami. Dzięki nim i badaniom radiowęglowym archeolodzy datują go mniej więcej na drugiego października roku dziewięćset szóstego. To moment największego rozkwitu Uxmal, za czasów Pana Chaaka."
+    },
+    "guion_largo": {
+      "hash": "9387fd432aacb1ac",
+      "texto": "Stoisz przed Budynkiem Wschodnim Czworoboku Mniszek, po stronie, z której wschodzi słońce. Stań przed jego schodami.\n\nPo wężach Budynku Zachodniego ten wydaje się spokojny. To najskromniejszy z czterech budynków. A dla wielu najelegantszy.\n\nMa około czterdziestu ośmiu metrów długości i wznosi się na niskiej platformie, nieco ponad dwa metry wysokiej. Ma dwa rzędy pomieszczeń, po osiem w każdym. Drzwi na dole są proste, jak zawsze.\n\nA teraz spójrz na fryz. Nie ma tu węży ani splecionych postaci. Są poziome kamienne belki, ułożone jedna na drugiej, które tworzą trójkąty. Wyglądają jak palmowe dachy położone jeden na drugim. Niektórzy odczytują je jako bardzo uproszczone ciała węży. Inni jako obraz świętego dachu. Efekt to porządek i spokój.\n\nPośrodku tych trójkątów poszukaj głowy sowy. A pod nią ludzkiej twarzy. Sowa w świecie Majów wiąże się z posłańcami podziemnego świata. Jej obecność tutaj wciąż pozostaje drobną zagadką.\n\nA teraz to, co czyni ten budynek wyjątkowym. Daty.\n\nSklepienia Majów zamyka u góry płaski kamień, rodzaj pokrywy. W niektórych budynkach w stylu Puuc takie płyty malowano glifami, jak tablicę inauguracyjną. W Mniszkach znaleziono kilka pomalowanych płyt. Epigrafiści je odczytali i porównali z badaniami radiowęglowymi węglem czternaście.\n\nWynik jest niezwykle dokładny. INAH datuje Budynek Wschodni mniej więcej na drugiego października roku dziewięćset szóstego. Budynek Południowy na dwudziestego trzeciego kwietnia tego samego roku. A tron na północnych schodach na styczeń roku dziewięćset dziewiątego.\n\nPomyśl, co to znaczy. Prawie cały dziedziniec ukończono w ciągu zaledwie kilku lat. To dzieło jednego pokolenia, pokolenia Pana Chaaka, kiedy Uxmal znajdował się u szczytu potęgi.\n\nŻebyś mógł wyobrazić sobie tamte czasy: w tych samych latach w Europie dopiero kształtowały się królestwa, z których później powstały Francja i Niemcy. A tutaj otwierano pałace z datą namalowaną na stropie.\n\nZwróć też uwagę, jak jest zbudowany. Spójrz na narożniki: nie ma na nich ułożonych jedna na drugiej twarzy Chaaka, jak w Budynku Północnym. Ten budynek postanowił być inny. Każda strona dziedzińca ma własną osobowość, a mimo to wszystkie tworzą całość. To jest projekt.\n\nJeśli podejdziesz do jednych z drzwi, nie przekraczając sznurów, spójrz w górę. Zobaczysz kształt sklepienia Majów, które zamyka się w trójkąt. Majowie nie stosowali łuku półkolistego. Zamykali stropy, zbliżając kamienie z każdej strony, aż prawie się stykały. Na górze płyta wieńczyła dzieło. Tam, na jednej z tych płyt, była namalowana data.\n\nZanim odejdziesz, spójrz jeszcze raz na trójkąty we fryzie. Policz, ile belek tworzy każdy z nich. Ta gra linii wygląda inaczej o każdej porze dnia, zależnie od tego, gdzie stoi słońce.\n\nTeraz spójrz na południową stronę dziedzińca, na najniższy budynek. Przez łuk pośrodku wyjdziesz na Boisko do gry w piłkę."
+    },
+    "retos_observacion": {
+      "hash": "9ad6e877bd1619f0",
+      "texto": [
+        "Policz, ile belek tworzy każdy trójkąt we fryzie",
+        "Poszukaj głowy sowy pośrodku",
+        "Spójrz od drzwi na trójkątny kształt sklepienia"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2a98dca6fcd8f9c4",
+      "texto": {
+        "Budynek Wschodni": "około czterdziestu ośmiu metrów długości, dziesięć i pół metra wysokości",
+        "Pomieszczenia": "osiem w każdym z dwóch rzędów",
+        "Fryz": "poziome belki tworzące trójkąty, głowa sowy",
+        "Data": "około drugiego października roku dziewięćset szóstego po Chrystusie"
+      }
+    },
+    "faq_mito": {
+      "hash": "ee218e8cee0429a3",
+      "texto": {
+        "pregunta": "Skąd można znać dokładną datę?",
+        "respuesta": "Z płyt zamykających sklepienia, pomalowanych glifami daty, porównanych z badaniami radiowęglowymi węglem czternaście."
+      }
+    }
+  }
+}

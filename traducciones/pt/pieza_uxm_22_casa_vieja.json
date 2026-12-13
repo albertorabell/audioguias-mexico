@@ -1,0 +1,53 @@
+{
+  "id": "uxm_22_casa_vieja",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a43b9a5f07767681",
+      "texto": "A Casa da Velha"
+    },
+    "frase_gancho": {
+      "hash": "0e6181373683351c",
+      "texto": "Um recanto afastado ao sul de Uxmal, onde a lenda situa a mãe do anão."
+    },
+    "puente_narrativo": {
+      "hash": "dc88a7aae700c4db",
+      "texto": "Volte pelo mesmo caminho e siga para o norte, rumo à saída, pelo lado oeste da cidade."
+    },
+    "guion_corto": {
+      "hash": "e66126e32354ebea",
+      "texto": "Esta é uma parada opcional. Você está na Casa da Velha, um pequeno grupo de construções ao sul da cidade, fora do caminho principal. Chegar até aqui leva alguns minutos a mais, e costuma haver pouca gente. O nome vem da lenda do anão do Adivinho. Segundo a tradição, aqui vivia a anciã que encontrou o ovo do qual nasceu o anão. É um conto, mas o povo da região relaciona este lugar a ela há muito tempo. Perto daqui há outro conjunto conhecido por algumas esculturas de pedra em forma de falo, símbolos de fertilidade. Olhe ao seu redor: assim estava quase todo Uxmal antes das restaurações, com a selva por cima das pedras."
+    },
+    "guion_largo": {
+      "hash": "9151135d8867f632",
+      "texto": "Esta é uma parada opcional. Se você chegou até aqui, parabéns: está em uma das partes menos visitadas de Uxmal.\n\nVocê está na Casa da Velha, um pequeno grupo de construções ao sul da cidade, afastado do caminho principal. Olhe ao seu redor. As pedras estão mais cobertas de vegetação, os muros menos restaurados. Assim se via quase todo Uxmal antes de os arqueólogos começarem a trabalhar aqui, no século vinte.\n\nO nome vem da lenda que contei a você no Adivinho. Lembra da anciã que encontrou um ovo, do qual nasceu o anão? Segundo a tradição da região, esta era a casa dela. Aqui ela vivia, aqui cuidou do menino e daqui o mandou desafiar o governante.\n\nEm algumas versões do conto, a anciã é uma bruxa com poderes. Em outras, uma avó sábia. Há versões em que ela mesma provoca o desafio, e outras em que apenas protege o anão com a sua magia. Como todas as lendas que se contam de boca em boca, muda conforme quem a conta.\n\nO que importa é isto: as pessoas que viveram ao redor destas ruínas durante séculos deram a elas um sentido. Não sabiam quem as construiu nem para quê, mas criaram histórias para elas. A Pirâmide do Adivinho foi a casa do anão. Este recanto, a casa da mãe dele. Assim, as ruínas continuaram vivas na memória.\n\nHá algo curioso de que você pode gostar. Quando Stephens e Catherwood visitaram Uxmal, no século dezenove, fizeram um mapa. Nele marcaram restos de uma muralha que ia desde a frente do Adivinho até a Casa da Velha. Ou seja, este lugar ficava na borda da cidade murada. Conto mais sobre essa muralha em uma próxima parada.\n\nPerto daqui há outro conjunto, conhecido por algumas esculturas de pedra em forma de falo. No mundo maia, essas imagens se relacionavam com a fertilidade, com a terra que dá fruto. Em uma cidade que vivia atenta à chuva e à colheita, não é estranho encontrá-las.\n\nHá outra coisa que vale a pena notar. As lendas costumam nascer onde há algo que não se entende. Um monte de pedras cobertas de selva, afastado do centro, era o lugar perfeito para uma bruxa. Assim funcionou a imaginação das pessoas durante séculos, antes de os arqueólogos chegarem.\n\nAgora, uma dica prática. Esta zona tem mais sombra, mas também mais mosquitos. Se você tem repelente, é um bom momento para usá-lo. E preste atenção onde pisa: o caminho é mais irregular.\n\nAntes de ir embora, fique em silêncio por um momento. Sem grupos, sem vozes. Escute os pássaros e o vento nas árvores. Assim soava Uxmal quando Stephens chegou, coberta de selva. E assim soou durante os séculos em que somente o povo das comunidades próximas vinha contar histórias do anão e de sua mãe.\n\nVolte pelo mesmo caminho e siga para o norte, rumo à saída, pelo lado oeste da cidade."
+    },
+    "retos_observacion": {
+      "hash": "0f61efd8e485d455",
+      "texto": [
+        "Compare quanta vegetação há aqui com o que você viu no centro",
+        "Procure restos de muros entre as árvores"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ac5d9b8ffdb3a9f5",
+      "texto": {
+        "Tipo": "parada opcional, fora do caminho principal",
+        "Localização": "sul da cidade",
+        "Lenda": "casa da anciã, mãe do anão do Adivinho",
+        "Perto": "conjunto com esculturas de pedra em forma de falo"
+      }
+    },
+    "faq_mito": {
+      "hash": "0c0649b12f05600b",
+      "texto": {
+        "pregunta": "Mito: a mãe do anão viveu mesmo aqui?",
+        "respuesta": "Realidade: é uma lenda. O nome da Casa da Velha vem da tradição oral da região, não da arqueologia."
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "uxm_19_caminata_palomar",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4341c8de84e28dec",
+      "texto": "Spaziergang: zum neuesten Uxmal"
+    },
+    "frase_gancho": {
+      "hash": "6a542247714483e2",
+      "texto": "Du gehst auf den Teil von Uxmal zu, der am längsten verborgen war."
+    },
+    "puente_narrativo": {
+      "hash": "9a8d6d88b7aed6d2",
+      "texto": "Wenn du einen tiefer gelegenen Platz erreichst, der von Steinräumen umgeben ist, starte die nächste Station."
+    },
+    "guion_corto": {
+      "hash": "59a9356579c58de4",
+      "texto": "Das hier ist ein Spaziergang. Hör zu, während du nach Westen gehst, auf die Mauern mit den Dreiecken zu, die du in der Ferne siehst. Das ist El Palomar. Jahrzehntelang haben die Besucher es nur aus der Ferne fotografiert. Dahinter lagen Anlagen, die vom Dschungel bedeckt waren. Zwischen zweitausendzweiundzwanzig und zweitausenddreiundzwanzig hat ein Team des INAH diesen Teil der Stadt erforscht und restauriert. Geleitet hat es der Archäologe José Huchim, gemeinsam mit Menschen aus den umliegenden Dörfern. Am siebzehnten November zweitausenddreiundzwanzig wurde er für die Öffentlichkeit geöffnet. Dadurch wuchs der besuchbare Bereich um ein Fünftel. Du betrittst eines der ältesten Areale von Uxmal und zugleich das neueste für Besucher."
+    },
+    "guion_largo": {
+      "hash": "228e518cc1bfa5a3",
+      "texto": "Das hier ist ein Spaziergang. Du musst nicht stehen bleiben. Lass dich vom Audio begleiten, während du nach Westen gehst, auf die Mauern mit den Dreiecken zu, die du zwischen den Bäumen siehst.\n\nDas, was dort hervorragt, ist El Palomar. Lange Zeit war es eine berühmte, aber ferne Silhouette. Die Besucher fotografierten es von hier aus und kehrten um. Was dahinter lag, war vom Dschungel bedeckt.\n\nDas hat sich erst vor Kurzem geändert.\n\nZwischen zweitausendzweiundzwanzig und zweitausenddreiundzwanzig hat das INAH in diesem Bereich gearbeitet. Es war Teil eines Programms zur Verbesserung der archäologischen Zonen in der Nähe der Route des Maya-Zugs. Das Team leitete der Archäologe José Huchim, der seit Jahrzehnten an der Spitze von Uxmal steht.\n\nEin wichtiges Detail: Die Arbeit haben nicht nur Archäologen geleistet. Frauen und Männer aus den Dörfern der Umgebung, wie Santa Elena, San Simón und Muna, haben die Gebäude gereinigt, ausgegraben und restauriert. Viele von ihnen sind Nachfahren derer, die hier gelebt haben. Das INAH hat diese Arbeit als wesentlichen Teil des Projekts hervorgehoben.\n\nAm siebzehnten November zweitausenddreiundzwanzig wurde die Anlage für die Öffentlichkeit geöffnet. Dadurch wuchs der besuchbare Bereich in Uxmal um etwa ein Fünftel.\n\nWas wirst du dort finden? Zuerst einen eingesenkten Hof, einen Platz, der tiefer liegt als das Gelände und von Räumen umgeben ist. Dann El Palomar mit seinem Dachkamm. Danach einen weiteren Viereckhof. Und am Ende einen Tempel auf einer Plattform, mit drei Bauten darauf, nach Art der antiken Städte des Petén.\n\nInteressant ist das Alter. Während der Palast, den du gerade gesehen hast, aus dem zehnten Jahrhundert stammt, gibt es hier viel ältere Bauphasen. Ein Teil dieser Anlage ist älter als die große Blütezeit von Uxmal und als der Puuc-Stil selbst. Es ist, als würdest du in der Zeit zurückgehen.\n\nUnd es gibt einen Fund, der diesen Ort berühmt gemacht hat. An der nächsten Station erzähle ich dir von einem beidseitig behauenen Stein, der hier Ende zweitausendzweiundzwanzig gefunden wurde. Heute steht in der Stadt Mérida eine monumentale Nachbildung davon.\n\nWährend du gehst, schau auf den Boden. Stellenweise gehst du über einen sacbé, einen weißen inneren Weg, der diese Gruppe mit dem Zentrum der Stadt verband. Die Maya pflasterten ihre Wege mit Stein und weißem Stuck. Nachts glänzten sie im Mondlicht.\n\nEine Anmerkung dazu, wie heute gearbeitet wird. Neben der Ausgrabung hat das INAH Laserscanner und Drohnen eingesetzt, um Uxmal dreidimensional zu erfassen. So werden die Gebäude vor und nach der Restaurierung dokumentiert. Sollte eines Tages ein Sturm eine Mauer beschädigen, hilft diese Aufzeichnung dabei, sie so wiederherzustellen, wie sie war.\n\nUnd eine Einladung: Achte darauf, wie sich die Atmosphäre verändert. Das Zentrum von Uxmal ist offen, sonnig und voller Menschen. Dieser Teil ist stiller und geschlossener. So fühlte sich ein großer Teil der antiken Stadt an: kleine Höfe, Räume, Pfade zwischen Bäumen.\n\nGeh in deinem eigenen Tempo unter den Bäumen. Hier gibt es meist mehr Schatten und weniger Menschen.\n\nWenn du einen tiefer gelegenen Platz erreichst, der von Steinräumen umgeben ist, starte die nächste Station."
+    },
+    "retos_observacion": {
+      "hash": "cb7ded456134e45d",
+      "texto": [
+        "Halte beim Gehen zwischen den Bäumen nach dem Dachkamm aus Dreiecken Ausschau",
+        "Achte darauf, ob der Boden des Weges flacher und erhöht ist, wie bei einem sacbé"
+      ]
+    },
+    "especificaciones": {
+      "hash": "1a7af0f90b44ebd8",
+      "texto": {
+        "Typ": "Spaziergang, wird beim Gehen angehört",
+        "Anlage": "Gruppe El Palomar, mit eingesenktem Hof, El Palomar, Viereckhof und Südtempel",
+        "Für Besucher geöffnet": "siebzehnter November zweitausenddreiundzwanzig",
+        "Arbeiten": "INAH, geleitet von José Huchim, mit Menschen aus Santa Elena, San Simón und Muna"
+      }
+    },
+    "faq_mito": {
+      "hash": "567d364e3deac9fc",
+      "texto": {
+        "pregunta": "Konnte man diesen Teil schon immer besuchen?",
+        "respuesta": "Nein. Der eingesenkte Hof und die Spätgruppe wurden im November zweitausenddreiundzwanzig geöffnet, nach den Arbeiten des Promeza."
+      }
+    }
+  }
+}

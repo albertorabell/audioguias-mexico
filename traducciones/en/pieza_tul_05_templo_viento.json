@@ -1,0 +1,54 @@
+{
+  "id": "tul_05_templo_viento",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a5d1865af80aceac",
+      "texto": "The Temple of the Wind"
+    },
+    "frase_gancho": {
+      "hash": "77041e879735ce51",
+      "texto": "It did not whistle with the hurricanes. Its secret is in the corners."
+    },
+    "puente_narrativo": {
+      "hash": "d157cdad8acaf56a",
+      "texto": "Look down at the small beach at the foot of the temple. It was the city’s gateway to the sea."
+    },
+    "guion_corto": {
+      "hash": "5389b155ae097976",
+      "texto": "The story goes that this temple whistled when a hurricane approached, like an alarm for the city. It is a lovely story, but no archaeological evidence supports it. What we do know lies in its shape. Look at the corners of the base: they are not straight, they are rounded. In Mesoamerica, round buildings or buildings with soft corners were associated with the wind god. Here that god was Kukulcán, the Feathered Serpent, in his role as the wind that sweeps the path for the rain. The temple is small, with a square plan, and it rises on a rock above the cove. In front of its entrance there are six miniature temples. They are believed to have been used for leaving offerings, like little altars to ask for good weather and a safe voyage."
+    },
+    "guion_largo": {
+      "hash": "e7e434f4b60b82b1",
+      "texto": "There is a story that is repeated on many tours. It says that this temple worked as an alarm. When a hurricane approached, the wind passed through its openings and produced a whistle that warned the city. It sounds wonderful. But there is no archaeological evidence of such a mechanism. It is a modern legend.\n\nWhat we do know is more interesting. It begins with the name of the god. Kukulcán means feathered serpent in Yucatec Maya. He is the same being who gives his name to the great pyramid of Chichén Itzá. Now look at the base of the temple. Its corners are not right angles: they are rounded. The National Institute of Anthropology and History (INAH) associates this building with Kukulcán in his aspect as god of the wind.\n\nIn central Mexico, that same god was called Ehécatl, and he was a form of Quetzalcóatl, the Feathered Serpent. His temples were usually round. The idea was simple: the wind does not crash against corners, it flows around them. A building without edges was a fitting home for him.\n\nIn the Maya world, the wind had a very specific role. It arrived before the rain. It was said to sweep the path for the clouds that brought the water. For a city that depended on the rains and on the sea, the wind was everything: it brought the storms, it moved the canoes, and it announced the changes of season.\n\nNow look at where the temple stands. It rises on a rock, on the northern edge of the cove, the small beach that you will see at the next stop. From here, the entrance for the canoes was overlooked. It does not seem a coincidence that the Temple of the Wind faces the place where people embarked and disembarked.\n\nThere is another detail that almost everyone walks past. In front of the temple’s entrance there are six miniature temples. They are tiny structures, with their own doorway and roof, too small for a person to enter. The Institute’s mini-guide says that they possibly served for placing offerings.\n\nSome people say that they were houses for aluxes, the little sprites of Maya legends who look after the cornfield and the wilderness. It is a living belief on the peninsula, and many people like it. But the archaeological explanation is different: altars for offerings.\n\nThink about who stopped here. A merchant about to set sail for Cozumel. A family waiting for a canoe that did not arrive. Someone who feared the storm season. Leaving a little copal or some food at a small altar was a way of asking for a good wind.\n\nThe building is small and simple. That is a characteristic of this coast: human-sized temples, with a great deal of meaning and little stone. Later I will explain why they were built this way.\n\nBefore we go on, listen to the wind. Here it almost never stops blowing. For the people of Zamá, that sound was the voice of a god."
+    },
+    "retos_observacion": {
+      "hash": "681ef18964e6d0d6",
+      "texto": [
+        "Find the rounded corners of the base",
+        "Count the miniature temples",
+        "Spot the cove from here"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f32dd079960a99cc",
+      "texto": {
+        "Building": "Structure forty-five",
+        "Plan": "square, on a platform with rounded corners",
+        "Associated deity": "Kukulcán as god of the wind",
+        "Miniature temples": "six, in front of the entrance"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7603ea140234fb6",
+      "texto": {
+        "pregunta": "Myth: the temple whistled to warn of hurricanes.",
+        "respuesta": "Reality: there is no archaeological evidence of such a mechanism; its rounded shape associates it with the wind god."
+      }
+    }
+  }
+}

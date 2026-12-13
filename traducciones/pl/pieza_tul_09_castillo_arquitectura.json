@@ -1,0 +1,54 @@
+{
+  "id": "tul_09_castillo_arquitectura",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0e82b4d359146dcb",
+      "texto": "Zamek: świątynia na pałacu"
+    },
+    "frase_gancho": {
+      "hash": "25dad9e72ea7a6b7",
+      "texto": "Pod najsłynniejszą świątynią Tulum kryje się cała inna budowla."
+    },
+    "puente_narrativo": {
+      "hash": "4d3af6ba1fd67e7a",
+      "texto": "Zostań przed Zamkiem. Na następnym przystanku opowiem ci, co znaleziono namalowane w jego wnętrzu."
+    },
+    "guion_corto": {
+      "hash": "16782c1e0a5b5e4d",
+      "texto": "Zamek to najwyższa budowla Tulum i niemal całego Wschodniego Wybrzeża półwyspu. Wznosi się na skraju klifu, jakieś dwanaście metrów nad morzem. Ale nie powstał za jednym razem. Najpierw stał pałac o dwóch galeriach na wielkiej platformie. Potem budowniczowie przykryli go wyższą platformą i umieścili na niej świątynię. Na końcu dobudowali dwa małe sanktuaria, po jednym z każdej strony schodów. Spójrz na świątynię na szczycie. Ma troje wejść, a to środkowe jest podzielone dwiema kolumnami w kształcie węży. Nad nim znajdują się trzy nisze. W środkowej znów pojawia się Zstępujący Bóg. To, co widzisz, jest ostatnią warstwą historii liczącej wieki."
+    },
+    "guion_largo": {
+      "hash": "7b332cd21e19a338",
+      "texto": "To budowla, która pojawia się na wszystkich zdjęciach. Ale zdjęcie oszukuje: pokazuje świątynię na piramidzie i nic więcej. Zamek to w rzeczywistości kilka budowli włożonych jedna w drugą.\n\nZacznijmy od tego, co wiadomo. Narodowy Instytut Antropologii i Historii (INAH) opisuje go jako najwyższą budowlę Tulum i niemal całego Wschodniego Wybrzeża. Poza Tulum na tym wybrzeżu znane są bardzo nieliczne piramidy z tej epoki. Zamek wznosi się na skraju klifu, jakieś dwanaście metrów nad morzem. Stamtąd góruje nad miastem i nad wejściem do portu.\n\nArcheolodzy odtworzyli jego historię etapami. Na początku nie było piramidy. Był pałac o podwójnej galerii, to znaczy dwie długie galerie, jedna za drugą, na wielkiej platformie. Była to budowla do mieszkania, przyjmowania gości lub rządzenia, a nie świątynia na szczycie.\n\nPotem przyszła wielka zmiana. Budowniczowie wznieśli nad pałacem wyższą platformę i zwieńczyli całość świątynią. Pałac znalazł się w środku, jak ukryty szkielet. W Mezoameryce było to zwyczajne: starego nie burzono, tylko go przykrywano. Każda nowa warstwa szanowała poprzednią i ją pogrzebała.\n\nNa końcu dobudowano dwa małe sanktuaria, po jednym z każdej strony schodów. Tak powstał kształt, który widzisz dzisiaj.\n\nPomyśl, co oznacza ta zmiana. Budowla służąca życiu władców stała się podstawą świątyni. Jakby dom władzy stał się piedestałem bogów. To jeden z możliwych sposobów odczytania historii tej budowli: władza rządzących w służbie kultu.\n\nTeraz spójrz na świątynię na szczycie. Ma dwie komnaty, jedną za drugą. Fasada ma troje wejść. Środkowe jest podzielone dwiema kolumnami w kształcie węży. Głowa każdego węża znajdowała się na dole, a ciało wznosiło się, by podtrzymywać nadproże. To ten sam zabieg, który widać w Chichén Itzá, przy wejściu do tamtejszego Zamku i w Świątyni Wojowników.\n\nNad wejściami są trzy nisze. W środkowej znów pojawia się Zstępujący Bóg, postać, która zstępuje z nieba i którą widziałeś w poprzedniej świątyni.\n\nWyobraź sobie tę budowlę pomalowaną. Ściany pokrywały stiuk i kolory, czerwienie, błękity i żółcie. Z morza żeglarz widział jasną, lśniącą plamę na szarej skale. Był to nie do pomylenia znak: tam leżała Zamá i tam było wejście do portu.\n\nDziś nie można wejść na górę. Cały teren jest od lat ogrodzony, aby chronić budowle i malowidła, które wciąż w sobie kryją. Prawie nic nie tracisz: najlepszy punkt, by zrozumieć Zamek, to właśnie ten, na wprost, gdy widzisz, jak schody prowadzą wzrok ku świątyni.\n\nA jest coś, czego stąd nie widać. W warstwach tej budowli, w korytarzu ukrytego pałacu, konserwatorzy znaleźli malowidła, których nikt nie widział od wieków. To następny przystanek."
+    },
+    "retos_observacion": {
+      "hash": "0c1cccc90d37586c",
+      "texto": [
+        "Wypatrz dwie kolumny w kształcie węży w górnej świątyni",
+        "Znajdź dwa sanktuaria po bokach schodów",
+        "Odszukaj środkową niszę ze Zstępującym Bogiem"
+      ]
+    },
+    "especificaciones": {
+      "hash": "da0dabad138e1f8a",
+      "texto": {
+        "Budowla": "Struktura pierwsza",
+        "Wysokość klifu": "około dwunastu metrów",
+        "Etapy": "pałac o podwójnej galerii, platforma ze świątynią i dwa boczne sanktuaria",
+        "Świątynia na szczycie": "dwie komnaty, troje wejść, kolumny w kształcie węży i trzy nisze"
+      }
+    },
+    "faq_mito": {
+      "hash": "9f176a9ce75867d3",
+      "texto": {
+        "pregunta": "Dlaczego budowla nazywa się Zamek?",
+        "respuesta": "Nazwę nadali jej europejscy odwiedzający ze względu na jej wygląd; nie jest to majowska nazwa budowli, która nie jest znana."
+      }
+    }
+  }
+}

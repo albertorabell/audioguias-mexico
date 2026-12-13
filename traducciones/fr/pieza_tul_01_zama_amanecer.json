@@ -1,0 +1,53 @@
+{
+  "id": "tul_01_zama_amanecer",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6445d66c58041d32",
+      "texto": "Zamá, la ville de l’aube"
+    },
+    "frase_gancho": {
+      "hash": "6843a9e855949c4b",
+      "texto": "Avant de s’appeler muraille, cette ville s’est appelée aube."
+    },
+    "puente_narrativo": {
+      "hash": "6590b94eeafe7b2d",
+      "texto": "Marchez maintenant vers la muraille. En chemin, je vous raconte qui vivait dans cette forêt."
+    },
+    "guion_corto": {
+      "hash": "781a5d76ecbe12bd",
+      "texto": "Le nom Tulum signifie muraille, enceinte ou palissade. C’est un nom récent : on le lui a donné quand la ville était déjà abandonnée. Les sources du seizième siècle l’appellent autrement : Zamá, ce qui signifie peut-être matin ou aube. Cela se comprend. D’ici, le soleil sort directement de la mer. Les édifices que vous allez voir furent construits entre les années mille deux cent cinquante et mille cinq cent cinquante. À cette époque, les grandes villes mayas de la forêt étaient vides depuis des siècles. Zamá, en revanche, vivait son plus beau moment. Elle fut la plus grande ville de la province d’Ecab et un port où arrivaient des pirogues de toute la péninsule. Derrière la muraille vivaient les gouvernants et les prêtres. La plupart des gens vivaient à l’extérieur, au milieu de la forêt que vous foulez."
+    },
+    "guion_largo": {
+      "hash": "5af507f8f37456f0",
+      "texto": "Regardez du côté de la mer, même si vous ne la voyez pas encore. Chaque matin, le soleil se lève exactement de ce côté-là, directement sorti de l’eau. Ce détail a donné son nom à la ville.\n\nAujourd’hui, nous l’appelons Tulum. En maya, le mot signifie muraille, enceinte ou palissade. C’est un bon nom, parce que la première chose que vous voyez, c’est le mur de pierre. Mais c’est un nom tardif. Selon l’Institut national d’anthropologie et d’histoire (INAH), on a commencé à l’employer quand la ville était déjà abandonnée.\n\nLes documents espagnols du seizième siècle l’appellent autrement : Zamá. Ce nom signifie peut-être matin ou aube. Voyez les choses ainsi. Ceux qui vivaient ici ne se nommaient pas d’après leurs murs. Ils se nommaient d’après la lumière qui arrivait chaque jour depuis la mer.\n\nBeaucoup d’édifices de la ville s’ouvrent de ce côté. Pour un port de cette côte, l’orient était le commencement de tout. C’est là que le jour commençait, et c’est par là qu’arrivaient les pirogues.\n\nVoyons maintenant l’époque. Les édifices que vous allez parcourir furent construits entre les années mille deux cent cinquante et mille cinq cent cinquante. C’est une période que les archéologues appellent Postclassique. La population a augmenté à partir de l’an mille deux cents, et la plupart des travaux ont commencé vers l’an mille quatre cents.\n\nPour vous donner une idée, quand Zamá vivait son plus beau moment, les grandes villes mayas de la forêt, comme Calakmul ou Tikal, étaient vides depuis des siècles. La vie s’était déplacée vers le nord de la péninsule et vers la côte. Là, des villes comme Mayapán dominaient, et sur cette rive des Caraïbes prospéraient des ports comme celui-ci.\n\nZamá fut le plus grand établissement d’une province maya appelée Ecab, qui dominait une bonne partie du nord-est de la péninsule. C’était un port. Ici arrivaient des pirogues de différents points du Yucatán, chargées de marchandises et de nouvelles.\n\nIl y a des indices qui montrent que le lieu était habité bien avant. Une stèle portant une date de l’année cinq cent soixante-quatre et un édifice plus ancien, en dehors de la muraille, le suggèrent. L’Institut pense que Tulum a pu commencer comme un village dépendant de Tancah, un site situé à environ quatre kilomètres au nord. Plus loin, près du Château, je vous raconte pourquoi cette stèle est un mystère.\n\nUne dernière idée avant de franchir la muraille. Ce que vous allez voir n’était pas toute la ville. Derrière la muraille vivaient les gouvernants, les prêtres et leurs serviteurs. La plupart des gens vivaient à l’extérieur, dans des maisons de bois et de palme que la forêt a depuis longtemps avalées.\n\nC’est pourquoi ce lieu trompe. Il ressemble à une ville entière et petite, alors qu’il n’en est en réalité que le centre. C’était le quartier des temples et du pouvoir, face à la mer.\n\nLes Espagnols sont arrivés sur cette côte en mille cinq cent dix-huit. Quelques décennies plus tard, la ville était déjà en ruine. Mais ce n’est pas toute l’histoire. À la fin du parcours, je vous raconte qui est revenu gouverner ici, trois cents ans plus tard."
+    },
+    "retos_observacion": {
+      "hash": "c714f25e0bedf325",
+      "texto": [
+        "Repérez de quel côté le soleil se lève et cherchez quels édifices regardent dans cette direction",
+        "Quand vous verrez la muraille, comptez combien elle a de côtés"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c76b8a22fce20b11",
+      "texto": {
+        "Nom ancien": "Zamá, peut-être « matin » ou « aube »",
+        "Nom actuel": "Tulum, « muraille » ou « palissade »",
+        "Époque": "Postclassique, de mille deux cent cinquante à mille cinq cent cinquante après Jésus-Christ",
+        "Province": "Ecab"
+      }
+    },
+    "faq_mito": {
+      "hash": "965d4dee6e22f7a4",
+      "texto": {
+        "pregunta": "Tulum était-elle une ville énorme, comme Chichén Itzá ou Cobá ?",
+        "respuesta": "Non. L’enceinte fortifiée n’était que le centre du pouvoir ; la plupart des gens vivaient à l’extérieur, au milieu de la forêt."
+      }
+    }
+  }
+}

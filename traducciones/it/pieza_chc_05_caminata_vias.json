@@ -1,0 +1,51 @@
+{
+  "id": "chc_05_caminata_vias",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d5d9b9fa2f4c3933",
+      "texto": "Camminata: verso il quartiere dell’élite"
+    },
+    "frase_gancho": {
+      "hash": "2c30ac607d81aca5",
+      "texto": "Lasci le piazze pubbliche e ti avvicini alle case di chi comandava."
+    },
+    "puente_narrativo": {
+      "hash": "67e43b94eeeb3f66",
+      "texto": "Hai raggiunto le piattaforme basse. Fai partire la tappa successiva."
+    },
+    "guion_corto": {
+      "hash": "b9aaf80ed91ab153",
+      "texto": "Questa è una camminata. Non serve che ti fermi. Segui il sentiero e lasciati alle spalle gli spazi pubblici. Stai andando verso il quartiere dove vivevano coloro che governavano Chacchoben. Una città maya era una società a strati: sovrani e lignaggi dirigenti, artigiani e costruttori, e le famiglie che coltivavano i campi di mais. Tutti dipendevano dalle stesse lagune, dalle stesse piogge e dagli stessi dèi. Non tutti avevano la stessa casa né gli stessi compiti. Questa differenza si riflette nell’architettura, e la vedrai fra poco. Cammina con calma. Quando vedrai piattaforme basse e allungate, una accanto all’altra, fai partire la tappa successiva."
+    },
+    "guion_largo": {
+      "hash": "40fae28865f56e6e",
+      "texto": "Questa è una camminata. Non serve che ti fermi. Segui il sentiero e lascia che l’audio ti accompagni.\n\nHai appena lasciato uno spazio pubblico: una piazza dove la città si riuniva. Ora ti avvicini a un luogo più intimo. È il quartiere dove vivevano coloro che governavano.\n\nUna città maya non era un blocco unico. Era una società a strati. In alto c’erano i lignaggi dirigenti, che comandavano e guidavano i rituali. Con loro lavoravano scribi, artigiani, costruttori e specialisti. E in basso, a sostenere ogni cosa, le famiglie che seminavano mais, fagioli e zucca nei campi, e pescavano nelle lagune.\n\nA Chacchoben, questi strati condividevano lo stesso ambiente. La regione dei laghi offriva acqua dolce tutto l’anno, qualcosa di prezioso in una penisola senza fiumi. Le piogge stabilivano quando seminare. E i templi stabilivano quando pregare. La vita dei governanti e quella dei contadini dipendeva dalle stesse cose.\n\nC’è una differenza che si nota eccome nella pietra. I templi venivano costruiti per durare secoli. Le case, invece, si innalzavano per viverci. Per questo dei templi resta molto, e delle case restano solo le basi. Questo non significa che le case contassero meno. Significa che furono fatte con materiali che il tempo non perdona.\n\nPensa a chi camminava lungo questo stesso sentiero molti secoli fa. Qualcuno che portava acqua, qualcuno che portava carichi, qualcuno che tornava dai campi. E anche, di tanto in tanto, qualcuno che andava verso il centro della città, a una cerimonia.\n\nMentre avanzi, osserva come cambia il paesaggio. Gli spazi si fanno più chiusi e più domestici. Gli edifici si fanno più bassi. Stai entrando in un luogo pensato per viverci.\n\nProcedi al tuo ritmo. Quando vedrai piattaforme basse e allungate, una accanto all’altra, fai partire la tappa successiva."
+    },
+    "retos_observacion": {
+      "hash": "38169faceda256f2",
+      "texto": [
+        "Osserva come cambia l’altezza degli edifici man mano che avanzi",
+        "Cerca le piattaforme basse e allungate che annunciano il quartiere"
+      ]
+    },
+    "especificaciones": {
+      "hash": "484a5e1982a38787",
+      "texto": {
+        "Tipo": "camminata, senza tappa fissa",
+        "Destinazione": "complesso Las Vías"
+      }
+    },
+    "faq_mito": {
+      "hash": "c9bfe20a20fb53e0",
+      "texto": {
+        "pregunta": "Vivevano tutti allo stesso modo in città?",
+        "respuesta": "No. C’erano governanti, specialisti e contadini, con case e compiti diversi, anche se condividevano lo stesso ambiente e le stesse credenze."
+      }
+    }
+  }
+}

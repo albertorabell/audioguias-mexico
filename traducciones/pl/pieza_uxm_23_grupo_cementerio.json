@@ -1,0 +1,54 @@
+{
+  "id": "uxm_23_grupo_cementerio",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d834e18f48c81917",
+      "texto": "Grupa Cmentarna"
+    },
+    "frase_gancho": {
+      "hash": "9286fe62d2d650a0",
+      "texto": "Czaszki i skrzyżowane kości wyrzeźbione w kamieniu, na placu, na którym nikogo nie pochowano."
+    },
+    "puente_narrativo": {
+      "hash": "8852110f44cabfcf",
+      "texto": "Idź dalej na północ. Po prawej stronie zostanie Klasztor Zakonnic, a przed tobą Grupa Północna i to, co zostało z muru obronnego."
+    },
+    "guion_corto": {
+      "hash": "f076abe51d9d7bbe",
+      "texto": "Jesteś w Grupie Cmentarnej, na zachód od centrum miasta. To dziedziniec z budynkami po wszystkich czterech stronach. Najbardziej rzuca się w oczy to, co pośrodku: cztery niskie platformy z reliefami przedstawiającymi czaszki w nakryciach głowy, skrzyżowane kości i hieroglify. Dlatego odwiedzający nazwali to miejsce Cmentarzem, choć nie wiadomo, by było tu miejsce pochówków. W sztuce Majów czaszki i kości wiążą się ze śmiercią. Ale także z przodkami i z podziemnym światem, z którego odradza się życie. INAH datuje ten zespół na okres między rokiem sześćset siedemdziesiątym a siedemset siedemdziesiątym, czyli na wczesny okres Puuc. Zwróć uwagę na styl: jest starszy niż Klasztor Zakonnic. Przyjrzyj się czaszkom z bliska, nie dotykając ich."
+    },
+    "guion_largo": {
+      "hash": "2defc05a94a0e949",
+      "texto": "Jesteś w Grupie Cmentarnej, na zachód od centrum miasta, nieco na uboczu. Wejdź na dziedziniec i poszukaj pośrodku niskich platform.\n\nTen zespół to kwadrant, czyli dziedziniec z budynkami po wszystkich czterech stronach. Niektóre z nich są bardzo zniszczone. Ale to, co naprawdę warte uwagi, znajduje się na podłożu dziedzińca.\n\nStoją tam cztery małe, niskie platformy, podobne do kamiennych ławek. Przyjrzyj im się z bliska, nie wchodząc na nie i nie dotykając ich. Pokrywają je rzeźbione reliefy. Zobaczysz czaszki z profilu, niektóre w nakryciach głowy. Skrzyżowane kości, w kształcie litery X. I hieroglify, znaki pisma Majów.\n\nZe względu na te obrazy odwiedzający nadali temu miejscu nazwę Cmentarz. Ale nie wiadomo, by było tu miejsce pochówków. Nazwa jest współczesna, jak prawie wszystkie w Uxmal.\n\nCo zatem oznaczają te czaszki i kości?\n\nW sztuce Majów śmierć nie była tylko końcem. Czaszki i kości wiążą się z podziemnym światem, światem w dole, gdzie mieszkają przodkowie. A z podziemnego świata, według mitologii Majów, odradza się życie. Bóg Kukurydzy umiera i rodzi się na nowo z ziemi. Nasiona zostają zakopane i kiełkują.\n\nDlatego platforma z czaszkami mogła służyć do wspominania przodków. A także do odprawiania ceremonii albo okazywania potęgi rodu. Niektórzy badacze łączą ją również z wojną i jeńcami. Inskrypcje na tych platformach mogłyby to wyjaśnić, ale nie zostały jeszcze w pełni odczytane.\n\nTeraz zwróć uwagę na epokę. INAH datuje ten zespół na okres między rokiem sześćset siedemdziesiątym a siedemset siedemdziesiątym. To wczesny okres Puuc, z tego samego czasu co Gołębnik. Spójrz na kamienie budynków: są bardziej surowe niż te w pałacu. Już potrafisz to rozpoznać.\n\nJeśli jesteś z Meksyku, może ci to coś przypomni. W Templo Mayor w Mieście Meksyk znajduje się mur z setkami rzeźbionych czaszek, Tzompantli. Pochodzi z innej kultury i z innej epoki, o kilka stuleci późniejszej. Ale pokazuje, że w Mezoameryce obraz czaszki miał ogromne znaczenie religijne. Nie było w nim nic makabrycznego, jak widzimy to dzisiaj. Był święty.\n\nI jeszcze jedno, bliższe nam powiązanie. W Meksyku co roku w listopadzie obchodzi się Dni Zmarłych, z czaszkami z cukru i z papieru. To tradycja splecona z wiekami historii, a nie bezpośrednia kopia tego, co tu widzisz. Ale trudno o niej tu nie myśleć.\n\nTeraz spójrz na budynki wokół dziedzińca. Są bardziej zrujnowane niż te pośrodku, po części dlatego, że mniej je odnawiano. Ale jeśli się przyjrzysz, zobaczysz resztki murów z grubszego, mniej wygładzonego kamienia. To wskazówki z czasów sprzed wielkiego rozkwitu, jak w Gołębniku.\n\nZanim odejdziesz, poszukaj na jednej z platform czaszki w nakryciu głowy. Wyobraź sobie, kim był. Może sławnym przodkiem, może pokonanym wrogiem. Tysiąc trzysta lat później wciąż na ciebie patrzy.\n\nIdź dalej na północ. Po prawej stronie zostanie Klasztor Zakonnic, a przed tobą Grupa Północna i to, co zostało z muru obronnego."
+    },
+    "retos_observacion": {
+      "hash": "49cdf246be92ddf5",
+      "texto": [
+        "Znajdź na platformach czaszkę w nakryciu głowy",
+        "Poszukaj skrzyżowanych kości",
+        "Sprawdź, czy uda ci się dostrzec jakiś hieroglif"
+      ]
+    },
+    "especificaciones": {
+      "hash": "3086673ff52f0759",
+      "texto": {
+        "Zespół": "kwadrant z budynkami po wszystkich czterech stronach",
+        "Dziedziniec": "cztery platformy z reliefami przedstawiającymi czaszki w nakryciach głowy, skrzyżowane kości i hieroglify",
+        "Data": "od sześciuset siedemdziesięciu do siedmiuset siedemdziesięciu lat po Chrystusie",
+        "Styl": "wczesny Puuc"
+      }
+    },
+    "faq_mito": {
+      "hash": "eeae6eb09673bfce",
+      "texto": {
+        "pregunta": "Czy tutaj chowano zmarłych?",
+        "respuesta": "Nie wiadomo, by było to miejsce pochówków. Nazwa jest współczesna i pochodzi od czaszek i kości wyrzeźbionych na platformach."
+      }
+    }
+  }
+}

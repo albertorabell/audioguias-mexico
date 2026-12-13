@@ -1,0 +1,51 @@
+{
+  "id": "chc_02_caminata_selva",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3f216e1cd5d0ff6c",
+      "texto": "Wanderung: der Dschungel über der Stadt"
+    },
+    "frase_gancho": {
+      "hash": "0f9b49ac9b0ace4f",
+      "texto": "Dieser Dschungel wuchs über einer Stadt und bewahrt sie noch immer fast vollständig."
+    },
+    "puente_narrativo": {
+      "hash": "def2f355f78d0207",
+      "texto": "Du hast die erste große Pyramide erreicht. Starte den nächsten Halt."
+    },
+    "guion_corto": {
+      "hash": "c03f33b8bd4d8909",
+      "texto": "Dies ist eine Wanderung. Du musst nicht stehen bleiben. Folge dem Pfad unter den Bäumen und hör zu. Dieser Dschungel war nicht immer so: Er wuchs über die Stadt, als die Menschen fortzogen. Heute bedeckt er fast alles, was einst Wohnviertel, Gärten und Wege waren. Zu beiden Seiten siehst du gerundete Erhebungen. Viele verbergen Gebäude der Maya, die noch niemand ausgegraben hat. Wenn du Glück hast, hörst du vielleicht Brüllaffen. Lausche der Luft, den Insekten und deinen eigenen Schritten. Stell dir genau diesen Klang vor, vor vielen Jahrhunderten, unter denselben Bäumen. Geh in deinem eigenen Tempo. Wenn vor dir eine große Stufenpyramide neben einem offenen Platz auftaucht, starte den nächsten Halt."
+    },
+    "guion_largo": {
+      "hash": "b8445d97da3a8511",
+      "texto": "Dies ist eine Wanderung. Du musst nicht stehen bleiben. Folge dem Pfad unter den Bäumen und lass dich vom Audio begleiten.\n\nHör einen Moment zu. Die Baumkronen filtern das Licht. Es gibt Schatten, Feuchtigkeit und fast immer ein Summen von Insekten. Wenn du Glück hast, hörst du in der Ferne Brüllaffen, die in dieser Region leben.\n\nSieh dir den Kalkstein an, der aus der Erde ragt. Er ist weiß und porös, und es ist dasselbe Material, aus dem die Stadt errichtet wurde. Diese Halbinsel ist eine riesige Kalksteinplatte. Deshalb gibt es kaum Flüsse, und deshalb ist das Wasser so wichtig.\n\nDenk jetzt an das, worauf du gehst. Vor tausendfünfhundert Jahren führten hier Wege zwischen Plätzen, Höfen und Gärten entlang. Der Dschungel, den du siehst, wuchs später, als die Stadt aufhörte zu wachsen. Einige Bäume dieser Region, wie der Sapotillbaum und der Brotnussbaum, kannten die Maya bereits. Aus dem Sapotillbaum gewinnt man Chicle. Vom Brotnussbaum nutzte man die Früchte und die Samen.\n\nAm Wegrand bemerkst du gerundete Erhebungen. Sie sehen aus wie Hügel, aber viele verbergen Gebäude. Archäologen erkennen sie an ihrer Form, an den Steinen, die herausragen, und an der Art, wie sie sich aneinanderreihen. Wenn ein Gebäude ausgegraben ist, kann man nicht noch einmal von vorn beginnen. Deshalb lässt man viele so, wie sie sind, unter dem Wald, der sie auch schützt.\n\nDas bedeutet etwas Wichtiges. Was du durchwanderst, ist nur ein Teil von Chacchoben. Der Rest liegt weiter unter den Bäumen und wartet.\n\nGeh in deinem eigenen Tempo weiter. Wenn vor dir eine große Stufenpyramide neben einem offenen Platz auftaucht, starte den nächsten Halt."
+    },
+    "retos_observacion": {
+      "hash": "b8bf2670f2eb137e",
+      "texto": [
+        "Suche zwischen den Bäumen nach gerundeten Erhebungen",
+        "Achte auf den hellen Kalkstein, der aus dem Boden ragt"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f19f91ae49f6c76e",
+      "texto": {
+        "Typ": "Wanderung, ohne festen Halt",
+        "Vegetation": "Mittelhoher Regenwald der Region"
+      }
+    },
+    "faq_mito": {
+      "hash": "775e8290d30daccb",
+      "texto": {
+        "pregunta": "Sind diese Erhebungen natürliche Hügel?",
+        "respuesta": "Viele verbergen nicht ausgegrabene Gebäude der Maya; nicht alle, und nur eine Ausgrabung kann es bestätigen."
+      }
+    }
+  }
+}

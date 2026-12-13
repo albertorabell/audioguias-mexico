@@ -1,0 +1,54 @@
+{
+  "id": "uxm_05_adivino_poniente",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "adc35ef6cd9e49f8",
+      "texto": "Wróżbita: paszcza potwora i Królowa z Uxmal"
+    },
+    "frase_gancho": {
+      "hash": "1192b928dcbc06ad",
+      "texto": "Wejść przez paszczę kamiennego potwora: świątynia, która przybyła z południa."
+    },
+    "puente_narrativo": {
+      "hash": "7a9d4c2bddc4a32a",
+      "texto": "Teraz idź dalej na północ, wzdłuż podnóża piramidy. Kilka kroków dalej jest niewielki dziedziniec otoczony pomieszczeniami: Czworobok Ptaków."
+    },
+    "guion_corto": {
+      "hash": "8de37f309d255707",
+      "texto": "Stoisz przed zachodnią stroną Piramidy Wróżbity. Wygląda jak zupełnie inny budynek, prawda? Wysoko, na końcu schodów, jest fasada pokryta reliefami. Cała razem tworzy twarz świętej istoty, a drzwi są jej otwartymi ustami. To styl Chenes, który pochodzi z ziem Campeche, na południu. Wejść przez te drzwi znaczyło wejść do wnętrza świętej góry. Teraz opuść wzrok prawie do poziomu ziemi. Tam jest najstarsza świątynia piramidy, jaką można zobaczyć. Z jej fasady pochodzi słynna rzeźba: ludzka twarz wyłaniająca się z paszczy węża. Nazywają ją Królową z Uxmal, chociaż prawdopodobnie przedstawia młodego mężczyznę. Dziś znajduje się w Sali Majów Narodowego Muzeum Antropologii w Mieście Meksyk."
+    },
+    "guion_largo": {
+      "hash": "75d6d4ba64f6725d",
+      "texto": "Stoisz przed zachodnią stroną Piramidy Wróżbity. Poszukaj miejsca, z którego dobrze widać górną część schodów.\n\nJeśli przyszedłeś z drugiej strony, zmiana jest ogromna. Strona wschodnia jest powściągliwa. Ta natomiast wznosi się ku świątyni pokrytej reliefami od góry do dołu.\n\nSpójrz na fasadę tej świątyni. To nie jest mur z ozdobami. Cała jest twarzą. U góry oczy. Po bokach policzki i uszy. A pośrodku drzwi, które są otwartymi ustami stworzenia, z kłami dookoła. Dla Majów piramida była świętą górą, a świątynia na jej szczycie jaskinią. Wejść przez te drzwi znaczyło wejść do łona ziemi.\n\nTen sposób budowania nie jest typowy dla Uxmal. Pochodzi z południa, z regionu Campeche zwanego Chenes, gdzie fasady w kształcie potwora są normą. Tutaj przyjęto go dla jednej z najważniejszych świątyń miasta. To dowód, że Uxmal przyglądało się temu, co robiono w innych regionach, i to kopiowało.\n\nPo bokach schodów zwróć uwagę na ułożone jedna na drugiej twarze Chaaca. Wznoszą się razem z tym, kto wchodzi, jak strażnicy.\n\nTeraz przypomnij sobie sztuczkę, o której ci opowiedzieliśmy po drugiej stronie. Kiedy budowniczowie wznosili nową świątynię na starej, czasem nie zakrywali jej całkowicie. Dlatego tutaj możesz zobaczyć, na jednej ścianie, fragmenty z różnych epok.\n\nOpuść wzrok prawie do poziomu ziemi. Tam, u podstawy, jest inna świątynia, starsza. Archeolodzy nazywają ją Świątynią Pierwszą. To jeden z pierwszych widocznych etapów piramidy.\n\nNad centralnymi drzwiami tej świątyni stała rzeźba, która dziś jest sławna na całym świecie. To ludzka twarz wyłaniająca się z otwartej paszczy węża. Twarz ma naznaczoną skaryfikacjami, czyli ozdobnymi bliznami, które Majowie robili sobie celowo.\n\nTę rzeźbę ochrzczono Królową z Uxmal. Nazwa jest współczesna i prawdopodobnie błędna. Samo Narodowe Muzeum Antropologii wyjaśnia, że przedstawia młodego mężczyznę, adepta, który wychodzi z paszczy bóstwa w postaci węża. Wyjść z tej paszczy znaczyło odrodzić się, przejść z jednego stanu do drugiego.\n\nJeśli pojedziesz do Miasta Meksyk, możesz ją zobaczyć. Znajduje się w Sali Majów Narodowego Muzeum Antropologii. A jeśli masz w Xolotli przewodnik po tym muzeum, tam też opowiadamy jej historię. W Méridzie, w Muzeum Regionalnym w Pałacu Cantón, jest inna, podobna rzeźba, mniej szczegółowa.\n\nSpójrz jeszcze raz na paszczę fasady u góry i na paszczę węża na dole. To ta sama idea powtórzona w dwóch rozmiarach. Wejść przez świętą paszczę i wyjść przemieniony.\n\nZanim pójdziesz, odwróć się na zachód, za siebie. Po tej stronie zachodzi słońce. Niektóre badania sugerują, że ta strona jest zwrócona ku zachodowi słońca w czasie przesilenia letniego. Jeśli przyjdziesz w czerwcu po południu, światło pada wprost na schody.\n\nTeraz idź na północ, wzdłuż podnóża piramidy. Kilka kroków dalej jest niewielki dziedziniec otoczony pomieszczeniami. To Czworobok Ptaków."
+    },
+    "retos_observacion": {
+      "hash": "3a759c566e509b27",
+      "texto": [
+        "Znajdź oczy i usta wielkiej kamiennej twarzy",
+        "Podążaj wzrokiem za rzędem twarzy Chaaca przy schodach",
+        "Poszukaj na dole najstarszej świątyni, prawie na poziomie ziemi"
+      ]
+    },
+    "especificaciones": {
+      "hash": "67222a001561441d",
+      "texto": {
+        "Strona": "zachodnia",
+        "Wysoka świątynia": "fasada w kształcie paszczy potwora, styl Chenes",
+        "Niska świątynia": "Świątynia Pierwsza, skąd pochodzi Królowa z Uxmal",
+        "Królowa z Uxmal": "Późny klasyk, od sześciuset do dziewięciuset lat po Chrystusie, dziś w Narodowym Muzeum Antropologii"
+      }
+    },
+    "faq_mito": {
+      "hash": "3dd99a6711cfc94f",
+      "texto": {
+        "pregunta": "Czy Królowa z Uxmal jest królową?",
+        "respuesta": "Nazwa jest współczesna. Narodowe Muzeum Antropologii opisuje ją jako młodego adepta, który wychodzi z bóstwa w postaci węża."
+      }
+    }
+  }
+}

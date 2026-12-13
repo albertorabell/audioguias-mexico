@@ -1,0 +1,54 @@
+{
+  "id": "tul_11_castillo_cielo_mar",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1b72197215a18a5a",
+      "texto": "Le Château : le soleil et les bateaux"
+    },
+    "frase_gancho": {
+      "hash": "4fc31926fa1cad26",
+      "texto": "Deux couchers de soleil par an, le Château pointe droit vers le soleil."
+    },
+    "puente_narrativo": {
+      "hash": "626ada9f9477dd6a",
+      "texto": "Marchez maintenant vers l’ouest de l’enceinte, jusqu’à un petit temple où l’on a trouvé la date la plus ancienne de Tulum."
+    },
+    "guion_corto": {
+      "hash": "ca556df5cd6f12cb",
+      "texto": "Le Château n’est pas orienté au hasard. Les astronomes Ivan Šprajc et Pedro Francisco Sánchez Nava ont mesuré son axe avec des instruments. Ils ont découvert que l’entrée du temple supérieur pointe vers l’endroit où le soleil se couche le vingt mai et le vingt-quatre juillet. Entre ces deux dates, il y a soixante-cinq jours, et de l’autre côté de l’année, trois cents. Ce sont des nombres qui s’accordent avec le calendrier maya. Le plus curieux, c’est que le Château de Chichén Itzá, construit des siècles plus tôt, marque les mêmes dates. Depuis la mer, l’édifice servait de repère. En mille cinq cent dix-huit, un chapelain espagnol naviguait au large de cette côte. Il a écrit avoir vu une ville aussi grande que Séville, avec une très grande tour."
+    },
+    "guion_largo": {
+      "hash": "7d3102f43019a2f5",
+      "texto": "Regardez l’entrée du temple supérieur du Château. Elle compte deux colonnes extérieures et, derrière, les montants de la porte intérieure. Ensemble, ils forment une sorte de viseur, comme celui d’un fusil. Ce viseur pointe vers l’ouest, vers la forêt.\n\nIl y a quelques années, l’archéoastronome Ivan Šprajc et l’archéologue Pedro Francisco Sánchez Nava ont mesuré cet axe avec précision. Leur résultat est clair. En suivant cette ligne, le soleil se couche exactement à deux dates de l’année : le vingt mai et le vingt-quatre juillet. Devant le temple, sur le même axe, il y a même une petite stèle.\n\nPourquoi ces dates ? Parce qu’elles divisent l’année d’une manière particulière. Du vingt mai au vingt-quatre juillet, il s’écoule soixante-cinq jours. Du vingt-quatre juillet au vingt mai de l’année suivante, il s’en écoule trois cents. Soixante-cinq, c’est cinq fois treize. Trois cents, c’est quinze fois vingt. Treize et vingt sont les nombres de base du calendrier rituel maya.\n\nAutrement dit, l’édifice fonctionnait comme une horloge d’horizon. Il suffisait d’observer où le soleil se couchait pour savoir à quel moment du cycle se trouvait la communauté. Šprajc et d’autres chercheurs proposent que ce type de dates servait à organiser les travaux des champs, comme les semailles et les cérémonies des pluies.\n\nVoici le plus intéressant. Le Château de Chichén Itzá, construit des siècles plus tôt, marque les couchers de soleil aux mêmes dates. Deux villes différentes, séparées par plus de cent kilomètres et par plusieurs siècles, ont utilisé le même calendrier dans leur édifice principal. Si vous avez visité Chichén Itzá avec Xolotli, vous connaissez déjà son jumeau.\n\nTournez-vous maintenant vers la mer. Depuis la côte, le Château était la construction la plus visible. On raconte souvent qu’il servait de phare et que, la nuit, on allumait des feux dans ses fenêtres pour guider les pirogues. Il est possible que cela ait été fait un jour, mais il n’existe aucune preuve archéologique. Ce qui est sûr, en revanche, c’est que de jour, il était un repère incontestable sur la falaise, face à l’ouverture du récif.\n\nEt il a été vu. En mai mille cinq cent dix-huit, l’expédition de Juan de Grijalva naviguait le long de cette côte. Son chapelain, Juan Díaz, a écrit qu’ils avaient vu une ville si grande que Séville n’aurait pas paru plus grande ni meilleure. On y voyait une très grande tour. L’Institut national d’anthropologie et d’histoire (INAH) indique qu’il pourrait s’agir de Tulum.\n\nCette même année et la précédente, d’autres expéditions espagnoles avaient déjà touché la péninsule. En quelques décennies, les maladies et la conquête allaient changer cette côte pour toujours. Mais ce jour-là de mai, Zamá était encore vivante.\n\nImaginez cette scène depuis le bateau. Un mur blanc sur le rocher, des édifices peints de couleurs et une tour tout en haut. Pour des marins andalous, ce qui y ressemblait le plus, c’était leur propre ville. Ils ne savaient pas qu’ils regardaient un calendrier de pierre."
+    },
+    "retos_observacion": {
+      "hash": "2ead7d63467216df",
+      "texto": [
+        "Alignez du regard les colonnes et la porte du temple supérieur",
+        "Cherchez la petite stèle devant l’axe du temple",
+        "Repérez où le soleil se couche aujourd’hui"
+      ]
+    },
+    "especificaciones": {
+      "hash": "590fbc9965f19a41",
+      "texto": {
+        "Dates marquées": "couchers de soleil du vingt mai et du vingt-quatre juillet",
+        "Intervalles": "soixante-cinq et trois cents jours",
+        "Mêmes dates": "Le Château de Chichén Itzá",
+        "Témoignage européen": "Juan Díaz, expédition de Grijalva, mai mille cinq cent dix-huit"
+      }
+    },
+    "faq_mito": {
+      "hash": "562a8f0b2686cf43",
+      "texto": {
+        "pregunta": "Mythe : Le Château était un phare avec des feux visibles à des kilomètres.",
+        "respuesta": "Réalité : il n’existe aucune preuve archéologique de ces feux ; de jour, en revanche, c’était bien un repère clair pour les navigateurs."
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "uxm_03_caminata_fachada_puuc",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a8600460a6066f51",
+      "texto": "Promenade : comment lire une façade Puuc"
+    },
+    "frase_gancho": {
+      "hash": "7cb074e842650b2f",
+      "texto": "Une façade Puuc se lit comme un livre de deux lignes : en bas, le silence ; en haut, tout le bruit."
+    },
+    "puente_narrativo": {
+      "hash": "bd70183ced0a471f",
+      "texto": "Quand vous aurez la pyramide arrondie devant vous, lancez l’arrêt suivant."
+    },
+    "guion_corto": {
+      "hash": "54cb6dff35d0183f",
+      "texto": "Voici une promenade. Inutile de vous arrêter : écoutez tout en avançant vers la pyramide. Je vous donne une règle pour lire n’importe quelle façade de cette région. Repérez deux bandes. En bas, le mur est lisse, fait de pierres bien taillées et presque sans ornements. En haut, au-dessus d’une moulure, la frise éclate : treillis, grecques, serpents et visages de Chaac. En bas, le silence ; en haut, tout le bruit. Telle est la signature du style Puuc. Avec le temps, la frise est devenue plus riche et les pierres plus fines. Dans les édifices anciens, vous verrez des pierres plus grossières et des ornements plus simples. Dans ceux de la grande époque, vers l’an neuf cent, des mosaïques entières de pierre sculptée. Grâce à cette règle, vous pourrez dater à l’œil presque tout ce que vous verrez aujourd’hui."
+    },
+    "guion_largo": {
+      "hash": "c2367e5d3afde52a",
+      "texto": "Voici une promenade. Inutile de vous arrêter. Laissez l’audio vous accompagner tandis que vous avancez vers la grande pyramide arrondie qui surgit entre les arbres.\n\nJe vais vous donner un outil pour toute la journée. Avec lui, vous pourrez regarder une façade et deviner son âge. Il s’agit de savoir lire le style Puuc.\n\nD’abord, la règle de base. Divisez n’importe quel édifice d’ici en deux bandes horizontales.\n\nLa bande du bas est le mur où se trouvent les portes. Presque toujours, il est lisse. Il est fait de pierres bien taillées, posées avec soin, presque sans ornements. C’est la partie tranquille de l’édifice.\n\nAu-dessus se trouve une moulure, une sorte de corniche qui court tout le long de la façade. Et au-dessus d’elle, il y a la frise. Là, tout change. Des treillis qui semblent tissés dans la pierre. Des grecques qui se plient en escaliers. Des serpents. De petites colonnes alignées. Et des visages, beaucoup de visages de Chaac, avec leur nez recourbé.\n\nEn bas, le silence. En haut, tout le bruit. Telle est la signature du style Puuc. Quand vous la verrez à Kabah, à Sayil ou à Labná, vous saurez que vous êtes dans la même région.\n\nMaintenant, la deuxième étape : l’âge. Le style n’est pas né tout achevé. Il a évolué pendant des siècles.\n\nDans les édifices les plus anciens, les pierres des murs sont plus grossières et inégales. Les ornements de la frise sont peu nombreux et simples. Parfois, l’élément le plus frappant est une crête faîtière, un mur ajouré qui s’élève au-dessus du toit comme un peigne ornemental. Le Pigeonnier, au sud de la ville, en possède une.\n\nAvec le temps, les murs sont devenus plus fins. Les pierres ont été taillées avec plus de précision, presque comme des briques. Les colonnettes sont apparues, de petites colonnes alignées qui imitent les troncs des maisons en bois.\n\nEt à la grande époque d’Uxmal, vers l’an neuf cent, est venu ce que les archéologues appellent la mosaïque. La frise était assemblée avec des milliers de pierres sculptées une à une. Chaque pièce était un fragment d’un dessin plus grand : un œil, une plume, une marche d’une grecque. Elles s’emboîtaient dans le mur comme un puzzle. Le résultat, c’est ce que vous verrez dans le Quadrilatère des Nonnes et dans le Palais du Gouverneur.\n\nIl y a un autre indice qui peut vous servir. Regardez les angles des frises. À la période de plus grande splendeur, ils portent presque toujours des visages de Chaac superposés, les uns au-dessus des autres. Les nez saillent dans le vide comme des crochets.\n\nUn dernier détail. Ce que vous voyez aujourd’hui, c’est de la pierre grise ou dorée. Mais ces façades étaient recouvertes de stuc et peintes. En rouge, en bleu, en jaune. Imaginez-les en train de briller sous le soleil du matin.\n\nAvec ces trois indices, pierres grossières ou fines, frise simple ou mosaïque, angles avec ou sans Chaac, vous pouvez maintenant jouer à dater les édifices. Parfois vous aurez raison et parfois non, car les Mayas aussi réutilisaient et réparaient. Mais vous regarderez autrement.\n\nContinuez à marcher. Quand vous aurez la pyramide devant vous, lancez l’arrêt suivant."
+    },
+    "retos_observacion": {
+      "hash": "da5316cafe9b65f1",
+      "texto": [
+        "Pendant que vous marchez, cherchez un mur où l’on voit nettement la séparation entre la partie lisse et la frise",
+        "Quand vous verrez un angle, regardez s’il porte des visages superposés"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c8d37213cdd3c94f",
+      "texto": {
+        "Type": "promenade, à écouter en marchant",
+        "Style": "Puuc, mur inférieur lisse et frise supérieure décorée",
+        "Étapes": "Puuc ancien, colonnettes et mosaïque",
+        "Mosaïque": "vers l’an neuf cent"
+      }
+    },
+    "faq_mito": {
+      "hash": "12290f7edb851d3d",
+      "texto": {
+        "pregunta": "Les édifices étaient-ils gris ?",
+        "respuesta": "Non. Ils étaient recouverts de stuc et peints de couleurs. La pierre que vous voyez aujourd’hui est ce qui est resté dessous."
+      }
+    }
+  }
+}

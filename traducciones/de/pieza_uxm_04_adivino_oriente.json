@@ -1,0 +1,53 @@
+{
+  "id": "uxm_04_adivino_oriente",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "8a6a1994eeca5771",
+      "texto": "Der Wahrsager: fünf Tempel und die Legende vom Zwerg"
+    },
+    "frase_gancho": {
+      "hash": "6df27634ccb7b8de",
+      "texto": "Eine Pyramide, die der Legende nach in einer einzigen Nacht errichtet wurde und für die man in Wirklichkeit Jahrhunderte brauchte."
+    },
+    "puente_narrativo": {
+      "hash": "33d79a985a6b3705",
+      "texto": "Umrunde jetzt die Pyramide auf der Südseite bis zu ihrer Westseite. Dort zeigt die Pyramide ein anderes Gesicht."
+    },
+    "guion_corto": {
+      "hash": "91672d69bf0e8a52",
+      "texto": "Du stehst vor der Pyramide des Wahrsagers, auf der Ostseite, die du beim Eintreten siehst. Sie ist das höchste Bauwerk von Uxmal, mit mehr als dreißig Metern. Achte auf ihre Ecken: Sie sind nicht gerade, sondern abgerundet. Von oben gesehen ist die Pyramide beinahe ein Oval, etwas sehr Seltenes in der Welt der Maya. Sie wurde nicht in einem Zug gebaut. In ihrem Inneren birgt sie mindestens fünf Tempel, die über etwa vier Jahrhunderte hinweg übereinander errichtet wurden. Die Legende erzählt etwas anderes. Sie besagt, dass ein Zwerg, der aus einem Ei geboren wurde, sie in einer Nacht errichtete, um eine Wette gegen den Herrscher zu gewinnen. Deshalb nennt man sie auch die Pyramide des Zwergs. Heute darf man nicht hinaufsteigen. Sieh dir die Treppe an und stell dir vor, dass die Priester auf ihr zum höchsten Tempel hinaufstiegen."
+    },
+    "guion_largo": {
+      "hash": "56e53d38a1afd5b5",
+      "texto": "Du stehst vor der Pyramide des Wahrsagers, auf der Ostseite, die man beim Eintreten sieht. Bleib dort stehen, wo du sie ganz im Blick hast.\n\nSie ist das höchste Bauwerk von Uxmal. Sie misst mehr als dreißig Meter, mehr als ein Gebäude mit zehn Stockwerken. Achte auf ihre Ecken. Es sind keine rechten Winkel. Es sind Kurven. Von oben gesehen hat die Pyramide eine beinahe ovale Form. In der Welt der Maya gibt es nur sehr wenige solche Pyramiden.\n\nSieh dir jetzt die Treppe an. Sie ist sehr steil und führt geradewegs hinauf zu einem Tempel an der Spitze. Seit Jahren darf man nicht mehr hinaufsteigen, um das Bauwerk und die Menschen zu schützen. Aber stell dir einen Priester vor, wie er dort hinaufsteigt, Stufe für Stufe, die Morgensonne im Rücken.\n\nDas, was du vor dir hast, wurde nicht in einem Zug gebaut. Es ist wie eine Zwiebel aus Stein. Im Inneren liegen mindestens fünf Tempel, übereinander errichtet. Der Bau dauerte etwa vier Jahrhunderte, ungefähr zwischen dem Jahr sechshundert und dem Jahr eintausend. Jede neue Bauphase umhüllte die vorherige oder lehnte sich an sie an. Die Archäologen haben Tunnel geöffnet, um die Phasen kennenzulernen, doch sie sind für die Öffentlichkeit nicht zugänglich.\n\nAn der nächsten Station, auf der anderen Seite, wirst du zwei dieser alten Tempel hervorschauen sehen. Ich verrate dir vorab einen Trick der Baumeister. Statt das Alte vollständig zu verdecken, schoben sie das Neue oft ein Stück zur Seite. So sind an der Westfront noch frühere Phasen zu sehen.\n\nDas INAH bringt diese Pyramide mit den Ebenen des Himmels der Maya in Verbindung, und das waren dreizehn. Ihre Stufen hinaufzusteigen bedeutete, symbolisch von der Erde in den Himmel aufzusteigen.\n\nUnd nun die Legende. Als der Entdeckungsreisende John Lloyd Stephens im Jahr achtzehnhundertvierzig Uxmal besuchte, erzählten ihm die Menschen der Region diese Geschichte. Es gibt viele Versionen. Ich erzähle dir die bekannteste.\n\nEine alte Frau, die allein lebte und die manche eine Hexe nennen, fand ein Ei. Sie kümmerte sich darum, und aus ihm schlüpfte ein kleiner Junge, der nie wuchs. Dieser Zwerg besaß, wie sich zeigte, magische Kräfte, und seine Mutter ermutigte ihn, den Herrscher von Uxmal herauszufordern.\n\nDer Herrscher willigte ein, stellte ihm aber unmögliche Aufgaben. Die erste bestand darin, in einer einzigen Nacht ein Gebäude zu errichten, das höher war als alle anderen der Stadt. Im Morgengrauen war die Pyramide fertig.\n\nDie letzte Prüfung war die grausamste. Jeder von beiden musste aushalten, dass man ihm ein Bündel Cocoyol, Früchte mit extrem harter Schale, auf dem Kopf zerschlug. Der Zwerg, geschützt von der Magie seiner Mutter, hielt stand. Der Herrscher nicht. So wurde der Zwerg zum Herrn von Uxmal, und diese Pyramide blieb als sein Haus zurück.\n\nDeshalb nennt man sie Pyramide des Wahrsagers oder des Zwergs. Es ist ein Märchen, natürlich. Aber man erzählt es noch heute in den Dörfern der Region. Und es sagt etwas Wahres: Für die Menschen hier war diese Pyramide das Herz der Stadt.\n\nBevor du gehst, noch ein Gedanke. Einige Studien nehmen an, dass die Westseite zu der Stelle am Horizont blickt, an der die Sonne zur Sommersonnenwende untergeht. Das ist die Seite, die du jetzt sehen wirst.\n\nGeh auf der Südseite um die Pyramide herum. Wenn du die Westseite erreichst, starte die nächste Station."
+    },
+    "retos_observacion": {
+      "hash": "6fa7a02d8a453e07",
+      "texto": [
+        "Suche die Rundung der Ecken und vergleiche sie mit jedem anderen Gebäude, das du siehst",
+        "Zähle, wie viele Stufenabschnitte du an der Treppe unterscheidest"
+      ]
+    },
+    "especificaciones": {
+      "hash": "8b9d126b1638f0f0",
+      "texto": {
+        "Höhe": "mehr als dreißig Meter",
+        "Grundriss": "beinahe oval, mit abgerundeten Ecken",
+        "Bauphasen": "mindestens fünf übereinanderliegende Tempel, zwischen dem Jahr sechshundert und dem Jahr eintausend",
+        "Besteigung": "nicht erlaubt"
+      }
+    },
+    "faq_mito": {
+      "hash": "47927383c3694d68",
+      "texto": {
+        "pregunta": "Hat ein Zwerg sie in einer einzigen Nacht gebaut?",
+        "respuesta": "Das ist die Legende, die man in der Region seit Jahrhunderten erzählt. Die Archäologie zeigt, dass sie in mehreren Phasen über etwa vierhundert Jahre hinweg gebaut wurde."
+      }
+    }
+  }
+}

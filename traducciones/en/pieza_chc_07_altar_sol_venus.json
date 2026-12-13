@@ -1,0 +1,53 @@
+{
+  "id": "chc_07_altar_sol_venus",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d5c934688e3b0f23",
+      "texto": "The Vaulted Chamber: the Sun, Venus, and the Four Directions"
+    },
+    "frase_gancho": {
+      "hash": "8a67119ea1608e60",
+      "texto": "This building changed its form to hold an altar painted with time, the Sun, and Venus."
+    },
+    "puente_narrativo": {
+      "hash": "e3042da80c43f1f3",
+      "texto": "Follow the path. The city now opens onto its largest space."
+    },
+    "guion_corto": {
+      "hash": "40f95b5b0ba8a615",
+      "texto": "Stand in front of the main building of the Las Vías complex. Next to the great pyramids it looks modest, but archaeologists found a remarkable transformation here. This structure was not always as you see it: over time it became a closed, vaulted chamber. Inside, a central altar remained, bearing a painted motif. Specialists link it to the counting of time, to the cycles of the Sun and Venus, and to the four directions of the universe. It is a small space, meant for few people. Its painting joins the sky with the earth. For rulers, mastering the calendar was a form of power. And here, in a small room, that knowledge was painted."
+    },
+    "guion_largo": {
+      "hash": "6892fa35270c256d",
+      "texto": "This building changed its form to hold a secret. Stand in front of the main building of the Las Vías complex. Next to the great pyramids it looks modest. But archaeologists found here one of the most valuable pieces of Chacchoben.\n\nThis structure was not always as you see it. Over time, its builders transformed it into a vaulted chamber, a closed room with a stone roof. A Maya vault was made by bringing the stones on each side closer together, little by little, until the space was closed off above. It is a technique that demands a great deal of calculation.\n\nInside, at the center, stood an altar. And on that altar a painted motif was set down. According to the official record of the National Institute of Anthropology and History (INAH), the painting has to do with several ideas. One is the counting of time. Others are the cycles of the Sun and Venus and the four directions of the universe.\n\nLet us pause on Venus. For the Maya, it was one of the most closely watched celestial bodies. It was seen as a morning star and as an evening star, and each appearance had ritual meaning. In the Dresden Codex, a Maya book from a later period, there are tables that follow its cycle of about five hundred eighty-four days. That shows that following Venus was a science.\n\nThe four directions were the Maya way of ordering the world: east, north, west, and south, with the center as a fifth point. An altar at the center of a closed chamber is a fitting way to represent that order.\n\nNow think about who could enter. A small, closed room is not a plaza. A crowd could not fit here. The altar lay far from public view, inside a residential complex. That suggests that knowledge of the calendar was something the ruling lineages guarded.\n\nControlling time meant controlling life. The calendar said when to plant, when to hold a ceremony, and when an alliance was advisable. Whoever knew how to read it held authority. That authority was kept here, in a room with a painting.\n\nSee how the meaning of this place comes together. A small room gathers the calendar, the sky, and the order of the universe. You do not need a large building to hold a great idea. Sometimes a well-conceived space and a carefully made painting are enough. One way to understand it is as a place of knowledge, more than of spectacle.\n\nThe humidity of the region erases almost everything that was painted on stone. It is possible that this motif managed to reach us because it was under a roof, protected from the sun and the rain.\n\nDepending on where you look in from, you may see the altar or only the dimness of a closed room. In any case, you now know what lies inside.\n\nBefore moving on, one last thought. This is a city without a name and without legible texts. Yet it kept its science of the sky in a painting, and a painted motif managed to reach us."
+    },
+    "retos_observacion": {
+      "hash": "2c66219484c31821",
+      "texto": [
+        "Look for the entrance to the vaulted chamber",
+        "Notice the stone roof: do you see how the stones on the sides come closer together?",
+        "See if you can make out the altar at the center"
+      ]
+    },
+    "especificaciones": {
+      "hash": "58dc893db1db7600",
+      "texto": {
+        "Building": "main building of Las Vías",
+        "Element": "vaulted chamber with a central altar",
+        "Painted motif related to": "counting of time, cycles of the Sun and Venus, four directions"
+      }
+    },
+    "faq_mito": {
+      "hash": "fcf78957cb840ca3",
+      "texto": {
+        "pregunta": "Myth: “There is no paint here.”",
+        "respuesta": "Reality: the INAH record documents a painted motif on the altar of the vaulted chamber at Las Vías."
+      }
+    }
+  }
+}

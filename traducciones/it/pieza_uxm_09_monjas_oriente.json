@@ -1,0 +1,54 @@
+{
+  "id": "uxm_09_monjas_oriente",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "9fd6ef5ea319e3f1",
+      "texto": "Las Monjas: l’Edificio Orientale e le date dipinte"
+    },
+    "frase_gancho": {
+      "hash": "dfbe96c75c79ff14",
+      "texto": "Una data dipinta all’interno di un soffitto: il due ottobre dell’anno novecentosei."
+    },
+    "puente_narrativo": {
+      "hash": "a8487cbc77416c3c",
+      "texto": "Ora guarda verso il lato sud del cortile, l’edificio più basso. Dall’arco al centro uscirai verso il Gioco della palla."
+    },
+    "guion_corto": {
+      "hash": "b5a6e2a71e172fdd",
+      "texto": "Sei di fronte all’Edificio Orientale di Las Monjas. È il più sobrio dei quattro, e per questo uno dei più eleganti. Misura circa quarantotto metri di lunghezza e ha otto stanze in ciascuna delle sue due file. Guarda il fregio. Al posto dei serpenti, ha barre orizzontali sovrapposte che formano triangoli, come tetti messi uno sull’altro. Al centro, una testa di gufo e, sotto, un volto umano. Questo edificio ci ha dato una data molto precisa. All’interno dei suoi soffitti c’erano pietre di chiusura dipinte con glifi. Grazie a quelle e alle analisi del carbonio, gli archeologi lo datano intorno al due ottobre dell’anno novecentosei. È il momento di massimo splendore di Uxmal, ai tempi del Signore Chaak."
+    },
+    "guion_largo": {
+      "hash": "9387fd432aacb1ac",
+      "texto": "Sei di fronte all’Edificio Orientale del Quadrilatero delle Monache, dal lato in cui sorge il sole. Mettiti davanti alla sua scalinata.\n\nDopo i serpenti dell’Edificio Occidentale, questo sembra tranquillo. È il più sobrio dei quattro. E per molti, il più elegante.\n\nMisura circa quarantotto metri di lunghezza e si leva su una piattaforma bassa, di poco più di due metri. Ha due file di stanze, otto in ciascuna. Le porte del piano inferiore sono semplici, come sempre.\n\nOra guarda il fregio. Non ci sono serpenti né figure intrecciate. Ci sono barre orizzontali di pietra, sovrapposte, che vanno formando triangoli. Sembrano tetti di palma messi uno sopra l’altro. Alcuni li leggono come corpi di serpente molto semplificati. Altri, come l’immagine di un tetto sacro. L’effetto è di ordine e di calma.\n\nAl centro di quei triangoli cerca una testa di gufo. E sotto, un volto umano. Il gufo, nel mondo maya, è legato ai messaggeri dell’oltretomba. La sua presenza qui resta un piccolo mistero.\n\nOra, la parte che rende speciale questo edificio. Le date.\n\nLe volte maya si chiudono in alto con una pietra piatta, un coperchio. In alcuni edifici del Puuc quei coperchi venivano dipinti con glifi, come una targa d’inaugurazione. A Las Monjas sono apparsi diversi coperchi dipinti. Gli epigrafisti li hanno letti e confrontati con le analisi del carbonio quattordici.\n\nIl risultato è di una precisione poco comune. L’INAH data l’Edificio Orientale intorno al due ottobre dell’anno novecentosei. L’Edificio Meridionale, intorno al ventitré aprile di quello stesso anno. E il trono della scalinata nord, a gennaio del novecentonove.\n\nPensa a cosa significa. Quasi tutto il cortile fu terminato in pochi anni. È l’opera di una sola generazione, quella del Signore Chaak, quando Uxmal era al suo apice.\n\nPer darti un’idea dell’epoca: in quegli stessi anni, in Europa, si stavano appena formando i regni che sarebbero poi diventati Francia e Germania. E qui si inauguravano palazzi con la data dipinta nel soffitto.\n\nNota anche come è costruito. Guarda gli angoli: non hanno volti di Chaak sovrapposti, come l’Edificio Settentrionale. Questo edificio ha scelto di essere diverso. Ogni lato del cortile ha una personalità propria, eppure tutti formano un insieme. Questo è design.\n\nSe ti avvicini a una delle porte, senza oltrepassare le corde, guarda verso l’alto. Vedrai la forma della volta maya, che si chiude a triangolo. I Maya non usavano l’arco a tutto sesto. Chiudevano i soffitti avvicinando le pietre di ciascun lato fino a farle quasi toccare. In alto, il coperchio completava il lavoro. Lì, in uno di quei coperchi, era dipinta la data.\n\nPrima di andare, guarda di nuovo i triangoli del fregio. Conta quante barre formano ciascuno. Quel gioco di linee appare diverso a ogni ora del giorno, a seconda di dove si trova il sole.\n\nOra guarda verso il lato sud del cortile, l’edificio più basso. Dall’arco al centro uscirai verso il Gioco della palla."
+    },
+    "retos_observacion": {
+      "hash": "9ad6e877bd1619f0",
+      "texto": [
+        "Conta quante barre formano ogni triangolo del fregio",
+        "Cerca la testa di gufo al centro",
+        "Guarda da una porta la forma triangolare della volta"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2a98dca6fcd8f9c4",
+      "texto": {
+        "Edificio Orientale": "circa quarantotto metri di lunghezza, dieci metri e mezzo di altezza",
+        "Stanze": "otto in ciascuna delle due file",
+        "Fregio": "barre orizzontali a triangoli, testa di gufo",
+        "Data": "intorno al due ottobre del novecentosei dopo Cristo"
+      }
+    },
+    "faq_mito": {
+      "hash": "ee218e8cee0429a3",
+      "texto": {
+        "pregunta": "Come si può conoscere la data esatta?",
+        "respuesta": "Grazie ai coperchi delle volte, dipinti con glifi di data, confrontati con le analisi del carbonio quattordici."
+      }
+    }
+  }
+}

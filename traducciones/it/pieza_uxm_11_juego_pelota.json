@@ -1,0 +1,54 @@
+{
+  "id": "uxm_11_juego_pelota",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "5ab808efab4c8515",
+      "texto": "Il Gioco della palla del Signore Chaak"
+    },
+    "frase_gancho": {
+      "hash": "4d2354cad29eb005",
+      "texto": "Un campo stretto, due anelli di pietra e un gioco in cui si metteva in palio molto più di una partita."
+    },
+    "puente_narrativo": {
+      "hash": "16612ba89fb45afd",
+      "texto": "Ora cerca la scalinata che sale alla grande piattaforma, a sud. Durante la salita ti racconto che cosa stai calpestando."
+    },
+    "guion_corto": {
+      "hash": "15b8eb8ec62d74c3",
+      "texto": "Sei nel Gioco della palla di Uxmal. Due edifici lunghi e paralleli racchiudono un campo di circa trentaquattro metri di lunghezza e dieci di larghezza. Guarda i muri: a metà altezza, su ciascun lato, sporge un anello di pietra. I giocatori dovevano colpire una palla di gomma piena con l’anca, i gomiti o le ginocchia, mai con le mani. Farla passare attraverso l’anello era difficilissimo. Il gioco era un rituale: aveva a che fare con gli astri, la fertilità e il potere dei governanti. Gli anelli portano iscrizioni. Secondo la lettura più citata, il campo fu dedicato nell’anno novecentouno, ai tempi del Signore Chaak. Confrontalo con quello di Chichén Itzá: quello è enorme; questo è intimo, quasi per pochi."
+    },
+    "guion_largo": {
+      "hash": "b4d8f086260fb7bf",
+      "texto": "Sei nel Gioco della palla di Uxmal. Mettiti a un’estremità del campo, per vederlo in tutta la sua lunghezza.\n\nDue edifici lunghi e paralleli lo racchiudono, da nord a sud. Tra di essi resta un corridoio di circa trentaquattro metri di lunghezza e dieci di larghezza. Quello era il campo.\n\nGuarda i muri laterali. Prima c’è una banchina inclinata, che faceva rimbalzare la palla. Più in alto, il muro sale dritto. E a metà altezza, al centro di ciascun lato, sporge un anello di pietra con un foro.\n\nOra immagina il gioco. Una palla di gomma piena, grande come una testa, pesante come una piccola pietra. I giocatori non potevano toccarla con le mani né con i piedi. La colpivano con l’anca, i gomiti o le ginocchia, protetti da spesse cinture di cuoio e legno. L’obiettivo era tenerla in movimento e, se possibile, farla passare attraverso l’anello. Succedeva di rado. Quando accadeva, la partita poteva finire all’improvviso.\n\nPrima di entrare nel campo, i giocatori si preparavano. Si ritrovavano con la loro squadra, facevano offerte e pregavano. Gli edifici laterali avevano delle stanze che potrebbero aver servito a questo scopo.\n\nQuesto gioco non era solo sport. Era un rituale. Era legato al movimento del sole e degli astri. E anche alla lotta tra la luce e l’oscurità, e alla fertilità della terra. Per un governante, organizzarlo significava mostrare il proprio potere. E non è un caso che questo campo si trovi proprio tra il grande cortile di Las Monjas e il Palazzo del Governatore.\n\nGli anelli hanno iscrizioni. Secondo la lettura più citata, il campo fu dedicato nell’anno novecentouno. Fu durante il governo del Signore Chaak. È un’altra delle sue opere. Nello stesso periodo furono aggiunti agli edifici del campo dei serpenti scolpiti.\n\nSe sei già stato a Chichén Itzá, confronta. Lì si trova il campo più grande di Mesoamerica, con muri enormi e rilievi di giocatori decapitati. Questo è piccolo, quasi intimo. Qui il pubblico era ridotto, probabilmente le persone vicine al potere. Due città contemporanee, due modi di vivere lo stesso rituale.\n\nOsserva anche la forma del campo. Ha la forma della lettera I, con le estremità un po’ più larghe, anche se qui si nota poco. In molte città maya, il campo veniva pensato come una fenditura nella terra, un ingresso all’oltretomba. Giocare era, in un certo senso, scendere nel mondo dei morti e tornare.\n\nUn ultimo dettaglio. Gli anelli che vedi oggi potrebbero essere repliche. Molti pezzi originali dei siti maya vengono custoditi per proteggerli dalle intemperie. Se vuoi, chiedi all’ingresso o nel museo.\n\nPrima di andare, fai un semplice esercizio. Guarda l’altezza dell’anello e calcola quante volte dovresti colpire con l’anca una palla pesante per farla arrivare lassù. Capirai perché i migliori giocatori erano personaggi importanti.\n\nOra cerca la scalinata che sale alla grande piattaforma, a sud. Durante la salita ti racconto che cosa stai calpestando."
+    },
+    "retos_observacion": {
+      "hash": "a95a8f56770ae379",
+      "texto": [
+        "Cerca i due anelli e confronta la loro altezza con la tua",
+        "Osserva la banchina inclinata ai piedi dei muri",
+        "Cerca i resti di serpenti scolpiti negli edifici laterali"
+      ]
+    },
+    "especificaciones": {
+      "hash": "d056e14cb0529cff",
+      "texto": {
+        "Campo": "circa trentaquattro per dieci metri",
+        "Edifici": "due, paralleli, da nord a sud",
+        "Anelli": "di pietra, con iscrizioni",
+        "Dedicazione": "intorno all’anno novecentouno, ai tempi del Signore Chaak"
+      }
+    },
+    "faq_mito": {
+      "hash": "69fd45b030bda006",
+      "texto": {
+        "pregunta": "La squadra perdente veniva sacrificata?",
+        "respuesta": "In alcuni luoghi vi furono sacrifici legati al gioco, ma non risulta che fosse la regola, e a Uxmal non ci sono prove in tal senso."
+      }
+    }
+  }
+}

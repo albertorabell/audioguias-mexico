@@ -1,0 +1,54 @@
+{
+  "id": "tul_09_castillo_arquitectura",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0e82b4d359146dcb",
+      "texto": "The Castle: a temple over a palace"
+    },
+    "frase_gancho": {
+      "hash": "25dad9e72ea7a6b7",
+      "texto": "Beneath the most famous temple in Tulum lies another entire building."
+    },
+    "puente_narrativo": {
+      "hash": "4d3af6ba1fd67e7a",
+      "texto": "Stay here in front of the Castle. At the next stop, I'll tell you what they found painted inside it."
+    },
+    "guion_corto": {
+      "hash": "16782c1e0a5b5e4d",
+      "texto": "The Castle is the tallest building in Tulum and on almost the entire east coast of the peninsula. It rises at the edge of the cliff, about twelve meters above the sea. But it was not built all at once. First there was a palace with two galleries on a large platform. Later, the builders covered it with a higher platform and placed a temple on top. At the end they added two small shrines, one on each side of the stairway. Look at the temple at the top. It has three entrances, and the central one is divided by two serpent-shaped columns. Above it there are three niches. In the central one, the Descending God appears again. What you see is the last layer of a story centuries long."
+    },
+    "guion_largo": {
+      "hash": "7b332cd21e19a338",
+      "texto": "This is the building that appears in every photo. But the photo is deceiving: it shows a temple on a pyramid and nothing more. The Castle is, in reality, several buildings nested one inside another.\n\nLet's begin with what is known. The National Institute of Anthropology and History (INAH) describes it as the tallest in Tulum and on almost the entire east coast. Outside Tulum, very few pyramids from this period are known on this coast. The Castle rises at the edge of the cliff, about twelve meters above the sea. From there it overlooks the city and the entrance to the harbor.\n\nArchaeologists have reconstructed its history in stages. In the beginning there was no pyramid. There was a palace with a double gallery, that is, two long galleries one behind the other, on a large platform. It was a building for living, receiving guests or governing, not a temple on high.\n\nThen came a major change. The builders raised a higher platform on top of the palace and crowned the whole with a temple. The palace was left inside, like a hidden skeleton. In Mesoamerica this was common: the old was not demolished, it was covered. Each new layer respected and buried the one before it.\n\nAt the end, two small shrines were added, one on each side of the stairway. That is how it came to have the shape you see today.\n\nThink about what that change means. A building for the life of the rulers became the base of a temple. It is as if the house of power had become the pedestal of the gods. It is one possible way to read the history of this building: the power of the rulers placed at the service of worship.\n\nNow look at the temple at the top. It has two rooms, one behind the other. The facade has three entrances. The central one is divided by two serpent-shaped columns. The head of each serpent was at the bottom and the body rose to support the lintel. It is the same device seen at Chichén Itzá, at the entrance of its own Castle and in the Temple of the Warriors.\n\nAbove the entrances there are three niches. In the central one, the Descending God appears again, the figure that descends from the sky and that you saw in the earlier temple.\n\nImagine the building painted. The walls were covered with stucco and color, in reds, blues and yellows. From the sea, a sailor saw a bright patch against the gray rock. It was an unmistakable sign: there was Zamá, and there was the entrance to the harbor.\n\nToday you cannot climb it. The entire site has been roped off for years to protect the buildings and the paintings they still hold. You miss almost nothing: the best angle for understanding the Castle is precisely this one, from the front, seeing how the stairway leads the eye toward the temple.\n\nAnd there is something you cannot see from here. Within the layers of this building, in a corridor of the hidden palace, restorers found paintings that no one had seen in centuries. That is the next stop."
+    },
+    "retos_observacion": {
+      "hash": "0c1cccc90d37586c",
+      "texto": [
+        "Find the two serpent-shaped columns of the upper temple",
+        "Find the two shrines on either side of the stairway",
+        "Locate the central niche with the Descending God"
+      ]
+    },
+    "especificaciones": {
+      "hash": "da0dabad138e1f8a",
+      "texto": {
+        "Building": "Structure One",
+        "Cliff height": "about twelve meters",
+        "Stages": "double-gallery palace, platform with temple, and two side shrines",
+        "Upper temple": "two rooms, three entrances, serpent columns and three niches"
+      }
+    },
+    "faq_mito": {
+      "hash": "9f176a9ce75867d3",
+      "texto": {
+        "pregunta": "Why is it called the Castle?",
+        "respuesta": "European visitors gave it that name because of its appearance; it is not the Maya name of the building, which is not known."
+      }
+    }
+  }
+}

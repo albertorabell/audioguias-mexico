@@ -1,0 +1,54 @@
+{
+  "id": "tul_03_muralla_esquinas",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c902557f48b31fb0",
+      "texto": "The Wall and Its Two Corners"
+    },
+    "frase_gancho": {
+      "hash": "57d6764127dd8f4a",
+      "texto": "This gateway was made narrow on purpose: not just anyone passed through here."
+    },
+    "puente_narrativo": {
+      "hash": "041185b704e4e890",
+      "texto": "You're already inside. Walk toward the north coast, where a house keeps a secret beneath its floor."
+    },
+    "guion_corto": {
+      "hash": "7973666cf0d9b758",
+      "texto": "Look at the width of the passage in front of you. One person fits, maybe two. This is no oversight: it is a decision. The wall of Tulum closes the city off on the north, the south, and the west. The fourth side is closed by the cliff above the sea. Its longest side measures about four hundred meters. It has few entrances, and all of them are narrow. In the northwest and southwest corners there are two structures that the National Institute of Anthropology and History (INAH) describes as lookout points. Why did the city need so much wall? There are two answers, and probably both are true. It protected the city in times of war, and it also separated the rulers and priests from the common people. Inside was power. Outside, the majority."
+    },
+    "guion_largo": {
+      "hash": "794ca9a1b52c3939",
+      "texto": "Before you cross, notice the thickness of the wall and how narrow the passage is. Few Maya cities had walls. The wall of Tulum is so important that it gave the site its current name, which in Maya means wall or fence.\n\nThe wall closes the city off on three sides: the north, the south, and the west. The fourth side did not need one. There stands the cliff, about twelve meters high, dropping straight into the Caribbean. This way, the enclosure became a box open only toward the sea.\n\nThe longest side, the one that runs parallel to the coast, measures about four hundred meters according to the mini-guide from the National Institute of Anthropology and History (INAH). The height and thickness vary from one stretch to another. In some places the wall is so wide that people could walk along the top.\n\nThe entrances are few and narrow. The Institute's own sources do not agree on the exact number: one speaks of five and another of four. What matters is the idea. To enter, people had to pass one at a time, through corridors that could easily be watched.\n\nNow look toward the corners. In the northwest corner and in the southwest corner there are two small structures on top of the wall. The Institute describes them as lookout points. From there you could see the jungle and control the entrances.\n\nWhy so much wall? The first answer is war. Between the thirteenth and fifteenth centuries, the north of the peninsula saw conflicts between rival lordships. In the middle of the fifteenth century Mayapán, the great capital of the north, fell, and the region fragmented. A wealthy port city had good reasons to protect itself.\n\nThe second answer has to do with people. Inside the wall lived the rulers, the priests, and those who served them. The temples and the palaces were there. Most of the population lived outside, in houses of wood and palm. The wall marked a social boundary, perhaps a sacred one as well. To cross it was to enter the space of power and of the gods.\n\nThere is another detail that almost no one knows. This was not the only wall. The mini-guide mentions another, concentric one that surrounded the residential area, and one more toward the south. The city protected itself in layers, like an onion made of stone.\n\nImagine a market day six hundred years ago. People arrive with dried fish, salt, honey, or cotton cloaks. They stop in front of this passage. Someone asks who they are and what brings them here. Only then can they continue.\n\nThat control also explains why Tulum looks so orderly. The important buildings line up along streets and plazas, all within a closed and well-defined space.\n\nWhen you cross, look toward the east. You will see the sea in the distance, between the buildings. It is the first view that those who entered through here had."
+    },
+    "retos_observacion": {
+      "hash": "96f934f1f49c0753",
+      "texto": [
+        "Estimate how many people fit through the passage at the same time",
+        "Look in the corners for the lookout structures",
+        "Notice from where the sea first comes into view"
+      ]
+    },
+    "especificaciones": {
+      "hash": "a6d7a4916d75c883",
+      "texto": {
+        "Walled sides": "north, south, and west",
+        "Longest side": "about three hundred eighty meters, according to the INAH mini-guide",
+        "Lookout points": "northwest and southwest corners",
+        "Other walls": "one concentric wall around the houses and another to the south"
+      }
+    },
+    "faq_mito": {
+      "hash": "46d34d6ef35f1b7c",
+      "texto": {
+        "pregunta": "Did all Maya cities have walls?",
+        "respuesta": "No. Some, such as Tulum, Mayapán, or Ek Balam, had them, but most did not."
+      }
+    }
+  }
+}

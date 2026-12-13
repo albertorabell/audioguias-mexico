@@ -1,0 +1,51 @@
+{
+  "id": "chc_05_caminata_vias",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d5d9b9fa2f4c3933",
+      "texto": "Promenade : vers le quartier de l’élite"
+    },
+    "frase_gancho": {
+      "hash": "2c30ac607d81aca5",
+      "texto": "Vous quittez les places publiques et vous approchez des demeures de ceux qui commandaient."
+    },
+    "puente_narrativo": {
+      "hash": "67e43b94eeeb3f66",
+      "texto": "Vous voici aux plateformes basses. Marquez le prochain arrêt."
+    },
+    "guion_corto": {
+      "hash": "b9aaf80ed91ab153",
+      "texto": "Ceci est une promenade. Inutile de vous arrêter. Suivez le sentier et laissez derrière vous les espaces publics. Vous allez vers le quartier où vivaient ceux qui gouvernaient Chacchoben. Une cité maya était une société à plusieurs couches : des gouvernants et des lignages dirigeants, des artisans et des bâtisseurs, et les familles qui cultivaient la milpa. Tous dépendaient des mêmes lagunes, des mêmes pluies et des mêmes dieux. Tous n’avaient pas la même maison ni les mêmes tâches. Cette différence se reflète dans l’architecture, et vous allez la voir tout de suite. Marchez sans hâte. Quand vous verrez des plateformes basses et allongées, l’une à côté de l’autre, marquez le prochain arrêt."
+    },
+    "guion_largo": {
+      "hash": "40fae28865f56e6e",
+      "texto": "Ceci est une promenade. Inutile de vous arrêter. Suivez le sentier et laissez l’audio vous accompagner.\n\nVous venez de quitter un espace public : une place où la ville se réunissait. Maintenant, vous vous approchez d’un lieu plus intime. C’est le quartier où vivaient ceux qui gouvernaient.\n\nUne cité maya n’était pas un bloc. C’était une société à plusieurs couches. En haut se trouvaient les lignages dirigeants, qui commandaient et conduisaient les rituels. Avec eux travaillaient des scribes, des artisans, des bâtisseurs et des spécialistes. Et en dessous, soutenant le tout, les familles qui cultivaient le maïs, le haricot et la courge dans la milpa, et qui pêchaient dans les lagunes.\n\nÀ Chacchoben, ces couches partageaient le même environnement. La Région des Lacs offrait de l’eau douce toute l’année, une richesse dans une péninsule sans rivières. Les pluies indiquaient quand semer. Et les temples indiquaient quand prier. La vie des gouvernants et celle des paysans dépendaient des mêmes choses.\n\nIl y a une différence qui se remarque dans la pierre. Les temples étaient construits pour durer des siècles. Les maisons, en revanche, étaient édifiées pour qu’on y vive. C’est pourquoi il reste beaucoup des temples, et seulement les bases des maisons. Cela ne veut pas dire que les maisons comptaient moins. Cela veut dire qu’elles ont été faites avec des matériaux que le temps ne pardonne pas.\n\nPensez à ceux qui marchaient sur ce même sentier il y a bien des siècles. Quelqu’un qui portait de l’eau, quelqu’un qui portait des charges, quelqu’un qui revenait de la milpa. Et aussi, de temps en temps, quelqu’un qui se rendait au centre de la ville, pour une cérémonie.\n\nEn avançant, observez comment le paysage change. Les espaces deviennent plus fermés et plus domestiques. Les édifices deviennent plus bas. Vous entrez dans un lieu pensé pour y vivre.\n\nAvancez à votre rythme. Quand vous verrez des plateformes basses et allongées, l’une à côté de l’autre, marquez le prochain arrêt."
+    },
+    "retos_observacion": {
+      "hash": "38169faceda256f2",
+      "texto": [
+        "Observez comment la hauteur des édifices change à mesure que vous avancez",
+        "Cherchez les plateformes basses et allongées qui annoncent le quartier"
+      ]
+    },
+    "especificaciones": {
+      "hash": "484a5e1982a38787",
+      "texto": {
+        "Type": "promenade, sans arrêt fixe",
+        "Destination": "ensemble Las Vías"
+      }
+    },
+    "faq_mito": {
+      "hash": "c9bfe20a20fb53e0",
+      "texto": {
+        "pregunta": "Tout le monde en ville vivait-il de la même façon ?",
+        "respuesta": "Non. Il y avait des gouvernants, des spécialistes et des paysans, avec des maisons et des tâches différentes, même s’ils partageaient le même environnement et les mêmes croyances."
+      }
+    }
+  }
+}

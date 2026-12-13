@@ -1,0 +1,52 @@
+{
+  "id": "tul_02_caminata_selva",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d10010a9d561ba18",
+      "texto": "Passeggiata: la città che non vedi"
+    },
+    "frase_gancho": {
+      "hash": "8793d021fb80a59a",
+      "texto": "Sotto questa giungla viveva la maggior parte degli abitanti di Zamá."
+    },
+    "puente_narrativo": {
+      "hash": "2ab1f64a14322698",
+      "texto": "Sei già davanti alla muraglia. Prima di attraversarla, guarda quanto è stretto il passaggio."
+    },
+    "guion_corto": {
+      "hash": "28a2a272c4e63793",
+      "texto": "Questa è una passeggiata. Non serve che ti fermi. Segui il sentiero verso la muraglia e ascolta. Mentre avanzi, pensa che questa boscaglia non è sempre stata vuota. Qui viveva la maggior parte degli abitanti di Zamá: pescatori, portatori, agricoltori, artigiani. Le loro case erano fatte di materiali che non durano, per questo non resta quasi nulla. C’era perfino un’altra muraglia, più grande, che circondava questa zona di case. Oggi tutto questo è un’area protetta. Il Parco Nazionale Tulum esiste dal millenovecentoottantuno. Oggi il Parco del Giaguaro comprende quasi tremila ettari di giungla, mangrovie e spiaggia. Cammina con calma e cerca l’ombra. Quando arrivi davanti al muro di pietra, passa alla tappa successiva."
+    },
+    "guion_largo": {
+      "hash": "79d758dae1fa1f80",
+      "texto": "Questa è una passeggiata. Non serve che ti fermi. Segui il sentiero verso la muraglia e lascia che l’audio ti accompagni.\n\nGuarda ai lati. Vedi una giungla bassa, alberi sottili, pietra calcarea che affiora dalla terra. Sembra un paesaggio senza storia. Non lo è.\n\nCirca seicento anni fa, qui viveva la maggior parte degli abitanti di Zamá. Dietro la muraglia c’erano i templi e le case dei potenti. Ma chi pescava, trasportava le canoe, coltivava, tesseva e cucinava viveva da questa parte. Le loro case erano di legno, palma e fango, materiali che non resistono a secoli di pioggia. Per questo, a prima vista, non restano quasi tracce.\n\nC’è un dato che poche persone conoscono. Tulum non ebbe una sola muraglia. Oltre a quella che stai per attraversare, ce n’era un’altra, più ampia, che circondava questa zona di case. E una ancora, a sud. Cioè, la città si proteggeva a strati. Prima il quartiere, poi il centro.\n\nImmagina com’era camminare da queste parti allora. Odore di fumo di legna e di pesce. Rumore di gente al lavoro. Sentieri che scendevano verso il mare e altri che si addentravano nell’entroterra, in direzione di città come Cobá.\n\nA circa quattro chilometri a nord si trova Tancah, un sito più antico, con pitture murali proprie. Alcuni archeologi pensano che Tulum sia nata come un villaggio che dipendeva da quel luogo. Con il tempo, il piccolo vicino è diventato il più importante.\n\nQuando gli spagnoli arrivarono su questa costa, il porto era ancora vivo. In poche decine di anni la popolazione crollò e la boscaglia tornò a coprire ogni cosa.\n\nOggi questa giungla è protetta, e anche questo fa parte della storia. Nel millenovecentoottantuno fu istituito il Parco Nazionale Tulum. Dodici anni dopo, nel millenovecentonovantatré, fu dichiarata la zona di monumenti archeologici di Tulum e Tancah. E negli ultimi anni tutto è rientrato nel Parco del Giaguaro, che comprende quasi tremila ettari.\n\nQuesto parco custodisce giungla, mangrovie, dune e spiaggia. Tra maggio e ottobre, sulle spiagge di questa costa nidificano le tartarughe marine. Per questo a volte vengono chiusi alcuni accessi al mare. Non è un capriccio: è la stagione dei nidi.\n\nMentre cammini, presta attenzione a una cosa. Vedrai pietra bianca dappertutto, a livello del suolo. È la stessa calcare con cui fu costruita la città. Sotto di essa scorre l’acqua. In questa penisola quasi non ci sono fiumi in superficie. L’acqua viaggia sottoterra, tra grotte e cenote. Più avanti vedrai una casa costruita proprio sopra uno di essi.\n\nUn consiglio pratico. Bevi acqua adesso, prima di entrare. Dentro la muraglia c’è pochissima ombra e il sole rimbalza sulla pietra chiara.\n\nProcedi con i tuoi tempi. Quando avrai davanti il muro di pietra e il suo stretto passaggio, passa alla tappa successiva."
+    },
+    "retos_observacion": {
+      "hash": "2de82e31066db9ec",
+      "texto": [
+        "Cerca la pietra calcarea che affiora dal suolo lungo il sentiero",
+        "Controlla se vedi qualche iguana o un uccello dalla coda lunga"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea0d00e5278a50fb",
+      "texto": {
+        "Parco Nazionale Tulum": "istituito il ventitré aprile del millenovecentoottantuno",
+        "Zona di Monumenti Tulum-Tancah": "dicembre del millenovecentonovantatré",
+        "Parco del Giaguaro": "duemilanovecentotredici ettari"
+      }
+    },
+    "faq_mito": {
+      "hash": "e684b519ae8c6485",
+      "texto": {
+        "pregunta": "Tutti vivevano dentro la muraglia?",
+        "respuesta": "Mito: tutti vivevano dentro la muraglia. Realtà: no. Dentro viveva l’élite; la maggior parte della gente viveva fuori, in case che non si conservano più."
+      }
+    }
+  }
+}

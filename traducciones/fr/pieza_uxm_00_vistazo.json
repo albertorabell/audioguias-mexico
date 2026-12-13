@@ -1,0 +1,53 @@
+{
+  "id": "uxm_00_vistazo",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c79028d1c0d79b9c",
+      "texto": "Uxmal en un coup d’œil"
+    },
+    "frase_gancho": {
+      "hash": "15756e9cf982f872",
+      "texto": "Une ville érigée pour demander la pluie au ciel : voici ce que vous allez voir et dans quel ordre."
+    },
+    "puente_narrativo": {
+      "hash": "c4f5e206bb5180be",
+      "texto": "Avant d’entrer dans les édifices, il vaut la peine de comprendre le problème que cette ville a dû résoudre chaque jour."
+    },
+    "guion_corto": {
+      "hash": "27d726b39fa76b1e",
+      "texto": "Bienvenue à Uxmal. Avant de commencer, je vous laisse une carte en tête. Face à vous, la première masse que vous verrez est la pyramide du Devin. Derrière se trouve le Quadrilatère des Nonnes, quatre palais autour d’une cour. Au sud s’élève une grande plateforme portant le Palais du Gouverneur, et plus loin, la Grande Pyramide et le Colombier. Il n’y a presque pas d’ombre sur les places. Prenez de l’eau avant de poursuivre. On ne monte pas sur le Devin. Si vous avez une heure, suivez l’itinéraire Uxmal en une heure. Si vous en avez deux, L’essentiel d’Uxmal. Si votre arrivée est matinale et que l’envie ne manque pas, faites le parcours complet. Quand vous êtes prêt, passez à l’arrêt suivant."
+    },
+    "guion_largo": {
+      "hash": "62b0a4be787a3ab3",
+      "texto": "Bienvenue à Uxmal. Avant de faire le premier pas, je vous laisse une carte en tête, car cette ville se comprend mieux si l’on sait où l’on va.\n\nCe que vous allez parcourir est le centre d’une capitale maya. À son apogée, entre vingt-cinq et trente mille personnes vivaient ici et dans les environs. C’était la ville la plus puissante d’une région de basses collines que les Mayas appellent Puuc.\n\nLa première chose que vous verrez en entrant est une pyramide aux angles arrondis, plus haute qu’un immeuble de dix étages. C’est la pyramide du Devin. Nous lui consacrerons deux arrêts, un de chaque côté, car ses deux faces semblent appartenir à des édifices différents.\n\nDerrière le Devin se trouve le Quadrilatère des Nonnes. Ce sont quatre palais autour d’une cour, chacun à une hauteur différente. Vous le parcourrez édifice par édifice, et vous sortirez par une arche en direction du jeu de balle.\n\nEnsuite, vous monterez sur une immense plateforme, faite à la main. Au sommet se trouve le Palais du Gouverneur, qui pour beaucoup d’archéologues est l’édifice le plus élégant de toute l’Amérique ancienne. Il est tourné volontairement, et je vous dirai vers où il regarde.\n\nAu sud se trouve la Grande Pyramide et, à côté, le Colombier, avec sa crête de triangles. Derrière, une nouvelle zone a été ouverte en deux mille vingt-trois, où est apparue une pierre sculptée sur ses deux faces. Sur le chemin du retour vers la sortie, vous passerez par le Groupe du Cimetière et la muraille. C’est là aussi que commence un chemin ancien vers la ville de Kabah.\n\nMaintenant, une clé pour tout le parcours. Observez bien les façades. Vous allez voir un visage qui se répète des centaines de fois, avec un long nez recourbé. C’est Chaac, le dieu de la pluie. Je vous dirai bientôt pourquoi cette ville avait tellement besoin de lui.\n\nUn autre indice. Uxmal n’est pas un nom inventé par les archéologues. Il est ancien, même si personne ne sait avec certitude ce qu’il signifie. Les habitants de la région le traduisent par trois fois construite. Les inscriptions de l’époque donnent un autre indice : un lieu appelé K'ahk'nal, qui pourrait vouloir dire lieu du feu. Beaucoup pensent que c’est ainsi que la ville s’appelait à son époque de gloire.\n\nQuelques règles simples. On ne monte pas sur la pyramide du Devin. Respectez les cordons et ne vous asseyez pas sur les reliefs. Les places n’ont presque pas d’ombre, et après onze heures la chaleur se fait pesante. Buvez de l’eau maintenant et cherchez les arbres dès que vous le pourrez.\n\nVous verrez des iguanes se chauffer au soleil sur les pierres. Ils font partie du paysage. Laissez-les tranquilles.\n\nÀ propos du temps. Si vous avez une heure, suivez l’itinéraire Uxmal en une heure. Si vous en avez deux, L’essentiel d’Uxmal. Si vous êtes arrivé tôt et que vous voulez tout voir, faites le parcours complet, qui dépasse trois heures.\n\nUn dernier conseil. Cette ville ne s’est pas construite en un seul moment. Il y a des édifices d’avant l’an six cents et d’autres d’après l’an neuf cents. Vous apprendrez à les distinguer à la forme de leurs façades. Quand vous aurez terminé, vous pourrez regarder n’importe quelle ruine de cette région et dire à peu près de quelle époque elle est.\n\nQuand vous êtes prêt, passez à l’arrêt suivant. Nous commençons par le problème que cette ville devait résoudre tous les jours : l’eau."
+    },
+    "retos_observacion": {
+      "hash": "2e2c3d6a5273fb97",
+      "texto": [
+        "Comptez combien de visages au nez recourbé vous voyez sur la première façade près de vous",
+        "Repérez d’ici la crête de triangles du Colombier, au sud"
+      ]
+    },
+    "especificaciones": {
+      "hash": "36cf605cde4b7cfe",
+      "texto": {
+        "Ville": "Uxmal, capitale de la région Puuc",
+        "Population à son apogée": "entre vingt-cinq et trente mille personnes",
+        "Époque de plus grande construction": "de huit cent quatre-vingts à neuf cent dix après Jésus-Christ",
+        "Patrimoine mondial": "depuis mille neuf cent quatre-vingt-seize"
+      }
+    },
+    "faq_mito": {
+      "hash": "30ad11c28cc028f7",
+      "texto": {
+        "pregunta": "Uxmal veut-il dire trois fois construite ?",
+        "respuesta": "C’est la traduction populaire. Le sens du nom n’est pas prouvé, et les inscriptions anciennes parlent d’un lieu appelé K'ahk'nal."
+      }
+    }
+  }
+}

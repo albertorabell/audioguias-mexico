@@ -1,0 +1,58 @@
+{
+  "id": "chc_12_templo_adosado",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Templo Mayor\" para \"Templo Mayor\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "7f86f8fcdb372f0c",
+      "texto": "Le Temple adossé : la ville qui est revenue"
+    },
+    "frase_gancho": {
+      "hash": "5cd5c156bdf9d68e",
+      "texto": "Un petit temple collé à l’escalier d’un grand temple prouve que la ville n’est pas tout à fait morte."
+    },
+    "puente_narrativo": {
+      "hash": "64465b790907dd60",
+      "texto": "Levez les yeux vers le centre de la plateforme. Il y a un autre temple, d’accès plus réservé encore."
+    },
+    "guion_corto": {
+      "hash": "79d06506b9c64814",
+      "texto": "Regardez la base du Temple un. Collée à son escalier se trouve une construction plus petite : le Temple adossé. C’est l’une des constructions les plus tardives et les mieux conservées du site, élevée sur les marches du grand temple. Elle a été construite alors que la ville avait déjà été presque abandonnée, entre les années mille deux cents et mille quatre cent cinquante. C’est la preuve que quelqu’un est revenu. Elle est petite, mais elle en dit long sur le retour des gens. Elle s’appuie sur une histoire plus ancienne qu’elle. Les spécialistes pensent qu’elle a pu servir de seuil pour les initiés et d’indicateur astronomique. Tout autour sont apparus de nombreux encensoirs en forme de visages. La ville n’était plus celle d’autrefois, mais elle restait sacrée."
+    },
+    "guion_largo": {
+      "hash": "1eb23fa149efc52b",
+      "texto": "Un petit temple, collé à l’escalier d’un grand. C’est ce que vous avez devant vous : le Temple adossé. Et son histoire en dit plus long sur Chacchoben que n’importe quelle pyramide.\n\nVers l’an sept cents, cette ville a cessé de construire en grand. Sa population a fortement diminué, et la forêt tropicale a commencé à recouvrir les places. Pendant environ cinq cents ans, le Grand Soubassement est resté presque silencieux. Mais entre les années mille deux cents et mille quatre cent cinquante, quelque chose a changé. D’autres communautés sont revenues dans ces ruines, déjà anciennes, et les ont de nouveau utilisées.\n\nSelon l’Institut national d’anthropologie et d’histoire (INAH), Chacchoben est redevenue un centre de culte et de pèlerinage. La grande ville n’a pas été reconstruite. Le sacré, lui, a été réactivé.\n\nCe temple en est le meilleur témoin. Il a été édifié directement sur les marches du Temple un, c’est-à-dire sur un escalier qui avait déjà des siècles. C’est l’une des constructions les plus tardives et les mieux conservées du site.\n\nC’est une petite construction, sur une plateforme carrée. Elle a une porte dans chacun de ses quatre murs, bien que celle du côté est ait été fermée après sa construction. Une porte fermée est une décision. Nous ne savons pas pourquoi elle a été prise.\n\nLes spécialistes proposent deux usages. Il a pu être un seuil, un passage symbolique pour ceux qui allaient être initiés. Ou il a pu être un nouvel indicateur astronomique. Il n’est pas nécessaire de choisir. Les Mayas combinaient aisément le rituel et l’astronomique.\n\nEt il y a autre chose, qui aide à imaginer la scène. Au sommet des édifices et sur la plateforme, on a retrouvé énormément de fragments d’encensoirs. Certains sont de type effigie ou portrait : des récipients modelés avec des visages, qui représentent des divinités ou des personnages sacrés. On y brûlait de l’encens. Imaginez la fumée montant le long de cet escalier, parmi les ruines de la ville ancienne.\n\nComparez ce temple avec ceux que vous avez vus auparavant. Ici, pas de grandes dimensions, et elles ne sont pas nécessaires. Un petit temple, bien situé, pouvait peser plus lourd qu’un grand. L’important était l’emplacement. Construire juste sur l’escalier d’un temple ancien est une façon de dire que l’on appartient à cette histoire.\n\nCeux qui l’ont fait n’ont pas commencé de zéro. Ils se sont appuyés, au sens propre, sur ce qui existait déjà. C’est un geste qui se répète dans de nombreuses cultures. Peut-être cherchaient-ils à hériter un peu de la force de l’ancien, même si cela ne peut pas être prouvé. Ce que l’on voit clairement, en revanche, c’est la position de l’édifice.\n\nPensez à ce que cela signifie. Ceux qui sont arrivés ici n’étaient plus ceux qui avaient bâti la ville. C’étaient des personnes qui avaient hérité d’un lieu sacré et qui ont décidé de continuer à l’honorer. Au lieu d’effacer l’ancien, elles ont construit à côté de lui.\n\nCette décision de revenir et de construire ici mérite d’être contemplée avec calme. Restez un moment devant cette petite construction et comparez-la avec le grand édifice qui se trouve derrière elle.\n\nLe Temple adossé nous rappelle qu’une ville vide n’est pas une ville oubliée. Ici, cinq siècles après le silence, elle comptait encore."
+    },
+    "retos_observacion": {
+      "hash": "c10d849e155f76b9",
+      "texto": [
+        "Cherchez la petite construction collée à l’escalier du Temple un",
+        "Comptez les portes que vous parvenez à voir dans ses murs",
+        "Comparez l’échelle du petit temple avec celle du grand temple"
+      ]
+    },
+    "especificaciones": {
+      "hash": "71461fdb968bd285",
+      "texto": {
+        "Édifice": "Temple adossé",
+        "Emplacement": "sur les marches du Temple 1",
+        "Époque": "Postclassique récent, entre 1200 et 1450",
+        "Usage proposé": "seuil pour les initiés et indicateur astronomique"
+      }
+    },
+    "faq_mito": {
+      "hash": "35aa36e8d49dab81",
+      "texto": {
+        "pregunta": "Chacchoben était-elle vide après l’an sept cents ?",
+        "respuesta": "Presque. L’INAH signale que le déclin n’a peut-être pas été total dans toute la zone, et qu’entre 1200 et 1450 le site est redevenu un centre de culte et de pèlerinage."
+      }
+    }
+  }
+}

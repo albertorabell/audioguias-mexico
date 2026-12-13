@@ -1,0 +1,29 @@
+{
+  "id": "uxm-02-monjas-pelota",
+  "tipo": "sala",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "nombre_oficial": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ],
+    "introduccion_narrativa": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "nombre_oficial": {
+      "hash": "f980cf0160734530",
+      "texto": "O Quadrângulo das Freiras e o Jogo de Bola"
+    },
+    "frase_gancho": {
+      "hash": "43b1804697fef3dc",
+      "texto": "Quatro palácios ao redor de um pátio, e uma quadra a poucos passos."
+    },
+    "introduccion_narrativa": {
+      "hash": "916f45e10499e481",
+      "texto": "Você percorre os quatro edifícios do Quadrângulo das Freiras, um por um, e sai pelo arco em direção ao Jogo de Bola. Aqui aparece pela primeira vez o governante que ergueu quase tudo o que você vai ver: o Senhor Chaak."
+    }
+  }
+}

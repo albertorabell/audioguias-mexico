@@ -1,0 +1,54 @@
+{
+  "id": "uxm_07_monjas_norte",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "667102042d59b814",
+      "texto": "Mniszki: patio i Budynek Północny"
+    },
+    "frase_gancho": {
+      "hash": "30b9a2ab5b37dfeb",
+      "texto": "Cztery pałace na czterech wysokościach: ten najwyższy spoglądał na wszystkie pozostałe."
+    },
+    "puente_narrativo": {
+      "hash": "c0e5bfba96a19a03",
+      "texto": "Teraz zwróć się w lewo, ku zachodniej stronie patio. Tam wzdłuż całego budynku biegną dwa kamienne węże."
+    },
+    "guion_corto": {
+      "hash": "bf9d7244f7d1cd6f",
+      "texto": "Stoisz na patio Czworoboku Mniszek. Zamykają je cztery budynki i żaden nie ma tej samej wysokości. Północny, przed tobą, jeśli spojrzysz w tamtą stronę, jest najwyższy. Wznosi się na platformie o wysokości siedmiu metrów, ze schodami szerokimi na trzydzieści metrów. Południowy jest najniższy. Ta różnica nie jest przypadkowa: wyznacza hierarchię. Nazwę mniszek nadali temu miejscu Hiszpanie, którzy wyobrazili sobie tu klasztor. W rzeczywistości był to zespół władzy, zbudowany w czasach Pana Chaaka. We fryzie Budynku Północnego poszukaj małych wyrzeźbionych domków z dachem z palmowych liści. To zwykłe domy Majów, wykute w kamieniu na pałacu. A w narożnikach rzędy twarzy Chaaka."
+    },
+    "guion_largo": {
+      "hash": "294fa7eb6ac9caa0",
+      "texto": "Stoisz na patio Czworoboku Mniszek. Stań pośrodku, jeśli możesz, i powoli się obróć. Zobaczysz cztery budynki, które otaczają ogromne patio, o boku długim na prawie sto metrów.\n\nZwróć najpierw uwagę na coś, co nie rzuca się w oczy od pierwszego wejrzenia. Żaden z tych czterech budynków nie stoi na tej samej wysokości. Południowy, którym będziesz wychodzić, jest najniższy. Wschodni i zachodni znajdują się pośrodku. A północny jest najwyższy ze wszystkich. Wznosi się na platformie o wysokości około siedmiu metrów, ze schodami szerokimi na trzydzieści metrów.\n\nDla Majów północ wiązała się z wysokością, z niebem i z przodkami. Kto wchodził na ten budynek, wznosił się też w randze. Wielu archeologów widzi w tym patio mapę świata zbudowaną z budynków, w której każda strona ma swoje miejsce.\n\nTeraz nazwa. Hiszpanie, którzy przybyli w szesnastym wieku, zobaczyli tyle małych pomieszczeń wokół patio, że pomyśleli o klasztorze. Dlatego nazwali to miejsce Mniszkami. To nazwa błędna, ale przylgnęła. To, co masz przed sobą, było zespołem rządowym i ceremonialnym, zbudowanym w czasach Pana Chaaka. Inskrypcja na schodach Budynku Północnego podaje datę z roku dziewięćset dziewiątego.\n\nSpójrz na Budynek Północny. Ma ponad osiemdziesiąt metrów długości i dwadzieścia dwa pomieszczenia w dwóch rzędach. Teraz unieś wzrok ku fryzowi. Poszukaj figur, które wyglądają jak małe domki, z prostymi ścianami i wysokim, spiczastym dachem. To domy z palmowych liści, jakie wciąż widać we wsiach Yucatánu. Wyrzeźbiono je w kamieniu nad drzwiami pałacu.\n\nDlaczego pałac ma na fasadzie proste domki? Jedna z koncepcji mówi, że przypominały o pochodzeniu: o odwiecznym domu Majów, przemienionym w świątynię. Inna głosi, że każde drzwi były wejściem do świętego domu. Obie te idee mogą być prawdziwe jednocześnie.\n\nTeraz spójrz na narożniki budynku. Znów są tam twarze Chaaka, ułożone jedna na drugiej, z nosami wysuniętymi na zewnątrz. Już wiesz dlaczego: w tym mieście deszcz był największą troską.\n\nNa krańcach Budynku Północnego badacze rozpoznali także inne twarze. Mają wielkie kręgi wokół oczu. Przypominają Tláloca, boga deszczu z centralnego Meksyku. INAH przypuszcza, że około roku osiemset siedemdziesiątego czwartego do Uxmal przybyli ludzie związani z Chichén Itzá. Ci ludzie mieliby przynieść niektóre z tych wizerunków. To temat, który wciąż budzi dyskusje. Jasne jest natomiast, że Uxmal nie żyło w izolacji.\n\nNa koniec jeszcze jeden szczegół. Naprzeciw schodów Budynku Północnego znajdują się szczątki małej, starszej świątyni, która została z boku, gdy wzniesiono pałac. To kolejna wskazówka, że to patio powstawało etapami.\n\nZanim pójdziesz dalej, wyobraź sobie patio pełne ludzi. Muzykantów, dostojników w piórach, władcę wysoko na szczycie schodów. Z Budynku Północnego każdy, kto przemawiał, był widziany i słyszany na całym patio. Była to scena władzy.\n\nTeraz zwróć się w lewo, ku zachodniej stronie patio. Tam wzdłuż całego budynku biegną dwa kamienne węże."
+    },
+    "retos_observacion": {
+      "hash": "b9ba17b241b9cb42",
+      "texto": [
+        "Porównaj wysokość czterech budynków i uszereguj je od najwyższego do najniższego",
+        "Poszukaj we fryzie Budynku Północnego domków z dachem z palmowych liści",
+        "Poszukaj na krańcach twarzy z kręgami wokół oczu"
+      ]
+    },
+    "especificaciones": {
+      "hash": "231814aa07f6b610",
+      "texto": {
+        "Zespół": "cztery budynki na sztucznej platformie, na różnych wysokościach",
+        "Budynek Północny": "ponad osiemdziesiąt metrów długości, dwadzieścia dwa pomieszczenia w dwóch rzędach",
+        "Platforma północna": "około siedmiu metrów wysokości, schody o szerokości trzydziestu metrów",
+        "Data na schodach północnych": "dziewięćset dziewiąty rok po Chrystusie"
+      }
+    },
+    "faq_mito": {
+      "hash": "52faca503394ce40",
+      "texto": {
+        "pregunta": "Mit: Mieszkały tu mniszki albo kapłanki.",
+        "respuesta": "Rzeczywistość: Nie. Nazwę nadali temu miejscu Hiszpanie. Był to zespół rządowy i ceremonialny z czasów Pana Chaaka."
+      }
+    }
+  }
+}

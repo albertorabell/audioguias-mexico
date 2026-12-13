@@ -1,0 +1,51 @@
+{
+  "id": "chc_02_caminata_selva",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3f216e1cd5d0ff6c",
+      "texto": "Passeggiata: la selva sopra la città"
+    },
+    "frase_gancho": {
+      "hash": "0f9b49ac9b0ace4f",
+      "texto": "Questa selva è cresciuta sopra una città, e ancora la custodisce quasi per intero."
+    },
+    "puente_narrativo": {
+      "hash": "def2f355f78d0207",
+      "texto": "Eccoti alla prima grande piramide. Imposta la prossima tappa."
+    },
+    "guion_corto": {
+      "hash": "c03f33b8bd4d8909",
+      "texto": "Questa è una passeggiata. Non serve che ti fermi. Segui il sentiero sotto gli alberi e ascolta. Questa selva non è sempre stata così: è cresciuta sopra la città quando la gente se n’è andata. Oggi ricopre quasi tutto ciò che un tempo furono quartieri, orti e strade. Ai lati vedrai alture rotondeggianti. Molte nascondono edifici maya che nessuno ha mai scavato. Se sei fortunato, forse sentirai le scimmie urlatrici. Ascolta l’aria, gli insetti e i tuoi stessi passi. Immagina questo stesso suono molti secoli fa, sotto gli stessi alberi. Cammina al tuo ritmo. Quando davanti a te comparirà una grande piramide a gradoni accanto a una piazza aperta, imposta la prossima tappa."
+    },
+    "guion_largo": {
+      "hash": "b8445d97da3a8511",
+      "texto": "Questa è una passeggiata. Non serve che ti fermi. Segui il sentiero sotto gli alberi e lascia che l’audio ti accompagni.\n\nAscolta per un momento. Le chiome degli alberi filtrano la luce. C’è ombra, umidità e, quasi sempre, un ronzio di insetti. Se sei fortunato, in lontananza si sentono le scimmie urlatrici, che vivono in questa regione.\n\nGuarda la pietra calcarea che affiora dalla terra. È bianca e porosa, ed è lo stesso materiale con cui fu costruita la città. Questa penisola è una grande lastra di calcare. Per questo non ci sono quasi fiumi, e per questo l’acqua è tanto importante.\n\nOra pensa a ciò che stai calpestando. Millecinquecento anni fa, da qui passavano strade che univano piazze, cortili e orti. La selva che vedi è cresciuta dopo, quando la città smise di crescere. Alcuni alberi di questa regione, come il sapodilla e il noce maya, erano già conosciuti dai Maya. Dal sapodilla si ricava il chicle. Del noce maya si sfruttavano i frutti e i semi.\n\nAi lati del sentiero noterai alture rotondeggianti. Sembrano colline, ma molte nascondono edifici. Gli archeologi le riconoscono dalla forma, dalle pietre che affiorano e dal modo in cui si allineano. Quando si scava un edificio, non si può più tornare indietro. Per questo molti vengono lasciati come sono, sotto il bosco, che li protegge anch’esso.\n\nQuesto significa qualcosa di importante. Ciò che percorrerai è solo una parte di Chacchoben. Il resto è ancora sotto gli alberi, in attesa.\n\nProcedi al tuo ritmo. Quando davanti a te comparirà una grande piramide a gradoni accanto a una piazza aperta, imposta la prossima tappa."
+    },
+    "retos_observacion": {
+      "hash": "b8bf2670f2eb137e",
+      "texto": [
+        "Cerca le alture rotondeggianti tra gli alberi",
+        "Osserva la pietra calcarea chiara che affiora dal suolo"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f19f91ae49f6c76e",
+      "texto": {
+        "Tipo": "passeggiata, senza sosta fissa",
+        "Vegetazione": "selva media della regione"
+      }
+    },
+    "faq_mito": {
+      "hash": "775e8290d30daccb",
+      "texto": {
+        "pregunta": "Quelle alture sono colline naturali?",
+        "respuesta": "Molte nascondono edifici maya non scavati; non tutte, e solo lo scavo può confermarlo."
+      }
+    }
+  }
+}

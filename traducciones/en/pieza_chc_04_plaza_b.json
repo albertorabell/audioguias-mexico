@@ -1,0 +1,53 @@
+{
+  "id": "chc_04_plaza_b",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c1ff3f066cc97a4c",
+      "texto": "Plaza B: The Mounds That Wait"
+    },
+    "frase_gancho": {
+      "hash": "ba42085e22f449b9",
+      "texto": "You are standing in a plaza surrounded by buildings that are still asleep beneath the earth."
+    },
+    "puente_narrativo": {
+      "hash": "dc207617383bc9fe",
+      "texto": "Follow the path. The city’s neighborhoods are just ahead."
+    },
+    "guion_corto": {
+      "hash": "0a3372b23dbb9dff",
+      "texto": "Why is such a clear, open plaza hemmed in by tree-covered mounds? Those mounds are buildings that once framed this space, and they remain unexcavated. A Maya plaza was the stage of the city: people gathered there, ceremonies were held, and visitors were welcomed. This one has a low altar at its center. Imagine this plaza swept clean, with its white floor, full of voices. Count the mounds you can see. Today the forest covers almost everything around it. That is not neglect. Excavation is irreversible, and leaving some buildings underground is a way of protecting them for those who come after, with better methods and better questions."
+    },
+    "guion_largo": {
+      "hash": "be663940ad0afcde",
+      "texto": "Why is such a clear, open plaza hemmed in by tree-covered mounds? Look around you. Those mounds are not natural hills. They are the buildings that once framed this space, and they remain beneath the earth and the vegetation.\n\nThis is called Plaza B. It is an open courtyard, surrounded by structures. On one side you have the great pyramid you just saw. On the other sides there are mounds. And in the center there is a low altar, simple, almost at ground level.\n\nA plaza was the stage of a Maya city. People gathered there for ceremonies. Visitors were received there. News was announced there and festivals were celebrated. The floor was smooth white stucco, and it gleamed in the sun.\n\nThink about the sound. An open space surrounded by stone walls makes voices and drums resonate. A conch shell blown from the top of a pyramid would be heard across the whole plaza.\n\nNow, the mounds. For an archaeologist, a regularly shaped mound, with aligned stones peeking out of the soil, is almost always a buried building. Here the mounds surround the plaza like a ring. That is how we know this space was built up on all sides, even though today you see only green.\n\nWhy aren’t they excavated? Because excavation is irreversible. When the earth is removed, the context of what lies beneath is changed forever. Archaeologists today believe that what is not excavated is preserved intact for those who come after, with better techniques and better questions. Besides, an uncovered building needs constant maintenance, against rain, sun, and roots.\n\nIn other Maya regions, buildings hidden beneath the forest can now be seen without moving a single stone, using laser measurements taken from the air. This makes it possible to study an entire city without excavating it. It is another way of caring.\n\nStand in the middle of the plaza and turn slowly. Measure with your eyes how much space is left open between the buildings. A plaza like this is not a leftover gap. It was planned as a center of movement, with places from which to see and be seen.\n\nThink, too, about daily care. In the rainy season, an esplanade of this size fills with water and mud if it is not properly leveled. Maintaining it was a job that came back every year: sweeping, repairing the stucco, and painting again. A city was looked after every day.\n\nThat is why Chacchoben is preserved in two halves: the one that can be seen and the one that is kept safe. What you are walking through is the part that has been shown. The other is still there, among the roots, with its stairways and its courtyards intact.\n\nCount the mounds you can see from here. Each one is a building that someone raised stone by stone. And not one of them has moved from its place in more than a thousand years."
+    },
+    "retos_observacion": {
+      "hash": "2c832cf3c63f7618",
+      "texto": [
+        "Count the mounds you can see around the plaza",
+        "Find the low altar in the center",
+        "Notice whether any stones peek out of the mounds"
+      ]
+    },
+    "especificaciones": {
+      "hash": "fbfcd47e7123c2b9",
+      "texto": {
+        "Space": "Plaza B",
+        "Surrounding buildings": "unexcavated mounds",
+        "Central element": "low altar"
+      }
+    },
+    "faq_mito": {
+      "hash": "9a93a37e8a9e9218",
+      "texto": {
+        "pregunta": "Why aren’t all the buildings excavated?",
+        "respuesta": "Because excavation is irreversible and an uncovered building needs constant maintenance; many are left for the future."
+      }
+    }
+  }
+}

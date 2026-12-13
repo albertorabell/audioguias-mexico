@@ -1,0 +1,53 @@
+{
+  "id": "uxm_22_casa_vieja",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a43b9a5f07767681",
+      "texto": "La Maison de la Vieille"
+    },
+    "frase_gancho": {
+      "hash": "0e6181373683351c",
+      "texto": "Un recoin isolé du sud d’Uxmal, où la légende place la mère du nain."
+    },
+    "puente_narrativo": {
+      "hash": "dc88a7aae700c4db",
+      "texto": "Reprenez le même sentier et poursuivez vers le nord, en direction de la sortie, par le côté ouest de la cité."
+    },
+    "guion_corto": {
+      "hash": "e66126e32354ebea",
+      "texto": "Cet arrêt est facultatif. Vous êtes à la Maison de la Vieille, un petit groupe de constructions au sud de la cité, à l’écart du chemin principal. Il faut quelques minutes de plus pour y arriver, et il y a généralement peu de monde. Le nom vient de la légende du nain du Devin. Selon la tradition, c’est ici que vivait la vieille femme qui trouva l’œuf d’où naquit le nain. C’est un conte, mais les habitants de la région associent depuis longtemps ce lieu à elle. Tout près se trouve un autre ensemble connu pour des sculptures de pierre en forme de phallus, symboles de fertilité. Regardez autour de vous : presque tout Uxmal ressemblait à cela avant les restaurations, avec la forêt recouvrant les pierres."
+    },
+    "guion_largo": {
+      "hash": "9151135d8867f632",
+      "texto": "Cet arrêt est facultatif. Si vous êtes arrivé jusqu’ici, félicitations : vous vous trouvez dans l’une des parties les moins visitées d’Uxmal.\n\nVous êtes à la Maison de la Vieille, un petit groupe de constructions au sud de la cité, à l’écart du chemin principal. Regardez autour de vous. Les pierres sont plus couvertes de végétation, les murs moins restaurés. C’est ainsi que se présentait presque tout Uxmal avant que les archéologues commencent à y travailler, au vingtième siècle.\n\nLe nom vient de la légende que je vous ai racontée au Devin. Vous vous souvenez de la vieille femme qui trouva un œuf, d’où naquit le nain ? Selon la tradition de la région, c’était sa maison. C’est ici qu’elle vivait, ici qu’elle a élevé l’enfant, et d’ici qu’elle l’a envoyé défier le gouverneur.\n\nDans certaines versions du conte, la vieille femme est une sorcière dotée de pouvoirs. Dans d’autres, une grand-mère sage. Il existe des versions où c’est elle-même qui provoque le défi, et d’autres où elle se contente de protéger le nain par sa magie. Comme toutes les légendes qui se transmettent de bouche en bouche, elle change selon celui qui la raconte.\n\nVoici ce qui compte : les gens qui ont vécu autour de ces ruines pendant des siècles leur ont donné un sens. Ils ne savaient pas qui les avait construites ni pourquoi, mais ils leur ont inventé des histoires. La pyramide du Devin fut la maison du nain. Ce recoin, la maison de sa mère. Ainsi, les ruines sont restées vivantes dans la mémoire.\n\nVoici un détail curieux qui pourrait vous plaire. Lorsque Stephens et Catherwood ont visité Uxmal, au dix-neuvième siècle, ils ont dressé un plan. Ils y ont marqué les vestiges d’une muraille qui courait depuis l’avant du Devin jusqu’à la Maison de la Vieille. Autrement dit, ce lieu se trouvait en bordure de la cité fortifiée. Je vous en dirai plus sur cette muraille lors d’un prochain arrêt.\n\nTout près d’ici se trouve un autre ensemble, connu pour des sculptures de pierre en forme de phallus. Dans le monde maya, ces images étaient associées à la fertilité, à la terre qui donne ses fruits. Dans une cité suspendue à la pluie et à la récolte, il n’est pas étonnant d’en trouver.\n\nIl y a une autre chose qui mérite d’être remarquée. Les légendes naissent souvent là où il y a quelque chose que l’on ne comprend pas. Un amas de pierres couvertes de forêt, à l’écart du centre, était le lieu parfait pour une sorcière. Voilà comment a fonctionné l’imagination des gens pendant des siècles, avant l’arrivée des archéologues.\n\nVoici maintenant un conseil pratique. Cette zone est plus ombragée, mais aussi plus pleine de moustiques. Si vous avez de l’anti-moustique, c’est le bon moment de l’utiliser. Et faites attention où vous mettez les pieds : le sentier est plus irrégulier.\n\nAvant de partir, restez un instant en silence. Sans groupes, sans voix. Écoutez les oiseaux et le vent dans les arbres. C’est ainsi que sonnait Uxmal lorsque Stephens y est arrivé, recouverte par la forêt. Et c’est ainsi qu’elle a sonné pendant les siècles où seuls les habitants des villages voisins venaient y raconter des histoires du nain et de sa mère.\n\nReprenez le même sentier et poursuivez vers le nord, en direction de la sortie, par le côté ouest de la cité."
+    },
+    "retos_observacion": {
+      "hash": "0f61efd8e485d455",
+      "texto": [
+        "Comparez la quantité de végétation ici avec ce que vous avez vu au centre",
+        "Cherchez des restes de murs entre les arbres"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ac5d9b8ffdb3a9f5",
+      "texto": {
+        "Type": "arrêt facultatif, hors du chemin principal",
+        "Emplacement": "sud de la cité",
+        "Légende": "maison de la vieille femme, mère du nain du Devin",
+        "À proximité": "ensemble avec des sculptures de pierre en forme de phallus"
+      }
+    },
+    "faq_mito": {
+      "hash": "0c0649b12f05600b",
+      "texto": {
+        "pregunta": "La mère du nain a-t-elle vraiment vécu ici ?",
+        "respuesta": "C’est une légende. Le nom de la Maison de la Vieille vient de la tradition orale de la région, et non de l’archéologie."
+      }
+    }
+  }
+}

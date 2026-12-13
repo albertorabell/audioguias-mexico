@@ -1,0 +1,53 @@
+{
+  "id": "chc_06_las_vias",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "46c7883562f5f9ed",
+      "texto": "Las Vías: Living on Platforms"
+    },
+    "frase_gancho": {
+      "hash": "fbd64d1173fff3c4",
+      "texto": "Only the foundations of the elite homes remain, but they are enough to imagine the rest."
+    },
+    "puente_narrativo": {
+      "hash": "c0d789fc17d44cd7",
+      "texto": "Follow the path. In the middle of the complex stands a building with a secret inside."
+    },
+    "guion_corto": {
+      "hash": "0c23ee2b2b5382ff",
+      "texto": "Imagine an ordinary morning in this place: a swept courtyard, smoke from a kitchen, voices blending together. There are no temples here, only homes. This complex is called Las Vías. It has low stone platforms, built in parallel, on several levels. Rooms made of materials that do not last, like wood and palm, once rose above them. That is why today you see only the bases. Notice how the platforms repeat, one beside another, like very wide steps. Archaeologists interpret it as the residence of the city’s ruling group. And in the middle of it all stands a building that changed shape to hold something very special. That is the next stop."
+    },
+    "guion_largo": {
+      "hash": "b13b8892a1ed891e",
+      "texto": "Imagine an ordinary morning in this place. Someone sweeps a courtyard. Smoke rises from a kitchen. Voices, footsteps and the noise of the day’s chores blend together. There are no temples here. There are homes.\n\nThis complex is called Las Vías. It has low stone platforms, built in parallel, one beside another, on several levels. They look like very wide steps. Those platforms were the foundations of the houses.\n\nOn top of them stood rooms made of materials that do not last, like wood and palm. That is why today you see only the bases. It is the reason it is so hard to imagine a Maya house: what survives is what lay underneath, not what people lived in.\n\nArchaeologists interpret this complex as the residence of the ruling group. It is an interpretation, because the houses themselves have disappeared. What we do see is a carefully built area, a short distance from the center of the city. It makes sense to think that living here meant being close to power.\n\nA Maya house was not a single room. It was a group of buildings around a courtyard: bedrooms, a kitchen, a storeroom and, sometimes, a small altar. Much of life took place outdoors, in that courtyard. What you now see as a low platform was an everyday stage.\n\nThink about what a courtyard like this held. There was fire for cooking, stones for grinding maize and clay vessels for storing water. There were children, woven textiles and work tools. Almost no trace of all that remains, because what is used every day gets broken, repaired and thrown away.\n\nEven so, archaeologists can reconstruct a great deal. A fragment of pottery can offer clues about what people ate. A grinding stone can indicate who worked there. That is why houses, though they may not catch the eye, offer information that no temple can. Temples speak of what people wanted to show. Houses speak of how people lived.\n\nCompare this scale with that of the pyramid you saw earlier. There, an enormous building with almost no living space. Here, low platforms designed for daily life. A city needs both: what is admired and what is lived in. Without the houses, the temples would be empty.\n\nOne more detail about the name. Las Vías is what this complex is called today. We do not know what the people who lived here called it. Some very pretty explanations of the name have been told, but none is backed by the official record.\n\nNow look at the center of the complex. There is a building that was not always as you see it. It began as one thing and ended up as another. Its builders transformed it into an enclosed chamber, with a vault, and inside they placed an altar with a painting. It is one of the most special pieces at Chacchoben, and it is what you will hear about next."
+    },
+    "retos_observacion": {
+      "hash": "b8180e24752444a7",
+      "texto": [
+        "Count the levels of the low platforms",
+        "Imagine where the courtyard would have been and where the kitchen",
+        "Compare the size of these platforms with that of the pyramids you have already seen"
+      ]
+    },
+    "especificaciones": {
+      "hash": "112639089d6e55ef",
+      "texto": {
+        "Complex": "Las Vías",
+        "Platforms": "low, made of masonry, in parallel and on several levels",
+        "Proposed function": "residence of the ruling group"
+      }
+    },
+    "faq_mito": {
+      "hash": "bdf1e5b0171e465c",
+      "texto": {
+        "pregunta": "Myth: “Las Vías comes from the wayob, the protective spirits of the Maya.”",
+        "respuesta": "Reality: the official record does not explain the name; it only describes the complex as the residence of the ruling group."
+      }
+    }
+  }
+}

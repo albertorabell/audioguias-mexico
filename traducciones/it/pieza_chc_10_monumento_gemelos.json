@@ -1,0 +1,52 @@
+{
+  "id": "chc_10_monumento_gemelos",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0ee40fe2cf705eca",
+      "texto": "Il Monumento uno e i due edifici del passaggio"
+    },
+    "frase_gancho": {
+      "hash": "c5674d9d25dcb5d3",
+      "texto": "Una pietra che scandiva il calendario e due edifici che decidevano chi poteva passare."
+    },
+    "puente_narrativo": {
+      "hash": "f6237b403958f7e6",
+      "texto": "Prosegui verso il centro della piattaforma. Lì si innalza l’edificio principale."
+    },
+    "guion_corto": {
+      "hash": "82293911695bb3fb",
+      "texto": "Hai appena varcato una soglia. Su una delle scalinate di questa piattaforma c’è un monumento che gli archeologi chiamano Monumento uno. Sembra che sia servito a segnare le date del calendario, soprattutto equinozi e solstizi, e con esse l’inizio dei periodi agricoli. In alto, due piccoli edifici coronano la scalinata. La loro funzione era limitare il passaggio verso il Tempio due e verso lo spazio sacro della piattaforma. Per arrivare fin lassù bisogna salire, e anche quell’altezza conta. Dall’alto di una piattaforma si vede meglio il cielo. Qui il cielo e il potere si toccavano. Una pietra che racconta l’anno. Due edifici che decidono chi entra."
+    },
+    "guion_largo": {
+      "hash": "6d58073f8e885bba",
+      "texto": "C’è una storia che si racconta molto su questa piattaforma: un foro in una pietra, attraverso il quale il sole del solstizio disegna un raggio di luce sulla piazza. È una bella storia. Ma ciò che è documentato è ancora più interessante.\n\nTi trovi sul bordo superiore della scalinata del Gran Basamento. Hai appena varcato una soglia. Guarda prima indietro: laggiù in basso resta la Gran Plaza. E ora osserva i lati del passaggio.\n\nSu una delle scalinate del Gran Basamento è rimasto un monumento che gli archeologi chiamano Monumento uno. Secondo la scheda dell’Istituto Nazionale di Antropologia e Storia (INAH), sembra che sia servito come indicatore delle date del calendario. Erano soprattutto equinozi e solstizi. Si ritiene che segnalasse l’inizio dei periodi agricoli.\n\nPerché quelle date erano importanti. Gli equinozi e i solstizi sono i momenti in cui il Sole segna gli estremi e il punto medio dell’anno. Per una società che viveva di mais, sapere a che punto dell’anno ci si trovava significava sapere quando ripulire il terreno. E anche quando attendere le piogge e quando seminare. Un calendario ben calcolato era cibo sulla tavola.\n\nOra, i due piccoli edifici che coronano la scalinata. Erano costruzioni semplici. Ma la loro posizione diceva tutto: si trovavano proprio in cima alla scala, ai due lati del passaggio. La loro funzione, secondo l’Istituto, era limitare l’accesso al Tempio due e allo spazio sacro della piattaforma.\n\nQuesta è architettura del potere. Non servono un muro né una porta. Bastano due edifici che restringono il cammino e obbligano a passare in pochi alla volta. È probabile che, da sotto, la folla vedesse solo il fumo e le sagome, e che lassù solo pochi si avvicinassero agli altari.\n\nTorniamo alla storia del foro. Alcune fonti raccontano che uno dei pilastri della sommità abbia una perforazione da cui entrava il sole al tramonto del solstizio d’inverno. Quel raggio illuminava un punto della Gran Plaza. È un’immagine molto suggestiva. Ma le schede ufficiali non la menzionano. Finché non ci sarà uno studio che la confermi, conviene raccontarla per ciò che è: una storia che circola tra i visitatori.\n\nOsserva anche il luogo in cui ti trovi. Un indicatore del calendario ha bisogno di un punto da cui guardare e di un orizzonte libero. Una piattaforma alta aiutava a vedere lontano. Gli specialisti maya del calendario potevano seguire il percorso del Sole da un solstizio all’altro. Questa è una spiegazione generale su come lavoravano i Maya. Non sappiamo con esattezza come venisse usato questo monumento in particolare.\n\nResta con ciò che è certo. Qui il cielo e il potere si toccavano. Una pietra che racconta l’anno. Due edifici che decidono chi entra. Più avanti, il [Tempio due](chc_13_templo_2) ti racconta che cosa c’era dall’altra parte del passaggio."
+    },
+    "retos_observacion": {
+      "hash": "26bbbd611c797a52",
+      "texto": [
+        "Cerca una pietra incassata in una scalinata",
+        "Osserva i due piccoli edifici che restringono il passaggio",
+        "Guarda indietro e confronta l’altezza con quella della Gran Plaza"
+      ]
+    },
+    "especificaciones": {
+      "hash": "bf2bbf43444c7647",
+      "texto": {
+        "Elementi": "Monumento 1, indicatore calendariale, e due piccoli edifici che limitavano l’accesso",
+        "Date associate": "equinozi e solstizi"
+      }
+    },
+    "faq_mito": {
+      "hash": "f150139f6ba47aa2",
+      "texto": {
+        "pregunta": "Mito: «Uno dei pilastri ha un foro che proietta il sole del solstizio sulla Gran Plaza.»",
+        "respuesta": "Realtà: la scheda dell’INAH non lo menziona; ciò che documenta è il Monumento uno come indicatore di equinozi e solstizi e i due edifici che limitavano il passaggio."
+      }
+    }
+  }
+}

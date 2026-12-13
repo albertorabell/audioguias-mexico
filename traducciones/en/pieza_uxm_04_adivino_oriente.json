@@ -1,0 +1,53 @@
+{
+  "id": "uxm_04_adivino_oriente",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "8a6a1994eeca5771",
+      "texto": "The Magician: Five Temples and the Legend of the Dwarf"
+    },
+    "frase_gancho": {
+      "hash": "6df27634ccb7b8de",
+      "texto": "A pyramid that, according to legend, rose in a single night, and that in reality took centuries."
+    },
+    "puente_narrativo": {
+      "hash": "33d79a985a6b3705",
+      "texto": "Now walk around the pyramid along the south side to its west face. There, the pyramid shows another face."
+    },
+    "guion_corto": {
+      "hash": "91672d69bf0e8a52",
+      "texto": "You are standing in front of the Pyramid of the Magician, on the east side, the one you see as you enter. It is the tallest structure in Uxmal, at more than thirty meters. Look at its corners: they are not straight, they are rounded. Seen from above, the pyramid is almost an oval, something very rare in the Maya world. It was not built all at once. Inside, it holds at least five temples, built one on top of another over some four centuries. The legend tells a different story. It says a dwarf born from an egg raised it in one night, to win a bet against the ruler. That is why it is also called the Pyramid of the Dwarf. Today you cannot climb it. Look at the stairway and imagine the priests climbing it to the highest temple."
+    },
+    "guion_largo": {
+      "hash": "56e53d38a1afd5b5",
+      "texto": "You are standing in front of the Pyramid of the Magician, on the east side, the one you see as you enter. Stop where you can take it all in at a glance.\n\nIt is the tallest structure in Uxmal. It stands more than thirty meters high, taller than a ten-story building. Look at its corners. They are not right angles. They are curves. Seen from above, the pyramid is almost oval in shape. In the Maya world, very few are like this.\n\nNow look at the stairway. It is very steep and climbs straight up to a temple at the top. For years, climbing has not been allowed, to protect the structure and the people. But imagine a priest climbing there, step by step, with the morning sun on his back.\n\nWhat you see in front of you was not built all at once. It is like an onion made of stone. Inside there are at least five temples, raised one on top of another. The work lasted about four centuries, roughly between the year six hundred and the year one thousand. Each new stage enclosed the previous one or leaned against it. Archaeologists have opened tunnels to study them, but they are not open to the public.\n\nAt the next stop, on the other side, you will see two of those ancient temples peeking out. Let me share a builders’ trick. Instead of completely covering the old structure, they often shifted the new one a little to one side. That way, on the west front, earlier stages can still be seen.\n\nThe INAH links this pyramid to the levels of the Maya sky, which numbered thirteen. Climbing its steps was symbolically climbing from the earth to the sky.\n\nAnd now, the legend. When the explorer John Lloyd Stephens visited Uxmal in eighteen forty, the people of the region told him this story. There are many versions. I will tell you the best known.\n\nAn old woman who lived alone, whom some call a witch, found an egg. She cared for it, and from it a small boy was born, who never grew. This dwarf turned out to have magical powers, and his mother encouraged him to challenge the ruler of Uxmal.\n\nThe ruler accepted, but set impossible tests for him. The first was to build, in a single night, a building taller than any other in the city. At dawn, the pyramid was finished.\n\nThe final test was the cruelest. Each of them had to endure having a bundle of cocoyoles, fruits with an extremely hard shell, broken over his head. The dwarf, protected by his mother’s magic, withstood it. The ruler did not. And so the dwarf became lord of Uxmal, and this pyramid remained as his home.\n\nThat is why it is called the Pyramid of the Magician, or of the Dwarf. It is a tale, of course. But it is still told in the towns of the region. And it says something true: for the people here, this pyramid was the heart of the city.\n\nBefore you leave, one more idea. Some studies propose that the west face looks toward the point on the horizon where the sun sets at the summer solstice. That is the face you are about to see.\n\nWalk around the pyramid along the south side. When you reach the west face, set the next stop."
+    },
+    "retos_observacion": {
+      "hash": "6fa7a02d8a453e07",
+      "texto": [
+        "Look for the curve of the corners and compare it with any other building you see",
+        "Count how many tiers you can make out in the stairway"
+      ]
+    },
+    "especificaciones": {
+      "hash": "8b9d126b1638f0f0",
+      "texto": {
+        "Height": "more than thirty meters",
+        "Floor plan": "almost oval, with rounded corners",
+        "Stages": "at least five superimposed temples, between the year six hundred and the year one thousand",
+        "Climbing": "not allowed"
+      }
+    },
+    "faq_mito": {
+      "hash": "47927383c3694d68",
+      "texto": {
+        "pregunta": "Was it built by a dwarf in a single night?",
+        "respuesta": "Myth: It is the legend that has been told in the region for centuries. Reality: Archaeology shows that it was built in several stages over about four hundred years."
+      }
+    }
+  }
+}

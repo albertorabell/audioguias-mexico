@@ -1,0 +1,54 @@
+{
+  "id": "uxm_12_caminata_gran_plataforma",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7b9322d687e1c075",
+      "texto": "Walk: Climbing the Great Platform"
+    },
+    "frase_gancho": {
+      "hash": "f752d32030b7dd2f",
+      "texto": "You are climbing a mountain made by hand, larger than four soccer fields."
+    },
+    "puente_narrativo": {
+      "hash": "4f877a60306bff3a",
+      "texto": "When you reach the top, look to your left for a small, sober building. It is the House of the Turtles."
+    },
+    "guion_corto": {
+      "hash": "22d8dfa5b84db981",
+      "texto": "This is a walk. Listen as you climb. Beneath your feet there is no natural hill. It is a platform built by hand, about one hundred eighty-seven meters by one hundred seventy, and between eight and twelve meters high. Its surface equals more than four soccer fields. To build it, thousands of people carried stone and earth for years, by hand and without pack animals. On top there are two smaller platforms, one above the other, and at the very top, the Governor’s Palace. The idea is clear: whoever ruled lived above everyone else. From up there you command the entire city. Climb slowly and drink some water. When you arrive, look for a small building to your left: the House of the Turtles."
+    },
+    "guion_largo": {
+      "hash": "bd92aaaeadb0e34a",
+      "texto": "This is a walk. There is no need to stop. Listen as you climb toward the great platform.\n\nI have a suggestion. As you climb, feel each step. What you are walking on is not a hill. It is a mountain made by hand.\n\nThe great platform of the Governor’s Palace measures about one hundred eighty-seven meters on one side and one hundred seventy on the other. In some places it reaches twelve meters in height. Its surface equals more than four soccer fields put together. It is one of the largest artificial platforms in the Maya world.\n\nThink about how it was made. There were no wheels for hauling and no draft animals. Everything was moved on people’s backs, with tumplines, those bands that rest against the forehead. Fill stone, earth, lime for the mortar. Thousands of trips, over years.\n\nWho did this work? Probably farmers from the city and from nearby villages, who owed their lord part of their time. In the months when the fields demanded less, they came to build.\n\nAnd it is not just one platform. On top of this one, which is the largest, there is a second, smaller one. And on top of the second, a third, where the palace stands. Each level set the ruler a little farther apart from everyone else. To reach him, you had to climb, and climb, and climb.\n\nAs you walk, look at the edges. The walls of the platform are not vertical: they are sloped, in a talud, to support the weight of the fill. They are feats of engineering designed to last more than a thousand years. And they succeeded.\n\nThere is another function, less visible. A surface this large, with stucco floors, was also an enormous rainwater collector. The water that fell here could be channeled toward cisterns. In this city, even a platform of power served to store water. I will tell you more about it at another stop.\n\nThere is something more to think about as you climb. A work like this is not improvised. Someone had to plan it, calculate how much stone was needed, organize people in shifts and feed them. Behind this platform there were architects, foremen and an administration capable of moving thousands of people. That, too, is power.\n\nAnd think about time. The palace was finished around the year nine hundred, but the platform grew in several stages. Beneath what you are stepping on there are expansions from different periods. The House of the Turtles, for example, stands on one of those expansions.\n\nWhen you reach the top, turn around. You will see the Adivino, the Nunnery, the ball court and, to the south, the Great Pyramid. From here, the lord of Uxmal saw his entire city. And the entire city saw him.\n\nClimb at your own pace. Drink water and look for shade if there is any. When you arrive, look to your left for a small, sober building. It is the House of the Turtles."
+    },
+    "retos_observacion": {
+      "hash": "2522978ea1bb846f",
+      "texto": [
+        "Count the steps as you climb",
+        "Notice the slope of the platform’s walls",
+        "When you reach the top, turn around and look for the Adivino"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c2deed2557f97f79",
+      "texto": {
+        "Type": "walk, to be listened to while climbing",
+        "Great Platform": "about one hundred eighty-seven by one hundred seventy meters",
+        "Height": "between eight and twelve meters",
+        "Levels": "three superimposed platforms"
+      }
+    },
+    "faq_mito": {
+      "hash": "e1c102910c6a7620",
+      "texto": {
+        "pregunta": "Is the platform a natural hill?",
+        "respuesta": "Myth: The platform is a natural hill. Reality: No. It is built by hand, with a fill of stone and earth and sloped walls."
+      }
+    }
+  }
+}

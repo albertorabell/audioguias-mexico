@@ -1,0 +1,53 @@
+{
+  "id": "tul_06_caleta_puerto",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "e0352b284e18ee26",
+      "texto": "Zatoczka: port wśród koralowców"
+    },
+    "frase_gancho": {
+      "hash": "efaa91dce84abf69",
+      "texto": "Tutaj przypływały czółna, które przywoziły świat do Zamá."
+    },
+    "puente_narrativo": {
+      "hash": "ef7f2080fac5a97e",
+      "texto": "Idź dalej wzdłuż krawędzi klifu na południe. Podczas spaceru opowiem ci, jak podróżowały czółna."
+    },
+    "guion_corto": {
+      "hash": "02e3dc90183a70ef",
+      "texto": "Ta niewielka plaża między dwoma klifami była portem Zamá. To jedyne miejsce na terenie stanowiska, gdzie skała się rozstępuje i zostawia pas piasku. Tutaj czółna mogły dobić do lądu. Ale żeby do niego dotrzeć, trzeba było przepłynąć rafę, barierę koralową biegnącą równolegle do tego wybrzeża. Naprzeciw Zamku jest w tej barierze naturalny otwór. Kto go znał, mógł wpłynąć, nie rozbijając czółna. Dlatego miasto leży tam, gdzie leży. Miniprzewodnik Narodowego Instytutu Antropologii i Historii (INAH) opisuje Tulum jako port, do którego przybywały łodzie z całego półwyspu. Dziś na tym samym piasku żółwie morskie składają jaja."
+    },
+    "guion_largo": {
+      "hash": "a4dfe50fd847e6aa",
+      "texto": "Spójrz w dół. Między dwiema skalnymi ścianami leży pas białego piasku i turkusowa woda. To jeden z najczęściej fotografowanych widoków w Meksyku. Ale zanim stała się pocztówką, ta zatoczka była portem.\n\nZwróć uwagę na kształt wybrzeża. Prawie cały brzeg stanowiska to klif. Tylko tutaj skała się rozstępuje i tworzy osłoniętą plażę. To naturalne miejsce, żeby wyciągnąć czółno z wody, rozładować je i znów zepchnąć na morze.\n\nDotarcie tutaj nie było takie proste. Przed tym wybrzeżem ciągnie się rafa koralowa, bariera z żywej skały, która łamie fale, zanim dotrą do brzegu. Jest częścią Mezoamerykańskiego Systemu Rafowego, który rozciąga się na południe na setki kilometrów. Dla drewnianego czółna uderzenie w koral mogło być śmiertelne.\n\nAle rafa ma przerwy. Naprzeciw Zamku jest w barierze naturalny otwór. Kto go znał, mógł bezpiecznie przepłynąć i wejść na spokojne wody aż do tej plaży. Ta wiedza była bardzo cenna. Była tajemnicą portu.\n\nMiniprzewodnik Narodowego Instytutu Antropologii i Historii mówi, że Tulum było najważniejszą osadą prowincji Ecab. Dodaje, że był to port, do którego przybywały łodzie z całego półwyspu. Przez ten piasek przechodziły towary z bardzo daleka. Ryby, sól, miód, wosk, bawełna, szlachetne kamienie, być może kakao i pióra. A także wieści, pomysły i ludzie.\n\nPomyśl o rytmie tego miejsca. Czółna przypływają z północy, z Cozumel albo z wybrzeża Yucatán. Inne nadchodzą z południa, z zatoki Chetumal albo z jeszcze dalszych stron. Tragarze wnoszą juki ścieżką w górę. Ludzie targują się na brzegu. Port żywił miasto i łączył je ze światem.\n\nDziś ta plaża ma innych gości. Mniej więcej od maja do października żółwie morskie przypływają na te plaże, żeby złożyć jaja. Dlatego czasem zejście na piasek jest zamknięte. Może zostać zamknięte także z powodu silnego falowania albo przybycia sargassum, glonu, który morze przynosi w niektórych porach roku. Jeśli dziś jest otwarte, ciesz się nim w spokoju i nie zostawiaj śmieci. Jeśli jest zamknięte, całkiem blisko są publiczne plaże, w obrębie tego samego Parku Jaguara.\n\nZanim pójdziesz, spójrz jeszcze raz na rafę. Stąd rozpoznasz ją po kolorze: tam, gdzie łamią się fale, daleko od brzegu, jest bariera koralowa. Za nią czysta woda laguny. Wyobraź sobie długie czółno szukające otworu, a na dziobie stoi ktoś, kto zna drogę.\n\nTen krajobraz wyjaśnia całe miasto. Mur od strony dżungli, świątynia wiatru na skale i plaża otwarta na morze. W Tulum wszystko patrzy w stronę wody.\n\nW następnym spacerze opowiem ci, jak daleko mogło dopłynąć jedno z takich czółen."
+    },
+    "retos_observacion": {
+      "hash": "28cb28978edd1938",
+      "texto": [
+        "Znajdź miejsce, w którym fale załamują się na rafie",
+        "Poszukaj otworu naprzeciw Zamku",
+        "Sprawdź, czy na piasku są oznaczone gniazda żółwi"
+      ]
+    },
+    "especificaciones": {
+      "hash": "92d0262bac18ed44",
+      "texto": {
+        "Funkcja": "port miasta",
+        "Rafa": "część Mezoamerykańskiego Systemu Rafowego",
+        "Sezon gniazdowania żółwi": "mniej więcej od maja do października"
+      }
+    },
+    "faq_mito": {
+      "hash": "bd20c1b59e3fde2f",
+      "texto": {
+        "pregunta": "Czy zawsze można zejść na plażę?",
+        "respuesta": "Nie. Dostęp jest otwierany i zamykany w zależności od falowania, gniazdowania żółwi i sargassum."
+      }
+    }
+  }
+}

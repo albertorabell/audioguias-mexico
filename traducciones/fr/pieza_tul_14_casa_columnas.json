@@ -1,0 +1,53 @@
+{
+  "id": "tul_14_casa_columnas",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "b77360cb76dadce6",
+      "texto": "La Maison des Colonnes"
+    },
+    "frase_gancho": {
+      "hash": "e3161a7984da32c7",
+      "texto": "Le plus grand palais de Tulum a la forme d’un L."
+    },
+    "puente_narrativo": {
+      "hash": "f7b145fbaf4140af",
+      "texto": "Faites quelques pas vers la Maison du Halach Uinic. Entre les deux bâtiments, on a découvert une grotte scellée."
+    },
+    "guion_corto": {
+      "hash": "df77f74b139f7b3f",
+      "texto": "Ce long bâtiment est la Maison des Colonnes, aussi connue sous le nom de Grand Palais. C’est la plus grande construction résidentielle de Tulum. Elle s’élève sur un soubassement en forme de L. Son entrée principale regarde vers le sud et s’ouvre en cinq baies, séparées par quatre colonnes. Cette façade ouverte laissait passer la lumière et la brise de la mer, ce qui était très précieux sous ce climat. Ici vivait et travaillait probablement l’une des familles les plus puissantes de Zamá. Un palais maya n’était pas seulement une maison. Il servait aussi à recevoir des visiteurs, à régler des affaires et à garder des biens. Imaginez cet espace avec son toit de poutres, ses murs peints et des gens qui passent sans cesse de l’ombre au soleil."
+    },
+    "guion_largo": {
+      "hash": "b5234e4a15d641cd",
+      "texto": "Comptez les colonnes de l’entrée. Il y en a quatre, et elles divisent le devant du bâtiment en cinq baies. C’est une façade ouverte, presque comme un portique. C’est pourquoi ce bâtiment s’appelle la Maison des Colonnes.\n\nOn le connaît aussi sous le nom de Grand Palais. C’est la plus grande construction résidentielle de Tulum. Il s’élève sur un soubassement en forme de L, et son entrée principale regarde vers le sud.\n\nPourquoi autant de colonnes ? Dans un bâtiment à toit plat, les colonnes permettent d’ouvrir de grandes brèches dans le mur sans que le toit s’effondre. Les poutres de bois reposent sur elles et sur les murs. Le résultat est un espace vaste, plein de lumière et aéré par la brise de la mer. Sur une côte chaude et humide, cela faisait la différence entre une pièce étouffante et une pièce habitable.\n\nParlons maintenant du mot palais. Quand nous pensons à un palais, nous imaginons un roi sur son trône. Pour les Mayas, un palais était quelque chose de plus quotidien et de plus complexe. C’était la maison d’une famille puissante, mais aussi son bureau, sa salle de réception et son entrepôt. On y recevait des visiteurs, on y réglait des litiges, on y gardait des tributs et on y organisait des cérémonies.\n\nÀ Tulum, les palais se concentrent le long d’une rue qui va du nord au sud, parallèlement à la côte. C’est la rue que vous êtes en train de parcourir. De part et d’autre s’alignent la Maison des Colonnes, la Maison du Halach Uinic et le Temple des Fresques. C’est le quartier le plus important de la ville, après l’enceinte du Château.\n\nLes archéologues pensent que vivaient ici les familles qui contrôlaient le commerce du port et les charges religieuses. Nous ne connaissons pas leurs noms. À Tulum, il n’y a pas d’inscriptions de cette époque qui disent qui vivait dans chaque maison, comme il y en a dans les villes du Classique.\n\nCe que nous avons, en revanche, ce sont les objets de la vie quotidienne qui apparaissent dans les fouilles de la côte : de la céramique, des lames d’obsidienne, des poids de filet, des perles de coquillage. Ils parlent d’une élite qui vivait de la mer.\n\nEt l’architecture parle elle aussi. La taille du bâtiment, sa position près de la rue principale et sa façade ouverte en disent long. Ici il y avait du pouvoir, et ce pouvoir se montrait. Les gens passaient devant ces colonnes tous les jours.\n\nImaginez ce lieu à son apogée. Le toit de poutres recouvert de mortier, les murs stuqués et peints, des nattes sur le sol, des jarres et des paniers dans les coins. Dehors, le soleil de midi. Dedans, l’ombre et la brise. Une conversation sur une pirogue arrivée avec du sel, sur une fête qui approche, sur la pluie qui n’en finit pas de tomber.\n\nIl y a encore un détail qui mérite d’être connu. En deux mille vingt-trois, un nouveau sentier a été ouvert entre ce bâtiment et la Maison du Halach Uinic. En le faisant, on a découvert quelque chose que personne n’attendait. Une grotte scellée, avec des sépultures. Elle est tout près de l’endroit où vous vous trouvez."
+    },
+    "retos_observacion": {
+      "hash": "ce9dea68997cad09",
+      "texto": [
+        "Comptez les colonnes et les baies de l’entrée",
+        "Cherchez le coude du L dans le soubassement",
+        "Imaginez où se trouvait le toit de poutres"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea330cfe67f31afe",
+      "texto": {
+        "Bâtiment": "Structure vingt et un, aussi appelée Grand Palais",
+        "Soubassement": "en forme de L",
+        "Entrée principale": "au sud, cinq baies et quatre colonnes"
+      }
+    },
+    "faq_mito": {
+      "hash": "d66f7c5dffdd0e50",
+      "texto": {
+        "pregunta": "Le roi de Tulum vivait-il ici ?",
+        "respuesta": "On ne sait pas qui vivait ici ; c’était la résidence d’une famille de l’élite, mais aucune inscription ne permet de l’identifier."
+      }
+    }
+  }
+}

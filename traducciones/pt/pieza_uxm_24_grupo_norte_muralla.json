@@ -1,0 +1,57 @@
+{
+  "id": "uxm_24_grupo_norte_muralla",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "1ef4d08f3866f562",
+      "texto": "O Grupo Norte e a muralha"
+    },
+    "frase_gancho": {
+      "hash": "6cfbd2036390b5a4",
+      "texto": "As raízes mais antigas de Uxmal, e um muro que diz que a cidade tinha medo."
+    },
+    "puente_narrativo": {
+      "hash": "b10b5547990de582",
+      "texto": "Enquanto você caminha em direção à saída, vou lhe contar sobre o caminho branco que ligava Uxmal a outra cidade."
+    },
+    "guion_corto": {
+      "hash": "ee7c13f58d08dfd4",
+      "texto": "Você está perto do Grupo Norte, ao norte do Quadrângulo das Freiras. É um dos conjuntos mais antigos de Uxmal. O INAH enxerga nele, como na Grande Pirâmide, a marca do Petén, de onde chegaram as primeiras ideias monumentais. Em um de seus edifícios, os construtores usaram lajes compridas colocadas em uma só direção. É uma técnica rara na região e própria de uma época inicial. Agora procure os restos de um muro baixo. Uxmal teve uma muralha que cercava o seu centro. Stephens e Catherwood já a desenharam no século dezenove. Uma cidade não constrói muralhas se não tem medo. No fim do seu esplendor, no século dez, o norte de Yucatán vivia tempos de tensão e guerra."
+    },
+    "guion_largo": {
+      "hash": "62f36d219f18b0a4",
+      "texto": "Você está perto do Grupo Norte, ao norte do Quadrângulo das Freiras. Se a trilha não deixar você se aproximar, olhe do ponto mais próximo.\n\nEste é um dos conjuntos mais antigos de Uxmal. O INAH explica que aqui, assim como na Grande Pirâmide, se vê a marca do Petén. É a região da Guatemala onde nasceram as grandes cidades maias. Os primeiros edifícios monumentais de Uxmal foram erguidos seguindo essa tradição, por volta dos anos quatrocentos a seiscentos.\n\nUm de seus detalhes encanta os arqueólogos. Em um edifício com cômodos em tandem, um atrás do outro, a ala sul é feita com lajes compridas, empilhadas em uma só direção. É uma técnica pouco comum na região. O INAH acredita que ela era usada em edifícios do Clássico Inicial, muito anteriores ao Puuc que você viu hoje. Se conseguir ver os muros, procure pedras mais compridas e planas do que o normal.\n\nAgora, a muralha.\n\nProcure ao seu redor os restos de um muro baixo de pedra, que corre pelo terreno. Uxmal teve uma muralha que cercava o seu centro cerimonial. Não era tão alta quanto as muralhas das cidades europeias, mas fechava o espaço sagrado e de governo.\n\nQuando Stephens e Catherwood visitaram Uxmal, no século dezenove, a vegetação tinha acabado de ser queimada para plantar milho. Isso lhes permitiu ver e desenhar em seu plano restos dessa muralha. Segundo o mapa deles, ela ia desde a frente do Adivinho até a Casa da Velha, ao sul.\n\nAgora pense no que isso significa. Uma cidade não constrói uma muralha se não tem medo. Durante séculos, Uxmal não precisou dela. Mas no fim do seu esplendor, no século dez, o norte de Yucatán vivia tempos de tensão. As cidades competiam por terras, por água e por rotas de comércio. Houve guerras.\n\nO INAH chega a propor que, por volta do ano oitocentos e setenta e quatro, houve uma intervenção de Chichén Itzá em Uxmal. Outros pesquisadores acreditam que as duas cidades eram aliadas. A muralha diz, pelo menos, que o perigo era real.\n\nO que sabemos é que, depois do ano novecentos, Uxmal começou um declínio lento. A população diminuiu. Já não se construíram grandes palácios. Mas a cidade não desapareceu de repente. No Edifício Sul de Las Monjas você viu que houve gente vivendo aqui até o século doze.\n\nHá uma imagem que resume tudo. Dentro da muralha, os palácios mais refinados do mundo maia. Fora, a cidade comum, os campos de milho, as cisternas, a selva. E, entre os dois, um muro que tentava proteger o que havia sido construído.\n\nAntes de ir embora, olhe para o sul. Daqui se vê boa parte do que você percorreu: o Adivinho, Las Monjas, a grande plataforma. Tudo isso ficava do lado de dentro.\n\nEnquanto você caminha em direção à saída, vou lhe contar sobre o caminho branco que ligava Uxmal a outra cidade."
+    },
+    "retos_observacion": {
+      "hash": "8a2a361085b275c9",
+      "texto": [
+        "Procure restos de um muro baixo que corra pelo terreno",
+        "Se você vir os muros do Grupo Norte, procure lajes mais compridas do que o normal"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6df1507dfff5b929",
+      "texto": {
+        "Grupo Norte": "um dos conjuntos mais antigos, com tradição do Petén",
+        "Técnica": "lajes compridas em uma só direção, do Clássico Inicial",
+        "Muralha": "cercava o centro, desde a frente do Adivinho até a Casa da Velha",
+        "Contexto": "tensões no norte de Yucatán no século dez"
+      }
+    },
+    "faq_mito": {
+      "hash": "24b8fd11f798e138",
+      "texto": {
+        "pregunta": "Mito: Uxmal foi destruída em uma guerra?",
+        "respuesta": "Realidade: não há provas de uma destruição. Houve tensões e uma muralha, e, depois do ano novecentos, um declínio lento."
+      }
+    }
+  }
+}

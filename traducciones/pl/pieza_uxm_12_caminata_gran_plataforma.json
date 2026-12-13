@@ -1,0 +1,54 @@
+{
+  "id": "uxm_12_caminata_gran_plataforma",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7b9322d687e1c075",
+      "texto": "Spacer: wejście na Wielką Platformę"
+    },
+    "frase_gancho": {
+      "hash": "f752d32030b7dd2f",
+      "texto": "Wchodzisz na górę zrobioną ludzkimi rękami, większą niż cztery boiska piłkarskie."
+    },
+    "puente_narrativo": {
+      "hash": "4f877a60306bff3a",
+      "texto": "Kiedy dojdziesz na szczyt, poszukaj po lewej stronie małego, surowego budynku. To Dom Żółwi."
+    },
+    "guion_corto": {
+      "hash": "22d8dfa5b84db981",
+      "texto": "To jest spacer. Słuchaj, kiedy wchodzisz. Pod twoimi stopami nie ma naturalnego wzgórza. To platforma zbudowana ręcznie, o wymiarach około stu osiemdziesięciu siedmiu metrów na sto siedemdziesiąt, i od ośmiu do dwunastu metrów wysokości. Jej powierzchnia odpowiada więcej niż czterem boiskom piłkarskim. Żeby ją wznieść, tysiące ludzi przez lata nosiło kamień i ziemię, ręcznie i bez zwierząt jucznych. Na niej znajdują się dwie mniejsze platformy, jedna na drugiej, a na samej górze Pałac Gubernatora. Myśl jest jasna: ten, kto rządził, żył ponad wszystkimi. Z góry panuje się nad całym miastem. Wchodź powoli i pij wodę. Kiedy dojdziesz, poszukaj po lewej stronie małego budynku: Domu Żółwi."
+    },
+    "guion_largo": {
+      "hash": "bd92aaaeadb0e34a",
+      "texto": "To jest spacer. Nie musisz się zatrzymywać. Słuchaj, kiedy wchodzisz na wielką platformę.\n\nMam dla ciebie propozycję. Kiedy idziesz w górę, poczuj każdy stopień. To, po czym stąpasz, nie jest wzgórzem. To góra zrobiona ludzkimi rękami.\n\nWielka platforma Pałacu Gubernatora ma około stu osiemdziesięciu siedmiu metrów z jednej strony i stu siedemdziesięciu z drugiej. W niektórych miejscach osiąga dwanaście metrów wysokości. Jej powierzchnia odpowiada więcej niż czterem boiskom piłkarskim razem wziętym. To jedna z największych sztucznych platform świata Majów.\n\nPomyśl, jak ją zbudowano. Nie było kół do przewożenia ładunków ani zwierząt pociągowych. Wszystko przenoszono na plecach ludzi, za pomocą mecapales, czyli pasów opieranych na czole. Kamień na wypełnienie, ziemia, wapno do zaprawy. Tysiące kursów, przez lata.\n\nKto wykonywał tę pracę? Prawdopodobnie chłopi z miasta i z pobliskich wsi, którzy byli winni swojemu panu część swojego czasu. W miesiącach, w których pole nie wymagało aż tyle pracy, przychodzili budować.\n\nI to nie jest jedna platforma. Na tej, największej, jest druga, mniejsza. A na drugiej trzecia, na której stoi pałac. Każdy poziom oddzielał władcę trochę bardziej od reszty. Żeby do niego dotrzeć, trzeba było wchodzić, i wchodzić, i wchodzić.\n\nKiedy idziesz, zwróć uwagę na krawędzie. Mury platformy nie są pionowe: są pochylone, w formie skarpy, żeby utrzymać ciężar wypełnienia. To dzieła inżynierii pomyślane tak, by przetrwać ponad tysiąc lat. I im się to udało.\n\nJest jeszcze inna funkcja, mniej widoczna. Tak wielka powierzchnia, z podłogami ze stiuku, była także ogromnym zbieraczem deszczu. Woda, która tu spadała, mogła być kierowana do cystern. W tym mieście nawet platforma władzy służyła do przechowywania wody. Opowiem ci o tym dokładniej na innym przystanku.\n\nJest jeszcze coś, o czym warto pomyśleć, kiedy wchodzisz. Takiego dzieła nie robi się z dnia na dzień. Ktoś musiał je zaplanować, obliczyć, ile kamienia potrzeba, zorganizować ludzi na zmiany i zapewnić im jedzenie. Za tą platformą stali architekci, nadzorcy i administracja zdolna poruszyć tysiące ludzi. To również jest władza.\n\nI pomyśl o czasie. Pałac ukończono około roku dziewięćsetnego, ale platforma rosła w kilku etapach. Pod tym, po czym stąpasz, są rozbudowy z różnych epok. Dom Żółwi, na przykład, stoi na jednej z tych rozbudów.\n\nKiedy dojdziesz na górę, odwróć się. Zobaczysz Wróżbitę, Mniszki, boisko do gry w piłkę, a na południu Wielką Piramidę. Stąd władca Uxmal widział całe swoje miasto. A całe miasto widziało jego.\n\nWchodź we własnym tempie. Pij wodę i poszukaj cienia, jeśli jest. Kiedy dojdziesz, poszukaj po lewej stronie małego, surowego budynku. To Dom Żółwi."
+    },
+    "retos_observacion": {
+      "hash": "2522978ea1bb846f",
+      "texto": [
+        "Policz stopnie, kiedy wchodzisz",
+        "Zwróć uwagę na nachylenie murów platformy",
+        "Kiedy dojdziesz na górę, odwróć się i poszukaj Wróżbity"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c2deed2557f97f79",
+      "texto": {
+        "Typ": "spacer, którego słucha się podczas wchodzenia",
+        "Wielka platforma": "około sto osiemdziesiąt siedem na sto siedemdziesiąt metrów",
+        "Wysokość": "od ośmiu do dwunastu metrów",
+        "Poziomy": "trzy platformy ułożone jedna na drugiej"
+      }
+    },
+    "faq_mito": {
+      "hash": "e1c102910c6a7620",
+      "texto": {
+        "pregunta": "Czy platforma jest naturalnym wzgórzem?",
+        "respuesta": "Nie. Jest zbudowana ręcznie, z wypełnieniem z kamienia i ziemi oraz murami w formie skarpy."
+      }
+    }
+  }
+}

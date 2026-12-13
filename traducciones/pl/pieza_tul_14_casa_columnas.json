@@ -1,0 +1,53 @@
+{
+  "id": "tul_14_casa_columnas",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "b77360cb76dadce6",
+      "texto": "Dom Kolumn"
+    },
+    "frase_gancho": {
+      "hash": "e3161a7984da32c7",
+      "texto": "Największy pałac w Tulum ma kształt litery L."
+    },
+    "puente_narrativo": {
+      "hash": "f7b145fbaf4140af",
+      "texto": "Przejdź kilka kroków w stronę Domu Halach Uinic. Między tymi dwoma budynkami odnaleziono zamkniętą jaskinię."
+    },
+    "guion_corto": {
+      "hash": "df77f74b139f7b3f",
+      "texto": "Ten długi budynek to Dom Kolumn, znany także jako Wielki Pałac. Jest to największa budowla mieszkalna w Tulum. Wznosi się na podstawie w kształcie litery L. Jego główne wejście zwrócone jest na południe i otwiera się pięcioma otworami, rozdzielonymi czterema kolumnami. Ta otwarta fasada wpuszczała światło i morską bryzę, co w tym klimacie było bardzo cenne. Tutaj prawdopodobnie mieszkała i załatwiała sprawy któraś z najpotężniejszych rodzin Zamá. Pałac Majów nie był tylko domem. Służył też do przyjmowania gości, rozstrzygania spraw i przechowywania dóbr. Wyobraź sobie tę przestrzeń ze stropem z belek, malowanymi ścianami i ludźmi wchodzącymi z cienia na słońce i wychodzącymi z powrotem."
+    },
+    "guion_largo": {
+      "hash": "b5234e4a15d641cd",
+      "texto": "Policz kolumny przy wejściu. Są cztery i dzielą front budynku na pięć otworów. To fasada otwarta, niemal jak portal. Dlatego ten budynek nazywa się Domem Kolumn.\n\nZnany jest też jako Wielki Pałac. Jest to największa budowla mieszkalna w Tulum. Wznosi się na podstawie w kształcie litery L, a jego główne wejście zwrócone jest na południe.\n\nDlaczego aż tyle kolumn? W budynku z płaskim dachem kolumny pozwalają wykonać duże otwory w murze, a dach się nie zawali. Drewniane belki spoczywają na nich i na murach. Powstaje przestronne wnętrze, pełne światła i przewietrzane morską bryzą. Na gorącym i wilgotnym wybrzeżu to decydowało o tym, czy pomieszczenie jest duszne, czy nadaje się do mieszkania.\n\nTeraz słowo „pałac”. Kiedy myślimy o pałacu, wyobrażamy sobie króla na tronie. Dla Majów pałac był czymś bardziej codziennym i bardziej złożonym. Był domem potężnej rodziny, ale też jej biurem, salą przyjęć i magazynem. Tutaj przyjmowano gości, rozstrzygano spory, przechowywano daniny i organizowano ceremonie.\n\nW Tulum pałace skupiają się wzdłuż ulicy, która biegnie z północy na południe, równolegle do wybrzeża. To ulica, którą właśnie idziesz. Po obu jej stronach ustawione są w szeregu Dom Kolumn, Dom Halach Uinic i Świątynia Fresków. To najważniejsza dzielnica miasta, zaraz po kompleksie Zamku.\n\nArcheolodzy sądzą, że mieszkały tu rodziny, które kontrolowały handel w porcie i urzędy religijne. Nie znamy ich imion. W Tulum nie ma z tej epoki inskrypcji, które mówiłyby, kto mieszkał w którym domu, jak to bywa w miastach z okresu Klasyku.\n\nMamy za to przedmioty codziennego użytku, które pojawiają się podczas wykopalisk na wybrzeżu: ceramikę, noże z obsydianu, ciężarki do sieci, paciorki z muszli. Mówią o elicie, która żyła z morza.\n\nArchitektura także przemawia. Rozmiar budynku, jego położenie przy głównej ulicy i otwarta fasada mówią wiele. Tu była władza, a ta władza była pokazywana. Ludzie przechodzili przed tymi kolumnami każdego dnia.\n\nWyobraź sobie to miejsce w jego najlepszym czasie. Strop z belek pokryty zaprawą, ściany otynkowane i pomalowane, maty na podłodze, garnki i kosze w kątach. Na zewnątrz południowe słońce. W środku cień i bryza. Rozmowa o kanoe, która przypłynęła z solą, o zbliżającym się święcie, o deszczu, który wciąż nie chce spaść.\n\nJest jeszcze jeden szczegół, który warto znać. W dwa tysiące dwudziestym trzecim roku wytyczono nową ścieżkę między tym budynkiem a Domem Halach Uinic. Podczas prac pojawiło się coś, czego nikt się nie spodziewał. Zamknięta jaskinia z pochówkami. Jest bardzo blisko miejsca, w którym stoisz."
+    },
+    "retos_observacion": {
+      "hash": "ce9dea68997cad09",
+      "texto": [
+        "Policz kolumny i otwory przy wejściu",
+        "Znajdź załamanie litery L w podstawie",
+        "Wyobraź sobie, gdzie znajdował się strop z belek"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea330cfe67f31afe",
+      "texto": {
+        "Budynek": "Struktura dwadzieścia jeden, zwana też Wielkim Pałacem",
+        "Podstawa": "w kształcie litery L",
+        "Wejście główne": "od południa, pięć otworów i cztery kolumny"
+      }
+    },
+    "faq_mito": {
+      "hash": "d66f7c5dffdd0e50",
+      "texto": {
+        "pregunta": "Czy tutaj mieszkał król Tulum?",
+        "respuesta": "Nie wiadomo, kto tu mieszkał; była to rezydencja elitarnej rodziny, ale nie ma inskrypcji, które by ją identyfikowały."
+      }
+    }
+  }
+}

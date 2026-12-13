@@ -1,0 +1,54 @@
+{
+  "id": "uxm_06_cuadrangulo_pajaros",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4ca56b27482b459d",
+      "texto": "The Quadrangle of the Birds"
+    },
+    "frase_gancho": {
+      "hash": "d489eea1d0d450fd",
+      "texto": "A small courtyard that almost everyone walks past, and that may have been the home of the great lord of Uxmal."
+    },
+    "puente_narrativo": {
+      "hash": "e410fc3a098a5d9a",
+      "texto": "Continue west. Behind these rooms opens the great courtyard of the Nunnery Quadrangle."
+    },
+    "guion_corto": {
+      "hash": "902f2b5ca65bbb2b",
+      "texto": "You are standing in the Quadrangle of the Birds, a courtyard right at the foot of the Magician. Many people walk past it, and that is a shame. Four buildings surround the courtyard. The one to the north has a portico with three entrances. The one to the south has an altar in the center. Look high on the walls for the frieze with carved birds and feathers: that is where the name comes from. And look above the main entrance for a niche. INAH says that the figure of Lord Chaak, the most famous ruler of Uxmal, stood there. According to INAH, this complex may have been his residence. You already heard his name in the museum. Now you are, perhaps, in his home. At the next stops you will see what he ordered built."
+    },
+    "guion_largo": {
+      "hash": "eea2340a2b39b078",
+      "texto": "You are standing in the Quadrangle of the Birds, a courtyard right at the foot of the Pyramid of the Magician, on its west side. Many people cross it without stopping, on their way to the Nunnery. Stay a few minutes.\n\nFour buildings form the courtyard. On the east side, the pyramid itself. On the north side, a small portico with three entrances. On the south side, another portico with an altar in the center. Notice how the space closes in around you. It is an intimate courtyard, nothing like the great plazas you will see later.\n\nNow raise your eyes to the upper part of the walls. On the frieze there are birds and feathers carved in stone. That is where the name of the complex comes from. Birds were messengers between the sky and the earth. And fine feathers, above all the green ones of the quetzal, were a luxury reserved for lords.\n\nAnother construction detail. In the north building, the rooms are arranged in tandem: one behind the other, in two bays. It is a way of building that you will see repeated in the palaces of Uxmal.\n\nAnd now, the most important thing. Look above the main entrance for a niche, a hollow in the wall. According to INAH, there stood a sculpture of the ruler whom archaeologists call Lord Chaak. INAH proposes that this complex was his residence.\n\nLet me introduce you to this figure, because you will hear his name throughout the tour. He is the only ruler of Uxmal that we know by name from the inscriptions of his own time. He ruled at the beginning of the tenth century, right at the moment of greatest splendor.\n\nHis full name, according to the glyphs, was K'ahk' Pulaj Chan Chaahk. It means something like the rain god who burns the sky with fire. For a long time he was called Chan Chak K'ak'nal Ajaw. That last part, K'ahk'nal Ajaw, could be a title: lord of K'ahk'nal. And K'ahk'nal could be the ancient name of Uxmal.\n\nPay attention to the king's name. It carries within it the name of Chaak, the rain god. In a city that lived from the rain, bearing that name was a declaration of power.\n\nUnder his rule, in barely one generation, the Nunnery Quadrangle, the Ball Court, and the Governor’s Palace were raised. They are the three largest works in the city, and you will see them in that order.\n\nA question to think about as you look. Why would a king live at the foot of the most sacred pyramid in the city? Probably for that very reason. Living beside the mountain of the gods placed him, in the eyes of all, close to the sky and the rain.\n\nBefore you leave, imagine this courtyard in its own time. The walls painted. The rooms with cloth curtains in the doorways. Servants coming and going. And perhaps, in one of those doorways, the lord himself, looking toward the Magician.\n\nNow continue west. Behind these rooms opens a much larger courtyard. It is the Nunnery Quadrangle, the first great work of Lord Chaak."
+    },
+    "retos_observacion": {
+      "hash": "9ee6da90fcd076a4",
+      "texto": [
+        "Find a carved bird or feather on the frieze",
+        "Look for the niche above the main entrance",
+        "Notice the altar in the south portico"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e51c7ef9c5957a80",
+      "texto": {
+        "Complejo": "four buildings around a courtyard, at the west foot of the Magician",
+        "Friso": "birds and feathers",
+        "Nicho": "figure of Lord Chaak above the main entrance",
+        "Función propuesta por el INAH": "residence of the ruler"
+      }
+    },
+    "faq_mito": {
+      "hash": "65f48773885a3578",
+      "texto": {
+        "pregunta": "Do we know the name of any king of Uxmal?",
+        "respuesta": "Yes, of one: the ruler whom archaeologists call Lord Chaak. His full name in the glyphs is K'ahk' Pulaj Chan Chaahk."
+      }
+    }
+  }
+}

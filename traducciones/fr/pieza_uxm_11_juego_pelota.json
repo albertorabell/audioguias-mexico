@@ -1,0 +1,54 @@
+{
+  "id": "uxm_11_juego_pelota",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "5ab808efab4c8515",
+      "texto": "Le Jeu de balle du Seigneur Chaak"
+    },
+    "frase_gancho": {
+      "hash": "4d2354cad29eb005",
+      "texto": "Un terrain étroit, deux anneaux de pierre et un jeu où l’on jouait bien plus qu’une simple partie."
+    },
+    "puente_narrativo": {
+      "hash": "16612ba89fb45afd",
+      "texto": "Cherchez maintenant l’escalier qui monte à la grande plateforme, au sud. Pendant la montée, je vous raconte ce que vous foulez."
+    },
+    "guion_corto": {
+      "hash": "15b8eb8ec62d74c3",
+      "texto": "Vous êtes dans le Jeu de balle d’Uxmal. Deux longs bâtiments parallèles encadrent un terrain d’environ trente-quatre mètres de long sur dix de large. Regardez les murs : à mi-hauteur, de chaque côté, un anneau de pierre fait saillie. Les joueurs devaient frapper une balle de caoutchouc pleine avec la hanche, les coudes ou les genoux, jamais avec les mains. La faire passer par l’anneau était extrêmement difficile. Le jeu était un rituel : il avait un lien avec les astres, la fertilité et le pouvoir des gouvernants. Les anneaux portent des inscriptions. Selon la lecture la plus souvent citée, le terrain fut dédié en l’an neuf cent un, à l’époque du Seigneur Chaak. Comparez-le avec celui de Chichén Itzá : celui-là est immense ; celui-ci est intime, presque réservé à quelques privilégiés."
+    },
+    "guion_largo": {
+      "hash": "b4d8f086260fb7bf",
+      "texto": "Vous êtes dans le Jeu de balle d’Uxmal. Placez-vous à l’une des extrémités du terrain, pour le voir dans sa longueur.\n\nDeux longs bâtiments parallèles l’encadrent, du nord au sud. Entre eux s’étend un couloir d’environ trente-quatre mètres de long sur dix de large. C’était cela, le terrain.\n\nRegardez les murs latéraux. D’abord, il y a une banquette inclinée, qui faisait rebondir la balle. Au-dessus, le mur monte droit. Et à mi-hauteur, au centre de chaque côté, un anneau de pierre percé d’un trou fait saillie.\n\nImaginez maintenant le jeu. Une balle de caoutchouc pleine, de la taille d’une tête, lourde comme une petite pierre. Les joueurs ne pouvaient la toucher ni avec les mains ni avec les pieds. Ils la frappaient avec la hanche, les coudes ou les genoux, protégés par d’épaisses ceintures de cuir et de bois. L’objectif était de la maintenir en mouvement et, si possible, de la faire passer par l’anneau. Cela arrivait rarement. Quand c’était le cas, la partie pouvait s’achever d’un coup.\n\nAvant d’entrer sur le terrain, les joueurs se préparaient. Ils retrouvaient leur équipe, faisaient des offrandes et priaient. Les bâtiments latéraux comptaient des pièces qui ont pu servir à cela.\n\nCe jeu n’était pas qu’un sport. C’était un rituel. Il était lié au mouvement du soleil et des astres. Il l’était aussi à la lutte entre la lumière et l’obscurité, et à la fertilité de la terre. Pour un gouvernant, l’organiser, c’était montrer son pouvoir. Et ce n’est pas un hasard si ce terrain se trouve précisément entre la grande cour des Nonnes et le Palais du Gouverneur.\n\nLes anneaux portent des inscriptions. Selon la lecture la plus souvent citée, le terrain fut dédié en l’an neuf cent un. C’était sous le gouvernement du Seigneur Chaak. C’est une autre de ses œuvres. À la même période, des serpents sculptés furent ajoutés aux bâtiments du terrain.\n\nSi vous êtes déjà allé à Chichén Itzá, comparez. Là-bas se trouve le plus grand terrain de Mésoamérique, avec d’immenses murs et des reliefs de joueurs décapités. Celui-ci est petit, presque intime. Ici, le public était restreint, probablement les proches du pouvoir. Deux villes contemporaines, deux manières de vivre le même rituel.\n\nObservez aussi la forme du terrain. Il a la forme d’un I, avec les extrémités un peu plus larges, même si ici cela se remarque peu. Dans de nombreuses villes mayas, le terrain était conçu comme une crevasse dans la terre, une porte vers le monde souterrain. Jouer, c’était en quelque sorte descendre au monde des morts et en revenir.\n\nUn dernier détail. Les anneaux que vous voyez aujourd’hui peuvent être des répliques. De nombreuses pièces originales des sites mayas sont mises à l’abri pour les protéger des intempéries. Si vous le souhaitez, demandez à l’entrée ou au musée.\n\nAvant de partir, faites un exercice simple. Regardez la hauteur de l’anneau et calculez combien de fois il vous faudrait frapper une lourde balle avec la hanche pour l’y faire entrer. Vous comprendrez pourquoi les meilleurs joueurs étaient des personnages importants.\n\nCherchez maintenant l’escalier qui monte à la grande plateforme, au sud. Pendant la montée, je vous raconte ce que vous foulez."
+    },
+    "retos_observacion": {
+      "hash": "a95a8f56770ae379",
+      "texto": [
+        "Cherchez les deux anneaux et comparez leur hauteur à la vôtre",
+        "Observez la banquette inclinée au pied des murs",
+        "Cherchez des restes de serpents sculptés sur les bâtiments latéraux"
+      ]
+    },
+    "especificaciones": {
+      "hash": "d056e14cb0529cff",
+      "texto": {
+        "Terrain": "environ trente-quatre mètres sur dix",
+        "Bâtiments": "deux, parallèles, du nord au sud",
+        "Anneaux": "en pierre, avec des inscriptions",
+        "Dédicace": "vers l’an neuf cent un, à l’époque du Seigneur Chaak"
+      }
+    },
+    "faq_mito": {
+      "hash": "69fd45b030bda006",
+      "texto": {
+        "pregunta": "Sacrifiait-on l’équipe perdante ?",
+        "respuesta": "Dans certains lieux, il y eut des sacrifices liés au jeu, mais on ne sait pas que ce fût la règle, et à Uxmal il n’existe aucune preuve en ce sens."
+      }
+    }
+  }
+}

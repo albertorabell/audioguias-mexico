@@ -1,0 +1,53 @@
+{
+  "id": "chc_11_templo_1",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7d60a70c8f89dd8e",
+      "texto": "Le Temple un et le calendrier à l’horizon"
+    },
+    "frase_gancho": {
+      "hash": "b44c7e0e1dc15e26",
+      "texto": "Ce temple a été construit en trois étapes, avec des siècles entre la première et la dernière."
+    },
+    "puente_narrativo": {
+      "hash": "9ef9e58fbc6682dd",
+      "texto": "Regardez la base de l’escalier. Il y a là une construction beaucoup plus petite."
+    },
+    "guion_corto": {
+      "hash": "b2f589f121e4e59f",
+      "texto": "Vous êtes devant la pyramide principale du Gran Basamento, le Temple un. Sa façade regarde vers l’ouest. Il n’a pas été construit d’un seul coup : il s’est élevé en trois étapes, du Classique ancien au Postclassique récent, avec des siècles entre l’une et l’autre. Pour des raisons de conservation, on ne le gravit pas, et on l’apprécie donc mieux d’ici. Les Mayas orientaient souvent leurs édifices importants vers des points de l’horizon où le Soleil se lève ou se couche à des dates clés. Il est possible que ce temple présente un tel alignement, comme c’est le cas dans de nombreuses villes mayas. C’est une construction faite de couches, l’une sur l’autre. Chacune raconte une époque différente. Ce qui est sûr, c’est que ce fut une œuvre de plusieurs siècles."
+    },
+    "guion_largo": {
+      "hash": "136043766ac1325c",
+      "texto": "Cet édifice a été construit en trois étapes, et des siècles se sont écoulés entre la première et la dernière. Vous êtes devant le Temple un, la pyramide principale du Gran Basamento.\n\nRegardez sa silhouette. C’est une pyramide à gradins, avec un grand escalier central qui monte par l’avant. Sa façade regarde vers l’ouest. Pour des raisons de conservation, cet édifice ne se gravit pas, et on l’apprécie donc mieux d’ici.\n\nUn édifice en trois étapes est très caractéristique des temples mayas. Chaque génération, ou chaque nouveau gouvernant, recouvrait souvent le temple précédent par un autre, plus grand, comme on ajoute une couche. Les archéologues peuvent distinguer ces couches. Dans ce cas, les étapes vont de la période du Classique ancien jusqu’au Postclassique récent. Autrement dit, pendant très longtemps, quelqu’un a continué à entretenir et à agrandir ce même lieu.\n\nCette continuité est le trait le plus fort de Chacchoben. Bien que la ville se soit vidée presque entièrement vers l’an sept cents, ce temple n’a pas été oublié. Cinq siècles plus tard, on lui rendait encore un culte.\n\nEn haut, sur la plateforme et dans les temples principaux, les archéologues ont récupéré une grande quantité de fragments d’encensoirs. Ce sont des récipients pour brûler de l’encens. Les plus tardifs ont la forme de visages. Je vous en parlerai plus tard, près du [Temple Adossé](chc_12_templo_adosado).\n\nMaintenant, levez les yeux vers le ciel. Les Mayas alignaient souvent leurs édifices importants avec des points de l’horizon où le Soleil se lève ou se couche à certaines dates. Une étude systématique sur les basses terres mayas a constaté que cette règle se répète dans un très grand nombre de villes. Chacchoben figure parmi les sites inclus dans cette étude. Cela laisse penser que ce temple, comme tant d’autres, a pu être orienté dans une intention calendaire.\n\nOn raconte qu’au solstice d’été, le soleil levant apparaît au sommet de ce temple. Il illumine pendant cinq minutes un point de la place. C’est une histoire très répétée. Mais les fiches officielles ne la mentionnent pas, et il convient donc de la raconter pour ce qu’elle est : quelque chose qui circule parmi les visiteurs.\n\nImaginez le temps qu’il a fallu pour construire un temple comme celui-ci. D’abord, il fallait rassembler la pierre, la tailler et la déplacer. Ensuite, on remplissait l’intérieur, on élevait les murs et on recouvrait le tout de stuc. Chaque étape a exigé des années d’organisation et de travail collectif.\n\nEt chaque fois qu’un temple était agrandi, le précédent n’était pas détruit. Il restait à l’intérieur, comme le cœur d’un oignon. C’est pourquoi ces édifices sont des archives de pierre : ils gardent des couches de temps que l’on ne voit que lorsqu’on les étudie de l’intérieur.\n\nRetenez ce qui est sûr. Ce temple fut une œuvre de plusieurs siècles. Chaque couche qui lui a été ajoutée raconte une époque différente de Chacchoben. Et ensemble, elles racontent l’histoire d’une ville qui s’est construite encore et encore sur elle-même.\n\nCollée à ses marches, il y a une construction plus petite et beaucoup plus tardive. C’est la meilleure preuve que la ville a revécu."
+    },
+    "retos_observacion": {
+      "hash": "d905b200812e2b6a",
+      "texto": [
+        "Comptez les gradins de la pyramide",
+        "Cherchez l’escalier central",
+        "Voyez si vous parvenez à distinguer des différences dans la pierre, d’une époque à l’autre"
+      ]
+    },
+    "especificaciones": {
+      "hash": "5c925cbc16d52dc4",
+      "texto": {
+        "Édifice": "Temple 1, aussi appelé Pyramide 1 ou Édifice 1",
+        "Façade": "à l’ouest",
+        "Étapes de construction": "trois, du Classique ancien au Postclassique récent"
+      }
+    },
+    "faq_mito": {
+      "hash": "66f370c8438cf165",
+      "texto": {
+        "pregunta": "Mythe : « Au solstice d’été, le soleil levant illumine pendant cinq minutes un point de la place à travers le sommet du Temple 1. »",
+        "respuesta": "Réalité : les fiches officielles consultées ne le mentionnent pas ; ce qui est documenté, c’est l’histoire en trois étapes de l’édifice."
+      }
+    }
+  }
+}

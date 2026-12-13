@@ -1,0 +1,54 @@
+{
+  "id": "tul_21_mureco",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "dff1ac3fd20aaf10",
+      "texto": "Muzeum Wschodniego Wybrzeża"
+    },
+    "frase_gancho": {
+      "hash": "31857d0ba9af896a",
+      "texto": "To, czego nie mogą ci pokazać ruiny, znajdziesz kilka minut stąd."
+    },
+    "puente_narrativo": {
+      "hash": "30bb93c91fbde18f",
+      "texto": "To koniec zwiedzania. Dziękujemy, że odwiedziłeś Tulum z Xolotlim."
+    },
+    "guion_corto": {
+      "hash": "be87d7ea0c34502e",
+      "texto": "Regionalne Muzeum Wschodniego Wybrzeża zostało otwarte we wrześniu dwa tysiące dwudziestego czwartego roku, w Parku Jaguara. Prowadzi je Narodowy Instytut Antropologii i Historii (INAH), a wstęp jest bezpłatny. Muzeum ma trzy sale stałe i salę immersyjną z zakrzywionymi ekranami. Pierwsza sala opowiada o jaskiniach i cenotach, a eksponowane są w niej dwa zęby megalodona znalezione w cenocie w Puerto Morelos. Druga przedstawia kulturę Majów w ogólnym zarysie, między innymi z takimi eksponatami jak talerz z wizerunkiem langusty. Trzecia poświęcona jest Majom z tego wybrzeża i ich stylowi budowania. Jest tu także makieta strefy archeologicznej. To najlepsze uzupełnienie tego, co właśnie zobaczyłeś."
+    },
+    "guion_largo": {
+      "hash": "43cda6220b594e97",
+      "texto": "Jeśli po zwiedzaniu zostało ci jeszcze sił, to muzeum jest najlepszym sposobem na zakończenie dnia. Wiele pytań, które rodzą się wśród ruin, znajduje tu odpowiedź.\n\nRegionalne Muzeum Wschodniego Wybrzeża zostało otwarte siódmego września dwa tysiące dwudziestego czwartego roku. Mieści się w Parku Jaguara, a prowadzi je Narodowy Instytut Antropologii i Historii (INAH). Ma około tysiąca dwustu metrów kwadratowych powierzchni wystawienniczej, a wstęp jest bezpłatny. Scenariusz wystawy przygotowała badaczka Karina Romero.\n\nZwiedzanie obejmuje trzy sale stałe.\n\nPierwsza nosi tytuł „Jaskinie: podziemne wspomnienia”. Opowiada o systemie jaskiń i cenotów półwyspu. Wyjaśnia, jak dawne ludy używały ich jako schronienia, jako miejsca do obserwowania nieba i do odprawiania rytuałów. Pokazuje też, jak je sobie wyobrażały: jako dom bogów wody i śmierci. Po wysłuchaniu przystanku pożegnalnego zobaczysz tutaj drugą połowę tej historii.\n\nW tej samej sali znajduje się eksponat, który zaskakuje prawie wszystkich: dwa zęby megalodona, wielkiego prehistorycznego rekina. Znaleziono je na głębokości dwudziestu ośmiu metrów, w cenocie Cud, w Puerto Morelos. Jeden znalazł nurek w dwa tysiące dziewiętnastym roku. Drugi, wielkości dłoni dorosłego człowieka, wydobył zespół projektu Wielki Wodonośnik Majów w dwa tysiące dwudziestym pierwszym roku. Mają od dwudziestu trzech do dwóch i pół miliona lat. Kiedy ten rekin pływał, półwysep był pod wodą.\n\nWewnątrz tej sali znajduje się także sala immersyjna. Dzięki zakrzywionym ekranom wysokiej rozdzielczości zabiera cię w podróż po krajobrazach Quintana Roo, jego florze i faunie, cenotach i strefach archeologicznych.\n\nDruga sala nosi tytuł „Majowie, kultura tysiącletnia”. Przedstawia sposób patrzenia Majów na świat, ich organizację społeczną i wiedzę naukową w różnych regionach i epokach. Poszukaj talerza na czterech nóżkach z wizerunkiem langusty, z okresu późnego klasyku.\n\nTrzecia sala, „Majowie wschodniej części półwyspu”, jest najbardziej związana z tym, co właśnie zwiedziłeś. Wyjaśnia styl Wschodniego Wybrzeża, którego najlepszym przykładem jest Tulum. Znajduje się tam stela z kalendarzowymi inskrypcjami z okresu wczesnego klasyku. Jest też replika schodów z hieroglifami z El Resbalón, na południu Quintana Roo, oraz kopie dwóch kodeksów Majów. Sala kończy się opowieścią o dzisiejszych Majach, ich języku i zwyczajach.\n\nJest tu ponadto makieta strefy archeologicznej Tulum. Warto jej poszukać: z góry od razu pojmiesz mur obronny, ulicę pałaców i teren Zamku.\n\nZwróć też uwagę na sam budynek. Jego projekt czerpie inspirację z architektury tego wybrzeża: poziome linie i przestrzenie na miarę ludzkiego ciała, jak w świątyniach, które właśnie zobaczyłeś.\n\nMuzeum wciąż się rozwija. W dwa tysiące dwudziestym szóstym roku otrzymało pięćdziesiąt trzy nowe eksponaty z różnych kultur mezoamerykańskich. Większość z nich utworzy nową salę wprowadzającą, która pod koniec tamtego roku była w przygotowaniu."
+    },
+    "retos_observacion": {
+      "hash": "249ebdb674eacac8",
+      "texto": [
+        "Znajdź na makiecie miejsce, w którym rozpoczęło się twoje zwiedzanie",
+        "Odszukaj zęby megalodona",
+        "Znajdź talerz z langustą"
+      ]
+    },
+    "especificaciones": {
+      "hash": "1b167f53c6301a9f",
+      "texto": {
+        "Otwarcie": "siódmego września dwa tysiące dwudziestego czwartego roku",
+        "Powierzchnia": "około tysiąca dwustu metrów kwadratowych",
+        "Sale": "trzy stałe i jedna immersyjna",
+        "Wstęp": "bezpłatny"
+      }
+    },
+    "faq_mito": {
+      "hash": "75ae889f954fa9ec",
+      "texto": {
+        "pregunta": "Czy muzeum znajduje się na terenie strefy archeologicznej?",
+        "respuesta": "Nie. Znajduje się w Parku Jaguara, kilka minut od ruin."
+      }
+    }
+  }
+}

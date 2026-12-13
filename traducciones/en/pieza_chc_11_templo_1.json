@@ -1,0 +1,53 @@
+{
+  "id": "chc_11_templo_1",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7d60a70c8f89dd8e",
+      "texto": "Temple One and the Calendar on the Horizon"
+    },
+    "frase_gancho": {
+      "hash": "b44c7e0e1dc15e26",
+      "texto": "This temple was built in three stages, with centuries between the first and the last."
+    },
+    "puente_narrativo": {
+      "hash": "9ef9e58fbc6682dd",
+      "texto": "Look at the base of the stairway. There is a much smaller structure there."
+    },
+    "guion_corto": {
+      "hash": "b2f589f121e4e59f",
+      "texto": "You are standing in front of the main pyramid of the Gran Basamento, Temple One. Its façade faces west. It was not built all at once: it rose in three stages, from the Early Classic to the Late Postclassic, with centuries between one and the next. For conservation reasons it cannot be climbed, so it is best appreciated from here. The Maya often oriented their important buildings toward points on the horizon where the Sun rises or sets on key dates. This temple may have an alignment like that, as happens in many Maya cities. It is a structure made of layers, one on top of another. Each one tells a different era. What is certain is that it was the work of centuries."
+    },
+    "guion_largo": {
+      "hash": "136043766ac1325c",
+      "texto": "This building was constructed in three stages, and centuries passed between the first and the last. You are standing in front of Temple One, the main pyramid of the Gran Basamento.\n\nLook at its silhouette. It is a pyramid of stepped tiers, with a great central stairway that climbs the front. Its façade faces west. For conservation reasons, this building cannot be climbed, so it is best appreciated from here.\n\nA building with three stages is very typical of Maya temples. Each generation, or each new ruler, would often cover the earlier temple with a larger one, like adding a layer. Archaeologists can tell these layers apart. In this case, the stages span from the Early Classic period to the Late Postclassic. In other words, for a very long time, someone kept caring for and enlarging this same place.\n\nThat continuity is the strongest trait of Chacchoben. Although the city was almost completely emptied around the year seven hundred, this temple was not forgotten. Five centuries later, it was still being worshipped.\n\nUp above, on the platform and in the main temples, archaeologists recovered a great number of incense burner fragments. These are vessels for burning incense. The latest ones are shaped like faces. I will tell you more about them later, next to the [Attached Temple](chc_12_templo_adosado).\n\nNow lift your eyes to the sky. The Maya often aligned their important buildings with points on the horizon where the Sun rises or sets on certain dates. A systematic study of the Maya lowlands found that this rule repeats in a great many cities. Chacchoben appears among the sites included in that study. That suggests that this temple, like so many others, may have been oriented with a calendar purpose in mind.\n\nIt is said that, at the summer solstice, the rising sun peeks over the top of this temple. For five minutes it lights up a spot on the plaza. It is a much repeated story. But the official records do not mention it, so it is best to tell it for what it is: something that circulates among visitors.\n\nThink about how long it took to build a temple like this. First the stone had to be gathered, cut, and moved. Then the interior was filled in, the walls were raised, and everything was covered with stucco. Each stage required years of organization and shared labor.\n\nAnd each time a temple was enlarged, the earlier one was not destroyed. It remained inside, like the center of an onion. That is why these buildings are archives in stone: they hold layers of time that can only be seen when they are studied from within.\n\nHold on to what is certain. This temple was the work of centuries. Each layer added to it tells a different era of Chacchoben. And together they tell the story of a city that was built again and again upon itself.\n\nRight against its steps stands a smaller structure, much later in date. It is the best proof that the city came back to life."
+    },
+    "retos_observacion": {
+      "hash": "d905b200812e2b6a",
+      "texto": [
+        "Count the stepped tiers of the pyramid",
+        "Find the central stairway",
+        "See if you can make out differences in the stone from one era to another"
+      ]
+    },
+    "especificaciones": {
+      "hash": "5c925cbc16d52dc4",
+      "texto": {
+        "Building": "Temple 1, also called Pyramid 1 or Building 1",
+        "Façade": "facing west",
+        "Construction stages": "three, from the Early Classic to the Late Postclassic"
+      }
+    },
+    "faq_mito": {
+      "hash": "66f370c8438cf165",
+      "texto": {
+        "pregunta": "Myth: “At the summer solstice, the rising sun lights up a spot on the plaza for five minutes through the top of Temple 1.”",
+        "respuesta": "Reality: the official records consulted do not mention it; what is documented is the building’s three-stage history."
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "uxm_02_museo_sitio",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "f10dfce34a7a208d",
+      "texto": "Das Ortsmuseum"
+    },
+    "frase_gancho": {
+      "hash": "5ef8e50e1846150c",
+      "texto": "Vor den Ruinen ein Saal, der erklärt, wie man den Regen aufbewahrte und welche Bildhauer hier gearbeitet haben."
+    },
+    "puente_narrativo": {
+      "hash": "a8a782955807e93a",
+      "texto": "Wenn du das Museum verlässt, nimm den Pfad zur großen, abgerundeten Pyramide. Unterwegs zeige ich dir, wie man eine Puuc-Fassade liest."
+    },
+    "guion_corto": {
+      "hash": "9edcf2ed26fb4af8",
+      "texto": "Du befindest dich im Ortsmuseum von Uxmal, direkt neben dem Eingang. Es ist klein, und man braucht für den Rundgang etwa fünfzehn Minuten. Es lohnt sich aus zwei Gründen. Der erste ist das Wasser: Hier wird erklärt, wie die Zisternen, die Becken, die Leitungen und die Abflüsse funktionierten, die die Stadt am Leben hielten. Der zweite ist die Bildhauerei. Du siehst aus der Nähe Stücke im Puuc-Stil, die draußen nur hoch oben zu erkennen sind: Gesichter, Glyphen und Figuren aus der Zeit der größten Blüte. Achte auf die Details der Steinmetzarbeit. Jeder Stein wurde einzeln bearbeitet und dann in die Mauer eingepasst. Möchtest du die berühmtesten Stelen von Uxmal sehen? Dann spar dir Kraft für das Ende auf. Das neue Puuc-Museum in Kabah ist etwa zwanzig Minuten entfernt."
+    },
+    "guion_largo": {
+      "hash": "cede165cc972c103",
+      "texto": "Du befindest dich im Ortsmuseum von Uxmal, neben dem Eingang. Es ist ein kleiner Saal, und wenn du wenig Zeit hast oder dir sehr heiß ist, kannst du ihn dir für das Ende aufheben. Wenn du aber jetzt hineingehst, verlässt du ihn mit zwei Schlüsseln zum Verständnis dieser Stadt.\n\nDer erste Schlüssel ist das Wasser. An der vorherigen Station habe ich dir erzählt, dass es hier weder Flüsse noch Cenoten gibt. Im Museum siehst du, wie man dieses Problem gelöst hat. Es gibt Erklärungen zu den in den Fels gegrabenen Zisternen, den chultún, und zu den Becken, den Leitungen und den Abflüssen. Achte darauf, wie die Öffnung eines chultún gebaut wurde und wie man die Böden glättete, um das Regenwasser zu lenken. Wenn du hinaus auf die Plätze kommst, wirst du diese Gefälle im Boden sehen.\n\nDer zweite Schlüssel ist die Bildhauerei. Dort draußen befindet sich fast alles Gemeißelte hoch oben an den Fassaden, mehrere Meter entfernt. Hier hast du es auf Augenhöhe. Es gibt Gesichter, Figuren, Teile der Friese und Beispiele für Schrift. Es ist die beste Gelegenheit des Tages, die Arbeit der Puuc-Bildhauer aus der Nähe zu sehen.\n\nAchte auf eine Sache. Viele dieser Stücke sind keine vollständige Skulptur. Sie sind Teile eines Mosaiks. Im Puuc-Stil wurden die Fassaden aus Tausenden von Steinen zusammengesetzt, die einer nach dem anderen behauen wurden. Manche bildeten ein Auge, andere eine Augenbraue, wieder andere ein Stück Nase. Danach wurden sie wie die Teile eines riesigen Puzzles in die Mauer eingepasst. Wenn du vor dem Gouverneurspalast stehst, erinnere dich an das, was du hier gesehen hast.\n\nDas Museum zeigt auch Stelen, große, flache Steine, die die Herrscher meißeln ließen, um an Daten und Zeremonien zu erinnern. In Uxmal stehen mehrere davon in Beziehung zu Chaac, dem Regengott, und zu einem Herrscher, der seinen Namen annahm. Du wirst ihn bald kennenlernen, denn er ließ fast alles bauen, was du sehen wirst.\n\nEin praktischer Hinweis. Die beiden berühmtesten Stelen von Uxmal sind die Stele vierzehn und die Stele achtzehn. Die Stele vierzehn zeigt das Porträt dieses Herrschers. Die Stele achtzehn wurde im Jahr zweitausendzweiundzwanzig gefunden und ist auf beiden Seiten gemeißelt. Im Juli zweitausendsechsundzwanzig wurde in Kabah das neue Archäologische Puuc-Museum eröffnet. Es wurde dafür konzipiert, sie zusammen mit Stücken aus der ganzen Region auszustellen. Kabah liegt etwa zwanzig Minuten südlich. Wenn du kannst, fahr nach dem Verlassen des Museums dorthin weiter.\n\nBevor du hinausgehst, suche eine Vitrine mit einem Mosaikstück und versuche zu erraten, zu welchem Teil eines Gesichts es gehörte. Ein Auge? Ein Eckzahn? Ein Stück von Chaacs Nase? Es ist dieselbe Übung, die du draußen machen wirst, nur hier aus der Nähe.\n\nNoch eine letzte Sache. Dieses Museum ist klein, und der große Saal zur Region befindet sich jetzt in Kabah. Betrachte diesen Besuch als Einführung: Hier lernst du zu schauen, und auf dem restlichen Rundgang stellst du es auf die Probe.\n\nIm Saal ist die Verwendung von Blitzlicht nicht erlaubt. Speisen darfst du ebenfalls nicht mitbringen.\n\nWenn du fertig bist, geh hinaus zum Pfad. Du läufst ein paar Minuten in Richtung der Pyramide des Wahrsagers. Unterwegs zeige ich dir, wie man eine Puuc-Fassade liest, damit dir jedes Gebäude sein Alter verrät."
+    },
+    "retos_observacion": {
+      "hash": "bccf8a71c7fc2188",
+      "texto": [
+        "Suche ein Stück, das Teil eines Chaac-Gesichts war, und versuche dir vorzustellen, wo es in der Mauer saß",
+        "Finde im Saal heraus, wie die Öffnung eines chultún gebaut wurde"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9ec865ea742d725e",
+      "texto": {
+        "Saal": "Ortsmuseum von Uxmal, neben dem Eingang",
+        "Themen": "Auffangen von Regenwasser und Puuc-Bildhauerei",
+        "Empfohlene Dauer": "fünfzehn Minuten",
+        "Regel": "kein Blitzlicht und keine Speisen"
+      }
+    },
+    "faq_mito": {
+      "hash": "e75906471c765c45",
+      "texto": {
+        "pregunta": "Muss man für den Eintritt ins Museum extra bezahlen?",
+        "respuesta": "Die Quellen stimmen nicht überein. Meistens ist er im Ticket für die Ausgrabungsstätte enthalten, aber bestätige es am Ticketschalter."
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "chc_07_altar_sol_venus",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d5c934688e3b0f23",
+      "texto": "O recinto abobadado: o Sol, Vênus e os quatro rumos"
+    },
+    "frase_gancho": {
+      "hash": "8a67119ea1608e60",
+      "texto": "Este edifício mudou de forma para guardar um altar pintado com o tempo, o Sol e Vênus."
+    },
+    "puente_narrativo": {
+      "hash": "e3042da80c43f1f3",
+      "texto": "Siga a trilha. A cidade se abre agora ao seu maior espaço."
+    },
+    "guion_corto": {
+      "hash": "40f95b5b0ba8a615",
+      "texto": "Fique diante do edifício principal do conjunto Las Vías. Ao lado das grandes pirâmides, ele parece discreto, mas os arqueólogos encontraram aqui uma transformação notável. Esta estrutura nem sempre foi como você a vê: com o tempo, converteu-se em um recinto abobadado e fechado. Dentro, ficou um altar central com um motivo pintado. Os especialistas o relacionam com a contagem do tempo, com os ciclos do Sol e de Vênus e com os quatro rumos do universo. É um espaço pequeno, pensado para poucas pessoas. Sua pintura une o céu com a terra. Para os governantes, dominar o calendário era uma forma de poder. E aqui, em um cômodo pequeno, esse saber ficou pintado."
+    },
+    "guion_largo": {
+      "hash": "6892fa35270c256d",
+      "texto": "Este edifício mudou de forma para guardar um segredo. Fique diante do edifício principal do conjunto Las Vías. Ao lado das grandes pirâmides, ele parece discreto. Mas os arqueólogos encontraram aqui uma das peças mais valiosas de Chacchoben.\n\nEsta estrutura nem sempre foi como você a vê. Com o tempo, seus construtores a transformaram em um recinto abobadado, um cômodo fechado com teto de pedra. Uma abóbada maia era feita aproximando as pedras de cada lado, pouco a pouco, até fechar o espaço por cima. É uma técnica que exige muito cálculo.\n\nDentro, no centro, ficou um altar. E nesse altar foi representado um motivo pintado. Segundo a ficha oficial do Instituto Nacional de Antropologia e História (INAH), a pintura tem relação com várias ideias. Uma é a contagem do tempo. Outras são os ciclos do Sol e de Vênus e os quatro rumos do universo.\n\nVamos nos deter em Vênus. Para os maias, era um dos astros mais vigiados. Era visto como estrela da manhã e como estrela da tarde, e cada aparição tinha sentido ritual. No Códice de Dresden, um livro maia de uma época posterior, há tabelas que acompanham seu ciclo de cerca de quinhentos e oitenta e quatro dias. Isso mostra que seguir Vênus era uma ciência.\n\nOs quatro rumos eram a maneira maia de ordenar o mundo: leste, norte, oeste e sul, com o centro como quinto ponto. Um altar no centro de um recinto fechado é uma boa maneira de representar essa ordem.\n\nAgora pense em quem podia entrar. Um cômodo fechado e pequeno não é uma praça. Aqui não cabia a multidão. O altar ficava longe do olhar público, dentro de um conjunto residencial. Isso leva a pensar que o conhecimento do calendário era algo que os linhagens governantes custodiavam.\n\nControlar o tempo era controlar a vida. O calendário dizia quando semear, quando fazer uma cerimônia e quando convinha uma aliança. Quem sabia lê-lo tinha autoridade. Essa autoridade era guardada aqui, em um cômodo com uma pintura.\n\nOlhe como se concentra o sentido deste lugar. Um cômodo pequeno reúne o calendário, o céu e a ordem do universo. Não é preciso um edifício grande para guardar uma grande ideia. Às vezes basta um espaço bem pensado e uma pintura feita com cuidado. Uma maneira de entendê-lo é como um lugar de saber, mais do que de espetáculo.\n\nA umidade da região apaga quase tudo o que foi pintado sobre a pedra. É possível que este motivo tenha conseguido chegar até nós porque estava sob um teto, protegido do sol e da chuva.\n\nDependendo de onde você espiar, talvez veja o altar ou apenas a penumbra de um cômodo fechado. De qualquer modo, você já sabe o que há dentro.\n\nAntes de seguir, um último pensamento. Esta é uma cidade sem nome e sem textos legíveis. Mas guardou sua ciência do céu em uma pintura, e um motivo pintado conseguiu chegar até nós."
+    },
+    "retos_observacion": {
+      "hash": "2c66219484c31821",
+      "texto": [
+        "Procure a entrada do recinto abobadado",
+        "Repare no teto de pedra: você vê como as pedras dos lados se aproximam?",
+        "Veja se consegue enxergar o altar no centro"
+      ]
+    },
+    "especificaciones": {
+      "hash": "58dc893db1db7600",
+      "texto": {
+        "Edifício": "edifício principal de Las Vías",
+        "Elemento": "recinto abobadado com altar central",
+        "Motivo pintado relacionado a": "contagem do tempo, ciclos do Sol e de Vênus, quatro rumos"
+      }
+    },
+    "faq_mito": {
+      "hash": "fcf78957cb840ca3",
+      "texto": {
+        "pregunta": "Mito: “Aqui não há pintura.”",
+        "respuesta": "Realidade: a ficha do INAH registra um motivo pintado no altar do recinto abobadado de Las Vías."
+      }
+    }
+  }
+}

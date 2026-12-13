@@ -1,0 +1,59 @@
+{
+  "id": "tul_05_templo_viento",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece",
+      "el glosario pide \"Yukatekisches Maya\" para \"Maya Yucateco\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "a5d1865af80aceac",
+      "texto": "Der Tempel des Windes"
+    },
+    "frase_gancho": {
+      "hash": "77041e879735ce51",
+      "texto": "Er pfiff nicht bei Hurrikans. Sein Geheimnis liegt in den Ecken."
+    },
+    "puente_narrativo": {
+      "hash": "d157cdad8acaf56a",
+      "texto": "Senke den Blick zu dem kleinen Strand am Fuß des Tempels. Er war das Tor der Stadt zum Meer."
+    },
+    "guion_corto": {
+      "hash": "5389b155ae097976",
+      "texto": "Man erzählt, dieser Tempel habe gepfiffen, wenn sich ein Hurrikan näherte, wie ein Alarm für die Stadt. Es ist eine hübsche Geschichte, doch kein archäologischer Beleg stützt sie. Was man dagegen sicher weiß, steckt in seiner Form. Sieh dir die Ecken des Sockels an: Sie sind nicht rechtwinklig, sondern abgerundet. In Mesoamerika brachte man runde Bauten oder Bauten mit sanften Ecken mit dem Windgott in Verbindung. Dieser Gott war hier Kukulcán, die Gefiederte Schlange, in seiner Rolle als Wind, der den Weg des Regens freifegt. Der Tempel ist klein, hat einen quadratischen Grundriss und erhebt sich auf einem Felsen oberhalb der kleinen Bucht. Vor seinem Eingang stehen sechs Miniaturtempel. Man nimmt an, dass sie dazu dienten, Opfergaben niederzulegen, wie kleine Altäre, um gutes Wetter und eine gute Überfahrt zu erbitten."
+    },
+    "guion_largo": {
+      "hash": "e7e434f4b60b82b1",
+      "texto": "Es gibt eine Geschichte, die bei vielen Rundgängen erzählt wird. Sie besagt, dieser Tempel habe als Alarmanlage gedient. Wenn sich ein Hurrikan näherte, sei der Wind durch seine Hohlräume gefahren und habe ein Pfeifen erzeugt, das die Stadt warnte. Das klingt sehr schön. Aber es gibt keinerlei archäologischen Beleg für einen solchen Mechanismus. Es ist eine moderne Legende.\n\nWas man sicher weiß, ist interessanter. Es beginnt mit dem Namen des Gottes. Kukulcán bedeutet im Yukatekischen Maya „gefiederte Schlange“. Es ist dasselbe Wesen, das der großen Pyramide von Chichén Itzá ihren Namen gibt. Sieh dir nun den Sockel des Tempels an. Seine Ecken sind keine rechten Winkel: Sie sind abgerundet. Das Nationale Institut für Anthropologie und Geschichte (INAH) bringt dieses Gebäude mit Kukulcán in seiner Gestalt als Windgott in Verbindung.\n\nIm Zentrum Mexikos hieß derselbe Gott Ehécatl und war eine Erscheinungsform von Quetzalcóatl, der Gefiederten Schlange. Seine Tempel waren meist rund. Der Gedanke dahinter war einfach: Der Wind prallt nicht gegen Ecken, er umströmt sie. Ein Gebäude ohne scharfe Kanten war eine passende Wohnstätte für ihn.\n\nIn der Welt der Maya hatte der Wind eine ganz bestimmte Aufgabe. Er kam vor dem Regen. Man sagte, er fege den Weg frei für die Wolken, die das Wasser brachten. Für eine Stadt, die von den Regenfällen und vom Meer abhing, war der Wind alles: Er brachte die Stürme, bewegte die Kanus und kündigte den Wechsel der Jahreszeiten an.\n\nSieh dir nun an, wo der Tempel steht. Er erhebt sich auf einem Felsen am Nordrand der kleinen Bucht, des kleinen Strandes, den du an der nächsten Station sehen wirst. Von hier aus beherrschte man die Einfahrt der Kanus. Es wirkt nicht wie Zufall, dass der Tempel des Windes zu dem Ort hinschaut, an dem man ein- und ausschiffte.\n\nEs gibt noch ein weiteres Detail, an dem fast alle vorbeigehen. Vor dem Eingang des Tempels stehen sechs Miniaturtempel. Es sind winzige Bauten mit Tür und Dach, zu klein, als dass ein Mensch hineinpassen würde. Der Kurzführer des Instituts besagt, dass sie möglicherweise dazu dienten, Opfergaben niederzulegen.\n\nManche Leute erzählen, es seien Häuser der Aluxe gewesen, der kleinen Kobolde aus den Maya-Legenden, die über das Maisfeld und den Wald wachen. Das ist ein lebendiger Glaube auf der Halbinsel, und vielen gefällt er. Aber die archäologische Erklärung lautet anders: Altäre für Opfergaben.\n\nDenk daran, wer hier innehielt. Ein Händler, der kurz davor war, nach Cozumel in See zu stechen. Eine Familie, die auf ein Kanu wartete, das nicht kam. Jemand, der die Sturmzeit fürchtete. Ein wenig Kopal oder Essen auf einem kleinen Altar niederzulegen, war eine Art, um guten Wind zu bitten.\n\nDas Gebäude ist klein und schlicht. Das ist ein Merkmal dieser Küste: Tempel in menschlicher Größe, mit viel Bedeutung und wenig Stein. Später erkläre ich dir, warum man so baute.\n\nBevor du weitergehst, hör dem Wind zu. Hier hört er fast nie auf zu wehen. Für die Menschen von Zamá war dieses Geräusch die Stimme eines Gottes."
+    },
+    "retos_observacion": {
+      "hash": "681ef18964e6d0d6",
+      "texto": [
+        "Finde die abgerundeten Ecken des Sockels",
+        "Zähle die Miniaturtempel",
+        "Entdecke von hier aus die kleine Bucht"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f32dd079960a99cc",
+      "texto": {
+        "Gebäude": "Struktur fünfundvierzig",
+        "Grundriss": "quadratisch, auf einem Sockel mit abgerundeten Ecken",
+        "Zugeordnete Gottheit": "Kukulcán als Windgott",
+        "Miniaturtempel": "sechs, vor dem Eingang"
+      }
+    },
+    "faq_mito": {
+      "hash": "d7603ea140234fb6",
+      "texto": {
+        "pregunta": "Mythos: Der Tempel pfiff, um vor Hurrikans zu warnen.",
+        "respuesta": "Realität: Es gibt keinen archäologischen Beleg für einen solchen Mechanismus; seine abgerundete Form bringt ihn mit dem Windgott in Verbindung."
+      }
+    }
+  }
+}

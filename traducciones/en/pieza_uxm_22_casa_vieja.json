@@ -1,0 +1,53 @@
+{
+  "id": "uxm_22_casa_vieja",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a43b9a5f07767681",
+      "texto": "The House of the Old Woman"
+    },
+    "frase_gancho": {
+      "hash": "0e6181373683351c",
+      "texto": "A remote corner in the south of Uxmal, where legend places the dwarf’s mother."
+    },
+    "puente_narrativo": {
+      "hash": "dc88a7aae700c4db",
+      "texto": "Go back along the same path and continue north, toward the exit, along the western side of the city."
+    },
+    "guion_corto": {
+      "hash": "e66126e32354ebea",
+      "texto": "This is an optional stop. You are at the House of the Old Woman, a small group of buildings south of the city, away from the main route. Getting here takes a few extra minutes, and there are usually few people around. The name comes from the legend of the Magician’s dwarf. According to tradition, this is where the old woman lived who found the egg from which the dwarf was born. It is a tale, but people in the region have linked this place to her for a very long time. Nearby there is another complex known for some stone sculptures in the shape of a phallus, symbols of fertility. Look around you: this is how almost all of Uxmal looked before the restorations, with the jungle growing over the stones."
+    },
+    "guion_largo": {
+      "hash": "9151135d8867f632",
+      "texto": "This is an optional stop. If you made it all the way here, congratulations: you are in one of the least visited parts of Uxmal.\n\nYou are at the House of the Old Woman, a small group of buildings south of the city, away from the main route. Look around you. The stones are more covered with vegetation, the walls less restored. This is how almost all of Uxmal looked before archaeologists began working here in the twentieth century.\n\nThe name comes from the legend I told you at the Pyramid of the Magician. Remember the old woman who found an egg, and from it the dwarf was born? According to the tradition of the region, this was her home. Here she lived, here she looked after the boy, and from here she sent him to challenge the ruler.\n\nIn some versions of the tale, the old woman is a witch with powers. In others, a wise grandmother. There are versions in which she herself brings about the challenge, and others in which she only protects the dwarf with her magic. Like all legends passed along by word of mouth, it changes depending on who tells it.\n\nWhat matters is this: the people who lived around these ruins for centuries gave them meaning. They did not know who built them or why, but they gave them stories. The Pyramid of the Magician was the dwarf’s house. This corner, his mother’s house. In this way, the ruins stayed alive in memory.\n\nThere is something curious you might like. When Stephens and Catherwood visited Uxmal in the nineteenth century, they made a map. On it they marked the remains of a wall that ran from in front of the Pyramid of the Magician to the House of the Old Woman. In other words, this place stood at the edge of the walled city. I will tell you more about that wall at an upcoming stop.\n\nNearby there is another complex, known for some stone sculptures in the shape of a phallus. In the Maya world, those images were associated with fertility, with the earth that bears fruit. In a city that lived attentive to the rain and the harvest, it is not strange to find them.\n\nThere is another thing worth noticing. Legends tend to be born where there is something people do not understand. A heap of stones covered with jungle, set apart from the center, was the perfect place for a witch. This is how people’s imagination worked for centuries, before the archaeologists arrived.\n\nNow, a practical tip. This area has more shade, but also more mosquitoes. If you have repellent, this is a good time to use it. And watch where you step: the path is more uneven.\n\nBefore you go, stay quiet for a moment. No groups, no voices. Listen to the birds and the wind in the trees. This is how Uxmal sounded when Stephens arrived, covered in jungle. And this is how it sounded during the centuries when only people from the nearby villages came to tell stories of the dwarf and his mother.\n\nGo back along the same path and continue north, toward the exit, along the western side of the city."
+    },
+    "retos_observacion": {
+      "hash": "0f61efd8e485d455",
+      "texto": [
+        "Compare how much vegetation there is here with what you saw in the center",
+        "Look for remains of walls among the trees"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ac5d9b8ffdb3a9f5",
+      "texto": {
+        "Type": "optional stop, away from the main route",
+        "Location": "south of the city",
+        "Legend": "home of the old woman, mother of the Magician’s dwarf",
+        "Nearby": "complex with stone sculptures in the shape of a phallus"
+      }
+    },
+    "faq_mito": {
+      "hash": "0c0649b12f05600b",
+      "texto": {
+        "pregunta": "Did the dwarf’s mother really live here?",
+        "respuesta": "Myth: The dwarf’s mother really lived here. Reality: It is a legend. The name House of the Old Woman comes from the oral tradition of the region, not from archaeology."
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "uxm_00_vistazo",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c79028d1c0d79b9c",
+      "texto": "Uxmal w pigułce"
+    },
+    "frase_gancho": {
+      "hash": "15756e9cf982f872",
+      "texto": "Miasto wzniesione, by prosić niebo o deszcz: oto, co zobaczysz i w jakiej kolejności."
+    },
+    "puente_narrativo": {
+      "hash": "c4f5e206bb5180be",
+      "texto": "Zanim wejdziesz do budynków, warto zrozumieć problem, z którym to miasto musiało mierzyć się każdego dnia."
+    },
+    "guion_corto": {
+      "hash": "27d726b39fa76b1e",
+      "texto": "Witaj w Uxmal. Zanim zaczniemy, zostawiam ci w głowie mapę. Przed tobą pierwsza ogromna bryła, jaką zobaczysz, to Piramida Wróżbity. Za nią stoi Czworobok Mniszek, czyli cztery pałace wokół dziedzińca. Na południu wznosi się wielka platforma z Pałacem Gubernatora, a dalej Wielka Piramida i Gołębnik. Na placach prawie nie ma cienia. Napij się wody, zanim ruszysz dalej. Na Wróżbitę nie wolno się wspinać. Jeśli masz godzinę, idź trasą „Uxmal w godzinę”. Jeśli masz dwie, wybierz „Najważniejsze w Uxmal”. Jeśli jesteś tu wcześnie i masz ochotę, przejdź całą trasę. Kiedy zechcesz, włącz kolejny przystanek."
+    },
+    "guion_largo": {
+      "hash": "62b0a4be787a3ab3",
+      "texto": "Witaj w Uxmal. Zanim zrobisz pierwszy krok, zostawiam ci w głowie mapę, bo to miasto łatwiej zrozumieć, gdy wiesz, dokąd idziesz.\n\nTo, co zwiedzisz, to centrum stolicy Majów. W najlepszym okresie mieszkało tu i w okolicy od dwudziestu pięciu do trzydziestu tysięcy osób. Było to najpotężniejsze miasto regionu niskich wzgórz, który Majowie nazywają Puuc.\n\nPierwsze, co zobaczysz po wejściu, to piramida o zaokrąglonych narożnikach, wyższa niż dziesięciopiętrowy budynek. To Piramida Wróżbity. Poświęcimy jej dwa przystanki, po jednym z każdej strony, bo jej dwie ściany wyglądają jak należące do różnych budowli.\n\nZa Wróżbitą stoi Czworobok Mniszek. To cztery pałace wokół dziedzińca, każdy na innej wysokości. Obejdziesz go budynek po budynku i wyjdziesz łukiem w stronę Boiska do Gry w Piłkę.\n\nPotem wejdziesz na ogromną platformę, zbudowaną ręcznie. Na szczycie stoi Pałac Gubernatora, który dla wielu archeologów jest najelegantszym budynkiem całej starożytnej Ameryki. Jest obrócony celowo i opowiem ci, w którą stronę patrzy.\n\nNa południu znajdziesz Wielką Piramidę, a obok niej Gołębnik z jego koroną z trójkątów. Za nimi w dwa tysiące dwudziestym trzecim roku otwarto nową strefę, w której odkryto kamień rzeźbiony z obu stron. W drodze powrotnej do wyjścia miniesz Grupę Cmentarną i mur. Tam zaczyna się także starożytna droga do miasta Kabah.\n\nA teraz wskazówka na całą trasę. Zwracaj uwagę na fasady. Zobaczysz twarz powtarzającą się setki razy, z długim, zakrzywionym nosem. To Chaac, bóg deszczu. Wkrótce opowiem ci, dlaczego to miasto aż tak go potrzebowało.\n\nJeszcze jedna wskazówka. Uxmal nie jest nazwą wymyśloną przez archeologów. Jest stara, choć nikt nie wie na pewno, co znaczy. Mieszkańcy regionu tłumaczą ją jako trzy razy zbudowana. Inskrypcje z tamtych czasów dają inną wskazówkę: miejsce zwane K'ahk'nal, co mogłoby oznaczać miejsce ognia. Wielu uważa, że tak nazywało się to miasto w czasach swojej świetności.\n\nKilka prostych zasad. Na Piramidę Wróżbity nie wolno się wspinać. Szanuj barierki z lin i nie siadaj na reliefach. Place prawie nie mają cienia, a po jedenastej upał dokucza. Napij się wody teraz i szukaj drzew, kiedy tylko będzie można.\n\nZobaczysz iguany wygrzewające się na kamieniach. Są częścią krajobrazu. Zostaw je w spokoju.\n\nCo do czasu. Jeśli masz godzinę, idź trasą „Uxmal w godzinę”. Jeśli masz dwie, wybierz „Najważniejsze w Uxmal”. Jeśli jesteś tu wcześnie i chcesz zobaczyć wszystko, przejdź całą trasę, która trwa ponad trzy godziny.\n\nOstatnia rada. To miasto nie powstało w jednej chwili. Są tu budowle sprzed roku sześćsetnego i inne z czasów po roku dziewięćsetnym. Nauczysz się je rozróżniać po kształcie fasad. Gdy skończysz, będziesz mógł spojrzeć na dowolne ruiny tego regionu i powiedzieć mniej więcej, z jakiej są epoki.\n\nKiedy zechcesz, włącz kolejny przystanek. Zaczynamy od problemu, który to miasto musiało rozwiązywać każdego dnia: od wody."
+    },
+    "retos_observacion": {
+      "hash": "2e2c3d6a5273fb97",
+      "texto": [
+        "Policz, ile twarzy z zakrzywionym nosem widzisz na pierwszej fasadzie, która jest blisko ciebie",
+        "Wypatruj stąd korony z trójkątów na Gołębniku, na południu"
+      ]
+    },
+    "especificaciones": {
+      "hash": "36cf605cde4b7cfe",
+      "texto": {
+        "Miasto": "Uxmal, stolica regionu Puuc",
+        "Populacja w okresie rozkwitu": "od dwudziestu pięciu do trzydziestu tysięcy osób",
+        "Okres największej budowy": "od ośmiuset osiemdziesięciu do dziewięciuset dziesięciu roku naszej ery",
+        "Dziedzictwo Światowe": "od roku tysiąc dziewięćset dziewięćdziesiątego szóstego"
+      }
+    },
+    "faq_mito": {
+      "hash": "30ad11c28cc028f7",
+      "texto": {
+        "pregunta": "Czy Uxmal oznacza trzy razy zbudowana?",
+        "respuesta": "To popularne tłumaczenie. Znaczenie nazwy nie zostało udowodnione, a dawne inskrypcje mówią o miejscu zwanym K'ahk'nal."
+      }
+    }
+  }
+}

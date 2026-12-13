@@ -1,0 +1,54 @@
+{
+  "id": "tul_13_caminata_costa_oriental",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3289d07a351900d2",
+      "texto": "Walk: How They Built on the East Coast"
+    },
+    "frase_gancho": {
+      "hash": "22cae7468273d4b8",
+      "texto": "Flat roofs, painted walls, and almost no vaults."
+    },
+    "puente_narrativo": {
+      "hash": "696dc4c90e670078",
+      "texto": "You are now on the street of the palaces. The first one is the largest in Tulum."
+    },
+    "guion_corto": {
+      "hash": "bd0bd74f6fc9005b",
+      "texto": "This is a walking stop. Follow the path toward the street of the palaces and look at the buildings as you pass. They share a certain look. They are small, with flat roofs, moldings along the top, and niches above the doors. Many have walls that slope slightly. In nineteen twenty-four, the archaeologist Samuel Lothrop called this way of building the East Coast style. Early explorers considered it crude, because the stones are poorly cut. But those stones were never meant to be seen. Everything was covered in stucco and painted in bright colors. The city also follows the line of the coast: its main buildings are turned at almost the same angle as the shoreline. When you reach a long palace with columns, make your next stop."
+    },
+    "guion_largo": {
+      "hash": "0d66d9cabf0a37b3",
+      "texto": "This is a walking stop. Follow the path toward the west, toward the street of the palaces, and look at the buildings as you go.\n\nIf you come from Chichén Itzá or Uxmal, Tulum may seem small and plain to you. There are no enormous pyramids and no stone façades carved like lace. But here people built in a different way, with different priorities. This way is called the East Coast style.\n\nThe name was proposed by the American archaeologist Samuel Lothrop in nineteen twenty-four, in his book about Tulum. Lothrop was part of the expeditions of the Carnegie Institution, which studied this coast in the early twentieth century.\n\nNotice the features. The buildings are small, almost at human scale. Many have flat roofs, made with wooden beams covered with stone and mortar. The Maya vault, that triangular-shaped roof so typical of other cities, appears rarely. Along the upper part of the façades run horizontal moldings. Above the doors there are niches, many with the figure of the Descending God. And several walls lean slightly outward.\n\nFor a long time, explorers said these buildings were crude. The stones are poorly cut and the walls are not entirely straight. But that criticism forgets something. The stones were never seen. Everything was covered with a thick layer of stucco, smoothed and painted. What mattered was the surface: the colors, the stucco reliefs, and the mural paintings. The stone was only the support.\n\nThink of it like a house today. Nobody judges a house by the bricks that lie beneath the plaster and the paint.\n\nThe period also explains the style. According to the National Institute of Anthropology and History (INAH), Tulum's population grew starting in the year twelve hundred. Most of the construction began around fourteen hundred. It was a city that built quickly, for an elite of merchants and priests, in a world of small lordships.\n\nThere is another detail that few people notice. Archaeoastronomers measured the orientation of Tulum's main buildings. Almost all of them are turned about twenty-one degrees, practically the same as the line of the coast. The city was not laid out facing the cardinal directions, but facing the sea. Only a few buildings depart from that rule, and that is why they draw attention. One of them is on the street you are heading toward.\n\nOne last idea. The East Coast style is not unique to Tulum. You will find it at neighboring sites such as Tancah, Xelhá, El Meco, or San Gervasio, on Cozumel. It was the way of building of an entire region united by the sea.\n\nAs you walk, look for these features in the buildings you pass: flat roof, moldings above, a niche over the door, sloping walls. In a few minutes you will recognize them without effort.\n\nWhen you arrive in front of a long palace with columns at its entrance, make your next stop."
+    },
+    "retos_observacion": {
+      "hash": "3d3d3648d9146ef4",
+      "texto": [
+        "Find a flat roof",
+        "Look for a horizontal molding high on a façade",
+        "Find a niche above a door"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c4bc6921fd7cdbde",
+      "texto": {
+        "Style": "East Coast",
+        "Name proposed by": "Samuel Lothrop, nineteen twenty-four",
+        "Period of greatest construction": "around the year fourteen hundred",
+        "Orientation of the main buildings": "about twenty-one degrees, almost the same as the coast"
+      }
+    },
+    "faq_mito": {
+      "hash": "7415458d5432d4c3",
+      "texto": {
+        "pregunta": "Myth: Tulum’s buildings look so plain because the Maya of the coast were simple builders.",
+        "respuesta": "Reality: They were covered in painted stucco; what we see today is the structure, not the finish."
+      }
+    }
+  }
+}

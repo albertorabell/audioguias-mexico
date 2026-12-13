@@ -1,0 +1,54 @@
+{
+  "id": "uxm_10_monjas_sur_arco",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7c254bfaa431b816",
+      "texto": "The Nunnery: the South Building and the Exit Arch"
+    },
+    "frase_gancho": {
+      "hash": "8a1618057663a07a",
+      "texto": "The lowest building in the courtyard guards the most theatrical doorway in Uxmal."
+    },
+    "puente_narrativo": {
+      "hash": "c26ad5e10f66e2ed",
+      "texto": "Walk through the arch and go down toward the ball court in front of you. It is only a few steps."
+    },
+    "guion_corto": {
+      "hash": "b97396407047341c",
+      "texto": "You are standing in front of the South Building of the Nunnery, the lowest of the four. It has sixteen rooms and, at its center, a great open arch. That arch is the doorway to the courtyard. Through it came the people arriving from the Ball Court and the Governor’s Palace. Look at the arch from the inside: the sides close upward in the shape of a triangle. This is how the Maya built their roofs and passageways. Now stand right in the arch and look outward. You will see framed the ball court and, higher up, the great platform. It is a calculated view. The South Building is dated to April of the year nine hundred six. Centuries later, when Uxmal had already lost its power, ordinary people built small houses on its base."
+    },
+    "guion_largo": {
+      "hash": "3c61f074e3e4b14b",
+      "texto": "You are standing in front of the South Building of the Nunnery Quadrangle. If you are coming from the East Building, walk to the center of the facade, where the arch opens.\n\nThis is the lowest of the four palaces around the courtyard. It has sixteen rooms. Later, two more were added at each end. Its frieze is simple compared with the others: lattice patterns and, above each door, a small carved palm house, like those on the North Building.\n\nBut what matters here is the arch. Take a good look at it. It is a vaulted passage that cuts through the building from side to side. It was the main entrance to the courtyard from the south.\n\nNotice its shape. The walls rise straight and then lean inward, stone upon stone, until they almost touch at the top. This is the Maya vault, which archaeologists call a false vault, or a corbel vault. Each row of stones juts out a little beyond the one below. At the top, a flat slab closes the gap. There is no central keystone holding everything up, as in Roman arches. It works through the weight and the counterweight of the walls.\n\nNow do this. Stand right in the arch, with your back to the courtyard, and look outward. In front of you is the Ball Court. Higher up, to the left, the great platform of the Governor’s Palace. And in the background, the House of the Turtles. It is like a window framing the political heart of the city.\n\nThink about what someone felt on entering through here. They came from the ball court or from the platform and crossed the shade of the arch. Suddenly the courtyard opened up, with the North Building high at the far end. It was an entrance designed like a stage. First narrow and dark. Then, all the space and all the light.\n\nThis building also has a date. The INAH dates it to around April twenty-third of the year nine hundred six, a few months before the East Building. The whole courtyard is the work of the same moment.\n\nAnd now, a fact that almost nobody mentions. After its great splendor, Uxmal slowly lost its population and its power. But it did not empty all at once. Between the years nine hundred fifty and one thousand one hundred fifty, people who lived here built small houses on the base of this very building. They were simple houses, with a C-shaped floor plan.\n\nImagine the scene. Families cooking and sleeping next to a palace that no one used as a palace anymore. Living among the ruins of their ancestors. Uxmal lived on, though in a different way.\n\nA tip for your photo. The best image of this arch is taken from the courtyard, looking south, with the ball court and the platform in the background. It is one of the most photographed views of Uxmal.\n\nBefore you cross, touch the stones of the arch with your eyes. Many hands passed through here over the centuries. Some carried offerings. Others, firewood for the hearth.\n\nNow walk through the arch and go down toward the ball court in front of you. It is only a few steps."
+    },
+    "retos_observacion": {
+      "hash": "d9e91e48b6899ae9",
+      "texto": [
+        "Stand in the center of the arch and look at what it frames toward the south",
+        "Notice how the stones of the vault draw closer together as they rise",
+        "Look for the little carved houses above the doors"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2c3099cc0fa3c322",
+      "texto": {
+        "South Building": "sixteen rooms, plus two added at each end",
+        "Arch": "central vaulted passage, south entrance to the courtyard",
+        "Date": "around April twenty-third of nine hundred six AD",
+        "Late occupation": "small houses on its base, nine hundred fifty to one thousand one hundred fifty"
+      }
+    },
+    "faq_mito": {
+      "hash": "6caaa1daf38760b6",
+      "texto": {
+        "pregunta": "Did the Maya know the arch?",
+        "respuesta": "They used the corbel vault, which is closed with a slab at the top. They did not use the Roman semicircular arch."
+      }
+    }
+  }
+}

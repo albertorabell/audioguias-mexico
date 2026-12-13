@@ -1,0 +1,54 @@
+{
+  "id": "uxm_12_caminata_gran_plataforma",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7b9322d687e1c075",
+      "texto": "Balade : monter à la Grande Plateforme"
+    },
+    "frase_gancho": {
+      "hash": "f752d32030b7dd2f",
+      "texto": "Vous montez sur une montagne faite à la main, plus vaste que quatre terrains de football."
+    },
+    "puente_narrativo": {
+      "hash": "4f877a60306bff3a",
+      "texto": "Une fois en haut, cherchez à votre gauche un petit édifice sobre. C’est la Maison des Tortues."
+    },
+    "guion_corto": {
+      "hash": "22d8dfa5b84db981",
+      "texto": "Ceci est une balade. Écoutez pendant que vous montez. Sous vos pieds, il n’y a pas de colline naturelle. C’est une plateforme construite à la main, d’environ cent quatre-vingt-sept mètres sur cent soixante-dix, et de huit à douze mètres de haut. Sa surface équivaut à plus de quatre terrains de football. Pour la bâtir, des milliers de personnes ont transporté de la pierre et de la terre pendant des années, à bras d’homme et sans bêtes de somme. Au-dessus se trouvent deux autres plateformes plus petites, l’une sur l’autre, et tout en haut, le Palais du Gouverneur. L’idée est claire : celui qui gouvernait vivait au-dessus de tous. Depuis le sommet, on domine la ville entière. Montez lentement et buvez de l’eau. Une fois arrivé, cherchez un petit édifice à votre gauche : la Maison des Tortues."
+    },
+    "guion_largo": {
+      "hash": "bd92aaaeadb0e34a",
+      "texto": "Ceci est une balade. Inutile de vous arrêter. Écoutez pendant que vous montez vers la grande plateforme.\n\nJe vous propose quelque chose. Pendant que vous montez, sentez chaque marche. Ce que vous foulez n’est pas une colline. C’est une montagne faite à la main.\n\nLa grande plateforme du Palais du Gouverneur mesure environ cent quatre-vingt-sept mètres d’un côté et cent soixante-dix de l’autre. À certains endroits, elle atteint douze mètres de haut. Sa surface équivaut à plus de quatre terrains de football réunis. C’est l’une des plus grandes plateformes artificielles du monde maya.\n\nImaginez comment elle a été construite. Il n’y avait pas de roues pour transporter les charges, ni d’animaux de trait. Tout a été déplacé sur le dos des gens, avec des mecapales, ces bandes que l’on appuie sur le front. De la pierre de remplissage, de la terre, de la chaux pour le mortier. Des milliers de voyages, pendant des années.\n\nQui faisait ce travail ? Probablement des paysans de la ville et des villages voisins, qui devaient à leur seigneur une partie de leur temps. Pendant les mois où les champs demandaient moins de travail, ils venaient construire.\n\nEt ce n’est pas une seule plateforme. Sur celle-ci, la plus grande, il y en a une deuxième, plus petite. Et sur la deuxième, une troisième, où se trouve le palais. Chaque niveau éloignait un peu plus le gouvernant du reste des gens. Pour arriver jusqu’à lui, il fallait monter, et monter, et monter.\n\nPendant que vous marchez, regardez les bords. Les murs de la plateforme ne sont pas verticaux : ils sont inclinés, en talus, pour supporter le poids du remplissage. Ce sont des ouvrages d’ingénierie conçus pour durer plus de mille ans. Et ils y sont parvenus.\n\nIl y a une autre fonction, moins visible. Une surface aussi vaste, avec des sols en stuc, était aussi un énorme collecteur de pluie. L’eau qui tombait ici pouvait être conduite vers des citernes. Dans cette ville, même une plateforme de pouvoir servait à conserver l’eau. Je vous en parle plus en détail à une autre étape.\n\nIl y a encore quelque chose à méditer pendant que vous montez. Un ouvrage pareil ne s’improvise pas. Quelqu’un a dû le planifier, calculer la quantité de pierre nécessaire, organiser les gens par tours et leur donner à manger. Derrière cette plateforme, il y avait des architectes, des contremaîtres et une administration capable de mobiliser des milliers de personnes. Cela aussi, c’est du pouvoir.\n\nEt pensez au temps. Le palais fut achevé vers l’an neuf cents, mais la plateforme a grandi en plusieurs étapes. Sous ce que vous foulez, il y a des agrandissements de différentes époques. La Maison des Tortues, par exemple, repose sur l’un de ces agrandissements.\n\nUne fois en haut, retournez-vous. Vous verrez le Devin, les Nonnes, le terrain de jeu de balle et, au sud, la Grande Pyramide. D’ici, le seigneur d’Uxmal voyait sa ville entière. Et la ville entière le voyait, lui.\n\nMontez à votre rythme. Buvez de l’eau et cherchez de l’ombre s’il y en a. Une fois arrivé, cherchez à votre gauche un petit édifice sobre. C’est la Maison des Tortues."
+    },
+    "retos_observacion": {
+      "hash": "2522978ea1bb846f",
+      "texto": [
+        "Comptez les marches pendant que vous montez",
+        "Observez l’inclinaison des murs de la plateforme",
+        "Une fois en haut, retournez-vous et cherchez le Devin"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c2deed2557f97f79",
+      "texto": {
+        "Type": "balade, à écouter en montant",
+        "Grande plateforme": "environ cent quatre-vingt-sept sur cent soixante-dix mètres",
+        "Hauteur": "entre huit et douze mètres",
+        "Niveaux": "trois plateformes superposées"
+      }
+    },
+    "faq_mito": {
+      "hash": "e1c102910c6a7620",
+      "texto": {
+        "pregunta": "La plateforme est-elle une colline naturelle ?",
+        "respuesta": "Non. Elle est construite à la main, avec un remplissage de pierre et de terre et des murs en talus."
+      }
+    }
+  }
+}

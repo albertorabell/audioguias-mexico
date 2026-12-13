@@ -1,0 +1,53 @@
+{
+  "id": "uxm_02_museo_sitio",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "f10dfce34a7a208d",
+      "texto": "Muzeum Stanowiska"
+    },
+    "frase_gancho": {
+      "hash": "5ef8e50e1846150c",
+      "texto": "Zanim zobaczysz ruiny, zajrzyj do sali, która wyjaśnia, jak magazynowano deszczówkę i którzy rzeźbiarze pracowali tutaj."
+    },
+    "puente_narrativo": {
+      "hash": "a8a782955807e93a",
+      "texto": "Gdy wyjdziesz z muzeum, ruszaj ścieżką w stronę wielkiej, zaokrąglonej piramidy. Po drodze pokażę ci, jak czytać fasadę w stylu Puuc."
+    },
+    "guion_corto": {
+      "hash": "9edcf2ed26fb4af8",
+      "texto": "Jesteś w Muzeum Stanowiska Uxmal, tuż przy wejściu. Jest niewielkie i zwiedza się je w około piętnaście minut. Warto tu zajrzeć z dwóch powodów. Pierwszy to woda: tutaj dowiesz się, jak działały cysterny, stawy, kanały i odpływy, które utrzymywały miasto przy życiu. Drugi to rzeźba. Zobaczysz z bliska elementy w stylu Puuc, które na zewnątrz widać tylko wysoko na murach: twarze, glify i postacie z okresu największej świetności. Zwróć uwagę na szczegóły rzeźbienia. Każdy kamień obrabiano osobno, a potem wpasowywano w mur. Chcesz zobaczyć najsłynniejsze stele z Uxmal? Zachowaj siły na koniec. Nowe Muzeum Puuc w Kabah jest oddalone o jakieś dwadzieścia minut."
+    },
+    "guion_largo": {
+      "hash": "cede165cc972c103",
+      "texto": "Jesteś w Muzeum Stanowiska Uxmal, obok wejścia. To niewielka sala i jeśli masz mało czasu albo dokucza ci upał, możesz zostawić ją na koniec. Ale jeśli wejdziesz teraz, wyjdziesz z dwoma kluczami do zrozumienia tego miasta.\n\nPierwszy klucz to woda. Na poprzednim przystanku była mowa o tym, że nie ma tu rzek ani cenot. W muzeum zobaczysz, jak rozwiązano ten problem. Są tu objaśnienia dotyczące cystern wykutych w skale, czyli chultúnów, a także zbiorników, kanałów i odpływów. Zwróć uwagę, jak budowano otwór chultúnu i jak wyrównywano posadzki, żeby kierować deszczówkę. Gdy wyjdziesz na place, zobaczysz te spadki w podłożu.\n\nDrugi klucz to rzeźba. Tam na zewnątrz prawie wszystko, co rzeźbione, znajduje się wysoko na fasadach, kilka metrów od ciebie. Tutaj masz to na wysokości oczu. Są twarze, postacie, elementy fryzów i przykłady pisma. To najlepsza okazja dzisiejszego dnia, żeby z bliska obejrzeć pracę rzeźbiarzy Puuc.\n\nZwróć uwagę na jedną rzecz. Wiele z tych elementów nie jest kompletną rzeźbą. To fragmenty mozaiki. W stylu Puuc fasady składano z tysięcy kamieni obrabianych jeden po drugim. Jedne tworzyły oko, inne brew, jeszcze inne kawałek nosa. Potem wpasowywano je w mur jak elementy ogromnych puzzli. Kiedy staniesz przed Pałacem Gubernatora, przypomnij sobie to, co zobaczyłeś tutaj.\n\nMuzeum prezentuje też stele, duże, płaskie kamienie, które władcy kazali rzeźbić, by upamiętnić daty i ceremonie. W Uxmal kilka z nich wiąże się z Chaaciem, bogiem deszczu, i z władcą, który przyjął jego imię. Wkrótce go poznasz, bo to on kazał zbudować prawie wszystko, co zobaczysz.\n\nPraktyczna uwaga. Dwie najsłynniejsze stele z Uxmal to czternasta i osiemnasta. Czternasta ukazuje portret tego władcy. Osiemnasta została odnaleziona w roku dwa tysiące dwudziestym drugim i jest rzeźbiona z obu stron. W lipcu dwa tysiące dwudziestego szóstego roku w Kabah otwarto nowe Muzeum Archeologiczne Puuc. Pomyślano je tak, by prezentować te stele razem z zabytkami z całego regionu. Kabah leży około dwudziestu minut drogi na południe. Jeśli możesz, jedź tam po wyjściu stąd.\n\nZanim wyjdziesz, poszukaj gabloty z elementem mozaiki i spróbuj odgadnąć, do jakiej części twarzy należał. Oko? Kieł? Kawałek nosa Chaaca? To to samo ćwiczenie, które wykonasz na zewnątrz, tylko tutaj z bliska.\n\nOstatnia sprawa. To muzeum jest niewielkie, a wielka sala poświęcona regionowi znajduje się teraz w Kabah. Potraktuj tę wizytę jak wprowadzenie: tutaj uczysz się patrzeć, a w dalszej części trasy sprawdzasz to w praktyce.\n\nW sali nie wolno używać flesza. Nie wolno też wchodzić z jedzeniem.\n\nGdy skończysz, wyjdź na ścieżkę. Przejdziesz kilka minut w stronę Piramidy Wróżbity. Po drodze pokażę ci, jak czytać fasadę w stylu Puuc, żeby każdy budynek opowiedział ci o swoim wieku."
+    },
+    "retos_observacion": {
+      "hash": "bccf8a71c7fc2188",
+      "texto": [
+        "Znajdź element, który był częścią twarzy Chaaca, i spróbuj wyobrazić sobie, w którym miejscu muru się znajdował",
+        "Odszukaj w sali, jak budowano otwór chultúnu"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9ec865ea742d725e",
+      "texto": {
+        "Sala": "Muzeum Stanowiska Uxmal, obok wejścia",
+        "Tematy": "gromadzenie deszczówki i rzeźba Puuc",
+        "Sugerowany czas": "piętnaście minut",
+        "Zasada": "bez flesza i bez jedzenia"
+      }
+    },
+    "faq_mito": {
+      "hash": "e75906471c765c45",
+      "texto": {
+        "pregunta": "Czy za wejście do muzeum płaci się osobno?",
+        "respuesta": "Źródła nie są zgodne. Najczęściej wejście jest wliczone w bilet na strefę archeologiczną, ale potwierdź to w kasie."
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "tul_15_cueva_sellada",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "674f94d523988864",
+      "texto": "La grotte scellée"
+    },
+    "frase_gancho": {
+      "hash": "217072c9ea1282d2",
+      "texto": "En deux mille vingt-trois, l’ouverture d’un sentier a mis au jour une tombe vieille de cinq siècles."
+    },
+    "puente_narrativo": {
+      "hash": "fb70c95a52ea69c9",
+      "texto": "Entrez maintenant du regard dans la Maison du Halach Uinic. Son intérieur gardait un autre secret sous le sol."
+    },
+    "guion_corto": {
+      "hash": "182e1830c1dae4af",
+      "texto": "Tout près d’ici, entre la Maison des Colonnes et la Maison du Halach Uinic, a eu lieu l’une des découvertes les plus récentes de Tulum. En deux mille vingt-trois, une équipe de l’Institut national d’anthropologie et d’histoire (INAH) travaillait à l’aménagement d’un nouveau sentier. Elle a trouvé l’entrée d’une grotte fermée par une grande roche. En la retirant, les archéologues ont vu que la roche avait brisé le squelette d’une personne : une moitié du corps était restée dehors et l’autre dedans. À l’intérieur, il y avait au moins deux petites chambres, hautes de moins d’un demi-mètre, qui abritaient huit sépultures. On y trouvait aussi un mortier de pierre, des os d’animaux façonnés en aiguilles et un coquillage marin fixé au stuc sur la paroi. C’est une tombe datant d’entre mille deux cents et mille cinq cent cinquante."
+    },
+    "guion_largo": {
+      "hash": "6e49020383212a72",
+      "texto": "Ce lieu ne ressemble à rien de ce que vous avez vu jusqu’ici. Il n’y a ni temple ni palais. Mais sous le sol, tout près d’ici, se trouve une grotte qui est restée fermée pendant des siècles.\n\nL’histoire commence en deux mille vingt-trois. L’Institut national d’anthropologie et d’histoire travaillait à Tulum dans le cadre d’un programme d’amélioration des zones archéologiques. L’une des tâches consistait à ouvrir un nouveau sentier pour les visiteurs, entre les bâtiments vingt et un et vingt-cinq. C’est-à-dire entre la Maison des Colonnes et la Maison du Halach Uinic.\n\nEn dégageant le terrain, l’entrée d’une grotte est apparue, fermée par une grande roche. Lorsque l’équipe l’a retirée, elle a vu quelque chose d’inquiétant. La roche était tombée sur le corps d’une personne et avait brisé ses restes en deux. La partie inférieure du squelette était restée dehors. La partie supérieure, à l’intérieur de la grotte.\n\nÀ l’intérieur, les archéologues ont trouvé au moins deux chambres. Aucune ne mesure plus de trois mètres sur deux, et leur hauteur est d’environ cinquante centimètres. Pour s’y déplacer, il faut ramper. Dans ces espaces se trouvaient huit sépultures, presque toutes de personnes adultes.\n\nÀ côté de trois d’entre elles, il y avait un mortier de pierre, d’un type de céramique que les archéologues appellent Papacal Inciso. Des os d’animaux sont aussi apparus, certains portant des traces de découpe et d’autres façonnés comme des outils : poinçons, aiguilles et manches d’éventail.\n\nEt il y a un détail très délicat. En haut du mur d’en face, quelqu’un a fixé un coquillage marin à la roche avec du stuc. Il faisait partie de la décoration du lieu. Dans une cité qui vivait de la mer, placer un coquillage dans la tombe des siens ne semble pas fortuit.\n\nLes sépultures datent du Postclassique récent, entre les années mille deux cents et mille cinq cent cinquante. C’est-à-dire de l’époque où la cité que vous voyez autour de vous était vivante. Ceux qui reposent là ont marché dans cette même rue.\n\nPourquoi dans une grotte ? Pour les Mayas, les grottes étaient des entrées vers le monde souterrain, le lieu des ancêtres et des dieux de l’eau et de la mort. Enterrer les morts dans une grotte, c’était les placer près de ce monde. Et la sceller avec une roche, c’était fermer la porte.\n\nL’équipe qui a fait la découverte était dirigée par l’archéologue José Antonio Reyes Solís. Allan Ortega Muñoz, Jerónimo Avilés, Cristian Sánchez, Carolina Segura Carrillo et Patricia Meehan Hermanson ont travaillé avec lui.\n\nCette découverte rappelle quelque chose d’important. Sous le sol de la péninsule se trouvent des milliers de grottes, grandes et petites. Beaucoup ont été utilisées par les Mayas comme tombes, sanctuaires ou dépôts. Et beaucoup restent inexplorées.\n\nLa grotte ne se visite pas. Les restes et les objets sont en cours d’étude, et l’espace est beaucoup trop petit et fragile pour accueillir du monde.\n\nPensez-y la prochaine fois que vous emprunterez un sentier de ce site. Tulum semble bien connu, photographié mille fois. Et pourtant, en deux mille vingt-trois, il gardait encore une tombe intacte à quelques pas de sa rue principale."
+    },
+    "retos_observacion": {
+      "hash": "b4ec828a9d09837f",
+      "texto": [
+        "Cherchez sur le terrain entre les deux bâtiments un affaissement ou une grande roche",
+        "Pensez au nombre de grottes qui peuvent encore se cacher sous vos pieds"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e7b2440c8dbbda39",
+      "texto": {
+        "Découverte": "décembre deux mille vingt-trois, pendant le Programme d’amélioration des zones archéologiques",
+        "Chambres": "au moins deux, de pas plus de trois mètres sur deux et d’environ cinquante centimètres de hauteur",
+        "Sépultures": "huit, presque toutes d’adultes",
+        "Époque": "Postclassique récent, de mille deux cents à mille cinq cent cinquante"
+      }
+    },
+    "faq_mito": {
+      "hash": "80d01f2b9dc80e23",
+      "texto": {
+        "pregunta": "Peut-on entrer dans la grotte ?",
+        "respuesta": "Non. Elle est à l’étude et elle est beaucoup trop petite et fragile pour accueillir des visiteurs."
+      }
+    }
+  }
+}

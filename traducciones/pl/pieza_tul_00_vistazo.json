@@ -1,0 +1,52 @@
+{
+  "id": "tul_00_vistazo",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "9daf61c7d37d0a81",
+      "texto": "Tulum w pigułce"
+    },
+    "frase_gancho": {
+      "hash": "ccaab654b2590657",
+      "texto": "Małe miasto i ogromne morze: oto, co zobaczysz i w jakiej kolejności."
+    },
+    "puente_narrativo": {
+      "hash": "4a6a9b491a965c3b",
+      "texto": "Zanim przejdziesz przez mur, warto wiedzieć, jak nazywało się to miasto, gdy jeszcze tętniło życiem."
+    },
+    "guion_corto": {
+      "hash": "ea9b339e3d944c70",
+      "texto": "Witaj w Tulum. Zanim zaczniemy, zostawiam ci w głowie mapę. Miasto jest małe, a mur zamyka je z trzech stron. Czwartą stroną jest Morze Karaibskie. Wejdziesz od zachodu, pójdziesz w stronę północnego wybrzeża i dalej wzdłuż krawędzi klifu aż do Zamku, najwyższej budowli. Potem wrócisz ulicą pałaców i wyjdziesz od południa. Prawie nie ma tu cienia, więc napij się wody, zanim ruszysz. Na żaden budynek nie wolno się wspinać, a wszystko jest ogrodzone. Nie szkodzi: ze ścieżki widać wszystko. Jeśli masz godzinę, idź trasą „Najważniejsze w Zamá”. Jeśli masz dwie, przejdź całą trasę. Kiedy zechcesz, włącz kolejny przystanek."
+    },
+    "guion_largo": {
+      "hash": "a10205a0eb189dee",
+      "texto": "Witaj w Tulum. Zanim zrobisz pierwszy krok, zostawiam ci w głowie mapę, bo tutaj kolejność ma znaczenie.\n\nTo, co zobaczysz, to serce miasta Majów. Kamienny mur zamyka je od północy, od południa i od zachodu. Czwarta strona nie potrzebowała muru: to klif o wysokości około dwunastu metrów, który opada do Morza Karaibskiego. Cały teren obejdziesz w nieco ponad półtora kilometra.\n\nWejdziesz od strony dżungli. Najpierw przejdziesz przez mur wąskim przejściem. Potem ruszysz w stronę północnego wybrzeża, gdzie dom wznosi się nad cenotą, a mała świątynia spogląda na morze ze skały. Zobaczysz tam także zatoczkę, plażę, na którą przybijały czółna.\n\nPotem pójdziesz krawędzią klifu na południe. Tam stoi Zamek, najwyższa budowla Tulum i niemal całego tego wybrzeża. Obok niego jest świątynia z celowo pochylonymi ścianami. Nad jej drzwiami postać spada z nieba głową w dół. Zobaczysz ją powtórzoną w kilku budowlach. Naucz się jej szukać.\n\nPóźniej skręcisz na zachód, ulicą pałaców. Tam znajdziesz Świątynię Fresków, z malowidłami sprzed około siedmiuset lat. Miniesz też miejsce, w którym w dwa tysiące dwudziestym trzecim roku nowa ścieżka odsłoniła jaskinię z pochówkami. A wyjdziesz południowo-zachodnim narożnikiem, gdzie opowiem ci historię kobiety, która rządziła Tulum w dziewiętnastym wieku.\n\nKilka prostych zasad. Na żaden budynek nie wolno się wspinać, a prawie wszystko jest ogrodzone. Nie martw się: ze ścieżki widać wszystko, a ja podpowiem ci, gdzie patrzeć. Wewnątrz muru prawie nie ma cienia. Napij się wody już teraz, włóż kapelusz i szukaj drzew, kiedy tylko będzie okazja.\n\nZobaczysz mnóstwo legwanów wygrzewających się na kamieniach. Są częścią krajobrazu. Nie karm ich i zostaw je w spokoju.\n\nA co do czasu. Jeśli masz godzinę, idź trasą „Najważniejsze w Zamá”. Jeśli masz dwie, przejdź całą trasę. A jeśli na koniec zostanie ci sił, kilka minut stąd jest Muzeum Wschodniego Wybrzeża z bezpłatnym wstępem. W poniedziałki jest zamknięte.\n\nZwracaj też uwagę na drobne szczegóły. Na fasadzie Świątyni Fresków są ślady dłoni pomalowanych na czerwono. W kilku budowlach zachowały się plamy błękitu. To wskazówki z miasta, które było kolorowe. A przed Zamkiem opowiem ci, jakie zachody słońca on wyznacza, zmierzone przez astronomów za pomocą przyrządów.\n\nOstatnia rada. To miejsce ogląda się szybko, ale rozumie powoli. Wiele budowli wygląda na małe i proste. Były pokryte kolorowo malowanym stiukiem i pełne postaci. Kiedy coś wyda ci się tylko szarą ruiną, wyobraź to sobie pomalowane. Takie miasto właśnie zwiedzasz.\n\nKiedy zechcesz, włącz kolejny przystanek. Zaczynamy od jego nazwy, która nie zawsze brzmiała Tulum."
+    },
+    "retos_observacion": {
+      "hash": "2281fd5d9321e6f4",
+      "texto": [
+        "Sprawdź, ile postaci głową w dół znajdziesz podczas zwiedzania",
+        "Zwróć uwagę, w których budowlach zachowały się resztki czerwonej lub niebieskiej farby"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2af8b43f3db74865",
+      "texto": {
+        "Teren": "z trzech stron otoczony murem, od wschodu morze",
+        "Klif": "około dwunastu metrów",
+        "Epoka widocznych budowli": "od roku tysiąc dwieście pięćdziesiątego do roku tysiąc pięćset pięćdziesiątego po Chrystusie"
+      }
+    },
+    "faq_mito": {
+      "hash": "8abc8a3e3e122222",
+      "texto": {
+        "pregunta": "Czy można wejść na Zamek?",
+        "respuesta": "Nie. Cały teren jest ogrodzony, aby chronić budowle i ich malowidła."
+      }
+    }
+  }
+}

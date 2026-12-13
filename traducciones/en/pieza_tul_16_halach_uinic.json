@@ -1,0 +1,54 @@
+{
+  "id": "tul_16_halach_uinic",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d1226434276c3264",
+      "texto": "The House of the Halach Uinic"
+    },
+    "frase_gancho": {
+      "hash": "ff74da76a554a383",
+      "texto": "Inside this palace there was a well that never held water."
+    },
+    "puente_narrativo": {
+      "hash": "2d87db0a0aa40894",
+      "texto": "Continue down the street to the south. The next building has two floors and the most famous paintings in Tulum."
+    },
+    "guion_corto": {
+      "hash": "1de700cc469994b7",
+      "texto": "Halach uinic means true man in Yucatec Maya. It was the title of the supreme ruler of a province at the time the Spaniards arrived. Archaeologists gave this building that name, although we do not know whether a halach uinic ever lived here. It has two bays at the center and one at the side, and on its facade there is a niche with another figure of the Descending God. In two thousand twenty-four, archaeologists found a chultún under its floor, a storage chamber dug into the rock. It is the only one found inside a building in Tulum. It was not used to store water, but food. Later it had a ritual use: at the bottom there were remains that could belong to three small children, along with deer antlers, shark teeth, and shell pendants."
+    },
+    "guion_largo": {
+      "hash": "0b1e90fc2b460346",
+      "texto": "The name of this building sounds solemn: the House of the Halach Uinic (Halach Uinic). In Yucatec Maya, halach uinic means true man. It was the title of the supreme ruler of a province when the Spaniards arrived.\n\nSomething should be made clear. Researchers gave this name to the building. We do not know whether a halach uinic lived here, or what the people of Zamá called this building. But the name shows what those who studied it thought: that it was a building of high rank.\n\nLook at its shape. It has two bays at the center, that is, two long rooms one behind the other, and one more at the side. There is a small shrine. And on the facade the niche with the Descending God appears again, as at the Castle and at the temple to the north.\n\nIn two thousand twenty-four, this building held a surprise. During work by the National Institute of Anthropology and History (INAH), a chultún appeared under its floor. A chultún is a storage chamber dug into the rock, shaped like a bottle. In other Maya cities they were used to store rainwater or food.\n\nThis one measures almost two and a half meters across and almost two and a half meters deep. Its mouth is small, barely fifty centimeters. It is the only chultún that has been found inside a building in Tulum. The other two known within the site are in the open air, and they are believed to have collected water.\n\nThis one, by contrast, never held water. The archaeologists think it was first used to store food and perhaps plants. Later it had another use: a ritual one. At the bottom they found remains that could belong to three infants, accompanied by deer antlers, shark teeth, and shell pendants.\n\nThose objects speak of the jungle and the sea at the same time. The deer, from the wild. The shark and the shell, from the Caribbean. Placed beside small children, at the bottom of a sealed chamber beneath a palace, they are an offering that we still do not fully understand.\n\nThe chultún could date from the first occupation of the site, before the year twelve hundred. Analysis of the sediments will tell. For now it cannot be visited: it is under the care of the Institute, which is working on a virtual tour.\n\nThere is one last curious detail. The archaeoastronomers who measured the buildings of Tulum noticed that almost all of them follow the line of the coast. This is the one that departs most from that rule. Its orientation has been linked to the movements of the Moon. It is not certain, but it is one more clue that this palace was no ordinary building.\n\nSomething similar has been seen in other Maya cities, where storage chambers and caves ended up as places of offering. What was first useful for daily life ended up being sacred.\n\nSo look at this building slowly. What seems like a simple stone house kept, beneath its floor, a pantry turned into a tomb."
+    },
+    "retos_observacion": {
+      "hash": "7e034a9ec6f2e2e4",
+      "texto": [
+        "Find the niche with the Descending God on the facade",
+        "Imagine where the mouth of the chultún would be under the floor",
+        "Compare the orientation of this building with that of its neighbors"
+      ]
+    },
+    "especificaciones": {
+      "hash": "85da73a983bbaa83",
+      "texto": {
+        "Building": "Structure twenty-five",
+        "Name": "“true man,” title of a Maya ruler",
+        "Chultún": "two point forty-eight meters in diameter and two point thirty-nine meters deep; mouth fifty-four by forty-six centimeters",
+        "Discovery": "April two thousand twenty-four"
+      }
+    },
+    "faq_mito": {
+      "hash": "0a475491c301b431",
+      "texto": {
+        "pregunta": "Did the ruler of Tulum live here?",
+        "respuesta": "Archaeologists chose the name; no one knows who lived here."
+      }
+    }
+  }
+}

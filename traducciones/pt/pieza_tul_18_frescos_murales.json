@@ -1,0 +1,54 @@
+{
+  "id": "tul_18_frescos_murales",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4a8470d08aeaad0a",
+      "texto": "Os murais: milho, mel e Xólotl"
+    },
+    "frase_gancho": {
+      "hash": "7958ff4455a962ec",
+      "texto": "Aqui aparece Xólotl, o deus cachorro que dá nome a este guia."
+    },
+    "puente_narrativo": {
+      "hash": "8244087fb6e7c8b7",
+      "texto": "Quando terminar, siga a trilha em direção ao canto sudoeste da muralha."
+    },
+    "guion_corto": {
+      "hash": "02e912b3dae081c7",
+      "texto": "Espie o interior do templo, a partir do cordão. Essas paredes escuras guardam pinturas de cerca de setecentos anos. Um estudo publicado em dois mil e vinte e um as data entre mil duzentos e cinquenta e mil trezentos e cinquenta. As cenas se organizam em faixas. Embaixo, a água do mundo subterrâneo, com um peixe e uma arraia. Em cima, deuses com oferendas de milho. O que mais aparece é Kawiil, um deus do poder e da abundância. Os autores propõem que seja uma festa de outono: quando se dobra a milpa, floresce o balché e se colhe o mel. E encontraram algo que ninguém havia visto aqui: Quetzalcóatl e Xólotl, o deus cachorro. Dele vem o nome deste guia. Se elas parecem escuras, não é só o tempo: é um verniz de há um século."
+    },
+    "guion_largo": {
+      "hash": "7ae248e05bdd2581",
+      "texto": "Chegue perto do cordão e olhe para o interior do templo, na parte baixa. Deixe os olhos se acostumarem com a sombra. Aos poucos você vai distinguir linhas pretas e manchas de azul sobre o estuque. São pinturas murais, entre as mais bem conservadas desta época no mundo maia.\n\nPrimeiro, por que elas parecem tão escuras. Não é só a passagem do tempo. No início do século vinte, uma expedição norte-americana da Instituição Carnegie envernizou estes murais para protegê-los. Fez isso em mil novecentos e dezesseis, em mil novecentos e dezoito e em mil novecentos e vinte e dois. Com os anos, esse verniz escureceu e cobriu as figuras. Em mil novecentos e trinta e oito, o arqueólogo Miguel Ángel Fernández o retirou e retocou algumas partes. Desde os anos oitenta, o Instituto Nacional de Antropologia e História (INAH) cuida delas com técnicas modernas.\n\nAgora, o que está pintado. As cenas se organizam em faixas, como os andares de um edifício. Na parte baixa, algumas bandas em forma de mandíbulas emolduram um mundo de água. Ali nadam um peixe e uma arraia, animais deste mesmo mar. É o mundo subterrâneo aquático, o lugar debaixo de tudo.\n\nEm cima aparecem os deuses. Para entendê-los, vou lhe contar sobre um estudo publicado em dois mil e vinte e um por Eduardo Pérez de Heredia, Péter Bíró e Sylviane Boucher. Eles examinaram com calma cada figura deste templo e do Templo do Deus Descendente.\n\nSegundo esse trabalho, as pinturas foram feitas entre mil duzentos e cinquenta e mil trezentos e cinquenta, quando Zamá vivia seu melhor momento. O deus que mais se repete é Kawiil, um deus do poder e da abundância. Ele aparece quatro vezes neste templo. Também estão presentes Chahk, o deus da chuva, e o deus do milho, que às vezes Kawiil segura como uma pequena figura.\n\nE aqui vem a parte de que mais gostamos. Os autores identificaram, pela primeira vez em Tulum, dois deuses que costumamos associar ao centro do México. Um é Quetzalcóatl, a Serpente Emplumada. O outro é seu gêmeo, Xólotl. É o deus com traços de cachorro que acompanha o sol e as almas em sua passagem pelo mundo subterrâneo. Do nome de Xólotl vem o nome deste guia. Se algum dia você se perguntou por que um cachorro acompanha você no percurso, aí está a resposta.\n\nAgora, o sentido de tudo junto. Os autores notaram oferendas de milho em diferentes formas, grandes panelas para líquidos e algumas flores e frutos que identificam com a árvore do balché. O balché floresce em setembro e outubro. É a mesma época em que os camponeses dobram o colmo do milho para que a espiga termine de secar. É também quando se oferecem aos deuses os primeiros frutos da colheita. E em outubro se colhe o mel de uma flor chamada tajonal, que serve para fermentar a bebida de balché.\n\nA proposta deles é que este muro mostra uma grande festa de outono. Uma apresentação pública das primícias aos deuses, com milho, mel e bebida sagrada.\n\nAntes de ir embora, olhe mais uma vez para o azul. É o famoso azul maia, uma cor que resistiu a séculos de umidade e de sol à beira-mar. Imagine estas paredes recém-pintadas, com esse azul brilhante, e a gente de Zamá entrando aqui com suas espigas e seu mel."
+    },
+    "retos_observacion": {
+      "hash": "efececa8caa483df",
+      "texto": [
+        "Procure alguma mancha de azul no interior",
+        "Tente distinguir linhas que formem uma figura com o braço estendido",
+        "Procure na fachada as marcas de mãos vermelhas"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ca5ec21256baab1a",
+      "texto": {
+        "Edifício": "Estrutura dezesseis, Templo dos Afrescos",
+        "Data proposta dos murais": "mil duzentos e cinquenta a mil trezentos e cinquenta depois de Cristo",
+        "Estilo": "códice",
+        "Divindades identificadas em dois mil e vinte e um": "Kawiil, Chahk, deus do milho, Quetzalcóatl, Xólotl, Ehécatl"
+      }
+    },
+    "faq_mito": {
+      "hash": "153e79f0dd3806e5",
+      "texto": {
+        "pregunta": "Mito: os murais são escuros porque foram pintados assim.",
+        "respuesta": "Realidade: foram envernizados pela Instituição Carnegie entre mil novecentos e dezesseis e mil novecentos e vinte e dois, e o verniz escureceu com o tempo."
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "uxm_05_adivino_poniente",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "adc35ef6cd9e49f8",
+      "texto": "L’Indovino: la bocca del mostro e la Regina di Uxmal"
+    },
+    "frase_gancho": {
+      "hash": "1192b928dcbc06ad",
+      "texto": "Entrare dalla bocca di un mostro di pietra: il tempio venuto dal sud."
+    },
+    "puente_narrativo": {
+      "hash": "7a9d4c2bddc4a32a",
+      "texto": "Ora prosegui verso nord, lungo la base della piramide. A pochi passi c’è un piccolo cortile circondato da stanze: il Quadrilatero degli Uccelli."
+    },
+    "guion_corto": {
+      "hash": "8de37f309d255707",
+      "texto": "Sei davanti al lato occidentale della Piramide dell’Indovino. Sembra un altro edificio, vero? In alto, in cima alla scalinata, c’è una facciata coperta di rilievi. Tutta insieme forma il volto di un essere sacro, e la porta è la sua bocca aperta. È lo stile Chenes, che arriva dalle terre di Campeche, a sud. Entrare da quella porta significava entrare all’interno della montagna sacra. Ora abbassa lo sguardo fin quasi al livello del suolo. Lì c’è il tempio più antico che si vede della piramide. Dalla sua facciata proviene una celebre scultura: un volto umano che esce dalle fauci di un serpente. La chiamano la Regina di Uxmal, anche se probabilmente rappresenta un giovane uomo. Oggi si trova nella Sala Maya del Museo Nazionale di Antropologia, a Città del Messico."
+    },
+    "guion_largo": {
+      "hash": "75d6d4ba64f6725d",
+      "texto": "Sei davanti al lato occidentale della Piramide dell’Indovino. Cerca un punto da cui vedere bene la parte alta della scalinata.\n\nSe arrivi dall’altro lato, il cambiamento è enorme. Il lato orientale è sobrio. Questo, invece, sale verso un tempio coperto di rilievi dall’alto in basso.\n\nGuarda la facciata di quel tempio. Non è un muro con decorazioni. Tutta quanta è un volto. In alto, gli occhi. Ai lati, le guance e le orecchie. E al centro, la porta, che è la bocca aperta della creatura, con le zanne tutto intorno. Per un maya, una piramide era una montagna sacra e un tempio sulla sua cima era una grotta. Entrare da quella porta significava entrare nel ventre della terra.\n\nQuesto modo di costruire non è tipico di Uxmal. Viene dal sud, da una regione di Campeche chiamata Chenes, dove le facciate a forma di mostro sono la norma. Qui lo adottarono per uno dei templi più importanti della città. È una prova del fatto che Uxmal guardava e copiava ciò che si faceva in altre regioni.\n\nAi lati della scalinata, fai attenzione ai volti di Chaac sovrapposti. Salgono accompagnando chi sale, come guardiani.\n\nOra ricorda il trucco che ti ho raccontato dall’altro lato. Quando i costruttori innalzavano un tempio nuovo sopra uno vecchio, a volte non lo coprivano del tutto. Per questo qui puoi vedere, in un’unica facciata, parti di epoche diverse.\n\nAbbassa lo sguardo fin quasi al livello del suolo. Lì, alla base, c’è un altro tempio, più antico. Gli archeologi lo chiamano Tempio Uno. È tra le prime fasi visibili della piramide.\n\nSopra la porta centrale di quel tempio c’era una scultura oggi famosa in tutto il mondo. È un volto umano che si affaccia dalle fauci spalancate di un serpente. Ha il viso segnato da scarificazioni, cicatrici decorative che i Maya si facevano di proposito.\n\nA quest’opera hanno dato il nome di Regina di Uxmal. Il nome è moderno, e probabilmente sbagliato. Lo stesso Museo Nazionale di Antropologia spiega che rappresenta un giovane uomo, un iniziato, che esce dalla bocca di una divinità serpente. Uscire da quella bocca significava rinascere, passare da uno stato all’altro.\n\nSe viaggi a Città del Messico, puoi vederla. Si trova nella Sala Maya del Museo Nazionale di Antropologia. E se hai la guida di quel museo su Xolotli, anche lì ti raccontiamo la sua storia. A Mérida, nel Museo Regionale del Palazzo Cantón, c’è un’altra opera simile, meno dettagliata.\n\nGuarda ancora una volta la bocca della facciata in alto e la bocca del serpente in basso. Sono la stessa idea ripetuta in due dimensioni. Entrare da una bocca sacra e uscirne trasformato.\n\nPrima di andare, voltati verso ovest, alle tue spalle. Da quella parte tramonta il sole. Alcuni studi propongono che questo lato guardi verso il tramonto del solstizio d’estate. Se vieni a giugno nel pomeriggio, la luce cade di fronte sulla scalinata.\n\nOra cammina verso nord, lungo la base della piramide. A pochi passi c’è un piccolo cortile circondato da stanze. È il Quadrilatero degli Uccelli."
+    },
+    "retos_observacion": {
+      "hash": "3a759c566e509b27",
+      "texto": [
+        "Trova gli occhi e la bocca del grande volto di pietra",
+        "Segui con lo sguardo la fila di volti di Chaac accanto alla scalinata",
+        "Cerca in basso il tempio più antico, quasi al livello del suolo"
+      ]
+    },
+    "especificaciones": {
+      "hash": "67222a001561441d",
+      "texto": {
+        "Lato": "ovest",
+        "Tempio superiore": "facciata a forma di bocca di mostro, stile Chenes",
+        "Tempio inferiore": "Tempio Uno, da cui proviene la Regina di Uxmal",
+        "Regina di Uxmal": "Classico recente, da seicento a novecento dopo Cristo, oggi nel Museo Nazionale di Antropologia"
+      }
+    },
+    "faq_mito": {
+      "hash": "3dd99a6711cfc94f",
+      "texto": {
+        "pregunta": "La Regina di Uxmal è davvero una regina?",
+        "respuesta": "Il nome è moderno. Il Museo Nazionale di Antropologia la descrive come un giovane uomo iniziato che esce da una divinità serpente."
+      }
+    }
+  }
+}

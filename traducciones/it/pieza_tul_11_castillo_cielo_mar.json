@@ -1,0 +1,54 @@
+{
+  "id": "tul_11_castillo_cielo_mar",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1b72197215a18a5a",
+      "texto": "El Castillo: il sole e le navi"
+    },
+    "frase_gancho": {
+      "hash": "4fc31926fa1cad26",
+      "texto": "Due tramonti all’anno, El Castillo punta dritto verso il sole."
+    },
+    "puente_narrativo": {
+      "hash": "626ada9f9477dd6a",
+      "texto": "Ora cammina verso la parte occidentale del recinto, fino a un piccolo tempio dove è stata trovata la data più antica di Tulum."
+    },
+    "guion_corto": {
+      "hash": "ca556df5cd6f12cb",
+      "texto": "El Castillo non è orientato a caso. Gli astronomi Ivan Šprajc e Pedro Francisco Sánchez Nava ne hanno misurato l’asse con degli strumenti. Hanno scoperto che l’ingresso del tempio superiore punta verso il luogo in cui il sole tramonta il venti maggio e il ventiquattro luglio. Tra queste due date passano sessantacinque giorni, e dall’altra parte dell’anno, trecento. Sono numeri che si accordano con il calendario maya. La cosa più curiosa è che El Castillo di Chichén Itzá, costruito secoli prima, segna le stesse date. Dal mare, l’edificio serviva da segnale. Nel millecinquecentodiciotto, un cappellano spagnolo navigava davanti a questa costa. Scrisse di aver visto un paese grande quanto Siviglia, con una torre molto grande."
+    },
+    "guion_largo": {
+      "hash": "7d3102f43019a2f5",
+      "texto": "Guarda l’ingresso del tempio superiore di El Castillo. Ha due colonne esterne e, dietro, gli stipiti della porta interna. Insieme formano una specie di mirino, come quello di un fucile. Quel mirino punta verso occidente, verso la selva.\n\nQualche anno fa, l’archeoastronomo Ivan Šprajc e l’archeologo Pedro Francisco Sánchez Nava hanno misurato con precisione quell’asse. Il loro risultato è chiaro. Seguendo quella linea, il sole tramonta esattamente in due date dell’anno: il venti maggio e il ventiquattro luglio. Davanti al tempio, sullo stesso asse, c’è persino una piccola stele.\n\nPerché proprio queste date? Perché dividono l’anno in un modo speciale. Dal venti maggio al ventiquattro luglio passano sessantacinque giorni. Dal ventiquattro luglio al venti maggio dell’anno seguente passano trecento giorni. Sessantacinque è cinque volte tredici. Trecento è quindici volte venti. Tredici e venti sono i numeri di base del calendario rituale maya.\n\nIn altre parole, l’edificio funzionava come un orologio dell’orizzonte. Bastava osservare dove tramontava il sole per sapere in quale momento del ciclo si trovasse la comunità. Šprajc e altri ricercatori propongono che questo tipo di date servisse a organizzare i lavori dei campi, come la semina e le cerimonie della pioggia.\n\nEcco la parte più interessante. El Castillo di Chichén Itzá, costruito secoli prima, segna i tramonti del sole nelle stesse date. Due città diverse, separate da più di cento chilometri e da vari secoli, usarono lo stesso calendario nel loro edificio principale. Se hai visitato Chichén Itzá con Xolotli, conosci già il suo gemello.\n\nOra gira verso il mare. Dalla costa, El Castillo era la costruzione più visibile. Si racconta spesso che funzionasse come faro e che di notte accendessero un fuoco nelle sue finestre per guidare le canoe. È possibile che qualche volta lo si sia fatto, ma non ci sono prove archeologiche. Ciò che è certo è che di giorno era un segnale inconfondibile sopra la scogliera, di fronte all’apertura della barriera corallina.\n\nE fu visto. Nel maggio del millecinquecentodiciotto, la spedizione di Juan de Grijalva navigava lungo questa costa. Il suo cappellano, Juan Díaz, scrisse di aver visto un paese così grande che Siviglia non sarebbe sembrata più grande né migliore. In esso si vedeva una torre molto grande. L’Istituto Nazionale di Antropologia e Storia (INAH) afferma che potrebbe trattarsi di Tulum.\n\nQuello stesso anno e l’anno precedente, altre spedizioni spagnole avevano già toccato la penisola. In pochi decenni, le malattie e la conquista avrebbero cambiato per sempre questa costa. Ma quel giorno di maggio, Zamá era ancora viva.\n\nImmagina quella scena dalla nave. Un muro bianco sulla roccia, edifici dipinti a colori e una torre in alto. Per dei marinai andalusi, la cosa più simile che conoscessero era la loro stessa città. Non sapevano di stare guardando un calendario di pietra."
+    },
+    "retos_observacion": {
+      "hash": "2ead7d63467216df",
+      "texto": [
+        "Allinea con lo sguardo le colonne e la porta del tempio superiore",
+        "Cerca la piccola stele davanti all’asse del tempio",
+        "Individua dove tramonta il sole oggi"
+      ]
+    },
+    "especificaciones": {
+      "hash": "590fbc9965f19a41",
+      "texto": {
+        "Date segnate": "tramonti del sole del venti maggio e del ventiquattro luglio",
+        "Intervalli": "sessantacinque e trecento giorni",
+        "Stesse date": "El Castillo di Chichén Itzá",
+        "Testimonianza europea": "Juan Díaz, spedizione di Grijalva, maggio del millecinquecentodiciotto"
+      }
+    },
+    "faq_mito": {
+      "hash": "562a8f0b2686cf43",
+      "texto": {
+        "pregunta": "Mito: El Castillo era un faro con fuochi che si vedevano a chilometri di distanza.",
+        "respuesta": "Realtà: non ci sono prove archeologiche del fuoco; di giorno però era un punto di riferimento chiaro per i naviganti."
+      }
+    }
+  }
+}

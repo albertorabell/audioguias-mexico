@@ -1,0 +1,54 @@
+{
+  "id": "uxm_20_patio_hundido_estela_18",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "623049cd341a3fa1",
+      "texto": "Il Cortile Ribassato e la Stele 18"
+    },
+    "frase_gancho": {
+      "hash": "2e104cd5b0b3542c",
+      "texto": "Una pietra scolpita su entrambi i lati dormì sotto terra per più di mille anni, fino alla fine del duemilaventidue."
+    },
+    "puente_narrativo": {
+      "hash": "26ee66d23afdebc4",
+      "texto": "Ora sali verso la grande cresta a triangoli che hai accanto. È El Palomar."
+    },
+    "guion_corto": {
+      "hash": "3761ed04c5f95c9c",
+      "texto": "Ti trovi nel Cortile Ribassato del Gruppo El Palomar. È una piazza più bassa del terreno circostante, con stanze a oriente, a occidente e a sud, e un altare al centro. A nord, una rampa conduce a un cammino interno e a una costruzione circolare. Proprio lì, nell’ottobre del duemilaventidue, l’équipe di José Huchim ha trovato la Stele Diciotto. È scolpita su entrambi i lati. Sulla faccia nord compare Chak Chel, una dea legata alla terra, all’acqua e alla fertilità. Sulla faccia sud, un essere maschile che gli archeologi chiamano il Camminatore dell’Oltretomba, con tratti di giaguaro. Sotto è emersa un’offerta di vasi. Insieme parlano della solita questione di Uxmal: chiedere la pioggia per il raccolto."
+    },
+    "guion_largo": {
+      "hash": "a9565613a35944df",
+      "texto": "Ti trovi nel Cortile Ribassato del Gruppo El Palomar. Scendi al centro della piazza, se il sentiero lo permette, e guardati intorno.\n\nÈ uno spazio più basso del terreno, come un cortile scavato. Lo circondano stanze a oriente, a occidente e a sud. Al centro c’è un altare. L’INAH data le stanze di questo cortile tra gli anni ottocentoventi e mille, anche se il complesso ebbe fasi precedenti.\n\nOra guarda verso nord. Una rampa sale a un cammino interno, un piccolo sacbé. Accanto a quel cammino c’è una costruzione a pianta circolare. Osservala bene. Vicino a quella struttura è venuto alla luce uno dei ritrovamenti più importanti di Uxmal degli ultimi decenni.\n\nAccadde nell’ottobre del duemilaventidue. L’équipe dell’archeologo José Huchim stava lavorando qui quando trovò una stele, una pietra piatta e alta, scolpita. Fu chiamata Stele Diciotto.\n\nCiò che la rende speciale è che è scolpita su entrambi i lati. Questo non è comune a Uxmal. Le stele conosciute di questa città mostravano soprattutto governanti e le loro cerimonie. Questa mostra due divinità.\n\nSulla faccia nord compare una dea con grandi occhi. È Chak Chel, una divinità legata alla terra, all’acqua, alla fertilità e alla produzione di cibo. Sulla faccia sud c’è un essere maschile. José Huchim lo chiama il Camminatore dell’Oltretomba. Ha tratti di giaguaro.\n\nHuchim e l’epigrafista Alexander Voss hanno studiato la stele e hanno pubblicato un libro su di essa, intitolato «Pioggia e Terra». La loro lettura è che le due facce parlino di una stessa necessità: avere abbastanza acqua perché il raccolto riuscisse. Una dea della terra e un essere dell’oltretomba, insieme per chiedere la pioggia.\n\nMa non è tutto. Nel duemilaventitré l’équipe ha continuato a scavare sotto il luogo della stele. Un metro e mezzo più in basso ha trovato un’offerta di ceramica: un piatto a tre piedi e quattro vasi. Probabilmente fu deposta tra gli anni settecentocinquanta e novecento, durante un’invocazione a quelle stesse divinità.\n\nImmagina la scena. Qualcuno, più di mille anni fa, scava una buca accanto a questa costruzione circolare. Colloca con cura un piatto e quattro vasi, forse con cibi o bevande. Li copre. E sopra erige una pietra con due dèi che chiedono la pioggia. Poi tutto resta sepolto fino ai giorni nostri.\n\nE ora, una sorpresa per chi arriva da Mérida. Nel novembre del duemilaventisei è stata svelata una replica monumentale della Stele Diciotto. Si trova in fondo al Paseo de Montejo, il grande viale della città. L’hanno dedicata a Chak Chel, come omaggio alle donne e alla radice maya di Mérida. Se ci sei già passato, forse l’hai vista senza sapere da dove venisse. Ora sai che veniva da questo cortile.\n\nLa stele originale non è più qui, per proteggerla. Chiedi all’ingresso o al Museo del Puuc di Kabah dove è esposta oggi.\n\nPrima di andare, mettiti accanto alla costruzione circolare e guarda verso l’altare al centro. Immagina la cerimonia. Il cortile gremito, il fumo del copale, la stele appena dipinta con le sue due divinità, e tutti con lo sguardo rivolto al cielo.\n\nOra sali verso la grande cresta a triangoli che hai accanto. È El Palomar."
+    },
+    "retos_observacion": {
+      "hash": "4abe7ed8f07c7623",
+      "texto": [
+        "Trova l’altare al centro del cortile",
+        "Cerca a nord la rampa e la costruzione circolare",
+        "Conta su quali lati del cortile ci sono stanze"
+      ]
+    },
+    "especificaciones": {
+      "hash": "bd7b7c86b1fc8957",
+      "texto": {
+        "Cortile Ribassato": "stanze a oriente, a occidente e a sud, con altare centrale",
+        "Stanze": "da ottocentoventi a mille dopo Cristo",
+        "Stele Diciotto": "trovata nell’ottobre del duemilaventidue, scolpita su entrambi i lati",
+        "Facce": "Chak Chel a nord e il Camminatore dell’Oltretomba a sud"
+      }
+    },
+    "faq_mito": {
+      "hash": "f7432cc8f06e322d",
+      "texto": {
+        "pregunta": "La stele che vedo è quella originale?",
+        "respuesta": "No. L’originale è stata rimossa per proteggerla. Inoltre, dal novembre del duemilaventisei c’è una replica monumentale sul Paseo de Montejo, a Mérida."
+      }
+    }
+  }
+}

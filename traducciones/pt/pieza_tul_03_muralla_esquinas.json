@@ -1,0 +1,58 @@
+{
+  "id": "tul_03_muralla_esquinas",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "faq_mito": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "c902557f48b31fb0",
+      "texto": "A muralha e suas duas esquinas"
+    },
+    "frase_gancho": {
+      "hash": "57d6764127dd8f4a",
+      "texto": "Esta porta foi feita estreita de propósito: por aqui não passava qualquer um."
+    },
+    "puente_narrativo": {
+      "hash": "041185b704e4e890",
+      "texto": "Você já está dentro. Caminhe em direção à costa norte, onde uma casa guarda um segredo sob o chão."
+    },
+    "guion_corto": {
+      "hash": "7973666cf0d9b758",
+      "texto": "Veja a largura da passagem que está à sua frente. Cabe uma pessoa, talvez duas. Não é um descuido: é uma decisão. A muralha de Tulum fecha a cidade pelo norte, pelo sul e pelo oeste. O quarto lado é fechado pelo penhasco sobre o mar. Seu lado mais longo mede cerca de quatrocentos metros. Tem poucas passagens de entrada, todas estreitas. Nas esquinas do noroeste e do sudoeste há duas construções que o Instituto Nacional de Antropologia e História (INAH) descreve como pontos de vigilância. Para que servia tanto muro? Há duas respostas e provavelmente as duas são verdadeiras. Protegia em tempos de guerra, e além disso separava os governantes e sacerdotes da gente comum. Dentro estava o poder. Fora, a maioria."
+    },
+    "guion_largo": {
+      "hash": "794ca9a1b52c3939",
+      "texto": "Antes de cruzar, repare na espessura do muro e na estreiteza da passagem. Poucas cidades maias tinham muralhas. A de Tulum é tão importante que lhe deu o nome atual, que em maia quer dizer muralha ou cerco.\n\nO muro fecha a cidade por três lados: o norte, o sul e o oeste. O quarto lado não precisava. Ali está o penhasco, de cerca de doze metros, que cai direto no Caribe. Assim, o recinto ficou como uma caixa aberta só para o mar.\n\nO lado mais longo, o que corre paralelo à costa, mede cerca de quatrocentos metros segundo a miniguia do Instituto Nacional de Antropologia e História. A altura e a espessura variam de um trecho a outro. Em algumas partes o muro é tão largo que dava para caminhar em cima.\n\nOs acessos são poucos e estreitos. As fontes do próprio Instituto não coincidem quanto ao número exato: uma fala de cinco e outra de quatro. O importante é a ideia. Para entrar era preciso passar um de cada vez, por corredores que podiam ser vigiados com facilidade.\n\nAgora olhe para as esquinas. Na do noroeste e na do sudoeste há duas construções pequenas sobre o muro. O Instituto as descreve como pontos de vigilância. Dali se via a selva e se controlavam as entradas.\n\nPara que tanto muro? A primeira resposta é a guerra. Entre os séculos treze e quinze, o norte da península viveu conflitos entre senhorios. Em meados do século quinze caiu Mayapán, a grande capital do norte, e a região se fragmentou. Uma cidade portuária e rica tinha boas razões para se proteger.\n\nA segunda resposta tem a ver com as pessoas. Dentro do muro viviam os governantes, os sacerdotes e quem os servia. Ali estavam os templos e os palácios. A maioria da população vivia fora, em casas de madeira e palma. A muralha marcava uma fronteira social, talvez também sagrada. Cruzá-la era entrar no espaço do poder e dos deuses.\n\nHá outro detalhe que quase ninguém conhece. Esta não foi a única muralha. A miniguia menciona outra, concêntrica, que rodeava a zona das casas, e mais uma em direção ao sul. A cidade se protegia em camadas, como uma cebola de pedra.\n\nImagine um dia de mercado há seiscentos anos. Gente que chega com peixe seco, sal, mel ou mantas de algodão. Para diante desta passagem. Alguém pergunta quem é e o que veio fazer. Só então pode seguir.\n\nEsse controle explica também por que Tulum parece tão ordenada. Os edifícios importantes se alinham ao longo de ruas e praças, todos dentro de um espaço fechado e bem definido.\n\nQuando cruzar, olhe para o leste. Você vai ver o mar ao fundo, entre os edifícios. É a primeira vista que tinham os que entravam por aqui."
+    },
+    "retos_observacion": {
+      "hash": "96f934f1f49c0753",
+      "texto": [
+        "Calcule quantas pessoas cabem ao mesmo tempo na passagem",
+        "Procure nas esquinas as construções de vigilância",
+        "Repare de onde se consegue ver o mar pela primeira vez"
+      ]
+    },
+    "especificaciones": {
+      "hash": "a6d7a4916d75c883",
+      "texto": {
+        "Lados amuralhados": "norte, sul e oeste",
+        "Lado mais longo": "cerca de trezentos e oitenta metros, segundo a miniguia do INAH",
+        "Pontos de vigilância": "esquinas do noroeste e do sudoeste",
+        "Outras muralhas": "uma concêntrica ao redor das casas e outra ao sul"
+      }
+    },
+    "faq_mito": {
+      "hash": "46d34d6ef35f1b7c",
+      "texto": {
+        "pregunta": "Todas as cidades maias tinham muralhas?",
+        "respuesta": "Não. Algumas, como Tulum, Mayapán ou Ek Balam, tinham, mas a maioria não."
+      }
+    }
+  }
+}

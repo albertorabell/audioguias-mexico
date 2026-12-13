@@ -1,0 +1,54 @@
+{
+  "id": "uxm_18_gran_piramide",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c63e02dc512f1eb6",
+      "texto": "La Grande Pyramide et le Temple des Aras"
+    },
+    "frase_gancho": {
+      "hash": "dc23c832e8e8a8dd",
+      "texto": "La plus grande pyramide d’Uxmal par son volume garde à son sommet un temple d’aras."
+    },
+    "puente_narrativo": {
+      "hash": "1740a14ece69d204",
+      "texto": "Depuis la base de la pyramide, cherchez le sentier vers l’ouest, en direction des murs à triangles du Pigeonnier."
+    },
+    "guion_corto": {
+      "hash": "e489e21726e6f469",
+      "texto": "Vous êtes au pied de la Grande Pyramide, au sud-ouest de la plate-forme du palais. Elle compte neuf niveaux étagés et un escalier du côté nord. Elle est plus ancienne qu’elle n’en a l’air : l’INAH la date du septième siècle, et elle renferme probablement à l’intérieur des constructions plus anciennes encore. Sa forme rappelle la tradition du Petén, au Guatemala, d’où vinrent les premières idées monumentales d’Uxmal. Tout en haut se dresse un temple appelé le Temple des Aras, d’après les oiseaux sculptés sur sa façade. Les aras étaient associés au soleil. Si l’on peut y monter aujourd’hui, la vue sur la ville depuis le sommet est la plus belle du parcours. Sinon, le guide fonctionne tout aussi bien d’ici. Regardez l’escalier et comptez les niveaux de la pyramide."
+    },
+    "guion_largo": {
+      "hash": "5ca04a14e853c504",
+      "texto": "Vous êtes au pied de la Grande Pyramide, au sud-ouest de la plate-forme du palais. Placez-vous face à son escalier, du côté nord.\n\nC’est une pyramide à base carrée, avec neuf niveaux étagés, l’un au-dessus de l’autre. Elle n’est pas aussi haute que le Devin, mais elle est beaucoup plus grande en volume. C’est pourquoi on l’appelle la Grande Pyramide.\n\nD’abord, une surprise sur son âge. Bien qu’elle se trouve à côté du palais, elle n’est pas de la même époque. L’INAH la date du septième siècle, environ deux cents ans avant le Seigneur Chaak. Et il est probable qu’elle renferme à l’intérieur des constructions encore plus anciennes.\n\nObservez sa forme. Des niveaux massifs, un large escalier, aucune fine mosaïque sur les murs. L’INAH explique que la Grande Pyramide et le Groupe Nord portent l’empreinte du Petén. C’est la région de la forêt du Guatemala où fleurirent les grandes cités mayas de la période Classique. Les premières idées d’architecture monumentale d’Uxmal sont venues de là-bas. Ensuite, la ville a développé son propre style, le Puuc.\n\nMaintenant, levez les yeux jusqu’au sommet. Il y a là un temple. On l’appelle le Temple des Aras, d’après les oiseaux qui furent sculptés sur sa façade. Cherchez, si vous parvenez à les voir, des reliefs aux becs recourbés.\n\nLes aras rouges, avec leurs plumes de feu, étaient associés au soleil. Ce sont des oiseaux qui volent haut et crient fort. Pour un peuple qui regardait le ciel en permanence, ils étaient une image naturelle de la lumière.\n\nIl y a encore un détail. Du côté ouest de la pyramide, il y avait un décor datant de l’an huit cent cinquante, à peu près. Il fut ensuite recouvert par une nouvelle étape de construction. C’est un autre exemple de quelque chose que vous connaissez déjà : à Uxmal, les édifices grandissaient par-dessus eux-mêmes.\n\nÀ propos de la montée. Ces dernières années, il a été permis de monter sur cette pyramide, contrairement au Devin. Mais les règles peuvent changer. Si elle est ouverte aujourd’hui et que vous vous sentez en forme, montez lentement, de côté, en faisant attention aux marches. Depuis le sommet, on voit toute la ville : le Devin au nord, les Nonnes, le palais et la forêt jusqu’à l’horizon. C’est la plus belle vue du parcours.\n\nSi elle est fermée, ou s’il fait très chaud, ne vous inquiétez pas. D’ici, on comprend tout aussi bien.\n\nDepuis la base, un exercice. Regardez vers le palais, puis vers cette pyramide. L’un est fin, horizontal, couvert de mosaïques. L’autre est massive et verticale. Ce sont deux moments de la même ville, séparés par deux siècles. Si vous vous souvenez de la marche du début, vous pouvez déjà reconnaître la différence.\n\nMaintenant, pensez à ceux qui sont montés ici avant vous. Des prêtres avec des offrandes, à des jours marqués du calendrier. Là-haut, dans le Temple des Aras, ils allumaient du copal et regardaient le soleil se lever.\n\nDepuis la base de la pyramide, cherchez le sentier vers l’ouest, en direction des murs à triangles du Pigeonnier."
+    },
+    "retos_observacion": {
+      "hash": "5cf8a7bc17250158",
+      "texto": [
+        "Comptez les neuf niveaux de la pyramide",
+        "Cherchez des reliefs d’oiseaux dans le temple du sommet",
+        "Comparez sa forme à celle du Palais du Gouverneur"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6d364ac3c0c4439d",
+      "texto": {
+        "Forme": "pyramide à base carrée de neuf niveaux étagés",
+        "Escalier": "côté nord",
+        "Date": "septième siècle après Jésus-Christ, avec des étapes antérieures probables",
+        "Temple supérieur": "des Aras"
+      }
+    },
+    "faq_mito": {
+      "hash": "9c624101e82ec598",
+      "texto": {
+        "pregunta": "Peut-on monter sur la Grande Pyramide ?",
+        "respuesta": "Ces dernières années, c’est permis, mais les règles changent sans préavis. Renseignez-vous à l’entrée le jour même."
+      }
+    }
+  }
+}

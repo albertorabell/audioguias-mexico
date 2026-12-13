@@ -1,0 +1,53 @@
+{
+  "id": "chc_13_templo_2",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "8900700cd53213ca",
+      "texto": "Il Tempio due: il luogo più riservato"
+    },
+    "frase_gancho": {
+      "hash": "f7c47d39c2ffa2cc",
+      "texto": "Al di là del passaggio sorvegliato, un tempio fatto per poche persone."
+    },
+    "puente_narrativo": {
+      "hash": "d7277de2f80b6afc",
+      "texto": "Segui il sentiero. La parte più grande di questa città non si trova su questa piattaforma."
+    },
+    "guion_corto": {
+      "hash": "ace36d8a2ed8bd71",
+      "texto": "Sei davanti al Tempio due, il secondo grande edificio della piattaforma. Per arrivare fin qui bisognava passare tra due piccoli edifici che sorvegliavano la scalinata. È una costruzione sobria: gradini, muri bassi, un piccolo tempio in cima e un altare. Ma il luogo in cui si trova dice tutto. Era lo spazio più riservato della città. Osserva con calma la sua scalinata e i suoi muri bassi. È un luogo di pochi passi, fatto per poche persone. Nei templi principali sono stati recuperati moltissimi incensieri, e con essi si bruciava l’incenso, il cui fumo saliva verso il cielo. Più salivi a Chacchoben, meno gente c’era con te. E quassù, il silenzio doveva essere totale."
+    },
+    "guion_largo": {
+      "hash": "e83ce24937efcfc0",
+      "texto": "Al di là del passaggio sorvegliato c’è un tempio fatto per poche persone. Sei davanti al Tempio due.\n\nÈ il secondo grande edificio della piattaforma, accanto al Tempio uno. Secondo la descrizione dell’Istituto Nazionale di Antropologia e Storia (INAH), è una costruzione rettangolare, a tre sezioni a gradoni, con una scalinata affiancata da muri bassi. Nella parte superiore si trovano un piccolo tempio a pianta rettangolare e un altare basso.\n\nUn tempio piccolo, un altare basso, una scala affiancata da muri. Tutto è sobrio. Ma il luogo in cui si trova dice tutto. Per arrivare qui bisognava passare tra i due edifici che sorvegliavano la scalinata. Questo è lo spazio sacro che proteggevano.\n\nIn un tempio come questo, la gente faceva offerte. I Maya offrivano incenso, cibo, oggetti e preghiere. Di tutto ciò, ciò che si conserva meglio sono i recipienti in cui si bruciava l’incenso. Gli archeologi hanno recuperato una gran quantità di incensieri nella parte alta del Grande Basamento e nei templi principali. Molti risalgono all’ultimo periodo di utilizzo della città.\n\nNell’incensiere ardeva il copal, una resina aromatica. Il fumo saliva verso il cielo, e per i Maya quel fumo era un modo di comunicare con il sacro. Alcuni incensieri hanno la forma di volti. Si crede che rappresentino le divinità che venivano invocate.\n\nGuarda come è organizzato lo spazio. In basso, la grande piazza, per tutti. Più in alto, il passaggio sorvegliato. E alla fine, questo tempio, il luogo più riservato della città. Più salivi, meno gente c’era con te. Ogni passo della scalinata era un grado di vicinanza al sacro.\n\nImmagina il percorso completo. Prima attraversi la grande piazza, aperta a tutti. Poi sali la scalinata. Dopo passi tra i due piccoli edifici, dove qualcuno poteva fermarti il passo. Infine arrivi qui.\n\nOgni tratto richiede di più: più fatica, più permesso, più silenzio. È un modo di pensare lo spazio che si vede in molte città maya. L’architettura non si limitava a contenere un altare. Organizzava il cammino verso di esso. Quando percorri quell’ordine con il tuo stesso corpo, comprendi qualcosa che nessuna spiegazione dà del tutto: arrivare era parte del rito.\n\nTra gli anni milleduecento e millequattrocentocinquanta, quando Chacchoben tornò a essere un luogo di pellegrinaggio, questo doveva essere il punto più venerato. Il silenzio, il fumo, l’altezza, l’ombra dei templi. Quando sarai qui, fermati un momento senza parlare. È il modo migliore per capire a cosa serviva questo luogo.\n\nPrima di andare via, volgi lo sguardo verso la scalinata e pensa a quanti passi separano questo luogo dalla piazza. Tanto vicino era il sacro, e tanto lontano per quasi tutti.\n\nE pensa a ciò che non vedi. Tutto ciò che hai percorso è ciò che è stato studiato e mostrato. Ciò che non vedi è ancora più grande. Quella parte ha un nome: il [Gruppo Due](chc_14_grupo_2)."
+    },
+    "retos_observacion": {
+      "hash": "f4300d6a5a0a963e",
+      "texto": [
+        "Cerca la scalinata affiancata da muri bassi",
+        "Osserva il piccolo tempio che corona l’edificio",
+        "Prova a distinguere un altare basso"
+      ]
+    },
+    "especificaciones": {
+      "hash": "5c4616bac6dd5c85",
+      "texto": {
+        "Edificio": "Tempio 2, sul Grande Basamento",
+        "Accesso": "limitato da due piccoli edifici",
+        "Elementi": "scalinata con muri bassi, piccolo tempio e altare basso"
+      }
+    },
+    "faq_mito": {
+      "hash": "e2e6ce12a49850d1",
+      "texto": {
+        "pregunta": "Perché si chiama Tempio due e non ha un nome maya?",
+        "respuesta": "È un numero di registro archeologico; la scheda dell’INAH lo chiama così perché il suo nome antico non è noto."
+      }
+    }
+  }
+}

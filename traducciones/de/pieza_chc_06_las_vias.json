@@ -1,0 +1,53 @@
+{
+  "id": "chc_06_las_vias",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "46c7883562f5f9ed",
+      "texto": "Las Vías: Wohnen auf Plattformen"
+    },
+    "frase_gancho": {
+      "hash": "fbd64d1173fff3c4",
+      "texto": "Von den Häusern der Elite sind nur noch die Sockel erhalten, doch sie genügen, um sich den Rest vorzustellen."
+    },
+    "puente_narrativo": {
+      "hash": "c0d789fc17d44cd7",
+      "texto": "Folge dem Pfad. Mitten in der Anlage steht ein Gebäude, das im Inneren ein Geheimnis birgt."
+    },
+    "guion_corto": {
+      "hash": "0c23ee2b2b5382ff",
+      "texto": "Stell dir einen ganz gewöhnlichen Morgen an diesem Ort vor: ein gefegter Hof, Rauch aus der Küche, ineinanderfließende Stimmen. Hier gibt es keine Tempel, hier gibt es Häuser. Diese Anlage heißt Las Vías. Sie besteht aus niedrigen Steinplattformen, die parallel und auf mehreren Ebenen errichtet wurden. Darauf erhoben sich Räume aus vergänglichen Materialien wie Holz und Palmblättern. Deshalb siehst du heute nur noch die Sockel. Sieh dir an, wie sich die Plattformen wiederholen, eine neben der anderen, wie sehr breite Stufen. Die Archäologen deuten sie als Wohnsitz der Führungsgruppe der Stadt. Und mittendrin steht ein Gebäude, das seine Form veränderte, um etwas ganz Besonderes zu bewahren. Das ist die nächste Station."
+    },
+    "guion_largo": {
+      "hash": "b13b8892a1ed891e",
+      "texto": "Stell dir einen ganz gewöhnlichen Morgen an diesem Ort vor. Jemand fegt einen Hof. Aus einer Küche steigt Rauch auf. Stimmen, Schritte und die Geräusche der täglichen Arbeit vermischen sich. Hier gibt es keine Tempel. Hier gibt es Häuser.\n\nDiese Anlage heißt Las Vías. Sie besteht aus niedrigen Steinplattformen, die parallel, eine neben der anderen und auf mehreren Ebenen errichtet wurden. Sie wirken wie sehr breite Stufen. Diese Plattformen waren die Fundamente der Häuser.\n\nDarauf erhoben sich Räume aus vergänglichen Materialien wie Holz und Palmblättern. Deshalb siehst du heute nur noch die Sockel. Das ist der Grund, warum es so schwerfällt, sich ein Haus der Maya vorzustellen: Erhalten ist, was darunter lag, nicht das, was bewohnt wurde.\n\nDie Archäologen deuten diese Anlage als Wohnsitz der Führungsgruppe. Das ist eine Deutung, denn die Häuser selbst sind verschwunden. Was wir sehen, ist ein sorgfältig angelegtes Areal in geringer Entfernung vom Zentrum der Stadt. Es liegt nahe, dass das Wohnen hier bedeutete, der Macht nahe zu sein.\n\nEin Haus der Maya bestand nicht aus einem einzigen Raum. Es war eine Gruppe von Bauten rund um einen Hof: Schlafräume, Küche, Vorratsraum und manchmal ein kleiner Altar. Ein großer Teil des Lebens spielte sich im Freien ab, auf diesem Hof. Was du heute als niedrige Plattform siehst, war eine alltägliche Bühne.\n\nDenk daran, was es auf einem solchen Hof gab. Es gab ein Feuer zum Kochen, Steine zum Mahlen des Maises und Tongefäße zum Aufbewahren von Wasser. Es gab Kinder, Webarbeiten und Arbeitsgeräte. Von alldem ist kaum eine Spur geblieben, denn was man täglich benutzt, geht kaputt, wird repariert und weggeworfen.\n\nDennoch können die Archäologen vieles rekonstruieren. Ein Keramikfragment kann Hinweise darauf geben, was gegessen wurde. Ein Mahlstein kann zeigen, wer dort gearbeitet hat. Deshalb liefern die Häuser, auch wenn sie wenig auffallen, Erkenntnisse, die kein Tempel bietet. Die Tempel erzählen davon, was man zeigen wollte. Die Häuser erzählen davon, wie man lebte.\n\nVergleiche diesen Maßstab mit dem der Pyramide, die du zuvor gesehen hast. Dort ein riesiges Gebäude, fast ohne Wohnraum. Hier niedrige Plattformen, die für den Alltag gedacht waren. Eine Stadt braucht beides: das, was man bewundert, und das, was man bewohnt. Ohne die Häuser wären die Tempel leer.\n\nNoch ein Detail zum Namen. Las Vías ist die heutige Bezeichnung dieser Anlage. Wir wissen nicht, wie die Menschen sie nannten, die hier lebten. Es sind sehr schöne Erklärungen für den Namen erzählt worden, doch keine wird vom offiziellen Datenblatt gestützt.\n\nRichte jetzt deinen Blick auf die Mitte der Anlage. Dort steht ein Gebäude, das nicht immer so aussah, wie du es heute siehst. Es entstand als das eine und wurde zum anderen. Seine Erbauer verwandelten es in einen geschlossenen Raum mit einem Gewölbe und stellten darin einen Altar mit einem Gemälde auf. Es ist eines der besonderen Stücke von Chacchoben, und genau davon hörst du gleich."
+    },
+    "retos_observacion": {
+      "hash": "b8180e24752444a7",
+      "texto": [
+        "Zähle die Ebenen der niedrigen Plattformen",
+        "Stell dir vor, wo der Hof gewesen wäre und wo die Küche",
+        "Vergleiche die Größe dieser Plattformen mit der der Pyramiden, die du schon gesehen hast"
+      ]
+    },
+    "especificaciones": {
+      "hash": "112639089d6e55ef",
+      "texto": {
+        "Anlage": "Las Vías",
+        "Plattformen": "niedrig, aus Mauerwerk, parallel angeordnet und auf mehreren Ebenen",
+        "Vorgeschlagene Funktion": "Wohnsitz der Führungsgruppe"
+      }
+    },
+    "faq_mito": {
+      "hash": "bdf1e5b0171e465c",
+      "texto": {
+        "pregunta": "Mythos: „Las Vías stammt von den wayob, den Schutzgeistern der Maya.“",
+        "respuesta": "Realität: Das offizielle Datenblatt erklärt den Namen nicht; es beschreibt die Anlage lediglich als Wohnsitz der Führungsgruppe."
+      }
+    }
+  }
+}

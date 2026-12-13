@@ -1,0 +1,63 @@
+{
+  "id": "tul_21_mureco",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Späte Klassik\" para \"Clásico Tardío\" y no aparece",
+      "el glosario pide \"Frühe Klassik\" para \"Clásico Temprano\" y no aparece",
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "dff1ac3fd20aaf10",
+      "texto": "Das Museum der Ostküste"
+    },
+    "frase_gancho": {
+      "hash": "31857d0ba9af896a",
+      "texto": "Was dir die Ruinen nicht zeigen können, liegt nur wenige Minuten von hier entfernt."
+    },
+    "puente_narrativo": {
+      "hash": "30bb93c91fbde18f",
+      "texto": "Das ist das Ende des Rundgangs. Danke, dass du Tulum mit Xolotli besucht hast."
+    },
+    "guion_corto": {
+      "hash": "be87d7ea0c34502e",
+      "texto": "Das Regionalmuseum der Ostküste wurde im September zweitausendvierundzwanzig im Jaguar-Park eröffnet. Es wird vom Nationalen Institut für Anthropologie und Geschichte (INAH) verwaltet, und der Eintritt ist frei. Es hat drei Dauerausstellungssäle und einen Immersionssaal mit gewölbten Bildschirmen. Der erste Saal handelt von den Höhlen und den Cenotes, und dort sind zwei Megalodon-Zähne zu sehen, die in einem Cenote bei Puerto Morelos gefunden wurden. Der zweite Saal stellt die Maya-Kultur im Allgemeinen vor, mit Stücken wie einem Teller mit der Figur einer Languste. Der dritte ist den Maya dieser Küste und ihrer Bauweise gewidmet. Außerdem gibt es ein Modell der archäologischen Stätte. Es ist die beste Ergänzung zu dem, was du gerade gesehen hast."
+    },
+    "guion_largo": {
+      "hash": "43cda6220b594e97",
+      "texto": "Wenn du nach dem Rundgang noch Kraft hast, ist dieses Museum die beste Art, den Tag abzuschließen. Viele Fragen, die bei den Ruinen aufkommen, finden hier eine Antwort.\n\nDas Regionalmuseum der Ostküste wurde am siebten September zweitausendvierundzwanzig eröffnet. Es liegt im Jaguar-Park und wird vom Nationalen Institut für Anthropologie und Geschichte (INAH) verwaltet. Es hat etwa tausendzweihundert Quadratmeter Ausstellungsfläche, und der Eintritt ist frei. Das Konzept der Ausstellung stammt von der Forscherin Karina Romero.\n\nDer Rundgang umfasst drei Dauerausstellungssäle.\n\nDer erste heißt „Die Höhlen: unterirdische Erinnerungen“. Er handelt vom Höhlen- und Cenote-System der Halbinsel. Er erklärt, wie die Völker der Antike sie als Zuflucht nutzten, als Ort, um den Himmel zu beobachten, und für Rituale. Auch, wie sie sich diese vorstellten: als Haus der Götter des Wassers und des Todes. Wenn du die Abschiedsstation gehört hast, siehst du hier die andere Hälfte dieser Geschichte.\n\nIn diesem Saal gibt es ein Stück, das fast alle überrascht: zwei Zähne des Megalodon, des großen prähistorischen Hais. Sie wurden in achtundzwanzig Metern Tiefe gefunden, im Cenote Maravilla in Puerto Morelos. Den einen entdeckte ein Taucher im Jahr zweitausendneunzehn. Den anderen, so groß wie die Hand eines Erwachsenen, barg das Team des Großen Maya-Aquifers im Jahr zweitausendeinundzwanzig. Sie sind zwischen dreiundzwanzig und zweieinhalb Millionen Jahre alt. Als dieser Hai schwamm, lag die Halbinsel unter dem Meer.\n\nIn diesem Saal befindet sich auch der Immersionssaal. Mit gewölbten Hochauflösungsbildschirmen führt er dich durch die Landschaften von Quintana Roo, durch seine Pflanzen- und Tierwelt, seine Cenotes und seine archäologischen Stätten.\n\nDer zweite Saal heißt „Maya, eine jahrtausendealte Kultur“. Er zeigt die Weltsicht, die gesellschaftliche Organisation und das wissenschaftliche Wissen der Maya in verschiedenen Regionen und Epochen. Suche einen vierfüßigen Teller mit der Figur einer Languste aus der Epoche der Späten Klassik.\n\nDer dritte Saal, „Maya im Osten der Halbinsel“, hat am meisten mit dem zu tun, was du gerade durchwandert hast. Er erklärt den Ostküstenstil, dessen bestes Beispiel Tulum ist. Dort gibt es eine Stele mit Kalenderinschriften aus der Frühen Klassik. Außerdem eine Nachbildung der Hieroglyphentreppe von El Resbalón im Süden von Quintana Roo und Kopien von zwei Maya-Codices. Der Saal endet mit den Maya von heute, ihrer Sprache und ihren Bräuchen.\n\nDarüber hinaus gibt es ein Modell der archäologischen Stätte von Tulum. Es lohnt sich, danach zu suchen: Von oben verstehst du auf einen Blick die Mauer, die Straße der Paläste und den Bezirk von El Castillo.\n\nAchte auch auf das Gebäude. Sein Entwurf ist von der Architektur dieser Küste inspiriert: horizontale Linien und Räume im Maßstab des menschlichen Körpers, wie die Tempel, die du gerade gesehen hast.\n\nDas Museum wächst weiter. Im Jahr zweitausendsechsundzwanzig erhielt es dreiundfünfzig neue Stücke aus verschiedenen mesoamerikanischen Kulturen. Die meisten werden einen neuen einführenden Saal bilden, der Ende jenes Jahres in Vorbereitung war."
+    },
+    "retos_observacion": {
+      "hash": "249ebdb674eacac8",
+      "texto": [
+        "Suche auf dem Modell den Ort, an dem du deinen Rundgang begonnen hast",
+        "Finde die Megalodon-Zähne",
+        "Suche den Teller mit der Languste"
+      ]
+    },
+    "especificaciones": {
+      "hash": "1b167f53c6301a9f",
+      "texto": {
+        "Eröffnung": "siebter September zweitausendvierundzwanzig",
+        "Fläche": "etwa tausendzweihundert Quadratmeter",
+        "Säle": "drei Dauerausstellungssäle und ein Immersionssaal",
+        "Eintritt": "frei"
+      }
+    },
+    "faq_mito": {
+      "hash": "75ae889f954fa9ec",
+      "texto": {
+        "pregunta": "Liegt das Museum innerhalb der archäologischen Stätte?",
+        "respuesta": "Nein. Es liegt im Jaguar-Park, nur wenige Minuten von den Ruinen entfernt."
+      }
+    }
+  }
+}

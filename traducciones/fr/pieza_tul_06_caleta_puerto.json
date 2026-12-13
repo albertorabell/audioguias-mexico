@@ -1,0 +1,53 @@
+{
+  "id": "tul_06_caleta_puerto",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "e0352b284e18ee26",
+      "texto": "La crique : un port parmi les coraux"
+    },
+    "frase_gancho": {
+      "hash": "efaa91dce84abf69",
+      "texto": "C’est ici qu’arrivaient les pirogues qui apportaient le monde à Zamá."
+    },
+    "puente_narrativo": {
+      "hash": "ef7f2080fac5a97e",
+      "texto": "Suivez le bord de la falaise vers le sud. Pendant que vous marchez, je vous raconte comment voyageaient les pirogues."
+    },
+    "guion_corto": {
+      "hash": "02e3dc90183a70ef",
+      "texto": "Cette petite plage entre deux falaises était le port de Zamá. C’est le seul endroit de l’enceinte où la roche s’ouvre et laisse une bande de sable. Ici, les pirogues pouvaient accoster. Mais pour y parvenir, il fallait traverser le récif, une barrière de corail qui longe cette côte. Face au Château, il y a une ouverture naturelle dans cette barrière. Celui qui la connaissait pouvait entrer sans briser sa pirogue. C’est pourquoi la ville se trouve là où elle se trouve. Le mini-guide de l’Institut national d’anthropologie et d’histoire (INAH) décrit Tulum comme un port où arrivaient des embarcations de toute la péninsule. Aujourd’hui, sur ce même sable, les tortues marines viennent pondre leurs œufs."
+    },
+    "guion_largo": {
+      "hash": "a4dfe50fd847e6aa",
+      "texto": "Regardez vers le bas. Entre deux parois de roche s’étend une bande de sable blanc baignée d’une eau turquoise. C’est l’une des vues les plus photographiées du Mexique. Mais avant d’être une carte postale, cette crique a été un port.\n\nObservez la forme de la côte. Presque tout le bord de l’enceinte est une falaise. Ici seulement, la roche s’ouvre et laisse une plage abritée. C’est l’endroit naturel pour sortir une pirogue de l’eau, la décharger et la remettre à la mer.\n\nArriver n’était pas si simple. Face à cette côte court un récif de corail, une barrière de roche vivante qui brise les vagues avant qu’elles n’atteignent le rivage. Il fait partie du Système récifal mésoaméricain, qui s’étend vers le sud sur des centaines de kilomètres. Pour une pirogue en bois, heurter le corail pouvait être fatal.\n\nMais le récif a des brèches. Face au Château, il y a une ouverture naturelle dans la barrière. Celui qui la connaissait pouvait passer en toute sécurité et entrer dans des eaux calmes jusqu’à cette plage. Cette connaissance valait très cher. C’était le secret du port.\n\nLe mini-guide de l’Institut national d’anthropologie et d’histoire dit que Tulum fut l’établissement le plus important de la province d’Ecab. Il ajoute que c’était un port où arrivaient des embarcations de toute la péninsule. Par ce sable passaient des marchandises venues de très loin. Du poisson, du sel, du miel, de la cire, du coton, des pierres fines, peut-être du cacao et des plumes. Et aussi des nouvelles, des idées et des personnes.\n\nImaginez le rythme de ce lieu. Des pirogues qui arrivent du nord, de Cozumel ou de la côte du Yucatán. D’autres qui viennent du sud, de la baie de Chetumal ou de plus loin encore. Des porteurs qui montent les ballots par le sentier. Des gens qui marchandent sur la rive. Le port nourrissait la ville et la mettait en contact avec le monde.\n\nAujourd’hui, cette plage a d’autres visiteurs. Entre mai et octobre, environ, les tortues marines viennent sur ces plages pour pondre leurs œufs. C’est pourquoi la descente vers le sable est parfois fermée. Elle peut aussi l’être en cas de forte houle ou à l’arrivée de la sargasse, une algue que la mer apporte à certaines saisons. Si elle est ouverte aujourd’hui, profitez-en tranquillement et sans laisser de déchets. Si elle est fermée, il y a des plages publiques tout près, dans le même Parc du Jaguar.\n\nAvant de partir, regardez encore le récif. D’ici, on le distingue à sa couleur : là où les vagues déferlent, loin du rivage, se trouve la barrière de corail. Derrière, l’eau claire du lagon. Imaginez une longue pirogue cherchant l’ouverture, avec à la proue quelqu’un, debout, qui connaît le chemin.\n\nCe paysage explique toute la ville. Une muraille face à la jungle, un Temple du Vent sur la roche et une plage ouverte sur la mer. Tout, à Tulum, regarde vers l’eau.\n\nLors de la prochaine promenade, je vous raconterai jusqu’où pouvait aller l’une de ces pirogues."
+    },
+    "retos_observacion": {
+      "hash": "28cb28978edd1938",
+      "texto": [
+        "Repérez l’endroit où les vagues déferlent sur le récif",
+        "Cherchez l’ouverture face au Château",
+        "Regardez s’il y a des nids de tortue signalés dans le sable"
+      ]
+    },
+    "especificaciones": {
+      "hash": "92d0262bac18ed44",
+      "texto": {
+        "Fonction": "port de la ville",
+        "Récif": "partie du Système récifal mésoaméricain",
+        "Saison de nidification des tortues": "environ de mai à octobre"
+      }
+    },
+    "faq_mito": {
+      "hash": "bd20c1b59e3fde2f",
+      "texto": {
+        "pregunta": "Peut-on toujours descendre à la plage ?",
+        "respuesta": "Non. L’accès ouvre et ferme selon la houle, la nidification des tortues et les sargasses."
+      }
+    }
+  }
+}

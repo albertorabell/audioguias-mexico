@@ -1,0 +1,53 @@
+{
+  "id": "uxm_04_adivino_oriente",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "8a6a1994eeca5771",
+      "texto": "Wróżbita: pięć świątyń i legenda o karle"
+    },
+    "frase_gancho": {
+      "hash": "6df27634ccb7b8de",
+      "texto": "Piramida, która według legendy powstała w jedną noc, a w rzeczywistości budowano ją przez wieki."
+    },
+    "puente_narrativo": {
+      "hash": "33d79a985a6b3705",
+      "texto": "Teraz obejdź piramidę od południowej strony aż do jej zachodniej ściany. Tam piramida ma inne oblicze."
+    },
+    "guion_corto": {
+      "hash": "91672d69bf0e8a52",
+      "texto": "Stoisz przed Piramidą Wróżbity, od strony wschodniej, tej, którą widzisz zaraz po wejściu. To najwyższa budowla w Uxmal, ma ponad trzydzieści metrów. Zwróć uwagę na jej narożniki: nie są proste, tylko zaokrąglone. Patrząc z góry, piramida ma kształt niemal owalny, co w świecie Majów jest bardzo rzadkie. Nie zbudowano jej za jednym razem. W środku kryje co najmniej pięć świątyń, wznoszonych jedna na drugiej przez około cztery stulecia. Legenda opowiada jednak coś innego. Mówi, że w jedną noc wzniósł ją karzeł, który narodził się z jajka, aby wygrać zakład z władcą. Dlatego nazywa się ją też Piramidą Karła. Dziś nie można na nią wchodzić. Spójrz na schody i pomyśl, że właśnie po nich kapłani wchodzili do najwyższej świątyni."
+    },
+    "guion_largo": {
+      "hash": "56e53d38a1afd5b5",
+      "texto": "Stoisz przed Piramidą Wróżbity, od strony wschodniej, tej, którą widać zaraz po wejściu. Zatrzymaj się tam, skąd obejmiesz ją całą wzrokiem.\n\nTo najwyższa budowla w Uxmal. Ma ponad trzydzieści metrów, czyli więcej niż dziesięciopiętrowy budynek. Zwróć uwagę na jej narożniki. Nie są kątami prostymi. Są łukami. Patrząc z góry, piramida ma kształt niemal owalny. W świecie Majów jest bardzo mało takich budowli.\n\nTeraz spójrz na schody. Są bardzo strome i prowadzą prosto do świątyni na szczycie. Od lat nie wolno na nie wchodzić, aby chronić budowlę i ludzi. Ale wyobraź sobie kapłana, który wspina się tamtędy, stopień po stopniu, z porannym słońcem na plecach.\n\nTo, co masz przed sobą, nie powstało za jednym razem. Jest jak kamienna cebula. W środku kryje się co najmniej pięć świątyń, wzniesionych jedna na drugiej. Budowa trwała około czterech stuleci, mniej więcej od roku sześćset do roku tysiąc. Każdy nowy etap otulał poprzedni albo opierał się na nim. Archeolodzy wykuli tunele, by je poznać, ale nie są one otwarte dla zwiedzających.\n\nNa następnym przystanku, po drugiej stronie, zobaczysz, jak wyłaniają się dwie z tych dawnych świątyń. Zdradzę ci jeszcze sztuczkę budowniczych. Zamiast całkowicie zakrywać to, co stare, często przesuwali nową część trochę w bok. Dzięki temu od zachodniej strony wciąż widać wcześniejsze etapy.\n\nINAH wiąże tę piramidę z poziomami nieba Majów, których było trzynaście. Wchodzenie po jej stopniach oznaczało symboliczne wznoszenie się z ziemi do nieba.\n\nA teraz legenda. Kiedy badacz John Lloyd Stephens odwiedził Uxmal w tysiąc osiemset czterdziestym roku, ludzie z okolicy opowiedzieli mu tę historię. Istnieje wiele jej wersji. Opowiem ci tę najbardziej znaną.\n\nPewna staruszka, która mieszkała samotnie i którą niektórzy nazywają czarownicą, znalazła jajko. Zaopiekowała się nim i narodził się z niego mały chłopiec, który nigdy nie urósł. Ten karzeł okazał się mieć magiczne moce, a jego matka zachęciła go, by rzucił wyzwanie władcy Uxmal.\n\nWładca się zgodził, ale wyznaczył mu niemożliwe próby. Pierwszą było zbudowanie w jedną noc budynku wyższego niż jakikolwiek inny w mieście. O świcie piramida była gotowa.\n\nOstatnia próba była najokrutniejsza. Każdy z nich musiał wytrzymać, że rozbiją mu na głowie pęk kokojoli, owoców o niezwykle twardej łupinie. Karzeł, chroniony magią swojej matki, wytrzymał. Władca nie. Tak karzeł został panem Uxmal, a ta piramida stała się jego domem.\n\nDlatego nazywa się ją Piramidą Wróżbity albo Karła. To oczywiście opowieść. Ale wciąż opowiada się ją w wioskach regionu. I mówi coś prawdziwego: dla ludzi stąd ta piramida była sercem miasta.\n\nZanim odejdziesz, jeszcze jedna myśl. Niektóre badania sugerują, że zachodnia ściana jest zwrócona ku miejscu na horyzoncie, w którym zachodzi słońce w czasie letniego przesilenia. To właśnie tę ścianę zobaczysz za chwilę.\n\nObejdź piramidę od południowej strony. Kiedy dojdziesz do zachodniej ściany, włącz kolejny przystanek."
+    },
+    "retos_observacion": {
+      "hash": "6fa7a02d8a453e07",
+      "texto": [
+        "Znajdź krzywiznę narożników i porównaj ją z jakimkolwiek innym budynkiem, jaki zobaczysz",
+        "Policz, ile poziomów rozróżniasz na schodach"
+      ]
+    },
+    "especificaciones": {
+      "hash": "8b9d126b1638f0f0",
+      "texto": {
+        "Wysokość": "ponad trzydzieści metrów",
+        "Rzut": "niemal owalny, z zaokrąglonymi narożnikami",
+        "Etapy": "co najmniej pięć nałożonych na siebie świątyń, od roku sześćset do roku tysiąc",
+        "Wejście na górę": "zabronione"
+      }
+    },
+    "faq_mito": {
+      "hash": "47927383c3694d68",
+      "texto": {
+        "pregunta": "Czy zbudował ją karzeł w jedną noc?",
+        "respuesta": "To legenda opowiadana w regionie od wieków. Archeologia pokazuje, że piramidę budowano w kilku etapach przez około czterysta lat."
+      }
+    }
+  }
+}

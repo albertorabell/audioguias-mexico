@@ -1,0 +1,53 @@
+{
+  "id": "tul_06_caleta_puerto",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "e0352b284e18ee26",
+      "texto": "The Cove: A Port Among the Corals"
+    },
+    "frase_gancho": {
+      "hash": "efaa91dce84abf69",
+      "texto": "This is where the canoes that brought the world to Zamá came ashore."
+    },
+    "puente_narrativo": {
+      "hash": "ef7f2080fac5a97e",
+      "texto": "Follow the edge of the cliff to the south. As you walk, I'll tell you how the canoes traveled."
+    },
+    "guion_corto": {
+      "hash": "02e3dc90183a70ef",
+      "texto": "This small beach between two cliffs was the port of Zamá. It is the only place in the site where the rock opens and leaves a strip of sand. Here the canoes could come ashore. But to reach it, they had to cross the reef, a barrier of coral that runs parallel to this coast. In front of the Castle there is a natural opening in that barrier. Anyone who knew it could enter without wrecking the canoe. That is why the city stands where it stands. The mini guide from the National Institute of Anthropology and History (INAH) describes Tulum as a port where vessels arrived from all over the peninsula. Today, on this same sand, sea turtles come to lay their eggs."
+    },
+    "guion_largo": {
+      "hash": "a4dfe50fd847e6aa",
+      "texto": "Look down. Between two walls of rock lies a strip of white sand and turquoise water. It is one of the most photographed views in Mexico. But before it was a postcard, this cove was a port.\n\nNotice the shape of the coast. Almost the entire edge of the site is cliff. Only here does the rock open and leave a sheltered beach. It is the natural place to haul a canoe out of the water, unload it, and set it back on the sea.\n\nArriving was not so simple. Off this coast runs a coral reef, a barrier of living rock that breaks the waves before they reach the shore. It is part of the Mesoamerican Reef System, which stretches south for hundreds of kilometers. For a wooden canoe, striking the coral could be fatal.\n\nBut the reef has gaps. In front of the Castle there is a natural opening in the barrier. Anyone who knew it could cross safely and enter calm waters all the way to this beach. That knowledge was worth a great deal. It was the secret of the port.\n\nThe mini guide from the National Institute of Anthropology and History (INAH) says that Tulum was the most important settlement in the province of Ecab. It adds that it was a port where vessels arrived from all over the peninsula. Goods from far away passed over this sand. Fish, salt, honey, wax, cotton, fine stones, perhaps cacao and feathers. And also news, ideas, and people.\n\nThink about the rhythm of this place. Canoes arriving from the north, from Cozumel or from the coast of Yucatán. Others coming from the south, from Chetumal Bay or from farther still. Porters carrying bundles up the path. People haggling at the water's edge. The port fed the city and connected it with the world.\n\nToday this beach has other visitors. Between May and October, approximately, sea turtles come to these beaches to lay their eggs. That is why the path down to the sand is sometimes closed. It may also close because of strong surf or the arrival of sargassum, a seaweed that the sea brings in some seasons. If it is open today, enjoy it calmly and without leaving any trash. If it is closed, there are public beaches very close by, within the same Jaguar Park.\n\nBefore you go, look at the reef once more. From here you can tell it apart by its color: where the waves break, far from the shore, is the coral barrier. Behind it, the clear water of the lagoon. Imagine a long canoe searching for the opening, with someone standing at the bow who knows the way.\n\nThis landscape explains the entire city. A wall facing the jungle, a temple of the wind on the rock, and a beach open to the sea. Everything in Tulum looks toward the water.\n\nOn the next walk, I'll tell you how far one of those canoes could travel."
+    },
+    "retos_observacion": {
+      "hash": "28cb28978edd1938",
+      "texto": [
+        "Spot where the waves break over the reef",
+        "Look for the opening in front of the Castle",
+        "See if there are any turtle nests marked in the sand"
+      ]
+    },
+    "especificaciones": {
+      "hash": "92d0262bac18ed44",
+      "texto": {
+        "Function": "port of the city",
+        "Reef": "part of the Mesoamerican Reef System",
+        "Turtle nesting season": "approximately May to October"
+      }
+    },
+    "faq_mito": {
+      "hash": "bd20c1b59e3fde2f",
+      "texto": {
+        "pregunta": "Can you always go down to the beach?",
+        "respuesta": "No. Access opens and closes depending on the surf, turtle nesting, and sargassum."
+      }
+    }
+  }
+}

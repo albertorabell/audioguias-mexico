@@ -1,0 +1,53 @@
+{
+  "id": "chc_14_grupo_2",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "51371595967ee263",
+      "texto": "Group Two: The Tallest Building, Beneath the Trees"
+    },
+    "frase_gancho": {
+      "hash": "a69cb5e6b0963b0b",
+      "texto": "The tallest building in Chacchoben is not any of the ones you have seen."
+    },
+    "puente_narrativo": {
+      "hash": "3a7756956f197cd3",
+      "texto": "Follow the path. The tour is almost over."
+    },
+    "guion_corto": {
+      "hash": "90d95f4f6e737d7e",
+      "texto": "The tallest building in Chacchoben is not any of the ones you have seen. It stands in a complex called Group Two, and it remains largely unexplored. Archaeologists presume it had administrative and residential uses. You may not be able to see it from the path, and that is part of the point: the largest structure in this city is still beneath the trees. That means the map of the city is still incomplete. What is told today may change with new studies. It is a good reason to come back. Looking at a dense jungle and knowing it hides a great pyramid is a way of understanding how much is left to learn."
+    },
+    "guion_largo": {
+      "hash": "8af84a60bbf1d865",
+      "texto": "The tallest building in Chacchoben is not any of the ones you have seen today. Not Building Twenty-four, and not Temple One. It stands in another complex, called Group Two.\n\nAccording to the official record of the National Institute of Anthropology and History (INAH), that group contains the tallest building in the entire site. Archaeologists presume it served administrative and residential functions. That is what is known. The rest is an open question.\n\nYou may not be able to see it from the path. Look at the jungle surrounding the platform. Think that, beyond the trees, there is an enormous pyramid, still covered in vegetation, about which we know very little.\n\nHow do we know, then, that it exists? From the map. In the seventies, the archaeologist Peter Harrison drew the first maps of the site. A map shows the mounds, their shapes and their height. When a mound is taller and more regular than the others, an archaeologist knows there is something large beneath it, even if no one has excavated it.\n\nThere are other ways to study a site without excavating. Researchers walk the terrain and note the pottery fragments that peek out of the ground. They measure the slopes. They compare the shapes with those of other cities. Each piece of data helps imagine what lies below, without touching anything.\n\nWhy wait? A rule of modern archaeology says that you should not open what you cannot care for. An excavated building needs cleaning, consolidation and watching over forever. While the Institute looks after the complexes that are already open to visitors, Group Two stays where it was. It lies beneath the forest, protected by the very roots that cover it.\n\nThat may change. Every few years there are new projects, new budgets and new techniques. Within a generation, more of Chacchoben may be shown. Perhaps we will discover that Group Two had a function we cannot even imagine today.\n\nThink about what happens when a site is excavated. The soil and the roots are removed, every stone is drawn, every fragment is recorded, and a decision is made about what to reinforce. After that, the building must be cared for every year, because the rain and the vegetation always return.\n\nA large complex like this one demands a great deal of staff and a great deal of money. It is not unusual for one part to be put on hold for decades. That pause is not neglect. It is a way of saying that what matters is not exhausted by what we can already see.\n\nMeanwhile, a question remains that anyone can ask. If the tallest building in the city is not in the ceremonial center, where was the true center of life in Chacchoben? Perhaps there is no single answer.\n\nIf your route allows it, pause here and listen to the jungle.\n\nBefore moving on, look at the trees once more. There is something beautiful in knowing that a dense jungle can hold a great pyramid, and that we still have things left to learn."
+    },
+    "retos_observacion": {
+      "hash": "217ee0ba373729c6",
+      "texto": [
+        "Look at the jungle on either side of the platform and search for a very tall mound among the trees",
+        "Notice the silhouette of the horizon: does any regular shape stand out?"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f672e22caa3fcbe6",
+      "texto": {
+        "Complex": "Group II",
+        "Contains": "the tallest building on the site",
+        "Status": "little explored",
+        "Presumed use": "administrative and residential"
+      }
+    },
+    "faq_mito": {
+      "hash": "5bdf59bb38dc1475",
+      "texto": {
+        "pregunta": "Can Group Two be visited?",
+        "respuesta": "INAH describes it as a little-explored complex; confirm on site whether the tour reaches it."
+      }
+    }
+  }
+}

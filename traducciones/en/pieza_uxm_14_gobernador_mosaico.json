@@ -1,0 +1,54 @@
+{
+  "id": "uxm_14_gobernador_mosaico",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7a4ca195b78724d3",
+      "texto": "The Governor’s Palace: A Mosaic of Stone"
+    },
+    "frase_gancho": {
+      "hash": "34762115be0c27d8",
+      "texto": "One hundred meters of facade built from thousands of carved stones, like a monumental puzzle."
+    },
+    "puente_narrativo": {
+      "hash": "20f189fc448d4eae",
+      "texto": "Stay in front of the central doorway. At the next stop, I’ll tell you which way this palace faces and why it looks like no other building in the city."
+    },
+    "guion_corto": {
+      "hash": "7e52e4bf9da4f45b",
+      "texto": "You are standing in front of the Governor’s Palace, which many consider the masterpiece of Maya architecture. Its facade is nearly one hundred meters long. Below, the wall is smooth. Above, the frieze is an enormous mosaic. Thousands of stones, each carved one by one, form stepped-fret patterns, lattices, and faces of Chaak. The faces run in a zigzag, like a snake moving forward. Look for the central doorway. Above it is the figure of a seated ruler with an enormous headdress, surrounded by two-headed serpents. It is, almost certainly, Lord Chaak. He ordered this palace built in the early tenth century. When the explorer Stephens saw it in eighteen forty, he wrote that there was nothing rude or barbarous in its design."
+    },
+    "guion_largo": {
+      "hash": "1117d758b17521af",
+      "texto": "You are standing in front of the Governor’s Palace. Stand back from the east facade, the main one, so you can see it whole. If you can, find some shade.\n\nFor many archaeologists, this is the most refined building in all of Maya architecture. INAH says that many consider it the most remarkable example of pre-Columbian architecture in the Americas. Let’s see why.\n\nFirst, the size. The facade is nearly one hundred meters long. It is divided into three parts. Between them there were two large vaulted passageways that cut through the building, and that were later closed off with walls. Look for where they were on the facade: they are two tall, narrow openings, shaped like a triangle.\n\nNow, the Puuc rule. Below, the wall is smooth and the doorways are plain. Above, over the molding, is the frieze. And here the frieze reaches its fullest expression.\n\nTake your time looking at it. It is a mosaic. Thousands of stones, each carved one by one, each with its own shape, fitted together like a puzzle. They form stepped-fret patterns that fold into steps. Lattices like woven cloth. And, above all, faces of Chaak.\n\nNotice how those faces are arranged. They are not in straight rows. They rise and fall in a zigzag along the frieze. INAH says that this movement suggests the body of a serpent moving along the whole building. Follow the zigzag with your eyes, from one end to the other.\n\nNow look for the central doorway. Above it, in the frieze, there is a human figure seated on a throne. He wears an enormous feathered headdress that opens like a fan. Around him are two-headed serpents, a symbol of royal power. It is almost certainly the portrait of Lord Chaak, the ruler who ordered this palace built in the early tenth century.\n\nImagine the effect. You arrive across the platform, climb the stairway, and right above the doorway you are about to enter, there he is. Surrounded by serpents and by faces of the rain god. You don’t need to know how to read to understand the message.\n\nThe frieze also had other figures of rulers, on different levels. Many have been lost. But what remains is enough to imagine the whole.\n\nNow, a story. In eighteen forty, the writer John Lloyd Stephens and the artist Frederick Catherwood came here. The platform was covered in vegetation. Stephens wrote that in this building there was nothing rude or barbarous. That everything had symmetry and grandeur. For a reader of his time, who thought that only Greece and Rome had made classical architecture, it was a surprise.\n\nOn their second visit, they took away a carved wooden beam to display it in New York. Some time later it burned in a fire, along with other pieces from their collection. What you see today, by contrast, is still here. It was restored by INAH in the twentieth century.\n\nBefore you go, step a little closer, without crossing the cords, and look at a single face of Chaak. Count how many stones make it up. Each one was cut by hand for that exact spot. Now multiply that by the whole frieze.\n\nStay in front of the central doorway. At the next stop, I’ll tell you which way this palace faces and why it looks like no other building in the city."
+    },
+    "retos_observacion": {
+      "hash": "162abdb423db1bd7",
+      "texto": [
+        "Follow the zigzag of the faces of Chaak along the frieze with your eyes",
+        "Find the seated figure above the central doorway",
+        "Look for the two tall openings where the vaulted passageways once stood"
+      ]
+    },
+    "especificaciones": {
+      "hash": "31804cad87b794c7",
+      "texto": {
+        "Facade": "nearly one hundred meters long, in three sections",
+        "Frieze": "stone mosaic with stepped-fret patterns, lattices, and zigzagging faces of Chaak",
+        "Central figure": "seated ruler with a feathered headdress and two-headed serpents",
+        "Builder": "Lord Chaak, early tenth century"
+      }
+    },
+    "faq_mito": {
+      "hash": "8cfe91476a1e2224",
+      "texto": {
+        "pregunta": "Why is it called the Governor’s Palace?",
+        "respuesta": "The name is colonial, but it is accurate: this was the seat of power of Lord Chaak, and his figure is above the central doorway."
+      }
+    }
+  }
+}

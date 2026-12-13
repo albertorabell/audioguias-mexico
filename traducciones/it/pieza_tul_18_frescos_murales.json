@@ -1,0 +1,54 @@
+{
+  "id": "tul_18_frescos_murales",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4a8470d08aeaad0a",
+      "texto": "I murali: mais, miele e Xólotl"
+    },
+    "frase_gancho": {
+      "hash": "7958ff4455a962ec",
+      "texto": "Qui compare Xólotl, il dio cane che dà il nome a questa guida."
+    },
+    "puente_narrativo": {
+      "hash": "8244087fb6e7c8b7",
+      "texto": "Quando avrai finito, segui il sentiero verso l’angolo sud-ovest delle mura."
+    },
+    "guion_corto": {
+      "hash": "02e912b3dae081c7",
+      "texto": "Affacciati verso l’interno del tempio, dal cordone. Quelle pareti scure custodiscono pitture di circa settecento anni fa. Uno studio pubblicato nel duemilaventuno le data tra il milleduecentocinquanta e il milletrecentocinquanta. Le scene sono disposte in fasce. In basso, l’acqua del mondo sotterraneo, con un pesce e una razza. In alto, dèi con offerte di mais. Quello che compare più spesso è Kawiil, un dio del potere e dell’abbondanza. Gli autori propongono che si tratti di una festa d’autunno: quando si piega il campo di mais, fiorisce il balché e si raccoglie il miele. E hanno trovato qualcosa che nessuno aveva mai visto qui: Quetzalcóatl e Xólotl, il dio cane. Da lui deriva il nome di questa guida. Se le pitture ti sembrano scure, non è solo colpa del tempo: è una vernice di un secolo fa."
+    },
+    "guion_largo": {
+      "hash": "7ae248e05bdd2581",
+      "texto": "Avvicinati al cordone e guarda verso l’interno del tempio, nella parte bassa. Lascia che gli occhi si abituino all’ombra. A poco a poco distinguerai linee nere e macchie di blu sullo stucco. Sono pitture murali, tra le meglio conservate di quest’epoca nel mondo maya.\n\nPrima di tutto, perché appaiono così scure. Non è solo il passare del tempo. All’inizio del ventesimo secolo, una spedizione statunitense della Carnegie Institution verniciò questi murali per proteggerli. Lo fece nel millenovecentosedici, nel millenovecentodiciotto e nel millenovecentoventidue. Con gli anni, quella vernice si scurì e coprì le figure. Nel millenovecentotrentotto, l’archeologo Miguel Ángel Fernández la rimosse e ritoccò alcune parti. Dagli anni Ottanta, l’Istituto Nazionale di Antropologia e Storia (INAH) se ne prende cura con tecniche moderne.\n\nOra, che cosa è dipinto. Le scene sono disposte in fasce, come i piani di un edificio. Nella parte bassa, alcune bande a forma di fauci incorniciano un mondo d’acqua. Lì nuotano un pesce e una razza, animali di questo stesso mare. È il mondo sotterraneo acquatico, il luogo che sta sotto a tutto.\n\nIn alto compaiono gli dèi. Per capirli, ti parlo di uno studio pubblicato nel duemilaventuno da Eduardo Pérez de Heredia, Péter Bíró e Sylviane Boucher. Hanno esaminato con calma ogni figura di questo tempio e del Tempio del Dio Discendente.\n\nSecondo quel lavoro, le pitture furono realizzate tra il milleduecentocinquanta e il milletrecentocinquanta, quando Zamá viveva il suo momento migliore. Il dio che si ripete di più è Kawiil, un dio del potere e dell’abbondanza. Compare quattro volte in questo tempio. Ci sono anche Chahk, il dio della pioggia, e il dio del mais, che a volte Kawiil sostiene come una piccola figura.\n\nE qui arriva la parte che ci piace di più. Gli autori hanno identificato, per la prima volta a Tulum, due dèi che di solito associamo al centro del Messico. Uno è Quetzalcóatl, il Serpente piumato. L’altro è il suo gemello, Xólotl. È il dio con tratti di cane che accompagna il sole e le anime nel loro passaggio attraverso il mondo sotterraneo. Dal nome di Xólotl deriva quello di questa guida. Se ti sei mai chiesto perché un cane ti accompagni lungo il percorso, ecco la risposta.\n\nOra, il senso di tutto l’insieme. Gli autori hanno notato offerte di mais in forme diverse, grandi olle per i liquidi e alcuni fiori e frutti che identificano con l’albero del balché. Il balché fiorisce a settembre e a ottobre. È la stessa epoca in cui i contadini piegano lo stelo del mais perché la pannocchia finisca di seccarsi. È anche il momento in cui si offrono agli dèi i primi frutti del raccolto. E a ottobre si raccoglie il miele di un fiore chiamato tajonal, che serve a fermentare la bevanda del balché.\n\nLa loro proposta è che questo muro mostri una grande festa d’autunno. Una presentazione pubblica delle primizie agli dèi, con mais, miele e bevanda sacra.\n\nPrima di andare, guarda ancora il blu. È il famoso blu maya, un colore che ha resistito per secoli all’umidità e al sole in riva al mare. Immagina queste pareti appena dipinte, con quel blu brillante, e la gente di Zamá che entra qui con le sue pannocchie e il suo miele."
+    },
+    "retos_observacion": {
+      "hash": "efececa8caa483df",
+      "texto": [
+        "Cerca una macchia di blu all’interno",
+        "Prova a distinguere linee che formino una figura con il braccio teso",
+        "Cerca sulla facciata le impronte di mani rosse"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ca5ec21256baab1a",
+      "texto": {
+        "Edificio": "Struttura sedici, Tempio degli Affreschi",
+        "Datazione proposta dei murali": "dal milleduecentocinquanta al milletrecentocinquanta d.C.",
+        "Stile": "codice",
+        "Divinità identificate nel duemilaventuno": "Kawiil, Chahk, dio del mais, Quetzalcóatl, Xólotl, Ehécatl"
+      }
+    },
+    "faq_mito": {
+      "hash": "153e79f0dd3806e5",
+      "texto": {
+        "pregunta": "Mito: i murali sono scuri perché sono stati dipinti così.",
+        "respuesta": "Realtà: furono verniciati dalla Carnegie Institution tra il millenovecentosedici e il millenovecentoventidue, e la vernice si scurì con il tempo."
+      }
+    }
+  }
+}

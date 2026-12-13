@@ -1,0 +1,56 @@
+{
+  "id": "chc_09_caminata_ascenso",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Späte Postklassik\" para \"Posclásico Tardío\" y no aparece",
+      "el glosario pide \"Frühe Klassik\" para \"Clásico Temprano\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "06389bde79a4d348",
+      "texto": "Spaziergang: Auf den erbauten Berg steigen"
+    },
+    "frase_gancho": {
+      "hash": "6ea2b20bbe5f3594",
+      "texto": "Steig in Ruhe hinauf: Diesen Berg gab es nicht, bis jemand ihn erbaute."
+    },
+    "puente_narrativo": {
+      "hash": "2035b1e4e0f81806",
+      "texto": "Du hast das obere Ende der Freitreppe erreicht. Stell die nächste Station ein."
+    },
+    "guion_corto": {
+      "hash": "2a97bdd409aa87cc",
+      "texto": "Dies ist ein Spaziergang. Du musst nicht stehen bleiben. Du steigst die Treppe des Gran Basamento hinauf, einer großen, von Hand errichteten Plattform mit drei gestuften Baukörpern. In ihrer letzten Bauphase tragen diese drei Ebenen die zeremoniellen Gebäude. Hier hinaufzusteigen hieß, vom Raum aller in den heiligen Raum überzutreten. Es ist ein Werk, das Stein auf Stein entstand, ohne Räder und ohne Lasttiere. Jede Stufe bringt dich einem abgeschirmteren Raum näher. Geh in Ruhe und nutze die Gelegenheit, tief durchzuatmen. Wenn du zurückblickst, siehst du den Platz kleiner werden. Wenn du oben ankommst und zu beiden Seiten des Durchgangs zwei kleine Gebäude siehst, stell die nächste Station ein."
+    },
+    "guion_largo": {
+      "hash": "6a465c0aae1227df",
+      "texto": "Dies ist ein Spaziergang. Du musst nicht stehen bleiben. Steig in deinem Tempo hinauf und lass dich vom Audio begleiten.\n\nWas du da vor dir hast, sieht aus wie ein Hügel, aber es ist keiner. Es ist der Gran Basamento, eine große, von Hand errichtete Plattform, Stein auf Stein. In ihrer letzten Bauphase hat sie drei gestufte Baukörper, wie drei Stockwerke desselben Berges, und auf ihnen ruhen die zeremoniellen Gebäude.\n\nDenk an die Arbeit, die dafür nötig war. Der Stein musste gebrochen, transportiert und gesetzt werden, und das Innere musste aufgefüllt werden. Alles mit Menschenkraft, ohne Lasttiere und ohne Räder. Es ist das Ergebnis von Generationen organisierter Arbeit, und das sagt viel darüber aus, wie viel Macht derjenige besaß, der es in Auftrag gab.\n\nDie Plattform wurde nicht auf einmal errichtet. Die Archäologen unterscheiden mehrere Bauphasen. Bis hin zum Hauptgebäude, das sie krönt, wurde sie über viele Jahrhunderte hinweg erweitert, von der Frühen Klassik bis zur Späten Postklassik. Jede Schicht erzählt von einer Epoche.\n\nWährend du hinaufsteigst, achte auf etwas. Du gehst von einem Raum in einen anderen über. Unten die große Plaza, der Ort aller. Oben der heilige Raum, in dem nur wenige sein durften. Die Treppe dient nicht nur dem Aufstieg. Sie ist eine Grenze.\n\nWenn du müde wirst, mach eine Pause und schau zurück. Der Platz wirkt kleiner, und der Dschungel größer. Das ist eine gute Möglichkeit, die Größe der Stadt zu begreifen. Aus dieser Höhe sahen diejenigen, die die Zeremonien leiteten, alle, und alle sahen sie.\n\nGeh in deinem Tempo. Wenn du oben ankommst und zu beiden Seiten des Durchgangs zwei kleine Gebäude siehst, stell die nächste Station ein."
+    },
+    "retos_observacion": {
+      "hash": "2cfce8e1eb202adb",
+      "texto": [
+        "Zähle, wie viele gestufte Baukörper du erkennen kannst",
+        "Schau auf halber Höhe des Aufstiegs zurück und vergleiche die Größe des Platzes"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e96acd92f10b5f3f",
+      "texto": {
+        "Typ": "Spaziergang, ohne feste Station",
+        "Struktur": "Gran Basamento, in seiner letzten Bauphase mit drei gestuften Baukörpern"
+      }
+    },
+    "faq_mito": {
+      "hash": "0b573a7ff37e5723",
+      "texto": {
+        "pregunta": "Ist es ein natürlicher Hügel?",
+        "respuesta": "Mythos: Es ist ein natürlicher Hügel. Realität: Nein. Der Gran Basamento ist eine errichtete Plattform; das INAH beschreibt drei gestufte Baukörper, auf denen die zeremoniellen Gebäude ruhen."
+      }
+    }
+  }
+}

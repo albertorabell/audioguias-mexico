@@ -1,0 +1,58 @@
+{
+  "id": "uxm_12_caminata_gran_plataforma",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Gouverneurspalast\" para \"Palacio del Gobernador\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "7b9322d687e1c075",
+      "texto": "Spaziergang: der Aufstieg zur Großen Plattform"
+    },
+    "frase_gancho": {
+      "hash": "f752d32030b7dd2f",
+      "texto": "Du steigst auf einen von Hand gemachten Berg, der größer ist als vier Fußballfelder."
+    },
+    "puente_narrativo": {
+      "hash": "4f877a60306bff3a",
+      "texto": "Wenn du oben ankommst, halte links von dir nach einem kleinen, schlichten Gebäude Ausschau. Es ist das Haus der Schildkröten."
+    },
+    "guion_corto": {
+      "hash": "22d8dfa5b84db981",
+      "texto": "Dies ist ein Spaziergang. Hör zu, während du hinaufsteigst. Unter deinen Füßen liegt kein natürlicher Hügel. Es ist eine von Hand errichtete Plattform, etwa einhundertsiebenundachtzig mal einhundertsiebzig Meter groß und zwischen acht und zwölf Meter hoch. Ihre Fläche entspricht mehr als vier Fußballfeldern. Um sie zu bauen, schleppten Tausende von Menschen jahrelang Steine und Erde, von Hand und ohne Lasttiere. Darauf liegen zwei weitere, kleinere Plattformen, eine über der anderen, und ganz oben der Gouverneurspalast. Der Gedanke ist eindeutig: Wer regierte, lebte über allen anderen. Von oben beherrscht man die ganze Stadt. Steig langsam hinauf und trink etwas Wasser. Wenn du oben ankommst, halte links von dir nach einem kleinen Gebäude Ausschau: dem Haus der Schildkröten."
+    },
+    "guion_largo": {
+      "hash": "bd92aaaeadb0e34a",
+      "texto": "Dies ist ein Spaziergang. Du musst nicht stehen bleiben. Hör zu, während du zur großen Plattform hinaufsteigst.\n\nIch schlage dir etwas vor. Spüre beim Hinaufgehen jede einzelne Stufe. Was du da betrittst, ist kein Hügel. Es ist ein von Hand gemachter Berg.\n\nDie große Plattform des Gouverneurspalastes misst auf der einen Seite etwa einhundertsiebenundachtzig Meter und auf der anderen einhundertsiebzig. An manchen Stellen erreicht sie zwölf Meter Höhe. Ihre Fläche entspricht mehr als vier Fußballfeldern zusammen. Sie ist eine der größten künstlichen Plattformen der Maya-Welt.\n\nDenk darüber nach, wie sie entstand. Es gab keine Räder zum Transportieren und keine Zugtiere. Alles wurde auf dem Rücken von Menschen bewegt, mit Tragriemen, jenen Bändern, die man an der Stirn abstützt. Füllsteine, Erde, Kalk für den Mörtel. Tausende von Wegen, über Jahre hinweg.\n\nWer verrichtete diese Arbeit? Wahrscheinlich Bauern aus der Stadt und aus den nahe gelegenen Dörfern, die ihrem Herrscher einen Teil ihrer Zeit schuldeten. In den Monaten, in denen die Felder weniger Arbeit verlangten, kamen sie zum Bauen.\n\nUnd es ist nicht nur eine einzige Plattform. Auf dieser, der größten, liegt eine zweite, kleinere. Und auf der zweiten eine dritte, auf der der Palast steht. Jede Ebene rückte den Herrscher ein Stück weiter von allen anderen ab. Um zu ihm zu gelangen, musste man steigen, und steigen, und steigen.\n\nWährend du gehst, achte auf die Ränder. Die Mauern der Plattform sind nicht senkrecht: Sie sind geneigt, als Böschung, damit sie das Gewicht der Füllung tragen. Es sind Meisterwerke der Ingenieurskunst, gedacht für mehr als tausend Jahre. Und das ist ihnen gelungen.\n\nEs gibt noch eine weitere, weniger sichtbare Funktion. Eine so große Fläche mit Stuckböden war auch ein riesiger Regenfänger. Das Wasser, das hier niederging, konnte in Zisternen geleitet werden. In dieser Stadt diente sogar eine Plattform der Macht dazu, Wasser zu speichern. Das erzähle ich dir an einer anderen Station genauer.\n\nEtwas gibt es noch zu bedenken, während du hinaufsteigst. Ein solches Bauwerk entsteht nicht aus dem Stegreif. Jemand musste es planen, berechnen, wie viele Steine nötig waren, die Menschen in Schichten einteilen und sie verpflegen. Hinter dieser Plattform standen Architekten, Vorarbeiter und eine Verwaltung, die Tausende von Menschen in Bewegung setzen konnte. Auch das ist Macht.\n\nUnd denk an die Zeit. Der Palast wurde um das Jahr neunhundert fertiggestellt, aber die Plattform wuchs in mehreren Etappen. Unter dem, was du betrittst, liegen Erweiterungen aus verschiedenen Epochen. Das Haus der Schildkröten zum Beispiel steht auf einer dieser Erweiterungen.\n\nWenn du oben ankommst, dreh dich um. Du wirst den Wahrsager sehen, Las Monjas, den Ballspielplatz und im Süden die Große Pyramide. Von hier aus sah der Herrscher von Uxmal seine ganze Stadt. Und die ganze Stadt sah ihn.\n\nSteig in deinem eigenen Tempo hinauf. Trink Wasser und such dir Schatten, falls es welchen gibt. Wenn du oben ankommst, halte links von dir nach einem kleinen, schlichten Gebäude Ausschau. Es ist das Haus der Schildkröten."
+    },
+    "retos_observacion": {
+      "hash": "2522978ea1bb846f",
+      "texto": [
+        "Zähle die Stufen, während du hinaufsteigst",
+        "Achte auf die Neigung der Plattformmauern",
+        "Wenn du oben angekommen bist, dreh dich um und such den Wahrsager"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c2deed2557f97f79",
+      "texto": {
+        "Art": "Spaziergang, man hört zu, während man hinaufsteigt",
+        "Große Plattform": "etwa einhundertsiebenundachtzig mal einhundertsiebzig Meter",
+        "Höhe": "zwischen acht und zwölf Metern",
+        "Ebenen": "drei übereinanderliegende Plattformen"
+      }
+    },
+    "faq_mito": {
+      "hash": "e1c102910c6a7620",
+      "texto": {
+        "pregunta": "Ist die Plattform ein natürlicher Hügel?",
+        "respuesta": "Nein. Sie ist von Hand errichtet, mit einer Füllung aus Stein und Erde und geböschten Mauern."
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "chc_07_altar_sol_venus",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d5c934688e3b0f23",
+      "texto": "Il recinto a volta: il Sole, Venere e i quattro punti cardinali"
+    },
+    "frase_gancho": {
+      "hash": "8a67119ea1608e60",
+      "texto": "Questo edificio cambiò forma per custodire un altare dipinto con il tempo, il Sole e Venere."
+    },
+    "puente_narrativo": {
+      "hash": "e3042da80c43f1f3",
+      "texto": "Segui il sentiero. La città si apre ora al suo spazio più grande."
+    },
+    "guion_corto": {
+      "hash": "40f95b5b0ba8a615",
+      "texto": "Mettiti davanti all’edificio principale del complesso Las Vías. Accanto alle grandi piramidi sembra discreto, ma gli archeologi qui hanno trovato una trasformazione notevole. Questa struttura non è sempre stata come la vedi: con il tempo si trasformò in un recinto a volta e chiuso. All’interno rimase un altare centrale con un motivo dipinto. Gli specialisti lo mettono in relazione con il computo del tempo, con i cicli del Sole e di Venere e con i quattro punti cardinali dell’universo. È uno spazio piccolo, pensato per poche persone. La sua pittura unisce il cielo con la terra. Per i governanti, dominare il calendario era una forma di potere. E qui, in una piccola stanza, quel sapere è rimasto dipinto."
+    },
+    "guion_largo": {
+      "hash": "6892fa35270c256d",
+      "texto": "Questo edificio cambiò forma per custodire un segreto. Mettiti davanti all’edificio principale del complesso Las Vías. Accanto alle grandi piramidi sembra discreto. Ma qui gli archeologi hanno trovato uno dei pezzi più preziosi di Chacchoben.\n\nQuesta struttura non è sempre stata come la vedi. Con il tempo, i suoi costruttori la trasformarono in un recinto a volta, una stanza chiusa con un tetto di pietra. Una volta maya si realizzava avvicinando le pietre di ciascun lato, a poco a poco, fino a chiudere lo spazio in alto. È una tecnica che richiede molto calcolo.\n\nAll’interno, al centro, rimase un altare. E su quell’altare fu realizzato un motivo dipinto. Secondo la scheda ufficiale dell’Istituto Nazionale di Antropologia e Storia (INAH), la pittura ha a che fare con varie idee. Una è il computo del tempo. Altre sono i cicli del Sole e di Venere e i quattro punti cardinali dell’universo.\n\nSoffermiamoci su Venere. Per i Maya era uno degli astri più osservati. Appariva come stella del mattino e come stella della sera, e ogni apparizione aveva un significato rituale. Nel Codice di Dresda, un libro maya di un’epoca successiva, ci sono tavole che seguono il suo ciclo di circa cinquecentottantaquattro giorni. Questo dimostra che seguire Venere era una scienza.\n\nI quattro punti cardinali erano il modo maya di ordinare il mondo: oriente, nord, occidente e sud, con il centro come quinto punto. Un altare al centro di un recinto chiuso è un buon modo di rappresentare quell’ordine.\n\nOra pensa a chi poteva entrare. Una stanza chiusa e piccola non è una piazza. Qui non c’era posto per la folla. L’altare restava lontano dagli sguardi del pubblico, all’interno di un complesso residenziale. Questo fa pensare che la conoscenza del calendario fosse qualcosa che i lignaggi al potere custodivano.\n\nControllare il tempo era controllare la vita. Il calendario diceva quando seminare, quando celebrare una cerimonia e quando conveniva un’alleanza. Chi sapeva leggerlo aveva autorità. Quell’autorità veniva custodita qui, in una stanza con una pittura.\n\nGuarda come si concentra il senso di questo luogo. Una piccola stanza riunisce il calendario, il cielo e l’ordine dell’universo. Non serve un grande edificio per custodire una grande idea. A volte bastano uno spazio ben pensato e una pittura fatta con cura. Un modo di intenderlo è come un luogo di sapere, più che di spettacolo.\n\nL’umidità della regione cancella quasi tutto ciò che veniva dipinto sulla pietra. È possibile che questo motivo sia riuscito ad arrivare fino a noi perché era al coperto, protetto dal sole e dalla pioggia.\n\nA seconda di dove ti affacci, forse vedrai l’altare o solo la penombra di una stanza chiusa. In ogni caso, ormai sai che cosa c’è dentro.\n\nPrima di proseguire, un ultimo pensiero. Questa è una città senza nome e senza testi leggibili. Ma ha custodito la sua scienza del cielo in una pittura, e un motivo dipinto è riuscito ad arrivare fino a noi."
+    },
+    "retos_observacion": {
+      "hash": "2c66219484c31821",
+      "texto": [
+        "Cerca l’ingresso del recinto a volta",
+        "Osserva il tetto di pietra: vedi come si avvicinano le pietre dei lati?",
+        "Guarda se riesci a vedere l’altare al centro"
+      ]
+    },
+    "especificaciones": {
+      "hash": "58dc893db1db7600",
+      "texto": {
+        "Edificio": "edificio principale di Las Vías",
+        "Elemento": "recinto a volta con altare centrale",
+        "Motivo dipinto in relazione con": "computo del tempo, cicli del Sole e di Venere, quattro punti cardinali"
+      }
+    },
+    "faq_mito": {
+      "hash": "fcf78957cb840ca3",
+      "texto": {
+        "pregunta": "Mito: «Qui non c’è pittura.»",
+        "respuesta": "Realtà: la scheda dell’INAH registra un motivo dipinto sull’altare del recinto a volta di Las Vías."
+      }
+    }
+  }
+}

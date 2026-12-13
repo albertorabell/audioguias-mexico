@@ -1,0 +1,51 @@
+{
+  "id": "chc_05_caminata_vias",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d5d9b9fa2f4c3933",
+      "texto": "Spaziergang: Auf zum Viertel der Elite"
+    },
+    "frase_gancho": {
+      "hash": "2c30ac607d81aca5",
+      "texto": "Du lässt die öffentlichen Plätze hinter dir und näherst dich den Häusern derer, die das Sagen hatten."
+    },
+    "puente_narrativo": {
+      "hash": "67e43b94eeeb3f66",
+      "texto": "Du hast die niedrigen Plattformen erreicht. Lege den nächsten Halt ein."
+    },
+    "guion_corto": {
+      "hash": "b9aaf80ed91ab153",
+      "texto": "Das hier ist ein Spaziergang. Du musst nicht stehen bleiben. Folge dem Pfad und lass die öffentlichen Räume hinter dir. Du gehst zum Viertel, in dem diejenigen lebten, die Chacchoben regierten. Eine Maya-Stadt war eine Gesellschaft mit mehreren Schichten: Herrscher und führende Abstammungslinien, Handwerker und Baumeister und die Familien, die die Milpa bestellten. Alle waren auf dieselben Lagunen, denselben Regen und dieselben Götter angewiesen. Nicht alle hatten dasselbe Haus und dieselben Aufgaben. Dieser Unterschied zeigt sich in der Architektur, und du wirst ihn gleich sehen. Geh in Ruhe weiter. Wenn du niedrige, langgestreckte Plattformen siehst, eine neben der anderen, lege den nächsten Halt ein."
+    },
+    "guion_largo": {
+      "hash": "40fae28865f56e6e",
+      "texto": "Das hier ist ein Spaziergang. Du musst nicht stehen bleiben. Folge dem Pfad und lass dich vom Audio begleiten.\n\nDu hast gerade einen öffentlichen Raum verlassen: einen Platz, auf dem sich die Stadt versammelte. Nun näherst du dich einem intimeren Ort. Es ist das Viertel, in dem diejenigen lebten, die regierten.\n\nEine Maya-Stadt war kein Block. Sie war eine Gesellschaft mit mehreren Schichten. Oben standen die führenden Abstammungslinien, die herrschten und die Rituale leiteten. Mit ihnen arbeiteten Schreiber, Handwerker, Baumeister und Spezialisten. Und darunter, alles tragend, die Familien, die in der Milpa Mais, Bohnen und Kürbis anbauten und in den Lagunen fischten.\n\nIn Chacchoben teilten diese Schichten dieselbe Umgebung. Die Seenregion bot das ganze Jahr über Süßwasser, etwas Wertvolles auf einer Halbinsel ohne Flüsse. Der Regen bestimmte, wann gesät wurde. Und die Tempel bestimmten, wann gebetet wurde. Das Leben der Herrscher und das der Bauern hing von denselben Dingen ab.\n\nEs gibt einen Unterschied, den man im Stein sehr wohl bemerkt. Die Tempel wurden gebaut, um Jahrhunderte zu überdauern. Die Häuser dagegen wurden errichtet, um darin zu wohnen. Deshalb ist von den Tempeln viel erhalten, von den Häusern dagegen nur die Sockel. Das heißt nicht, dass die Häuser weniger wichtig waren. Es heißt, dass sie aus Materialien gebaut wurden, die die Zeit nicht verschont.\n\nDenk daran, wer vor vielen Jahrhunderten auf genau diesem Pfad unterwegs war. Jemand, der Wasser trug, jemand, der Lasten trug, jemand, der von der Milpa zurückkam. Und ab und zu auch jemand, der auf dem Weg ins Zentrum der Stadt war, zu einer Zeremonie.\n\nWährend du weitergehst, achte darauf, wie sich die Landschaft verändert. Die Räume werden geschlossener und häuslicher. Die Gebäude werden niedriger. Du betrittst einen Ort, der zum Wohnen gedacht war.\n\nGeh in deinem eigenen Tempo weiter. Wenn du niedrige, langgestreckte Plattformen siehst, eine neben der anderen, lege den nächsten Halt ein."
+    },
+    "retos_observacion": {
+      "hash": "38169faceda256f2",
+      "texto": [
+        "Achte darauf, wie sich die Höhe der Gebäude verändert, während du weitergehst",
+        "Suche die niedrigen, langgestreckten Plattformen, die das Viertel ankündigen"
+      ]
+    },
+    "especificaciones": {
+      "hash": "484a5e1982a38787",
+      "texto": {
+        "Art": "Spaziergang, ohne festen Halt",
+        "Ziel": "Komplex Las Vías"
+      }
+    },
+    "faq_mito": {
+      "hash": "c9bfe20a20fb53e0",
+      "texto": {
+        "pregunta": "Lebten alle in der Stadt gleich?",
+        "respuesta": "Mythos: Alle in der Stadt lebten gleich. Realität: Nein. Es gab Herrscher, Spezialisten und Bauern, mit unterschiedlichen Häusern und Aufgaben, auch wenn sie dieselbe Umgebung und dieselben Glaubensvorstellungen teilten."
+      }
+    }
+  }
+}

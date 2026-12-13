@@ -1,0 +1,53 @@
+{
+  "id": "chc_00_vistazo",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "43e99ed19c223b2d",
+      "texto": "Chacchoben at a Glance"
+    },
+    "frase_gancho": {
+      "hash": "d92be7c50622a6aa",
+      "texto": "An enormous Maya city, almost entirely beneath the trees, and a trail to walk through its heart."
+    },
+    "puente_narrativo": {
+      "hash": "ebec3620c7aa4ec1",
+      "texto": "When you're ready, follow the trail. The city begins with a question: what was it called?"
+    },
+    "guion_corto": {
+      "hash": "8e8243ee5e561797",
+      "texto": "You are about to enter the largest Maya city in the Lakes Region, in southern Quintana Roo. The curious thing is that almost all of it is still under the jungle. The trail covers only its heart: about seventy hectares with plazas, temples, and houses. You will go from a Petén-style pyramid to a plaza enclosed by mounds. From there you will climb to a great platform with the main temples. Almost the whole way runs among trees, but you can feel the humidity, so drink water. This city had two lives: one before the year seven hundred and another, very different, five hundred years later. When you're ready, go on to the next stop."
+    },
+    "guion_largo": {
+      "hash": "227f18bf1d98ab25",
+      "texto": "You are about to enter the largest known Maya city in the Lakes Region. And the most surprising part is that almost all of it is still hidden beneath the jungle.\n\nBefore you take the first step, let me put a map in your head. We are in southern Quintana Roo, in a region of freshwater lagoons. On this peninsula there are almost no rivers, so those lagoons mattered enormously. Water was one of the reasons a city was born here.\n\nWhat you are about to walk through is the heart of that city: about seventy hectares of plazas, temples, and houses. But archaeologists know there is much more. Many of the tree-covered hills you will see beside the path are buildings that have not been excavated. And the tallest building in the whole settlement is in another complex, called Group Two, which I will tell you about later.\n\nThe trail makes a wide loop and moves from the public to the sacred. First you come to a great stepped pyramid and a plaza enclosed by mounds. Then you pass some low platforms where the rulers lived. After that you reach a large civic plaza. And at the far end, an enormous three-tiered platform holds up the main temples. That is the highest part of the route.\n\nA key fact: this city had two lives. The first began more than two thousand years ago, with small villages beside the lagoons. It reached its peak in the Classic period. Around the year seven hundred, building stopped and the city emptied almost completely. Five centuries later, between the years one thousand two hundred and one thousand four hundred fifty, people came back. They did not rebuild the city. They returned to the ancient temples to burn incense and worship there. You will see traces of both eras, sometimes one on top of the other.\n\nA word about the architecture. The oldest buildings follow the Petén tradition, from the region of Guatemala where Tikal is found. Over the centuries, features of two other traditions, Río Bec and Chenes, were blended in; they flourished farther west, toward the center of the peninsula. That is why archaeologists describe Chacchoben as a city at a crossroads. Do not expect facades covered in figures. Here the lines are simple, and the beauty lies in the proportions, in the stairways, and in how the space is arranged.\n\nA detail that may surprise you: we do not know what this city was called. At the next stop I will tell you why.\n\nA few simple tips. The path runs almost entirely among trees, so there is shade, but you can feel the humidity. Drink water before you start and carry some with you. Walk calmly: hurrying does not help you understand a place like this.\n\nAbout time. If you only have forty-five minutes, choose the Chacchoben in Forty-Five Minutes route. If you have a little more than an hour, the Chacchoben Essentials route takes you to the best of it. And if you do not want to miss anything, take the complete tour.\n\nOne last tip. This city is best understood if you imagine what is missing. The pyramids were covered in stucco and painted. The plazas had white floors. The jungle was cleared. Today it is the other way around, and the jungle rules. That too is part of the story.\n\nWhen you're ready, go on to the next stop. We begin with the lost name of this city."
+    },
+    "retos_observacion": {
+      "hash": "e870c20c7983687c",
+      "texto": [
+        "As you walk, look for rounded hills covered with trees",
+        "Count how many times you see pale limestone poking out of the ground"
+      ]
+    },
+    "especificaciones": {
+      "hash": "4ccdfd50a655191a",
+      "texto": {
+        "Region": "Lakes Region, southern Quintana Roo",
+        "Excavated core": "about 70 hectares",
+        "Occupation": "from about 300 BC to 1450 AD, with a long pause",
+        "Styles": "Petén, with features of Río Bec and Chenes"
+      }
+    },
+    "faq_mito": {
+      "hash": "c78684151f83e0ef",
+      "texto": {
+        "pregunta": "Will we see the whole city?",
+        "respuesta": "No. The trail covers the excavated core; most of the city is still covered by the jungle."
+      }
+    }
+  }
+}

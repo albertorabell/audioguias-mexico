@@ -1,0 +1,53 @@
+{
+  "id": "uxm_19_caminata_palomar",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4341c8de84e28dec",
+      "texto": "Promenade : vers l’Uxmal le plus récent"
+    },
+    "frase_gancho": {
+      "hash": "6a542247714483e2",
+      "texto": "Vous marchez vers la partie d’Uxmal qui est restée cachée le plus longtemps."
+    },
+    "puente_narrativo": {
+      "hash": "9a8d6d88b7aed6d2",
+      "texto": "Lorsque vous arriverez sur une place basse entourée de pièces en pierre, lancez l’arrêt suivant."
+    },
+    "guion_corto": {
+      "hash": "59a9356579c58de4",
+      "texto": "Ceci est une promenade. Écoutez tout en avançant vers l’ouest, vers les murs ornés de triangles que vous apercevez au loin. C’est le Colombier. Pendant des décennies, les visiteurs ne l’ont photographié que de loin. Derrière lui, des ensembles étaient recouverts par la forêt. Entre deux mille vingt-deux et deux mille vingt-trois, une équipe de l’INAH a exploré et restauré cette partie de la cité. Elle était dirigée par l’archéologue José Huchim, avec des habitants des villages voisins. Le dix-sept novembre deux mille vingt-trois, le site a été ouvert au public. Grâce à cela, la zone visitable a augmenté d’un cinquième. Vous allez entrer dans l’une des zones les plus anciennes d’Uxmal et, en même temps, dans la plus récente pour les visiteurs."
+    },
+    "guion_largo": {
+      "hash": "228e518cc1bfa5a3",
+      "texto": "Ceci est une promenade. Inutile de vous arrêter. Laissez l’audio vous accompagner tandis que vous avancez vers l’ouest, en direction des murs ornés de triangles que vous voyez entre les arbres.\n\nCe qui apparaît là, c’est le Colombier. Pendant longtemps, ce fut une silhouette célèbre, mais lointaine. Les visiteurs le photographiaient depuis ici, puis faisaient demi-tour. Ce qui se trouvait derrière était recouvert par la forêt.\n\nCela a changé il y a très peu de temps.\n\nEntre deux mille vingt-deux et deux mille vingt-trois, l’INAH a travaillé dans cette zone. Cela faisait partie d’un programme visant à améliorer les zones archéologiques proches du tracé du Train Maya. L’équipe était dirigée par l’archéologue José Huchim, qui est à la tête d’Uxmal depuis des décennies.\n\nIl y a un détail important. Le travail n’a pas été réalisé uniquement par des archéologues. Des femmes et des hommes des villages alentour, comme Santa Elena, San Simón et Muna, ont nettoyé, fouillé et restauré les édifices. Beaucoup d’entre eux sont des descendants de ceux qui ont vécu ici. L’INAH a souligné ce travail comme une part essentielle du projet.\n\nLe dix-sept novembre deux mille vingt-trois, l’ensemble a été ouvert au public. Grâce à cela, l’espace que l’on peut visiter à Uxmal a augmenté d’environ un cinquième.\n\nQu’allez-vous découvrir ? D’abord, une cour enfoncée, une place plus basse que le terrain, entourée de pièces. Ensuite, le Colombier, avec sa crête faîtière. Puis un autre quadrilatère. Et enfin, un temple sur une base, avec trois constructions au sommet, à la manière des anciennes cités du Petén.\n\nCe qui est intéressant, c’est l’âge. Alors que le palais que vous venez de voir date du dixième siècle, on trouve ici des étapes bien plus anciennes. Une partie de cet ensemble est antérieure au grand apogée d’Uxmal et au style Puuc lui-même. C’est comme marcher à reculons dans le temps.\n\nEt il y a une découverte qui a rendu ce lieu célèbre. Lors du prochain arrêt, je vous parlerai d’une pierre sculptée sur ses deux faces, trouvée ici à la fin de deux mille vingt-deux. Aujourd’hui, elle possède une réplique monumentale dans la ville de Mérida.\n\nTandis que vous marchez, regardez le sol. Par endroits, vous allez fouler un sacbé, un chemin blanc interne qui reliait ce groupe au centre de la cité. Les Mayas pavaient leurs chemins de pierre et de stuc blanc. La nuit, au clair de lune, ils brillaient.\n\nUne remarque sur la façon dont on travaille aujourd’hui. En plus des fouilles, l’INAH a utilisé des scanners laser et des drones pour enregistrer Uxmal en trois dimensions. Ainsi, les édifices sont documentés avant et après leur restauration. Si un jour une tempête endommage un mur, cet enregistrement aide à le réparer tel qu’il était.\n\nEt une invitation. Remarquez comme l’ambiance change. Le centre d’Uxmal est ouvert, ensoleillé, plein de monde. Cette partie est plus silencieuse et plus fermée. C’est ainsi que se ressentait une bonne partie de la cité antique : de petites cours, des pièces, des sentiers entre les arbres.\n\nMarchez à votre rythme sous les arbres. Ici, il y a généralement plus d’ombre et moins de monde.\n\nLorsque vous arriverez sur une place basse entourée de pièces en pierre, lancez l’arrêt suivant."
+    },
+    "retos_observacion": {
+      "hash": "cb7ded456134e45d",
+      "texto": [
+        "Tout en marchant, cherchez la crête faîtière à triangles entre les arbres",
+        "Regardez si le sol du chemin est plus plat et surélevé, comme un sacbé"
+      ]
+    },
+    "especificaciones": {
+      "hash": "1a7af0f90b44ebd8",
+      "texto": {
+        "Type": "promenade, à écouter en marchant",
+        "Ensemble": "Groupe du Colombier, avec la Cour enfoncée, le Colombier, un quadrilatère et le Temple Sud",
+        "Ouvert au public": "dix-sept novembre deux mille vingt-trois",
+        "Travaux": "INAH, dirigés par José Huchim, avec des habitants de Santa Elena, San Simón et Muna"
+      }
+    },
+    "faq_mito": {
+      "hash": "567d364e3deac9fc",
+      "texto": {
+        "pregunta": "Cette partie a-t-elle toujours pu être visitée ?",
+        "respuesta": "Non. La Cour enfoncée et le Groupe tardif ont été ouverts en novembre deux mille vingt-trois, après les travaux du Promeza."
+      }
+    }
+  }
+}

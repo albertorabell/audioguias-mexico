@@ -1,0 +1,58 @@
+{
+  "id": "uxm_08_monjas_poniente",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "1d49943c60bfc07c",
+      "texto": "Las Monjas: i serpenti dell’Edificio Ovest"
+    },
+    "frase_gancho": {
+      "hash": "58f84563fdcd1fda",
+      "texto": "Due serpenti piumati percorrono un intero edificio, e uno di loro ha un volto umano tra le fauci."
+    },
+    "puente_narrativo": {
+      "hash": "005e3c3cd045e0af",
+      "texto": "Attraversa il patio verso il lato est. L’edificio di fronte ha una data dipinta che conosciamo quasi al giorno."
+    },
+    "guion_corto": {
+      "hash": "9297d0012b8dc66b",
+      "texto": "Sei davanti all’Edificio Ovest di Las Monjas. Misura circa cinquantaquattro metri di lunghezza e ha sette paia di stanze. Alza lo sguardo al fregio. Vedrai due grandi serpenti piumati che si avvolgono lungo tutta la facciata. I loro corpi si incrociano su un reticolo, come se nuotassero. Cerca una delle teste: tra le sue fauci spunta un volto umano. Al centro, sopra la porta principale, c’è una figura seduta sotto una piccola tettoia. I serpenti piumati sono associati al cielo e ai governanti. Nel milleottocentoquarantadue, il disegnatore Frederick Catherwood copiò questo fregio con grande precisione. I suoi disegni servono ancora oggi per sapere com’era prima dei restauri."
+    },
+    "guion_largo": {
+      "hash": "83b1a7e965543afe",
+      "texto": "Sei davanti all’Edificio Ovest del Quadrilatero delle Monache. Mettiti a una certa distanza, nel patio, per vedere l’intera facciata.\n\nÈ il più lungo dei due edifici laterali. Misura circa cinquantaquattro metri e ha sette paia di stanze, una dietro l’altra. Le porte in basso sono semplici. Lo sai già, la regola: in basso, silenzio.\n\nOra alza lo sguardo al fregio. In alto, tutto il frastuono.\n\nLa prima cosa che vedrai è uno sfondo a reticolo, come un tessuto intrecciato nella pietra. Su quello sfondo corrono due enormi serpenti. I loro corpi sono spessi e ricoperti di piume. Si avvolgono e si incrociano lungo tutta la facciata, da un’estremità all’altra.\n\nSegui il corpo di uno di loro fino alla testa. Ha le fauci aperte. E tra le fauci spunta un volto umano. È la stessa idea che hai visto nella Regina di Uxmal, alla base dell’Indovino. Un essere umano esce dalla bocca di un serpente sacro.\n\nI serpenti piumati sono legati al cielo, al vento che porta la pioggia e al potere dei governanti. Nel Messico centrale si chiamava Quetzalcóatl, e a Chichén Itzá, Kukulcán. Qui la vediamo in una versione propria, mescolata ai reticoli dello stile Puuc. Se hai già visitato Chichén Itzá, confronta: laggiù i serpenti scendono lungo le scalinate; qui corrono lungo un palazzo.\n\nCerca ora il centro della facciata, sopra la porta principale. C’è una figura umana seduta, sotto una specie di piccola tettoia. Probabilmente rappresenta un signore o un antenato, protetto da un baldacchino.\n\nCi sono altre figure nel fregio. Alcune sono nude o legate, e gli studiosi le hanno interpretate come prigionieri. Altre sono volti di Chaac su colonne, come torri. Più guardi, più ne appaiono. Prenditi un minuto solo per guardare.\n\nOra, una storia su come sappiamo ciò che c’era qui. Nel milleottocentoquaranta arrivarono a Uxmal lo scrittore John Lloyd Stephens e il disegnatore inglese Frederick Catherwood. Tornarono due anni dopo per fermarsi più a lungo. Catherwood si sistemò davanti a questi edifici con una camera lucida, uno strumento con un prisma che lo aiutava a tracciare ciò che vedeva. Disegnò le facciate con una precisione poco comune per la sua epoca.\n\nNel milleottocentoquarantaquattro pubblicò a Londra un libro di incisioni con quelle vedute. Grazie a esse, gli archeologi possono sapere quali parti di questo fregio erano al loro posto e quali sono cadute dopo. Parte di ciò che vedi oggi è stata restaurata con l’aiuto di quei disegni.\n\nPensa a questo. Un uomo con una matita, quasi duecento anni fa, seduto sotto questo stesso sole. Il suo lavoro serve ancora per prendersi cura dell’edificio.\n\nPrima di andare, conta le spire dei serpenti. Non è facile, perché si perdono tra il reticolo. Quella sensazione che tutto si muova è esattamente ciò che cercavano gli scultori.\n\nOra attraversa il patio verso il lato est. L’edificio di fronte ha una data che conosciamo quasi al giorno."
+    },
+    "retos_observacion": {
+      "hash": "dd53e708bfd6d8c5",
+      "texto": [
+        "Segui il corpo di un serpente da un’estremità all’altra della facciata",
+        "Trova il volto umano tra le fauci",
+        "Cerca la figura seduta sopra la porta centrale"
+      ]
+    },
+    "especificaciones": {
+      "hash": "cb434fe5f5897c5b",
+      "texto": {
+        "Edificio Ovest": "circa cinquantaquattro metri di lunghezza",
+        "Stanze": "sette paia",
+        "Fregio": "due serpenti piumati su reticolo, figura seduta sotto un baldacchino",
+        "Disegnato da": "Frederick Catherwood, milleottocentoquarantadue, pubblicato nel milleottocentoquarantaquattro"
+      }
+    },
+    "faq_mito": {
+      "hash": "5b5ed6504e27680e",
+      "texto": {
+        "pregunta": "Ciò che vedo è tutto originale?",
+        "respuesta": "In gran parte sì, ma il fregio è stato restaurato nel ventesimo secolo, in parte con l’aiuto dei disegni di Catherwood."
+      }
+    }
+  }
+}

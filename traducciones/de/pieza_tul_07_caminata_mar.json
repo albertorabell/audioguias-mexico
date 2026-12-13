@@ -1,0 +1,56 @@
+{
+  "id": "tul_07_caminata_mar",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "46ae92df67ac6b01",
+      "texto": "Spaziergang: Das Meer war der Weg"
+    },
+    "frase_gancho": {
+      "hash": "51ffadcdc6006565",
+      "texto": "Für Zamá war das Karibische Meer die Landstraße."
+    },
+    "puente_narrativo": {
+      "hash": "bbdde678d052a2aa",
+      "texto": "Du hast jetzt den Bereich von El Castillo vor dir. Beginne mit dem kleinen Tempel an seiner Nordseite."
+    },
+    "guion_corto": {
+      "hash": "cdcbdbcd540df14f",
+      "texto": "Dies ist ein Spaziergang. Folge dem Pfad entlang der Klippe und höre zu. Für die Menschen von Zamá war das Meer keine Grenze: Es war die Landstraße. Kanus fuhren die Küste der Halbinsel entlang, beladen mit Baumwolle, Salz, Honig und anderen Waren. Im Jahr fünfzehnhundertzwei, auf seiner vierten Reise, begegnete Christoph Kolumbus in der Nähe der Inseln vor Honduras einem dieser Kanus. Dem Bericht seines Sohnes zufolge war es so lang wie eine Galeere und mit Waren beladen. Entlang dieser Küste zogen auch Pilger nach Cozumel, wo Ixchel verehrt wurde, eine Göttin, die mit dem Mond und mit der Geburt verbunden war. Tulum war eine Station in diesem Netz. Wenn du El Castillo aus der Nähe siehst, starte die nächste Station."
+    },
+    "guion_largo": {
+      "hash": "29940f166bf59c80",
+      "texto": "Dies ist ein Spaziergang. Folge dem Pfad entlang der Klippe, in deinem eigenen Tempo, und lass dich vom Audio begleiten.\n\nSieh dir das Meer zu deiner Linken an. Für uns ist es eine Landschaft. Für die Menschen von Zamá war es der Hauptweg. Sich auf der Halbinsel über Land fortzubewegen, war mühsam: Dschungel, Hitze, wenig Wasserquellen. Auf dem Meer dagegen konnte ein Kanu viel Last tragen und die Küste entlang ohne Pause vorankommen.\n\nEs gibt ein europäisches Zeugnis, das dies sehr gut zeigt. Es geschah im Jahr fünfzehnhundertzwei, während der vierten Reise von Christoph Kolumbus. In der Nähe der Insel Guanaja, vor der Küste von Honduras, begegneten seine Schiffe einem großen Maya-Kanu. Sein Sohn, Hernando Colón, beschrieb es Jahre später. Er sagte, es sei so lang wie eine Galeere gewesen und habe in der Mitte ein Sonnendach aus Palmblättern getragen. Die Chronisten sprechen von etwa fünfundzwanzig Männern, dazu Frauen und Kindern. Das Kanu war beladen mit Baumwolldecken, Kupferäxten, Kakao und anderen Waren. Es war eine der ersten Begegnungen zwischen Europäern und Maya. Und sie fand auf dem Meer statt, mitten auf einer Handelsroute.\n\nTulum lag im Zentrum dieser Route. Nach Norden führte die Küste nach Cozumel und zu den Häfen von Yucatán. Nach Süden zur Bucht von Chetumal und nach Mittelamerika. Nach Westen gab es auf dem Landweg Wege zu Städten im Landesinneren wie Cobá.\n\nCozumel verdient einen Moment. Nach den Chronisten des sechzehnten Jahrhunderts war die Insel ein Pilgerzentrum. Dort wurde Ixchel verehrt, eine Göttin, die mit dem Mond, dem Weben und der Geburt verbunden war. Menschen aus vielen Gegenden überquerten die Meerenge im Kanu, um ihr Opfergaben zu bringen. Das Nationale Institut für Anthropologie und Geschichte (INAH) erinnert in seinem Museum in Tulum selbst daran: Auf diesem Meer reiste man, um Handel zu treiben, um Bündnisse zu schließen und um den Göttern zu huldigen.\n\nStell dir das Treiben vor. Kanus mit Salz aus den Salinen im Norden. Andere mit Honig und Wachs, sehr wertvoll. Baumwolle und gewebte Decken. Getrockneter Fisch. Und auf dem Rückweg Dinge, die es hier nicht gab: Obsidian aus den Bergen, Jade, Kakao aus dem Süden. Tulum lebte davon, zu empfangen, aufzubewahren und weiterzuleiten.\n\nEntlang dieser Küste liegen weitere Stätten aus derselben Zeit, alle am Meer oder ganz in der Nähe: Tancah, Xelhá, Xcaret, El Meco. Viele haben denselben Baustil, den du hier sehen wirst. Sie bildeten ein Netz aus Häfen, jeder mit seinem Tempel, seinem Anleger und seinen Menschen.\n\nDieses Netz bestand bis zur Ankunft der Europäer fort. Jahrhundertelang brauchte niemand an dieser Küste einen Landweg, um weit zu kommen. Die spanischen Schiffe sahen diese Küste zum ersten Mal im Jahr fünfzehnhundertachtzehn. Vor El Castillo erzähle ich dir, was einer von ihnen geschrieben hat.\n\nGeh in Ruhe weiter. Wenn du El Castillo mit seiner Freitreppe vor dir hast, starte die nächste Station."
+    },
+    "retos_observacion": {
+      "hash": "4fc8a410c1b4e287",
+      "texto": [
+        "Zähle, wie viele Schiffe du heute am Horizont siehst",
+        "Suche die weiße Linie des Riffs"
+      ]
+    },
+    "especificaciones": {
+      "hash": "cbe7e4c33460eeac",
+      "texto": {
+        "Begegnung von Kolumbus mit einem Maya-Kanu": "Jahr fünfzehnhundertzwei, in der Nähe der Bay-Inseln, Honduras",
+        "Pilgerziel": "Cozumel, Göttin Ixchel",
+        "Nachbarstätten": "Tancah, Xelhá, Xcaret, El Meco"
+      }
+    },
+    "faq_mito": {
+      "hash": "28c3121cb734f1e5",
+      "texto": {
+        "pregunta": "Segelten die Maya auf offenem Meer?",
+        "respuesta": "Sie fuhren vor allem entlang der Küste und überquerten kurze Meerengen, wie die von Cozumel."
+      }
+    }
+  }
+}

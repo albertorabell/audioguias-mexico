@@ -1,0 +1,53 @@
+{
+  "id": "uxm_01_ciudad_sin_agua",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "5678695797a74f79",
+      "texto": "Stolica bez rzek i cenot"
+    },
+    "frase_gancho": {
+      "hash": "aac26351e032aa61",
+      "texto": "Wielkie miasto Majów w miejscu bez rzek, bez jezior i bez ani jednej cenoty."
+    },
+    "puente_narrativo": {
+      "hash": "30bdec085becb820",
+      "texto": "Jeśli chcesz zobaczyć, jak magazynowano tę wodę, muzeum znajduje się tuż przy wejściu. Jeśli wolisz od razu wejść do miasta, idź ścieżką w stronę wielkiej, zaokrąglonej piramidy."
+    },
+    "guion_corto": {
+      "hash": "15b66fe942f3346a",
+      "texto": "Spójrz na niskie wzgórza otaczające tę dolinę. W języku Majów nazywają się Puuc i dają nazwę całemu regionowi. Ziemia jest tu jedną z najlepszych na półwyspie do uprawy. Ma jednak pewien problem: nie ma rzek, nie ma jezior i nie ma cenot. Woda podziemna płynie na głębokości dziesiątek metrów, zbyt głęboko, by do niej dotrzeć. W Chichén Itzá ludzie schodzili do cenoty. Tutaj nie było nawet tego. Żeby żyć, mieszkańcy Uxmal musieli łapać deszcz. Wykuli w skale cysterny, zwane chultunami, i uszczelnili glinią zagłębienia terenu, by zrobić z nich stawy. Dlatego wszędzie zobaczysz twarz Chaaca, boga deszczu. W tym mieście prośba o wodę była codzienną koniecznością."
+    },
+    "guion_largo": {
+      "hash": "3822781643af78ba",
+      "texto": "Zatrzymaj się na chwilę, zanim przejdziesz do świątyń. Podnieś wzrok i spójrz na horyzont. Nie jest płaski, jak w prawie całym Yucatán. Zagina się w łagodne wzgórza.\n\nMajowie nazywają tę krainę Puuc, co znaczy pasmo górskie albo niskie wzgórze. To pas wzgórz o powierzchni około siedmiu tysięcy pięciuset kilometrów kwadratowych, między Yucatán a Campeche. Nazwa przylgnęła do regionu, a także do stylu architektury, który zobaczysz dzisiaj.\n\nTe ziemie mają coś cennego: głębokie, czerwonawe gleby, jedne z najlepszych na półwyspie do uprawy kukurydzy. Dlatego wyrosło tu wiele miast, jedno blisko drugiego.\n\nMają jednak także ogromny problem. Nie ma tu rzek. Nie ma jezior. I nie ma cenot, tych naturalnych studni, które w reszcie Yucatán dają dostęp do wody podziemnej. Woda istnieje, ale płynie bardzo głęboko, dziesiątki metrów pod skałą. Przy narzędziach tamtej epoki nie dało się do niej dotrzeć.\n\nJeśli przybywasz z Chichén Itzá, pomyśl o tej różnicy. Tam całe miasto zorganizowano wokół wielkiej cenoty. Ludzie schodzili i czerpali wodę. Tutaj nie było nawet tego.\n\nJak więc żyły tu dziesiątki tysięcy ludzi? Odpowiedź jest pod twoimi stopami.\n\nMieszkańcy Uxmal nauczyli się łapać deszcz. Wykuwali w skale cysterny w kształcie butelki, z wąskim otworem u góry i szeroką komorą na dole. Od wewnątrz pokrywali je stiukiem, żeby woda nie przesiąkała. Nazywają się chultuny. Każdy dom, każdy plac i każdy dziedziniec miał własne. Podłogi i dachy robiono ze spadkiem, żeby woda spływała w stronę tych otworów.\n\nWykorzystali też naturalne zagłębienia terenu. Oczyścili je, uszczelnili gliną i kamieniem i zamienili w wielkie stawy, które w Yucatán nazywa się aguadami. Archeolog José Huchim, który od dziesięcioleci pracuje w Uxmal, badał ten system. Dla miasta był tak ważny jak każda świątynia.\n\nPomyśl, co to oznaczało. W porze deszczowej wody było aż nadto. Ale w porze suchej, która trwa kilka miesięcy, każda rodzina żyła z tego, co zgromadziła. Gdy deszcze się spóźniały, kukurydza nie rosła, a cysterny pustoszały. Jeden zły sezon mógł oznaczać katastrofę.\n\nDlatego gdy będziesz spacerować po Uxmal, zauważysz coś, co powtarza się niemal na każdej fasadzie. Twarz z wielkimi oczami i długim, zakrzywionym nosem, który czasem wznosi się w górę, a czasem opada. To Chaac, bóg deszczu. W Uxmal pojawia się na narożnikach, nad drzwiami, w całych rzędach. W niewielu miejscach świata Majów powtarza się tak często.\n\nTo nie była dekoracja. To była prośba wykuta w kamieniu. Ten, kto rządził tym miastem, musiał pokazać, że utrzymuje dobre relacje z deszczem. Jeśli deszcze nadchodziły, jego władza się potwierdzała.\n\nPierwsze osady w tej dolinie liczą ponad dwa tysiące lat. Ale miasto, które zobaczysz, rozkwitło przede wszystkim między rokiem osiemset osiemdziesiątym a dziewięćset dziesiątym, w zaledwie jedno pokolenie. W tysiąc dziewięćset dziewięćdziesiątym szóstym roku UNESCO uznała Uxmal za Światowe Dziedzictwo.\n\nA teraz wejdź. Przejdziesz przez miasto stworzone po to, by rozmawiać z niebem i prosić je o wodę."
+    },
+    "retos_observacion": {
+      "hash": "7dbbba88953d5ffb",
+      "texto": [
+        "Poszukaj na posadzce placów okrągłego, zakrytego otworu: może to być chultún",
+        "Sprawdź, czy podłogi i schody mają spadek w stronę jakiegoś punktu"
+      ]
+    },
+    "especificaciones": {
+      "hash": "fe88b9f9c3c68892",
+      "texto": {
+        "Region": "Puuc, około siedmiu tysięcy pięciuset kilometrów kwadratowych między Yucatán a Campeche",
+        "Woda": "chultuny wykute w skale i uszczelnione aguady",
+        "Rzeki, jeziora lub cenoty w mieście": "żadnych",
+        "Szczyt rozkwitu": "od osiemset osiemdziesiątego do dziewięćset dziesiątego roku po Chrystusie"
+      }
+    },
+    "faq_mito": {
+      "hash": "686f8e225e888e1e",
+      "texto": {
+        "pregunta": "Czy Uxmal to pomniejszona wersja Chichén Itzá?",
+        "respuesta": "Nie. Oba miasta istniały w tym samym czasie i utrzymywały kontakty, ale Uxmal jest stolicą stylu Puuc, z własną historią i własną architekturą."
+      }
+    }
+  }
+}

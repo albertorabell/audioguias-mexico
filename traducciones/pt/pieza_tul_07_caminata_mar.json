@@ -1,0 +1,56 @@
+{
+  "id": "tul_07_caminata_mar",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "faq_mito": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "46ae92df67ac6b01",
+      "texto": "Caminhada: o mar era o caminho"
+    },
+    "frase_gancho": {
+      "hash": "51ffadcdc6006565",
+      "texto": "Para Zamá, a estrada era o Caribe."
+    },
+    "puente_narrativo": {
+      "hash": "bbdde678d052a2aa",
+      "texto": "Você já tem diante de si o recinto de El Castillo. Comece pelo templo pequeno que fica ao lado norte dele."
+    },
+    "guion_corto": {
+      "hash": "cdcbdbcd540df14f",
+      "texto": "Esta é uma caminhada. Siga a trilha junto ao penhasco e escute. Para a gente de Zamá, o mar não era uma fronteira: era a estrada. As canoas percorriam a costa da península carregadas de algodão, sal, mel e outros produtos. Em mil quinhentos e dois, em sua quarta viagem, Cristóvão Colombo cruzou com uma delas perto das ilhas de Honduras. Segundo o relato de seu filho, era tão longa quanto uma galé e vinha carregada de mercadorias. Por esta costa também passavam peregrinos rumo a Cozumel, onde se venerava Ixchel, uma deusa ligada à lua e aos partos. Tulum era uma parada nessa rede. Quando você estiver perto de El Castillo, inicie a próxima parada."
+    },
+    "guion_largo": {
+      "hash": "29940f166bf59c80",
+      "texto": "Esta é uma caminhada. Siga a trilha junto ao penhasco, no seu ritmo, e deixe que o áudio acompanhe você.\n\nOlhe o mar à sua esquerda. Para nós, é uma paisagem. Para a gente de Zamá, era o caminho principal. Mover-se por terra na península era lento: selva, calor, poucas fontes de água. Por mar, em compensação, uma canoa podia levar muita carga e avançar sem descanso, seguindo a costa.\n\nHá um testemunho europeu que mostra isso muito bem. Aconteceu em mil quinhentos e dois, durante a quarta viagem de Cristóvão Colombo. Perto da ilha de Guanaja, em frente à costa de Honduras, seus navios cruzaram com uma grande canoa maia. Seu filho, Hernando Colombo, a descreveu anos depois. Disse que era tão longa quanto uma galé e que levava no meio um toldo de folhas de palmeira. Os cronistas falam de uns vinte e cinco homens, além de mulheres e crianças. Vinha carregada de mantas de algodão, machados de cobre, cacau e outras mercadorias. Foi um dos primeiros encontros entre europeus e maias. E aconteceu no mar, em plena rota de comércio.\n\nTulum estava no centro dessa rota. Para o norte, a costa levava a Cozumel e aos portos de Yucatán. Para o sul, à baía de Chetumal e à América Central. Para o oeste, por terra, havia caminhos até cidades do interior, como Cobá.\n\nCozumel merece um momento. Segundo os cronistas do século dezesseis, a ilha era um centro de peregrinação. Ali se venerava Ixchel, uma deusa associada à lua, à tecelagem e aos partos. Gente de muitos lugares atravessava o canal de canoa para levar oferendas a ela. O próprio Instituto Nacional de Antropologia e História (INAH) lembra isso em seu museu de Tulum: por este mar se viajava para comerciar, para fazer alianças e para prestar culto aos deuses.\n\nImagine o movimento. Canoas com sal das salinas do norte. Outras com mel e cera, muito valiosos. Algodão e mantas tecidas. Peixe seco. E, na volta, coisas que aqui não havia: obsidiana das montanhas, jade, cacau do sul. Tulum vivia de receber, guardar e reenviar.\n\nAo longo desta costa há outros sítios da mesma época, todos de frente para o mar ou muito perto dele: Tancah, Xelhá, Xcaret, El Meco. Muitos têm o mesmo estilo de construção que você vai ver aqui. Eram uma rede de portos, cada um com seu templo, seu cais e sua gente.\n\nEssa rede sobreviveu até a chegada dos europeus. Durante séculos, ninguém nesta costa precisou de um caminho de terra para chegar longe. Os navios espanhóis viram esta costa pela primeira vez em mil quinhentos e dezoito. Diante de El Castillo, eu conto o que um deles escreveu.\n\nContinue caminhando com calma. Quando você tiver El Castillo à frente, com sua escadaria, inicie a próxima parada."
+    },
+    "retos_observacion": {
+      "hash": "4fc8a410c1b4e287",
+      "texto": [
+        "Conte quantos barcos você vê hoje no horizonte",
+        "Procure a linha branca do recife"
+      ]
+    },
+    "especificaciones": {
+      "hash": "cbe7e4c33460eeac",
+      "texto": {
+        "Encontro de Colombo com uma canoa maia": "ano mil quinhentos e dois, perto das Ilhas da Baía, Honduras",
+        "Destino de peregrinação": "Cozumel, deusa Ixchel",
+        "Sítios vizinhos": "Tancah, Xelhá, Xcaret, El Meco"
+      }
+    },
+    "faq_mito": {
+      "hash": "28c3121cb734f1e5",
+      "texto": {
+        "pregunta": "Os maias navegavam em mar aberto?",
+        "respuesta": "Navegavam principalmente seguindo a costa e atravessavam canais curtos, como o de Cozumel."
+      }
+    }
+  }
+}

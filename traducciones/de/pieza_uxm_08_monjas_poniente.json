@@ -1,0 +1,59 @@
+{
+  "id": "uxm_08_monjas_poniente",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece",
+      "el glosario pide \"Nonnenviereck\" para \"Cuadrángulo de las Monjas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "1d49943c60bfc07c",
+      "texto": "Las Monjas: die Schlangen des Westgebäudes"
+    },
+    "frase_gancho": {
+      "hash": "58f84563fdcd1fda",
+      "texto": "Zwei gefiederte Schlangen winden sich über ein ganzes Gebäude, und eine von ihnen hat ein menschliches Gesicht zwischen den Kiefern."
+    },
+    "puente_narrativo": {
+      "hash": "005e3c3cd045e0af",
+      "texto": "Überquere den Hof Richtung Osten. Das Gebäude gegenüber trägt ein aufgemaltes Datum, das wir fast taggenau kennen."
+    },
+    "guion_corto": {
+      "hash": "9297d0012b8dc66b",
+      "texto": "Du stehst vor dem Westgebäude von Las Monjas. Es ist etwa vierundfünfzig Meter lang und hat sieben Paar Räume. Richte den Blick auf den Fries. Du siehst zwei große gefiederte Schlangen, die sich über die gesamte Fassade winden. Ihre Körper kreuzen sich über einem Gitterwerk, als würden sie schwimmen. Suche einen der Köpfe: Zwischen seinen Kiefern kommt ein menschliches Gesicht zum Vorschein. In der Mitte, über dem Hauptportal, sitzt eine Figur unter einem kleinen Dach. Gefiederte Schlangen werden mit dem Himmel und mit den Herrschern in Verbindung gebracht. Im Jahr achtzehnhundertzweiundvierzig kopierte der Zeichner Frederick Catherwood diesen Fries sehr detailgetreu. Seine Zeichnungen helfen noch heute zu erkennen, wie er vor den Restaurierungen aussah."
+    },
+    "guion_largo": {
+      "hash": "83b1a7e965543afe",
+      "texto": "Du stehst vor dem Westgebäude des Nonnenvierecks. Stell dich in einigem Abstand in den Hof, um die ganze Fassade zu überblicken.\n\nEs ist das längere der beiden Seitengebäude. Es misst etwa vierundfünfzig Meter und hat sieben Paar Räume, einen hinter dem anderen. Die Türen unten sind schlicht. Du kennst die Regel schon: unten Stille.\n\nRichte jetzt den Blick auf den Fries. Oben dafür der ganze Lärm.\n\nZuerst fällt dir ein Hintergrund aus Gitterwerk auf, wie ein in Stein gewebter Stoff. Vor diesem Hintergrund winden sich zwei riesige Schlangen. Ihre Körper sind dick und mit Federn bedeckt. Sie rollen sich ein und kreuzen sich über die gesamte Fassade hinweg, von einem Ende zum anderen.\n\nFolge dem Körper einer von ihnen bis zu ihrem Kopf. Das Maul ist weit geöffnet. Und zwischen den Kiefern kommt ein menschliches Gesicht zum Vorschein. Es ist derselbe Gedanke, den du bei der Königin von Uxmal an der Basis des Wahrsagers gesehen hast. Ein Mensch tritt aus dem Maul einer heiligen Schlange hervor.\n\nGefiederte Schlangen werden mit dem Himmel in Verbindung gebracht, mit dem Wind, der den Regen bringt, und mit der Macht der Herrscher. Im Zentrum Mexikos hieß sie Quetzalcóatl, in Chichén Itzá Kukulcán. Hier sehen wir sie in einer eigenen Ausprägung, vermischt mit den Gitterwerken des Puuc-Stils. Wenn du schon in Chichén warst, vergleiche: Dort steigen die Schlangen die Treppen hinab; hier verlaufen sie entlang eines Palastes.\n\nSuche nun die Mitte der Fassade, über dem Hauptportal. Dort sitzt eine menschliche Figur unter einer Art kleinem Dach. Wahrscheinlich stellt sie einen Herrn oder einen Vorfahren dar, geschützt von einem Baldachin.\n\nEs gibt weitere Figuren im Fries. Manche sind nackt oder gefesselt, und die Fachleute haben sie als Gefangene gedeutet. Andere sind Gesichter des Chaac auf Säulen, wie Türme. Je länger du hinsiehst, desto mehr taucht auf. Nimm dir eine Minute, nur um zu schauen.\n\nJetzt eine Geschichte darüber, woher wir wissen, was hier stand. Im Jahr achtzehnhundertvierzig kamen der Schriftsteller John Lloyd Stephens und der englische Zeichner Frederick Catherwood nach Uxmal. Zwei Jahre später kehrten sie zurück, um länger zu bleiben. Catherwood ließ sich vor diesen Gebäuden nieder, mit einer Camera lucida, einem Apparat mit einem Prisma, der ihm half, nachzuzeichnen, was er sah. Er zeichnete die Fassaden mit einer für seine Zeit seltenen Genauigkeit.\n\nIm Jahr achtzehnhundertvierundvierzig veröffentlichte er in London ein Buch mit Stichen dieser Ansichten. Dank ihnen können die Archäologen feststellen, welche Teile dieses Frieses an ihrem Platz waren und welche erst später herabgefallen sind. Ein Teil dessen, was du heute siehst, wurde mithilfe dieser Zeichnungen restauriert.\n\nDenk darüber nach. Ein Mann mit einem Bleistift, vor fast zweihundert Jahren, sitzend unter derselben Sonne. Seine Arbeit dient bis heute dazu, das Gebäude zu bewahren.\n\nBevor du gehst, zähle die Windungen der Schlangen. Das ist nicht leicht, denn sie verlieren sich im Gitterwerk. Dieser Eindruck, dass sich alles bewegt, ist genau das, was die Bildhauer erreichen wollten.\n\nÜberquere jetzt den Hof Richtung Osten. Das Gebäude gegenüber trägt ein Datum, das wir fast taggenau kennen."
+    },
+    "retos_observacion": {
+      "hash": "dd53e708bfd6d8c5",
+      "texto": [
+        "Folge dem Körper einer Schlange von einem Ende der Fassade zum anderen",
+        "Finde das menschliche Gesicht zwischen den Kiefern",
+        "Suche die sitzende Figur über dem mittleren Portal"
+      ]
+    },
+    "especificaciones": {
+      "hash": "cb434fe5f5897c5b",
+      "texto": {
+        "Westgebäude": "etwa vierundfünfzig Meter lang",
+        "Räume": "sieben Paar",
+        "Fries": "zwei gefiederte Schlangen über Gitterwerk, sitzende Figur unter einem Baldachin",
+        "Gezeichnet von": "Frederick Catherwood, achtzehnhundertzweiundvierzig, veröffentlicht im Jahr achtzehnhundertvierundvierzig"
+      }
+    },
+    "faq_mito": {
+      "hash": "5b5ed6504e27680e",
+      "texto": {
+        "pregunta": "Ist alles, was ich sehe, original?",
+        "respuesta": "Ein großer Teil ja, aber der Fries wurde im zwanzigsten Jahrhundert restauriert, zum Teil mithilfe der Zeichnungen von Catherwood."
+      }
+    }
+  }
+}

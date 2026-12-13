@@ -1,0 +1,57 @@
+{
+  "id": "chc_08_gran_plaza",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "0c059eadf52ace68",
+      "texto": "Die Große Plaza und die stummen Stelen"
+    },
+    "frase_gancho": {
+      "hash": "98e533e8d78bd0b3",
+      "texto": "Eine Plaza, gebaut, um zu sehen und gesehen zu werden, und Stelen, die nicht mehr sprechen können."
+    },
+    "puente_narrativo": {
+      "hash": "ee0528500adf1cdb",
+      "texto": "Vor dir liegt die Freitreppe. Wenn du so weit bist, steig hinauf zu den Tempeln."
+    },
+    "guion_corto": {
+      "hash": "1c0da18fb0cbd9d1",
+      "texto": "Du stehst auf der Großen Plaza, dem bürgerlichen Mittelpunkt von Chacchoben. Es ist eine offene Freifläche, die sich am Fuß der großen Plattform ausbreitet. Hier versammelte sich die Stadt, während oben religiöse und öffentliche Akte gefeiert wurden. Stell dir diese Fläche voller Menschen vor, den Blick nach oben gerichtet. Die Plaza ist das Parkett und die Plattform ist die Bühne. Sieh nach hinten: Die Freitreppe führt hinauf zu den Haupttempeln. In dieser Stadt gab es auch Stelen, jene Steine, auf denen die Herrscher Daten und Namen festhielten. Die bisher gefundenen tragen Hieroglyphen, doch sie sind so stark erodiert, dass man sie nicht mehr lesen kann. Deshalb kennen wir Chacchoben vor allem durch seine Bauten und fast gar nicht durch seine Worte."
+    },
+    "guion_largo": {
+      "hash": "a24b15814039ee72",
+      "texto": "Stell dir vor, diese Plaza ist voll. Viele Menschen stehen da und schauen nach oben. Vor ihnen liegt eine große Freitreppe, und an ihrem Ende die Tempel.\n\nDu stehst auf der Großen Plaza, dem bürgerlichen Mittelpunkt von Chacchoben. Es ist eine offene Freifläche, die sich am Fuß der großen Plattform ausbreitet. Wenn du nach hinten schaust, siehst du die Freitreppe, die hinauf zu den Haupttempeln führt.\n\nDer Große Unterbau war laut dem Nationalen Institut für Anthropologie und Geschichte (INAH) die Hauptbühne der religiösen und öffentlichen Akte der Stadt. Das erklärt die Architektur. Die Plaza ist das Parkett. Die Plattform ist die Bühne. Wer sie bestieg, stand über allen anderen.\n\nVon unten verfolgten die Menschen die Zeremonie wohl mit den Augen. Sie sahen die Silhouetten derer, die sie leiteten, den Weihrauchrauch und die Farben der Gebäude. Von oben sahen die Zeremonienleiter die ganze versammelte Stadt. Es war eine Art, zu ordnen, wer schaut und wer angeschaut wird.\n\nNun zu den Stelen. Eine Stele ist ein hoher, flacher Stein, aufgestellt wie eine senkrechte Buchseite. Die Maya-Herrscher ließen darin ihre Namen, ihre Daten und ihre Triumphe einmeißeln. Es war ihre Art, schriftlich festzuhalten: Hier war ich, das habe ich getan. Man stellte sie auf den Plätzen auf, vor aller Augen.\n\nAuch in Chacchoben gab es Stelen. Man hat Fragmente mit Hieroglyphen gefunden, doch sie sind stark erodiert. Kalkstein ist ein weicher Stein, der Regen ist beständig, und viele Jahrhunderte sind vergangen. Von ihren Texten bleibt kaum mehr als ein Schatten.\n\nDenk darüber nach, was verloren ging. Mit einer lesbaren Stele wüssten wir, wie die Stadt hieß. Wir wüssten, wer sie regierte. Wir wüssten, mit welchen Städten sie sich verbündete oder mit welchen sie im Streit lag. Weil diese Stimme fehlt, müssen die Archäologen auf einem anderen Weg zu denselben Fragen gelangen: über die Freitreppen, die Keramik, die Anordnung der Plätze.\n\nDas verändert, wie man die Geschichte einer Stadt erzählt. In Chacchoben gibt es keinen König mit Namen, dem man folgen könnte. Es gibt einen Ort, der mit Steinen spricht, und diese Steine sagen in jeder Epoche etwas anderes.\n\nNimm dir einen Moment Zeit, diese Plaza mit deinen Schritten auszumessen. Eine Fläche dieser Größe brauchte viele Hände, um eingeebnet und instand gehalten zu werden. Die Regenfälle der Region spülen Erde fort, und der Stuck eines Bodens nutzt sich ab. In gewissen Abständen musste er erneuert werden. Das heißt, die Plaza wurde nicht nur einmal gebaut. Sie wurde über Jahrhunderte gepflegt, genau wie die Tempel.\n\nWer sie fegte und ausbesserte, gehörte ebenfalls zum Leben der Stadt, auch wenn sich niemand an ihre Namen erinnert. Vielleicht ist das Bild, das sie am besten beschreibt, nicht das eines großen Festes. Es ist das eines ruhigen Morgens, mit leerer, sauberer Plaza, die auf die Menschen wartet.\n\nDeshalb ist so wichtig, was weiter oben kommt. Dort gibt es einen Stein, der den Kalender markierte, es gibt Gebäude, die den Zugang kontrollierten, und es gibt größere Tempel. Es ist der Teil der Stadt, in dem man ihre Stimme noch am deutlichsten hört."
+    },
+    "retos_observacion": {
+      "hash": "723a7568fdbd8b05",
+      "texto": [
+        "Achte darauf, wie sich die Plaza zur Freitreppe hin öffnet, wie ein Theater",
+        "Stell dir vor, wie viele Menschen auf dieser Fläche stehen konnten",
+        "Sieh dir die Freitreppe an und überlege, von wo aus man jemanden sehen würde, der oben steht"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea1b887da541fbd0",
+      "texto": {
+        "Raum": "Große Plaza",
+        "Funktion": "bürgerlicher Raum am Fuß des Großen Unterbaus",
+        "Stelen": "mit Hieroglyphen, stark erodiert"
+      }
+    },
+    "faq_mito": {
+      "hash": "789adbc8a082a588",
+      "texto": {
+        "pregunta": "Kann man lesen, was auf den Stelen steht?",
+        "respuesta": "Nein. Sie sind so stark erodiert, dass die Hieroglyphen unleserlich sind; deshalb kennt man den ursprünglichen Namen der Stadt nicht."
+      }
+    }
+  }
+}

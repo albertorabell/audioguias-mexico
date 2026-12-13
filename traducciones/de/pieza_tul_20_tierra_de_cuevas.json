@@ -1,0 +1,56 @@
+{
+  "id": "tul_20_tierra_de_cuevas",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "c407908503588c17",
+      "texto": "Abschied: Land der Höhlen"
+    },
+    "frase_gancho": {
+      "hash": "10a0d6119a18c9f3",
+      "texto": "Vor Zamá, vor den Maya lebten hier schon Menschen."
+    },
+    "puente_narrativo": {
+      "hash": "703f14e456aa220d",
+      "texto": "Wenn du weitergehen möchtest, spaziere zum Museum der Ostküste. Wenn nicht, gute Reise."
+    },
+    "guion_corto": {
+      "hash": "e2cce8f06d0fd075",
+      "texto": "Du hast die Stadt Zamá durchwandert. Bevor du gehst, sieh auf den Boden. Unter diesem Fels liegt ein riesiges Netz überfluteter Höhlen. Ganz in der Nähe verläuft das System Sac Actun, eines der längsten der Welt. In diesen Höhlen haben Taucher menschliche Überreste gefunden, die mehr als zehntausend Jahre alt sind. Sie gehören zu den ältesten Menschen Amerikas. Als sie lebten, lag der Meeresspiegel viel niedriger, und die Höhlen waren trocken. Später stieg das Wasser und bewahrte sie auf. Tulum ist also viel mehr als eine Maya-Stadt. Es ist ein Ort, den Menschen seit der letzten Eiszeit bewohnen. Und das ist bis heute so: Die Maya von heute leben in ihren Dörfern, sprechen ihre Sprache und kümmern sich um dieses Land."
+    },
+    "guion_largo": {
+      "hash": "abb6f757921a9b74",
+      "texto": "Du bist fast schon am Ausgang der Mauer. Bevor du hinausgehst, möchte ich dir vorschlagen, nach unten zu schauen, auf den Steinboden, über den du den ganzen Rundgang hinweg gegangen bist.\n\nUnter diesem Kalkstein fließt Wasser. Sehr viel Wasser. Die Halbinsel Yucatán ist von unterirdischen Flüssen und überfluteten Höhlen durchzogen. Ganz in der Nähe von Tulum verläuft das System Sac Actun, eines der längsten überfluteten Höhlensysteme, die man auf der Welt kennt. Taucher erkunden es seit Jahrzehnten und finden immer noch neue Gänge.\n\nIn diesen Höhlen gibt es mehr als nur Wasser. Unterwasserarchäologen haben sehr alte menschliche Überreste gefunden. Einige sind mehr als zehntausend Jahre alt. Ende zweitausendfünfundzwanzig sprach die Archäologin Carmen Rojas Sandoval bei einem Vortrag des Nationalen Instituts für Anthropologie und Geschichte (INAH) über sie. Sie erwähnte Bestattungen in Höhlen und Cenotes von Tulum, etwa die der sogenannten Mujer de Naharon und die der Señora de Las Palmas.\n\nWie kamen sie dorthin? Vor mehr als zehntausend Jahren, am Ende der letzten Eiszeit, lag der Meeresspiegel viel niedriger. Diese Höhlen waren trocken. Menschen betraten sie, vielleicht auf der Suche nach Wasser oder Schutz, und manche starben dort oder wurden dort bestattet. Später schmolz das Eis der Welt, das Meer stieg, und das Wasser überflutete die Höhlen. Die Überreste blieben viele tausend Jahre unter Wasser versiegelt.\n\nEiner der bekanntesten Funde liegt in einem tiefen Schacht desselben Systems, der Hoyo Negro heißt. Dort fand man das Skelett einer Jugendlichen, die die Forscher Naia nannten. Sie lebte vor etwa zwölf- bis dreizehntausend Jahren, und ihre Untersuchung half zu verstehen, wie die ersten Menschen nach Amerika gelangten.\n\nDiese Höhlen zu erkunden ist sehr gefährlich. Nur spezialisierte Taucher mit Genehmigungen und besonderer Ausrüstung dürfen in die tiefen Passagen vordringen. Was du in den für die Öffentlichkeit geöffneten Cenotes siehst, ist nur der Eingang zu dieser Welt.\n\nDenk an die Zeitskala. Die Gebäude, die du gerade gesehen hast, sind zwischen fünfhundert und achthundert Jahre alt. Die Menschen in den Höhlen lebten zehntausend Jahre früher. Dazwischen gab es Jäger, Sammler, die ersten Bauern, die großen Maya-Städte der Klassik und schließlich die Häfen dieser Küste.\n\nUnd die Geschichte endete weder mit den Spaniern noch mit dem Kastenkrieg. Heute sprechen in den Dörfern rund um Tulum viele Menschen zu Hause Yukatekisches Maya. Sie bauen Milpa an, halten Bienen, bereiten die Speisen ihrer Großeltern zu und feiern ihre Feste. Einige arbeiten an eben diesem Ort. Wenn du in der Nähe des Ausgangs ein Gespräch auf Maya hörst, hörst du keine tote Sprache. Es ist eine lebendige Sprache, die seit den Zeiten von Zamá bis hierher gelangt ist.\n\nDanke, dass du Tulum mit Xolotli erkundet hast. Wenn du noch Energie hast: Das Museum der Ostküste ist nur wenige Minuten entfernt, und der Eintritt ist frei. Dort siehst du Stücke aus dieser Region und einen Saal, der genau diesen Höhlen gewidmet ist."
+    },
+    "retos_observacion": {
+      "hash": "f948f38d7f360a9d",
+      "texto": [
+        "Suche auf dem Boden einen Riss oder ein Loch im Kalkstein",
+        "Achte darauf, ob jemand in der Nähe des Ausgangs Maya spricht"
+      ]
+    },
+    "especificaciones": {
+      "hash": "dc317646a170dec6",
+      "texto": {
+        "Nahegelegenes Höhlensystem": "Sac Actun",
+        "Älteste menschliche Überreste der Region": "mehr als zehntausend Jahre",
+        "Erwähnte Funde": "Mujer de Naharon, Señora de Las Palmas und Naia in Hoyo Negro"
+      }
+    },
+    "faq_mito": {
+      "hash": "1acf097035ca8bc7",
+      "texto": {
+        "pregunta": "Waren die ersten Bewohner von Tulum die Maya?",
+        "respuesta": "Mythos: Nein. In den Höhlen der Region gibt es menschliche Überreste, die mehr als zehntausend Jahre alt sind, lange vor den Maya."
+      }
+    }
+  }
+}

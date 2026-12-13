@@ -1,0 +1,53 @@
+{
+  "id": "chc_04_plaza_b",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c1ff3f066cc97a4c",
+      "texto": "Plac B: wzgórza, które czekają"
+    },
+    "frase_gancho": {
+      "hash": "ba42085e22f449b9",
+      "texto": "Stoisz na placu otoczonym budowlami, które wciąż śpią pod ziemią."
+    },
+    "puente_narrativo": {
+      "hash": "dc207617383bc9fe",
+      "texto": "Idź dalej ścieżką. Dzielnice miasta są tuż przed tobą."
+    },
+    "guion_corto": {
+      "hash": "0a3372b23dbb9dff",
+      "texto": "Dlaczego tak otwarty plac jest otoczony pagórkami porośniętymi drzewami? Te pagórki to budowle, które otaczały tę przestrzeń i wciąż nie zostały odkopane. Plac Majów był sceną miasta: tu zbierali się ludzie, odbywały się ceremonie i witano tych, którzy przybywali. Pośrodku tego placu stoi niski ołtarz. Wyobraź sobie ten plac wymieciony, z białą posadzką i pełny głosów. Policz pagórki, które zdołasz dostrzec. Dziś las zakrywa prawie wszystko, co go otacza. To nie jest zaniedbanie. Odkopywanie jest nieodwracalne, a pozostawienie niektórych budowli pod ziemią to sposób, by zadbać o nie dla tych, którzy przyjdą po nas, z lepszymi metodami i lepszymi pytaniami."
+    },
+    "guion_largo": {
+      "hash": "be663940ad0afcde",
+      "texto": "Dlaczego tak otwarty plac jest otoczony pagórkami porośniętymi drzewami? Rozejrzyj się wokół. Te pagórki nie są naturalnymi wzgórzami. To budowle, które otaczały tę przestrzeń, i wciąż spoczywają pod ziemią i roślinnością.\n\nTo miejsce nazywa się Plac B. Jest to otwarty dziedziniec otoczony budowlami. Z jednej strony masz wielką piramidę, którą właśnie zobaczyłeś. Z pozostałych stron wznoszą się nasypy. A pośrodku stoi niski ołtarz, prosty, prawie na poziomie gruntu.\n\nPlac był sceną miasta Majów. Tu zbierali się ludzie na ceremonie. Tu witano tych, którzy przybywali. Tu ogłaszano nowiny i obchodzono święta. Posadzka była z białego, gładkiego stiuku i lśniła w słońcu.\n\nPomyśl o dźwięku. Otwarta przestrzeń otoczona kamiennymi murami sprawia, że głosy i bębny rozbrzmiewają echem. Muszla trąbiona ze szczytu piramidy byłaby słyszalna na całym placu.\n\nTeraz pagórki. Dla archeologa pagórek o regularnym kształcie, z ułożonymi w rzędach kamieniami wystającymi spod ziemi, prawie zawsze oznacza zasypaną budowlę. Tutaj nasypy otaczają plac jak pierścień. Dlatego wiemy, że ta przestrzeń była zabudowana ze wszystkich stron, choć dziś widzisz tylko zieleń.\n\nDlaczego się ich nie odkopuje? Ponieważ odkopywanie jest nieodwracalne. Gdy usuwa się ziemię, zmienia się na zawsze kontekst tego, co leży pod spodem. Dzisiejsi archeolodzy uważają, że to, czego się nie odkopuje, zachowuje się nietknięte dla tych, którzy przyjdą po nas, z lepszymi technikami i lepszymi pytaniami. Poza tym odkryta budowla wymaga ciągłej konserwacji, chroniącej ją przed deszczem, słońcem i korzeniami.\n\nW innych regionach Majów dziś można zobaczyć budowle ukryte pod lasem, nie przesuwając ani jednego kamienia, dzięki pomiarom laserowym wykonanym z powietrza. Pozwala to badać całe miasto bez odkopywania go. To inny sposób troski.\n\nStań pośrodku placu i obróć się powoli. Zmierz wzrokiem, ile wolnej przestrzeni zostaje między budowlami. Taki plac nie jest zbędną pustką. Zaplanowano go jako centrum ruchu, z miejscami, z których można patrzeć i być widzianym.\n\nPomyśl też o codziennej trosce. W porze deszczowej tak duży plac zalewa się wodą i błotem, jeśli nie jest dobrze wyrównany. Utrzymanie go było pracą na każdy rok: zamiatanie, naprawianie stiuku i malowanie od nowa. O miasto dbano codziennie.\n\nDlatego Chacchoben zachowuje się w dwóch połowach: tej, którą widać, i tej, którą się strzeże. To, co zwiedzasz, jest częścią, która została pokazana. Druga wciąż tam jest, wśród korzeni, ze swoimi schodami i dziedzińcami nietkniętymi.\n\nPolicz pagórki, które stąd dostrzegasz. Każdy z nich to budowla, którą ktoś wznosił kamień po kamieniu. I żaden z nich nie ruszył się z miejsca od ponad tysiąca lat."
+    },
+    "retos_observacion": {
+      "hash": "2c832cf3c63f7618",
+      "texto": [
+        "Policz pagórki, które dostrzegasz wokół placu",
+        "Znajdź niski ołtarz pośrodku",
+        "Sprawdź, czy z któregoś pagórka wystaje jakiś kamień"
+      ]
+    },
+    "especificaciones": {
+      "hash": "fbfcd47e7123c2b9",
+      "texto": {
+        "Przestrzeń": "Plac B",
+        "Budowle wokół placu": "nieodkopane nasypy",
+        "Element centralny": "niski ołtarz"
+      }
+    },
+    "faq_mito": {
+      "hash": "9a93a37e8a9e9218",
+      "texto": {
+        "pregunta": "Mit: Wszystkie budowle da się odkopać i nic nie stoi temu na przeszkodzie.",
+        "respuesta": "Rzeczywistość: Odkopywanie jest nieodwracalne, a odkryta budowla wymaga ciągłej konserwacji; wiele z nich pozostawia się dla przyszłości."
+      }
+    }
+  }
+}

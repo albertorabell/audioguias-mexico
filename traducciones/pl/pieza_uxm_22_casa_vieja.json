@@ -1,0 +1,53 @@
+{
+  "id": "uxm_22_casa_vieja",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a43b9a5f07767681",
+      "texto": "Dom Starej Kobiety"
+    },
+    "frase_gancho": {
+      "hash": "0e6181373683351c",
+      "texto": "Odosobniony zakątek na południu Uxmal, gdzie legenda umieszcza matkę karła."
+    },
+    "puente_narrativo": {
+      "hash": "dc88a7aae700c4db",
+      "texto": "Wróć tą samą ścieżką i idź dalej na północ, w stronę wyjścia, zachodnią częścią miasta."
+    },
+    "guion_corto": {
+      "hash": "e66126e32354ebea",
+      "texto": "To dodatkowy przystanek. Jesteś przy Domu Starej Kobiety, niewielkim zespole budowli na południe od miasta, z dala od głównej drogi. Dotarcie tutaj zajmuje kilka minut więcej i zwykle jest tu niewielu ludzi. Nazwa pochodzi z legendy o karle z Piramidy Wróżbity. Według tradycji mieszkała tu staruszka, która znalazła jajo, z którego narodził się karzeł. To tylko opowieść, ale mieszkańcy regionu od dawna łączą to miejsce właśnie z nią. W pobliżu znajduje się inny zespół budowli, znany z kamiennych rzeźb w kształcie fallusa, symboli płodności. Rozejrzyj się: tak wyglądał prawie cały Uxmal przed renowacjami, z dżunglą porastającą kamienie."
+    },
+    "guion_largo": {
+      "hash": "9151135d8867f632",
+      "texto": "To dodatkowy przystanek. Jeśli dotarłeś aż tutaj, gratulacje: jesteś w jednej z najrzadziej odwiedzanych części Uxmal.\n\nJesteś przy Domu Starej Kobiety, niewielkim zespole budowli na południe od miasta, z dala od głównej drogi. Rozejrzyj się. Kamienie są tu bardziej zarośnięte roślinnością, a mury mniej odnowione. Tak wyglądał prawie cały Uxmal, zanim archeolodzy zaczęli tu pracować w dwudziestym wieku.\n\nNazwa pochodzi z legendy opowiedzianej przy Piramidzie Wróżbity. Pamiętasz staruszkę, która znalazła jajo, z którego narodził się karzeł? Według tradycji tego regionu to był jej dom. Tu mieszkała, tu opiekowała się chłopcem i stąd wysłała go, by rzucił wyzwanie władcy.\n\nW niektórych wersjach opowieści staruszka jest czarownicą obdarzoną mocą. W innych mądrą babcią. Są wersje, w których to ona sama wywołuje to wyzwanie, i takie, w których jedynie osłania karła swoją magią. Jak wszystkie legendy przekazywane z ust do ust, zmienia się zależnie od tego, kto ją opowiada.\n\nWażne jest to: ludzie, którzy przez wieki mieszkali wokół tych ruin, nadali im sens. Nie wiedzieli, kto je zbudował ani po co, ale otoczyli je opowieściami. Piramida Wróżbity była domem karła. Ten zakątek, domem jego matki. Dzięki temu ruiny pozostały żywe w pamięci.\n\nJest tu coś ciekawego, co może ci się spodobać. Kiedy Stephens i Catherwood odwiedzili Uxmal w dziewiętnastym wieku, sporządzili plan. Zaznaczyli na nim pozostałości muru, który biegł sprzed Piramidy Wróżbity aż do Domu Starej Kobiety. Oznacza to, że to miejsce leżało na skraju miasta otoczonego murem. Więcej o tym murze opowiem na jednym z kolejnych przystanków.\n\nW pobliżu jest inny zespół budowli, znany z kamiennych rzeźb w kształcie fallusa. W świecie Majów takie wizerunki wiązały się z płodnością, z ziemią, która wydaje plon. W mieście, które żyło w oczekiwaniu na deszcz i zbiory, nie dziwi, że można je tu spotkać.\n\nWarto też zwrócić uwagę na jeszcze jedną rzecz. Legendy zwykle rodzą się tam, gdzie jest coś niezrozumiałego. Stos kamieni pokrytych dżunglą, z dala od centrum, był idealnym miejscem dla czarownicy. Tak działała wyobraźnia ludzi przez wieki, zanim pojawili się archeolodzy.\n\nA teraz praktyczna rada. W tej części jest więcej cienia, ale też więcej komarów. Jeśli masz środek odstraszający owady, to dobry moment, by go użyć. I uważaj, gdzie stawiasz stopy: ścieżka jest bardziej nierówna.\n\nZanim odejdziesz, zatrzymaj się na chwilę w ciszy. Bez grup, bez głosów. Posłuchaj ptaków i wiatru w drzewach. Tak brzmiał Uxmal, kiedy przybył Stephens, pokryty dżunglą. I tak brzmiał przez wieki, w których tylko mieszkańcy pobliskich wsi przychodzili opowiadać historie o karle i jego matce.\n\nWróć tą samą ścieżką i idź dalej na północ, w stronę wyjścia, zachodnią częścią miasta."
+    },
+    "retos_observacion": {
+      "hash": "0f61efd8e485d455",
+      "texto": [
+        "Porównaj, ile jest tu roślinności, z tym, co widziałeś w centrum",
+        "Poszukaj pozostałości murów między drzewami"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ac5d9b8ffdb3a9f5",
+      "texto": {
+        "Rodzaj": "dodatkowy przystanek, z dala od głównej drogi",
+        "Lokalizacja": "południe miasta",
+        "Legenda": "dom staruszki, matki karła z Piramidy Wróżbity",
+        "W pobliżu": "zespół budowli z kamiennymi rzeźbami w kształcie fallusa"
+      }
+    },
+    "faq_mito": {
+      "hash": "0c0649b12f05600b",
+      "texto": {
+        "pregunta": "Czy matka karła naprawdę tu mieszkała?",
+        "respuesta": "To legenda. Nazwa Domu Starej Kobiety pochodzi z ustnej tradycji regionu, a nie z archeologii."
+      }
+    }
+  }
+}

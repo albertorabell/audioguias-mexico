@@ -1,0 +1,51 @@
+{
+  "id": "chc_09_caminata_ascenso",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "06389bde79a4d348",
+      "texto": "Walk: Climbing the Built Mountain"
+    },
+    "frase_gancho": {
+      "hash": "6ea2b20bbe5f3594",
+      "texto": "Climb slowly: this mountain did not exist until someone built it."
+    },
+    "puente_narrativo": {
+      "hash": "2035b1e4e0f81806",
+      "texto": "You have reached the top of the staircase. Set the next stop."
+    },
+    "guion_corto": {
+      "hash": "2a97bdd409aa87cc",
+      "texto": "This is a walk. You do not need to stop. You are going to climb the staircase of the Gran Basamento, a great platform raised by hand, with three stepped tiers. In its final phase, those three levels support the ceremonial buildings. To climb here was to pass from the space of everyone to the sacred space. It is a work made stone upon stone, without wheels or beasts of burden. Each step brings you closer to a more restricted space. Walk slowly and take the chance to catch your breath. If you look back, you will see the plaza grow small. When you reach the top and see two small buildings on either side of the passage, set the next stop."
+    },
+    "guion_largo": {
+      "hash": "6a465c0aae1227df",
+      "texto": "This is a walk. You do not need to stop. Climb at your own pace and let the audio keep you company.\n\nWhat stands before you looks like a hill, but it is not. It is the Gran Basamento, a great platform raised by hand, stone upon stone. In its final phase, it has three stepped tiers, like three floors of a single mountain, and the ceremonial buildings rest upon them.\n\nThink about the work it took. The stone had to be cut, transported, set in place, and the interior filled in. All of it with human strength, without beasts of burden or wheels. It is the result of generations of organized labor, and that says a great deal about how much power the person who ordered it built had.\n\nThe platform was not raised all at once. Archaeologists distinguish phases. Up to the main building that crowns it, it was expanded over many centuries, from the Early Classic to the Late Postclassic. Each layer tells of an era.\n\nAs you climb, notice something. You are passing from one space to another. Below, the great plaza, the place of everyone. Above, the sacred space, where only a few could be. The staircase does not only serve for climbing. It is a boundary.\n\nIf you get tired, pause and look back. The plaza looks smaller, and the jungle, bigger. It is a good way to grasp the scale of the city. From this height, those who officiated saw everyone, and everyone saw them.\n\nGo at your own pace. When you reach the top and see two small buildings on either side of the passage, set the next stop."
+    },
+    "retos_observacion": {
+      "hash": "2cfce8e1eb202adb",
+      "texto": [
+        "Count how many stepped tiers you can make out",
+        "Look back from the middle of the climb and compare the size of the plaza"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e96acd92f10b5f3f",
+      "texto": {
+        "Type": "walk, no fixed stop",
+        "Structure": "Gran Basamento, with three stepped tiers in its final phase"
+      }
+    },
+    "faq_mito": {
+      "hash": "0b573a7ff37e5723",
+      "texto": {
+        "pregunta": "Is it a natural hill?",
+        "respuesta": "Myth: It is a natural hill. Reality: No. The Gran Basamento is a built platform; the INAH describes three stepped tiers on which the ceremonial buildings rest."
+      }
+    }
+  }
+}

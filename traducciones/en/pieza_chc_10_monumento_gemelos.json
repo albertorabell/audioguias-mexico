@@ -1,0 +1,52 @@
+{
+  "id": "chc_10_monumento_gemelos",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0ee40fe2cf705eca",
+      "texto": "Monument One and the Two Buildings of the Passage"
+    },
+    "frase_gancho": {
+      "hash": "c5674d9d25dcb5d3",
+      "texto": "A stone that marked the calendar and two buildings that decided who could pass."
+    },
+    "puente_narrativo": {
+      "hash": "f6237b403958f7e6",
+      "texto": "Continue toward the center of the platform. The main building rises there."
+    },
+    "guion_corto": {
+      "hash": "82293911695bb3fb",
+      "texto": "You have just crossed a threshold. On one of this platform’s stairways there is a monument that archaeologists call Monument One. It seems to have been used to mark calendar dates, above all equinoxes and solstices, and with them the beginning of the agricultural periods. Above, two small buildings crown the stairway. Their function was to restrict passage toward Temple Two and toward the sacred space of the platform. To get up there you have to climb, and that height matters too. From the top of a platform you can see the sky better. Here, sky and power touched. A stone that tells the year. Two buildings that decide who enters."
+    },
+    "guion_largo": {
+      "hash": "6d58073f8e885bba",
+      "texto": "There is a story often told on this platform: a hole in a stone, through which the solstice sun draws a ray of light across the plaza. It is a good story. But what is actually documented is even more interesting.\n\nYou are standing at the upper edge of the stairway of the Great Base. You have just crossed a threshold. First, look back: down there lies the Great Plaza. And now notice the sides of the passage.\n\nOn one of the stairways of the Great Base stands a monument that archaeologists call Monument One. According to the record from the National Institute of Anthropology and History (INAH), it seems to have served as a marker of calendar dates. These were above all equinoxes and solstices. It is believed to have signaled the beginning of the agricultural periods.\n\nWhy did those dates matter? The equinoxes and solstices are the moments when the Sun marks the extremes and the midpoint of the year. For a society that lived on maize, knowing where it was in the year meant knowing when to clear the land. It also meant knowing when to expect the rains and when to plant. A well-measured calendar meant food on the table.\n\nNow, the two small buildings that crown the stairway. They were simple constructions. But their position said it all: they stood right at the head of the stairs, on either side of the passage. Their function, according to the Institute, was to restrict access toward Temple Two and toward the sacred space of the platform.\n\nThat is the architecture of power. You don’t need a wall or a door. Two buildings are enough, narrowing the path and forcing people to pass a few at a time. It is likely that, from below, the crowd saw only the smoke and the silhouettes, and that up here only a few approached the altars.\n\nLet’s return to the story of the hole. Some sources say that one of the pillars at the top has a perforation through which the setting sun of the winter solstice entered. That ray lit a spot on the Great Plaza. It is a very appealing image. But the official records do not mention it. Until a study confirms it, it is best to tell it for what it is: a story that circulates among visitors.\n\nNotice, too, the place where you are standing. A calendar marker needs a vantage point and a clear horizon. A high platform helped people see far. Maya calendar specialists could follow the Sun’s path from one solstice to the next. That is a general explanation of how the Maya worked. We do not know exactly how this particular monument was used.\n\nHold on to what is certain. Here, sky and power touched. A stone that tells the year. Two buildings that decide who enters. Further on, [Temple Two](chc_13_templo_2) tells you what lay on the other side of the passage."
+    },
+    "retos_observacion": {
+      "hash": "26bbbd611c797a52",
+      "texto": [
+        "Look for a stone set into a stairway",
+        "Notice the two small buildings that narrow the passage",
+        "Look back and compare the height with that of the Great Plaza"
+      ]
+    },
+    "especificaciones": {
+      "hash": "bf2bbf43444c7647",
+      "texto": {
+        "Elements": "Monument 1, a calendar marker, and two small buildings that restricted access",
+        "Associated dates": "equinoxes and solstices"
+      }
+    },
+    "faq_mito": {
+      "hash": "f150139f6ba47aa2",
+      "texto": {
+        "pregunta": "Myth: “One of the pillars has a hole that projects the solstice sun onto the Great Plaza.”",
+        "respuesta": "Reality: the INAH record does not mention it; what it documents is Monument One as a marker of equinoxes and solstices and the two buildings that restricted passage."
+      }
+    }
+  }
+}

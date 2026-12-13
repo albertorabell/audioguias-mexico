@@ -1,0 +1,52 @@
+{
+  "id": "tul_00_vistazo",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "9daf61c7d37d0a81",
+      "texto": "Tulum a colpo d’occhio"
+    },
+    "frase_gancho": {
+      "hash": "ccaab654b2590657",
+      "texto": "Una piccola città con un mare immenso: ecco cosa vedrai e in quale ordine."
+    },
+    "puente_narrativo": {
+      "hash": "4a6a9b491a965c3b",
+      "texto": "Prima di varcare la muraglia, vale la pena sapere come si chiamava questa città quando era viva."
+    },
+    "guion_corto": {
+      "hash": "ea9b339e3d944c70",
+      "texto": "Benvenuto a Tulum. Prima di cominciare, ti lascio una mappa in testa. La città è piccola e una muraglia la racchiude su tre lati. Il quarto lato è il mar dei Caraibi. Entrerai da ovest, camminerai verso la costa nord e seguirai il bordo della scogliera fino a El Castillo, l’edificio più alto. Poi tornerai indietro lungo una strada di palazzi e uscirai da sud. Non c’è quasi ombra, quindi bevi dell’acqua prima di entrare. Nessun edificio si può salire e tutto è delimitato da corde. Non importa: dal sentiero si vede tutto. Se hai un’ora, segui il percorso Lo imprescindibile di Zamá. Se ne hai due, fai il percorso completo. Quando sei pronto, avvia la tappa successiva."
+    },
+    "guion_largo": {
+      "hash": "a10205a0eb189dee",
+      "texto": "Benvenuto a Tulum. Prima di fare il primo passo, ti lascio una mappa in testa, perché qui l’ordine conta.\n\nCiò che stai per percorrere è il cuore di una città maya. Una muraglia di pietra lo racchiude a nord, a sud e a ovest. Il quarto lato non aveva bisogno di un muro: è una scogliera di circa dodici metri che precipita nel mar dei Caraibi. L’intero recinto si percorre a piedi in poco più di un chilometro e mezzo.\n\nEntrerai dal lato della selva. Per prima cosa attraverserai la muraglia da un passaggio stretto. Poi andrai verso la costa nord, dove una casa sorge sopra un cenote e un piccolo tempio guarda il mare da una roccia. Lì vedrai anche la caletta, la spiaggia dove approdavano le canoe.\n\nPoi seguirai il bordo della scogliera verso sud. Lì si trova El Castillo, l’edificio più alto di Tulum e di quasi tutta questa costa. Accanto ad esso c’è un tempio con i muri volutamente inclinati. In alto, sopra la sua porta, una figura cade dal cielo a testa in giù. La vedrai ripetuta in vari edifici. Impara a cercarla.\n\nPoi girerai verso ovest, lungo una strada di palazzi. Lì si trova il Tempio degli Affreschi, con pitture di circa settecento anni fa. Passerai anche per un luogo dove, nel duemilaventitré, un nuovo sentiero ha scoperto una grotta con delle sepolture. E uscirai dall’angolo sud-ovest, dove ti racconterò la storia di una donna che governò Tulum nell’Ottocento.\n\nQualche semplice regola. Nessun edificio si può salire e quasi tutto è delimitato da corde. Non preoccuparti: dal sentiero si vede tutto, e ti dirò dove guardare. Dentro la muraglia non c’è quasi ombra. Bevi acqua adesso, mettiti il cappello e cerca gli alberi quando puoi.\n\nVedrai molte iguane che prendono il sole sulle pietre. Fanno parte del paesaggio. Non dare loro da mangiare e lasciale in pace.\n\nSul tempo. Se hai un’ora, segui il percorso Lo imprescindibile di Zamá. Se ne hai due, fai il percorso completo. E se alla fine ti resta energia, a pochi minuti c’è il Museo della Costa Orientale, con ingresso gratuito. Chiude il lunedì.\n\nFai attenzione anche ai piccoli dettagli. Sulla facciata del Tempio degli Affreschi ci sono impronte di mani dipinte di rosso. In vari edifici restano macchie di azzurro. Sono indizi di una città che era a colori. E davanti a El Castillo ti racconterò quali tramonti segna, misurati da astronomi con strumenti.\n\nUn ultimo consiglio. Questo sito si visita in fretta, ma si comprende lentamente. Molti edifici sembrano piccoli e semplici. Erano ricoperti di stucco dipinto a colori e pieni di figure. Quando qualcosa ti sembrerà solo una rovina grigia, immaginalo dipinto. Questa è la città che stai per percorrere.\n\nQuando sei pronto, avvia la tappa successiva. Cominciamo dal suo nome, che non è sempre stato Tulum."
+    },
+    "retos_observacion": {
+      "hash": "2281fd5d9321e6f4",
+      "texto": [
+        "Cerca lungo il percorso quante figure a testa in giù riesci a trovare",
+        "Osserva quali edifici conservano resti di pittura rossa o azzurra"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2af8b43f3db74865",
+      "texto": {
+        "Recinto": "tre lati fortificati e il mare a est",
+        "Scogliera": "circa dodici metri",
+        "Epoca degli edifici visibili": "milleduecentocinquanta–millecinquecentocinquanta dopo Cristo"
+      }
+    },
+    "faq_mito": {
+      "hash": "8abc8a3e3e122222",
+      "texto": {
+        "pregunta": "Si può salire su El Castillo?",
+        "respuesta": "Realtà: no. Tutto il sito è delimitato da corde per proteggere gli edifici e le loro pitture."
+      }
+    }
+  }
+}

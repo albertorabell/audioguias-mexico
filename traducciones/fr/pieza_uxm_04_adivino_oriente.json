@@ -1,0 +1,53 @@
+{
+  "id": "uxm_04_adivino_oriente",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "8a6a1994eeca5771",
+      "texto": "Le Devin : cinq temples et la légende du nain"
+    },
+    "frase_gancho": {
+      "hash": "6df27634ccb7b8de",
+      "texto": "Une pyramide qui, selon la légende, s’éleva en une seule nuit, et qui en réalité demanda des siècles."
+    },
+    "puente_narrativo": {
+      "hash": "33d79a985a6b3705",
+      "texto": "Contournez maintenant la pyramide par le côté sud jusqu’à sa face ouest. Là, la pyramide montre un autre visage."
+    },
+    "guion_corto": {
+      "hash": "91672d69bf0e8a52",
+      "texto": "Vous êtes face à la pyramide du Devin, côté est, celui que vous voyez en entrant. C’est la structure la plus haute d’Uxmal, avec plus de trente mètres. Regardez bien ses angles : ils ne sont pas droits, ils sont arrondis. Vue d’en haut, la pyramide est presque un ovale, ce qui est très rare dans le monde maya. Elle n’a pas été construite d’un seul coup. À l’intérieur, elle renferme au moins cinq temples, bâtis les uns sur les autres pendant environ quatre siècles. La légende raconte autre chose. Elle dit qu’un nain né d’un œuf l’a élevée en une nuit, pour gagner un pari contre le souverain. C’est pourquoi on l’appelle aussi la pyramide du Nain. Aujourd’hui, il n’est plus possible d’y monter. Regardez l’escalier et songez que les prêtres le gravissaient jusqu’au temple le plus haut."
+    },
+    "guion_largo": {
+      "hash": "56e53d38a1afd5b5",
+      "texto": "Vous êtes face à la pyramide du Devin, côté est, celui que l’on voit en entrant. Arrêtez-vous à l’endroit où vous pouvez l’embrasser tout entière du regard.\n\nC’est la structure la plus haute d’Uxmal. Elle mesure plus de trente mètres, plus qu’un immeuble de dix étages. Regardez bien ses angles. Ce ne sont pas des angles droits. Ce sont des courbes. Vue d’en haut, la pyramide a une forme presque ovale. Dans le monde maya, il y en a très peu de cette sorte.\n\nMaintenant, regardez l’escalier. Il est très raide et monte tout droit jusqu’à un temple tout en haut. Depuis des années, il est interdit de monter, pour protéger la structure et les personnes. Mais imaginez un prêtre qui gravit ces marches, une à une, le soleil du matin dans le dos.\n\nCe que vous avez devant vous n’a pas été construit en une seule fois. C’est comme un oignon de pierre. À l’intérieur, il y a au moins cinq temples, élevés les uns au-dessus des autres. Le chantier a duré environ quatre siècles, à peu près entre l’an six cents et l’an mille. Chaque nouvelle étape enveloppait la précédente ou s’appuyait sur elle. Les archéologues ont creusé des tunnels pour les connaître, mais ils ne sont pas ouverts au public.\n\nÀ l’arrêt suivant, de l’autre côté, vous verrez apparaître deux de ces temples anciens. Je vous dévoile d’avance une astuce des constructeurs. Au lieu de recouvrir entièrement l’ancien, ils décalaient souvent le nouveau un peu sur le côté. Ainsi, sur la façade ouest, on voit encore des étapes antérieures.\n\nL’INAH met cette pyramide en relation avec les niveaux du ciel maya, qui étaient au nombre de treize. Gravir ses marches, c’était monter symboliquement de la terre au ciel.\n\nEt maintenant, la légende. Lorsque l’explorateur John Lloyd Stephens visita Uxmal en mille huit cent quarante, les gens de la région lui racontèrent cette histoire. Il en existe de nombreuses versions. Je vous raconte la plus connue.\n\nUne vieille femme qui vivait seule, que certains appellent sorcière, trouva un œuf. Elle en prit soin et il en naquit un petit garçon, qui ne grandit jamais. Ce nain se révéla doté de pouvoirs magiques, et sa mère l’encouragea à défier le souverain d’Uxmal.\n\nLe souverain accepta, mais lui imposa des épreuves impossibles. La première fut de construire en une seule nuit un édifice plus haut que tous les autres de la ville. À l’aube, la pyramide était achevée.\n\nL’épreuve finale fut la plus cruelle. Chacun devait supporter qu’on lui brise sur la tête un faisceau de cocoyoles, des fruits à la coque extrêmement dure. Le nain, protégé par la magie de sa mère, résista. Le souverain, non. Ainsi le nain devint seigneur d’Uxmal, et cette pyramide resta sa demeure.\n\nC’est pourquoi on l’appelle pyramide du Devin, ou du Nain. C’est un conte, bien sûr. Mais on le raconte encore dans les villages de la région. Et il dit quelque chose de vrai : pour les gens d’ici, cette pyramide était le cœur de la ville.\n\nAvant de partir, une idée de plus. Certaines études proposent que la face ouest regarde vers l’endroit de l’horizon où le soleil se couche au solstice d’été. C’est la face que vous allez voir maintenant.\n\nContournez la pyramide par le côté sud. Lorsque vous arriverez à la face ouest, passez à l’arrêt suivant."
+    },
+    "retos_observacion": {
+      "hash": "6fa7a02d8a453e07",
+      "texto": [
+        "Cherchez la courbe des angles et comparez-la avec n’importe quel autre édifice que vous voyez",
+        "Comptez combien de niveaux vous distinguez dans l’escalier"
+      ]
+    },
+    "especificaciones": {
+      "hash": "8b9d126b1638f0f0",
+      "texto": {
+        "Hauteur": "plus de trente mètres",
+        "Plan": "presque ovale, aux angles arrondis",
+        "Étapes": "au moins cinq temples superposés, entre l’an six cents et l’an mille",
+        "Ascension": "interdite"
+      }
+    },
+    "faq_mito": {
+      "hash": "47927383c3694d68",
+      "texto": {
+        "pregunta": "Un nain l’a-t-il construite en une seule nuit ?",
+        "respuesta": "C’est la légende que l’on raconte dans la région depuis des siècles. L’archéologie montre qu’elle a été construite en plusieurs étapes, pendant environ quatre cents ans."
+      }
+    }
+  }
+}

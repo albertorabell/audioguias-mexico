@@ -1,0 +1,58 @@
+{
+  "id": "uxm_18_gran_piramide",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "c63e02dc512f1eb6",
+      "texto": "A Grande Pirâmide e o Templo das Araras"
+    },
+    "frase_gancho": {
+      "hash": "dc23c832e8e8a8dd",
+      "texto": "A maior pirâmide de Uxmal em volume guarda em seu topo um templo de araras."
+    },
+    "puente_narrativo": {
+      "hash": "1740a14ece69d204",
+      "texto": "Da base da pirâmide, procure a trilha em direção ao poente, rumo aos muros com triângulos do Pombal."
+    },
+    "guion_corto": {
+      "hash": "e489e21726e6f469",
+      "texto": "Você está ao pé da Grande Pirâmide, ao sudoeste da plataforma do palácio. Ela tem nove corpos escalonados e uma escadaria pelo lado norte. É mais antiga do que parece: o INAH a data do século sete, e provavelmente guarda dentro construções ainda mais antigas. Sua forma lembra a tradição do Petén, na Guatemala, de onde vieram as primeiras ideias monumentais de Uxmal. No alto há um templo chamado das Araras, pelas aves talhadas em sua fachada. As araras eram associadas ao sol. Se hoje for permitido subir, a vista da cidade lá de cima é a melhor do percurso. Se não, o guia funciona igual daqui. Olhe a escadaria e conte os corpos da pirâmide."
+    },
+    "guion_largo": {
+      "hash": "5ca04a14e853c504",
+      "texto": "Você está ao pé da Grande Pirâmide, ao sudoeste da plataforma do palácio. Posicione-se diante da escadaria, do lado norte.\n\nÉ uma pirâmide de base quadrada, com nove corpos escalonados, um sobre o outro. Não é tão alta quanto o Adivinho, mas é muito maior em volume. Por isso se chama a Grande Pirâmide.\n\nPrimeiro, uma surpresa de idade. Embora esteja junto ao palácio, não é da mesma época. O INAH a data do século sete, uns duzentos anos antes do Senhor Chaak. E é provável que guarde dentro construções ainda mais antigas.\n\nObserve sua forma. Corpos maciços, escadaria larga, nenhum mosaico fino nos muros. O INAH explica que a Grande Pirâmide e o Grupo Norte mostram a marca do Petén. É a região da selva da Guatemala onde floresceram as grandes cidades maias do período Clássico. As primeiras ideias de arquitetura monumental de Uxmal vieram de lá. Depois, a cidade desenvolveu seu próprio estilo, o Puuc.\n\nAgora levante o olhar até o topo. Ali há um templo. Chama-se Templo das Araras, pelas aves que foram talhadas em sua fachada. Procure, se conseguir ver, uns relevos com bicos curvos.\n\nAs araras vermelhas, com suas plumas de fogo, eram associadas ao sol. São aves que voam alto e gritam forte. Para um povo que olhava o céu o tempo todo, eram uma imagem natural da luz.\n\nHá mais um detalhe. No lado poente da pirâmide havia uma decoração do ano oitocentos e cinquenta, mais ou menos. Depois ela foi coberta por uma nova etapa de construção. É outro exemplo de algo que você já conhece: em Uxmal, os edifícios cresciam sobre si mesmos.\n\nSobre a subida. Nos últimos anos tem sido permitido subir nesta pirâmide, ao contrário do Adivinho. Mas as regras podem mudar. Se hoje estiver aberta e você estiver com energia, suba devagar, de lado, com cuidado nos degraus. De cima se vê toda a cidade: o Adivinho ao norte, Las Monjas, o palácio e a selva até o horizonte. É a melhor vista do percurso.\n\nSe estiver fechada, ou se fizer muito calor, não se preocupe. Daqui se entende igual.\n\nDa base, um exercício. Olhe para o palácio e depois para esta pirâmide. Um é fino, horizontal, coberto de mosaicos. A outra é maciça e vertical. São dois momentos da mesma cidade, separados por dois séculos. Se você se lembra da caminhada do início, já consegue reconhecer a diferença.\n\nAgora pense nos que subiram aqui antes de você. Sacerdotes com oferendas, em dias marcados do calendário. Lá em cima, no templo das araras, acendiam copal e viam o sol nascer.\n\nDa base da pirâmide, procure a trilha em direção ao poente, rumo aos muros com triângulos do Pombal."
+    },
+    "retos_observacion": {
+      "hash": "5cf8a7bc17250158",
+      "texto": [
+        "Conte os nove corpos da pirâmide",
+        "Procure relevos de aves no templo do topo",
+        "Compare sua forma com a do Palácio do Governador"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6d364ac3c0c4439d",
+      "texto": {
+        "Forma": "pirâmide de base quadrada com nove corpos escalonados",
+        "Escadaria": "lado norte",
+        "Data": "século sete depois de Cristo, com prováveis etapas anteriores",
+        "Templo superior": "das Araras"
+      }
+    },
+    "faq_mito": {
+      "hash": "9c624101e82ec598",
+      "texto": {
+        "pregunta": "É possível subir na Grande Pirâmide?",
+        "respuesta": "Mito: Nos últimos anos tem sido permitido, mas as regras mudam sem aviso. Pergunte na entrada no mesmo dia."
+      }
+    }
+  }
+}

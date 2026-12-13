@@ -1,0 +1,53 @@
+{
+  "id": "chc_08_gran_plaza",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0c059eadf52ace68",
+      "texto": "La Grande Place et les stèles sans voix"
+    },
+    "frase_gancho": {
+      "hash": "98e533e8d78bd0b3",
+      "texto": "Une place faite pour voir et être vu, et des stèles qui ne peuvent plus parler."
+    },
+    "puente_narrativo": {
+      "hash": "ee0528500adf1cdb",
+      "texto": "Devant vous se dresse le grand escalier. Quand vous serez prêt, montez vers les temples."
+    },
+    "guion_corto": {
+      "hash": "1c0da18fb0cbd9d1",
+      "texto": "Vous êtes sur la Grande Place, l’espace civique de Chacchoben. C’est une esplanade ouverte, étendue au pied de la grande plateforme. Ici, la ville se rassemblait pendant que, là-haut, se célébraient des cérémonies religieuses et publiques. Imaginez cette esplanade remplie de monde, tous les regards tournés vers le haut. La place est le parterre et la plateforme est la scène. Regardez au fond : le grand escalier monte vers les temples principaux. Dans cette ville aussi, il y eut des stèles, ces pierres où les gouvernants consignaient des dates et des noms. Celles que l’on a retrouvées portent des hiéroglyphes, mais elles sont si érodées qu’on ne peut plus les lire. C’est pourquoi nous connaissons Chacchoben surtout par ses édifices, et presque pas par ses paroles."
+    },
+    "guion_largo": {
+      "hash": "a24b15814039ee72",
+      "texto": "Imaginez que cette place est pleine. Beaucoup de monde, debout, le regard tourné vers le haut. Devant eux, un grand escalier, et au bout de cet escalier, les temples.\n\nVous êtes sur la Grande Place, l’espace civique de Chacchoben. C’est une esplanade ouverte, étendue au pied de la grande plateforme. Si vous regardez vers le fond, vous verrez le grand escalier qui monte vers les temples principaux.\n\nLe Grand Soubassement fut, selon l’Institut national d’anthropologie et d’histoire (INAH), la scène principale des cérémonies religieuses et publiques de la ville. Cela explique l’architecture. La place est le parterre. La plateforme est la scène. Celui qui y montait se trouvait au-dessus de tous.\n\nDepuis le bas, la foule suivait la cérémonie des yeux. Elle voyait les silhouettes de ceux qui officiaient, la fumée de l’encens et les couleurs des édifices. Depuis le haut, les officiants voyaient toute la ville rassemblée. C’était une manière d’ordonner qui regarde et qui est regardé.\n\nVoyons maintenant les stèles. Une stèle est une pierre haute et plate, dressée comme une page verticale. Les gouvernants mayas y faisaient tailler leurs noms, leurs dates et leurs triomphes. C’était leur façon de laisser par écrit : j’étais ici, voici ce que j’ai fait. On les plaçait sur les places, à la vue de tous.\n\nÀ Chacchoben aussi, il y eut des stèles. On a retrouvé des fragments avec des hiéroglyphes, mais ils sont très érodés. Le calcaire est une pierre tendre, la pluie est constante et de nombreux siècles se sont écoulés. De leurs textes, il ne reste guère plus qu’une ombre.\n\nPensez à ce qui s’est perdu. Avec une stèle lisible, nous saurions comment s’appelait la ville. Nous saurions qui la gouverna. Nous saurions avec quelles villes elle s’allia ou lesquelles elle affronta. Cette voix faisant défaut, les archéologues doivent aborder les mêmes questions par un autre chemin : les escaliers, la céramique, l’ordonnancement des places.\n\nCela change la manière de raconter une ville. À Chacchoben, il n’y a pas de roi avec un nom que l’on puisse suivre. Il y a un lieu qui parle avec des pierres, et ces pierres disent des choses différentes à chaque époque.\n\nPrenez un moment pour mesurer cette place avec vos pas. Une esplanade de cette taille a demandé beaucoup de bras pour être nivelée et entretenue. Les pluies de la région charrient la terre, et le stuc d’un sol s’use. De temps en temps, il fallait le renouveler. Cela signifie que la place n’a pas été construite une seule fois. On en a pris soin pendant des siècles, comme des temples.\n\nCeux qui la balayaient et la réparaient faisaient eux aussi partie de la vie de la ville, même si personne ne se souvient de leurs noms. Peut-être la scène qui la décrit le mieux n’est-elle pas celle d’une grande fête. C’est celle d’un matin tranquille, avec la place vide et propre, qui attend la foule.\n\nC’est pourquoi ce qui vient plus haut compte tant. Il y a une pierre qui marquait le calendrier, il y a des édifices qui contrôlaient le passage et il y a des temples majeurs. C’est la partie de la ville où sa voix s’entend encore le plus clairement."
+    },
+    "retos_observacion": {
+      "hash": "723a7568fdbd8b05",
+      "texto": [
+        "Observez comment la place s’ouvre vers le grand escalier, comme un théâtre",
+        "Imaginez combien de personnes pouvaient se tenir debout sur cette esplanade",
+        "Regardez le grand escalier et calculez d’où l’on verrait quelqu’un se tenant en haut"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea1b887da541fbd0",
+      "texto": {
+        "Espace": "Grande Place",
+        "Fonction": "espace civique au pied du Grand Soubassement",
+        "Stèles": "avec hiéroglyphes, très érodées"
+      }
+    },
+    "faq_mito": {
+      "hash": "789adbc8a082a588",
+      "texto": {
+        "pregunta": "Peut-on lire ce que disent les stèles ?",
+        "respuesta": "Non. Elles sont si érodées que les hiéroglyphes sont illisibles ; c’est pourquoi on ignore le nom d’origine de la ville."
+      }
+    }
+  }
+}

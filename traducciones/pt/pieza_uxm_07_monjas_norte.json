@@ -1,0 +1,59 @@
+{
+  "id": "uxm_07_monjas_norte",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece",
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "667102042d59b814",
+      "texto": "Las Monjas: o pátio e o Edifício Norte"
+    },
+    "frase_gancho": {
+      "hash": "30b9a2ab5b37dfeb",
+      "texto": "Quatro palácios em quatro alturas: o mais alto olhava para todos os demais."
+    },
+    "puente_narrativo": {
+      "hash": "c0e5bfba96a19a03",
+      "texto": "Agora vire para a sua esquerda, em direção ao lado poente do pátio. Ali correm duas serpentes de pedra ao longo de todo um edifício."
+    },
+    "guion_corto": {
+      "hash": "bf9d7244f7d1cd6f",
+      "texto": "Você está no pátio do Quadrângulo das Freiras. Quatro edifícios o fecham, e nenhum está na mesma altura. O do norte, à sua frente se você olhar naquela direção, é o mais alto. Ele se ergue sobre uma plataforma de sete metros, com uma escadaria de trinta metros de largura. O do sul é o mais baixo. Essa diferença não é casual: marca uma hierarquia. O nome de freiras foi dado pelos espanhóis, que imaginaram aqui um convento. Na realidade, era um conjunto de poder, construído no tempo do Senhor Chaak. No friso do Edifício Norte, procure umas pequenas casas esculpidas, com seu telhado de palha. São as casas comuns dos maias, colocadas em pedra sobre o palácio. E nas esquinas, fileiras de rostos de Chaak."
+    },
+    "guion_largo": {
+      "hash": "294fa7eb6ac9caa0",
+      "texto": "Você está no pátio do Quadrângulo das Freiras. Fique no centro, se puder, e gire devagar. Você vai ver quatro edifícios que cercam um pátio enorme, de quase cem metros de lado.\n\nRepare primeiro em algo que não se nota à primeira vista. Nenhum dos quatro está na mesma altura. O do sul, por onde você vai sair, é o mais baixo. O do leste e o do oeste ficam no meio. E o do norte é o mais alto de todos. Ele se ergue sobre uma plataforma de uns sete metros, com uma escadaria de trinta metros de largura.\n\nPara os maias, o norte estava relacionado com o alto, com o céu e com os ancestrais. Quem subia a esse edifício subia também de posição. Muitos arqueólogos veem neste pátio um mapa do mundo feito com edifícios, com cada lado em seu lugar.\n\nAgora, o nome. Os espanhóis que chegaram no século dezesseis viram tantos quartos pequenos ao redor de um pátio que pensaram em um convento. Por isso o chamaram de Las Monjas. É um nome equivocado, mas ficou. O que você tem à frente era um conjunto de governo e de cerimônias, construído no tempo do Senhor Chaak. Uma inscrição na escadaria do Edifício Norte traz uma data do ano novecentos e nove.\n\nOlhe para o Edifício Norte. Ele mede mais de oitenta metros de comprimento e tem vinte e dois quartos em duas fileiras. Agora suba o olhar até o friso. Procure umas figuras que parecem casinhas, com paredes retas e um telhado alto e pontiagudo. São as casas de palha que ainda se veem nos povoados de Yucatán. Foram esculpidas em pedra, sobre as portas do palácio.\n\nPor que um palácio leva casas simples em sua fachada? Uma ideia é que isso lembrava a origem: a casa maia de sempre, transformada em templo. Outra é que cada porta era a entrada de uma casa sagrada. As duas ideias podem ser verdadeiras ao mesmo tempo.\n\nAgora olhe para as esquinas do edifício. Ali estão outra vez os rostos de Chaak, empilhados uns sobre os outros, com os narizes voltados para fora. Você já sabe por quê: nesta cidade, a chuva era a primeira preocupação.\n\nNas extremidades do Edifício Norte, os estudiosos reconheceram também uns rostos diferentes. Eles têm grandes anéis ao redor dos olhos. Lembram Tláloc, o deus da chuva do centro do México. O INAH propõe que, por volta do ano oitocentos e setenta e quatro, chegaram a Uxmal pessoas ligadas a Chichén Itzá. Essas pessoas teriam trazido algumas dessas imagens. É um tema que ainda se discute. O que está claro é que Uxmal não vivia isolada.\n\nUm detalhe para terminar. Diante da escadaria do Edifício Norte há restos de um pequeno templo mais antigo, que ficou de lado quando o palácio foi erguido. É outra pista de que este pátio foi sendo montado por etapas.\n\nAntes de seguir, imagine o pátio cheio de gente. Músicos, dignitários com plumas, o senhor no alto da escadaria. Do Edifício Norte, qualquer pessoa que falasse era vista e ouvida em todo o pátio. Era um palco de poder.\n\nAgora vire para a sua esquerda, em direção ao lado poente do pátio. Ali correm duas serpentes de pedra ao longo de todo um edifício."
+    },
+    "retos_observacion": {
+      "hash": "b9ba17b241b9cb42",
+      "texto": [
+        "Compare a altura dos quatro edifícios e ordene-os do mais alto ao mais baixo",
+        "Procure no friso do Edifício Norte as casinhas com telhado de palha",
+        "Procure nas extremidades rostos com anéis ao redor dos olhos"
+      ]
+    },
+    "especificaciones": {
+      "hash": "231814aa07f6b610",
+      "texto": {
+        "Conjunto": "quatro edifícios sobre uma plataforma artificial, em alturas diferentes",
+        "Edifício Norte": "mais de oitenta metros de comprimento, vinte e dois quartos em duas fileiras",
+        "Plataforma norte": "uns sete metros de altura, escadaria de trinta metros",
+        "Data na escadaria norte": "novecentos e nove depois de Cristo"
+      }
+    },
+    "faq_mito": {
+      "hash": "52faca503394ce40",
+      "texto": {
+        "pregunta": "Aqui viviam freiras ou sacerdotisas?",
+        "respuesta": "Não. O nome foi dado pelos espanhóis. Era um conjunto de governo e cerimônias do tempo do Senhor Chaak."
+      }
+    }
+  }
+}

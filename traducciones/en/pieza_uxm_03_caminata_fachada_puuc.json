@@ -1,0 +1,53 @@
+{
+  "id": "uxm_03_caminata_fachada_puuc",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "a8600460a6066f51",
+      "texto": "Walking Tour: How to Read a Puuc Façade"
+    },
+    "frase_gancho": {
+      "hash": "7cb074e842650b2f",
+      "texto": "A Puuc façade reads like a book with two lines: below, silence; above, all the noise."
+    },
+    "puente_narrativo": {
+      "hash": "bd70183ced0a471f",
+      "texto": "When the rounded pyramid is right in front of you, play the next stop."
+    },
+    "guion_corto": {
+      "hash": "54cb6dff35d0183f",
+      "texto": "This is a walking tour. You don’t need to stop: just listen as you head toward the pyramid. I’ll give you a rule for reading any façade in this region. Look for two bands. Below, the wall is smooth, made of well-cut stones and almost without ornament. Above, over a molding, the frieze bursts into life: latticework, step-fret patterns, serpents and faces of Chaac. Below, silence; above, all the noise. That is the signature of the Puuc style. Over time, the frieze grew richer and the stones finer. In the oldest buildings you will see rougher stones and simpler decoration. In those from the great moment, around the year nine hundred, you will see whole mosaics of carved stone. With this rule you will be able to date almost everything you see today, just by eye."
+    },
+    "guion_largo": {
+      "hash": "c2367e5d3afde52a",
+      "texto": "This is a walking tour. You don’t need to stop. Let the audio keep you company as you head toward the great rounded pyramid that peeks out between the trees.\n\nI’m going to give you a tool for the whole day. With it, you will be able to look at a façade and guess its age. It is a matter of reading the Puuc style.\n\nFirst, the basic rule. Divide any building here into two horizontal bands.\n\nThe lower band is the wall where the doorways are. It is almost always smooth. It is made of well-cut stones, carefully set, with almost no ornament. It is the calm part of the building.\n\nAbove it is a molding, a kind of cornice that runs along the entire façade. And above that is the frieze. There, everything changes. Latticework that looks woven in stone. Step-fret patterns that fold into stairs. Serpents. Small columns in a row. And faces, many faces of Chaac, with his curved nose.\n\nBelow, silence. Above, all the noise. That is the signature of the Puuc style. When you see it at Kabah, at Sayil or at Labná, you will know that you are in the same region.\n\nNow, the second step: age. The style was not born complete. It changed over centuries.\n\nIn the oldest buildings, the stones of the walls are rougher and uneven. The decoration of the frieze is sparse and simple. Sometimes the most striking feature is a roof comb, an open-work wall that rises above the roof like an ornamental hair comb. The Dovecote, south of the city, has one of these.\n\nOver time, the walls became finer. The stones were cut with greater precision, almost like bricks. Colonnettes appeared, small columns in a row that imitate the trunks used in wooden houses.\n\nAnd in the great moment of Uxmal, around the year nine hundred, came what archaeologists call the mosaic. The frieze was assembled from thousands of stones carved one by one. Each piece was a fragment of a larger design: an eye, a feather, a step of a step-fret pattern. They were fitted into the wall like a puzzle. The result is what you will see at the Nunnery and at the Governor’s Palace.\n\nThere is another clue that can help you. Look at the corners of the friezes. In the period of greatest splendor, they almost always carry faces of Chaac stacked one on top of another. The noses jut out into the air like hooks.\n\nOne more detail. What you see today is gray or golden stone. But these façades were covered in stucco and painted. Red, blue, yellow. Imagine them shining in the morning sun.\n\nWith these three clues, rough or fine stones, simple frieze or mosaic, corners with or without Chaac, you can now play at dating the buildings. Sometimes you will be right and sometimes not, because the Maya also reused and repaired. But you will look differently.\n\nKeep walking. When the pyramid is in front of you, play the next stop."
+    },
+    "retos_observacion": {
+      "hash": "da5316cafe9b65f1",
+      "texto": [
+        "As you walk, look for a wall where the break between the smooth part and the frieze is clearly visible",
+        "When you see a corner, check whether it has stacked faces"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c8d37213cdd3c94f",
+      "texto": {
+        "Type": "walking tour, to be listened to while walking",
+        "Style": "Puuc, smooth lower wall and decorated upper frieze",
+        "Stages": "Early Puuc, colonnettes and mosaic",
+        "Mosaic": "around the year nine hundred"
+      }
+    },
+    "faq_mito": {
+      "hash": "12290f7edb851d3d",
+      "texto": {
+        "pregunta": "Were the buildings gray?",
+        "respuesta": "Myth: The buildings were gray. Reality: No. They were covered in stucco and painted in colors. The stone you see today is what remained underneath."
+      }
+    }
+  }
+}

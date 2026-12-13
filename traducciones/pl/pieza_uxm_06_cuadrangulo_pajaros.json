@@ -1,0 +1,54 @@
+{
+  "id": "uxm_06_cuadrangulo_pajaros",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4ca56b27482b459d",
+      "texto": "Czworobok Ptaków"
+    },
+    "frase_gancho": {
+      "hash": "d489eea1d0d450fd",
+      "texto": "Mały dziedziniec, który prawie wszyscy mijają bez zatrzymania, a który mógł być domem wielkiego pana Uxmal."
+    },
+    "puente_narrativo": {
+      "hash": "e410fc3a098a5d9a",
+      "texto": "Idź dalej na zachód. Za tymi pomieszczeniami otwiera się wielki dziedziniec Czworoboku Mniszek."
+    },
+    "guion_corto": {
+      "hash": "902f2b5ca65bbb2b",
+      "texto": "Jesteś w Czworoboku Ptaków, na dziedzińcu tuż u stóp Wróżbity. Wiele osób przechodzi obok i szkoda. Dziedziniec otaczają cztery budynki. Ten od północy ma portyk z trzema wejściami. Ten od południa ma ołtarz pośrodku. Poszukaj wysoko na murach fryzu z rzeźbionymi ptakami i piórami: stąd bierze się nazwa. I poszukaj nad głównym wejściem niszy. INAH twierdzi, że stała w niej figura Pana Chaak, najsłynniejszego władcy Uxmal. Według INAH ten zespół mógł być jego rezydencją. Jego imię obiło ci się już o uszy w muzeum. Teraz jesteś, być może, w jego domu. Na kolejnych przystankach zobaczysz to, co kazał zbudować."
+    },
+    "guion_largo": {
+      "hash": "eea2340a2b39b078",
+      "texto": "Jesteś w Czworoboku Ptaków, na dziedzińcu tuż u stóp Piramidy Wróżbity, od strony zachodniej. Wiele osób przechodzi przez niego bez zatrzymania, w drodze w stronę Mniszek. Zostań tu na kilka minut.\n\nDziedziniec tworzą cztery budynki. Od wschodu sama piramida. Od północy mały portyk z trzema wejściami. Od południa drugi portyk z ołtarzem pośrodku. Zwróć uwagę, jak zamyka się ta przestrzeń. To kameralny dziedziniec, zupełnie niepodobny do wielkich placów, które zobaczysz później.\n\nTeraz unieś wzrok ku górnej części murów. Na fryzie widać ptaki i pióra wyrzeźbione w kamieniu. Stąd bierze się nazwa zespołu. Ptaki były posłańcami między niebem a ziemią. A cenne pióra, zwłaszcza zielone pióra ketzala, były luksusem zarezerwowanym dla możnych.\n\nJeszcze jeden szczegół budowy. W budynku północnym pomieszczenia układają się tandemem: jedno za drugim, w dwóch traktach. To sposób budowania, który zobaczysz powtórzony w pałacach Uxmal.\n\nA teraz rzecz najważniejsza. Poszukaj nad głównym wejściem niszy, zagłębienia w murze. Według INAH stała tam rzeźba władcy, którego archeolodzy nazywają Panem Chaak. INAH proponuje, że ten zespół był jego rezydencją.\n\nPrzedstawiam ci tę postać, bo będziesz słyszeć jej imię przez całą trasę. To jedyny władca Uxmal, którego znamy z imienia z inskrypcji z jego epoki. Rządził na początku dziesiątego wieku, w samym momencie największej świetności.\n\nJego pełne imię, według glifów, brzmiało K'ahk' Pulaj Chan Chaahk. Znaczy mniej więcej: bóg deszczu, który pali niebo ogniem. Przez długi czas nazywano go Chan Chak K'ak'nal Ajaw. Ta ostatnia część, K'ahk'nal Ajaw, mogłaby być tytułem: pan K'ahk'nal. A K'ahk'nal mogłoby być dawną nazwą Uxmal.\n\nZwróć uwagę na imię tego króla. Zawiera w sobie imię Chaak, boga deszczu. W mieście, które żyło z deszczu, noszenie takiego imienia było deklaracją władzy.\n\nZa jego rządów w zaledwie jedno pokolenie powstały Czworobok Mniszek, Boisko do Gry w Piłkę i Pałac Gubernatora. To trzy największe dzieła miasta i zobaczysz je właśnie w tej kolejności.\n\nPytanie do przemyślenia, kiedy patrzysz. Dlaczego król miałby mieszkać u stóp najświętszej piramidy miasta? Prawdopodobnie właśnie dlatego. Mieszkanie obok góry bogów stawiało go w oczach wszystkich blisko nieba i deszczu.\n\nZanim odejdziesz, wyobraź sobie ten dziedziniec w jego czasach. Pomalowane mury. Pomieszczenia z tkaninowymi zasłonami w drzwiach. Słudzy wchodzący i wychodzący. I być może, w jednych z tych drzwi, sam pan, patrzący w stronę Wróżbity.\n\nTeraz idź dalej na zachód. Za tymi pomieszczeniami otwiera się znacznie większy dziedziniec. To Czworobok Mniszek, pierwsze wielkie dzieło Pana Chaak."
+    },
+    "retos_observacion": {
+      "hash": "9ee6da90fcd076a4",
+      "texto": [
+        "Znajdź na fryzie rzeźbionego ptaka lub pióro",
+        "Poszukaj niszy nad głównym wejściem",
+        "Zwróć uwagę na ołtarz w portyku południowym"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e51c7ef9c5957a80",
+      "texto": {
+        "Zespół": "cztery budynki wokół dziedzińca, u zachodniej stopy Wróżbity",
+        "Fryz": "ptaki i pióra",
+        "Nisza": "figura Pana Chaak nad głównym wejściem",
+        "Funkcja proponowana przez INAH": "rezydencja władcy"
+      }
+    },
+    "faq_mito": {
+      "hash": "65f48773885a3578",
+      "texto": {
+        "pregunta": "Czy znamy imię któregoś z królów Uxmal?",
+        "respuesta": "Tak, jednego: tego, którego archeolodzy nazywają Panem Chaak. Jego pełne imię w glifach brzmi K'ahk' Pulaj Chan Chaahk."
+      }
+    }
+  }
+}

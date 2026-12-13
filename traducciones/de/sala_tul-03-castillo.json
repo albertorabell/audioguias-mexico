@@ -1,0 +1,26 @@
+{
+  "id": "tul-03-castillo",
+  "tipo": "sala",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "introduccion_narrativa": [
+      "el glosario pide \"Herabsteigender Gott\" para \"Dios Descendente\" y no aparece"
+    ]
+  },
+  "campos": {
+    "nombre_oficial": {
+      "hash": "fcfdc84be475b682",
+      "texto": "Der Bezirk von El Castillo"
+    },
+    "frase_gancho": {
+      "hash": "ae9eb35599260d88",
+      "texto": "Das Gebäude auf all den Fotos birgt mehr, als es zeigt."
+    },
+    "introduccion_narrativa": {
+      "hash": "887aa468a02a37be",
+      "texto": "Das religiöse Herz von Tulum. Du beginnst am Tempel des Herabsteigenden Gottes und widmest El Castillo drei Stationen: seiner Architektur, dem verborgenen Wandbild in seinem Inneren und seiner Ausrichtung zur Sonne. Zum Abschluss siehst du die älteste Stele der Stätte."
+    }
+  }
+}

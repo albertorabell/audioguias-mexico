@@ -1,0 +1,52 @@
+{
+  "id": "tul_07_caminata_mar",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "46ae92df67ac6b01",
+      "texto": "Spacer: morze było drogą"
+    },
+    "frase_gancho": {
+      "hash": "51ffadcdc6006565",
+      "texto": "Dla Zamá autostradą było Morze Karaibskie."
+    },
+    "puente_narrativo": {
+      "hash": "bbdde678d052a2aa",
+      "texto": "Masz już przed sobą teren Zamku. Zacznij od małej świątyni po jego północnej stronie."
+    },
+    "guion_corto": {
+      "hash": "cdcbdbcd540df14f",
+      "texto": "To jest spacer. Idź ścieżką wzdłuż klifu i słuchaj. Dla mieszkańców Zamá morze nie było granicą, lecz drogą. Kanoe płynęły wzdłuż wybrzeża półwyspu, załadowane bawełną, solą, miodem i innymi towarami. W tysiąc pięćset drugim roku, podczas czwartej wyprawy, Krzysztof Kolumb spotkał jedną z nich w pobliżu wysp Hondurasu. Według relacji jego syna była tak długa jak galera i wypełniona towarami. Tym wybrzeżem przeprawiali się też pielgrzymi zmierzający na Cozumel, gdzie czczono Ixchel, boginię związaną z księżycem i porodami. Tulum było jednym z przystanków tej sieci. Gdy zobaczysz Zamek z bliska, włącz kolejny przystanek."
+    },
+    "guion_largo": {
+      "hash": "29940f166bf59c80",
+      "texto": "To jest spacer. Idź ścieżką wzdłuż klifu, we własnym tempie, i pozwól, by audio ci towarzyszyło.\n\nSpójrz na morze po swojej lewej stronie. Dla nas to krajobraz. Dla mieszkańców Zamá było główną drogą. Poruszanie się lądem po półwyspie było powolne: dżungla, upał, niewiele źródeł wody. Morzem natomiast kanoe mogła zabrać duży ładunek i płynąć bez odpoczynku, trzymając się wybrzeża.\n\nIstnieje europejskie świadectwo, które pokazuje to wyjątkowo dobrze. Wydarzyło się w tysiąc pięćset drugim roku, podczas czwartej wyprawy Krzysztofa Kolumba. W pobliżu wyspy Guanaja, naprzeciw wybrzeża Hondurasu, jego statki spotkały dużą majańską kanoe. Jego syn, Hernando Colón, opisał ją po latach. Powiedział, że była tak długa jak galera i że pośrodku miała daszek z liści palmowych. Kronikarze piszą o około dwudziestu pięciu mężczyznach, a także o kobietach i dzieciach. Kanoe była załadowana bawełnianymi tkaninami, miedzianymi siekierami, kakao i innymi towarami. Było to jedno z pierwszych spotkań Europejczyków z Majami. I zdarzyło się na morzu, w samym środku szlaku handlowego.\n\nTulum leżało w centrum tego szlaku. Na północ wybrzeże prowadziło do Cozumel i do portów Yucatán. Na południe, do zatoki Chetumal i do Ameryki Środkowej. Na zachód, lądem, biegły drogi do miast w głębi lądu, takich jak Cobá.\n\nCozumel zasługuje na chwilę uwagi. Według kronikarzy z szesnastego wieku wyspa była ośrodkiem pielgrzymek. Czczono tam Ixchel, boginię związaną z księżycem, tkactwem i porodami. Ludzie z wielu stron przeprawiali się kanoe przez cieśninę, by złożyć jej ofiary. Przypomina o tym sam Narodowy Instytut Antropologii i Historii (INAH) w swoim muzeum w Tulum: po tym morzu podróżowano, by handlować, zawierać sojusze i oddawać cześć bogom.\n\nWyobraź sobie ten ruch. Kanoe z solą z salin na północy. Inne z miodem i woskiem, bardzo cenionymi. Bawełna i tkane materiały. Suszone ryby. A w drodze powrotnej rzeczy, których tu nie było: obsydian z gór, jadeit, kakao z południa. Tulum żyło z przyjmowania, przechowywania i przesyłania dalej.\n\nWzdłuż tego wybrzeża leżą inne stanowiska z tej samej epoki, wszystkie tuż nad morzem lub bardzo blisko niego: Tancah, Xelhá, Xcaret, El Meco. Wiele z nich ma ten sam styl budowy, który zobaczysz tutaj. Tworzyły sieć portów, a każdy miał swoją świątynię, swoje nabrzeże i swoich ludzi.\n\nTa sieć przetrwała aż do przybycia Europejczyków. Przez wieki nikt na tym wybrzeżu nie potrzebował drogi lądowej, by dotrzeć daleko. Hiszpańskie statki zobaczyły to wybrzeże po raz pierwszy w tysiąc pięćset osiemnastym roku. Przed Zamkiem opowiem ci, co napisał jeden z uczestników tej wyprawy.\n\nIdź dalej spokojnie. Kiedy będziesz mieć przed sobą Zamek z jego schodami, włącz kolejny przystanek."
+    },
+    "retos_observacion": {
+      "hash": "4fc8a410c1b4e287",
+      "texto": [
+        "Policz, ile statków widzisz dziś na horyzoncie",
+        "Wypatrz białą linię rafy"
+      ]
+    },
+    "especificaciones": {
+      "hash": "cbe7e4c33460eeac",
+      "texto": {
+        "Spotkanie Kolumba z majańską kanoe": "rok tysiąc pięćset drugi, w pobliżu Wysp Zatokowych, Honduras",
+        "Cel pielgrzymek": "Cozumel, bogini Ixchel",
+        "Sąsiednie stanowiska": "Tancah, Xelhá, Xcaret, El Meco"
+      }
+    },
+    "faq_mito": {
+      "hash": "28c3121cb734f1e5",
+      "texto": {
+        "pregunta": "Czy Majowie żeglowali po otwartym morzu?",
+        "respuesta": "Żeglowali głównie wzdłuż wybrzeża i pokonywali krótkie cieśniny, takie jak ta przy Cozumel."
+      }
+    }
+  }
+}

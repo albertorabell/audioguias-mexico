@@ -1,0 +1,57 @@
+{
+  "id": "tul_15_cueva_sellada",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "674f94d523988864",
+      "texto": "A caverna selada"
+    },
+    "frase_gancho": {
+      "hash": "217072c9ea1282d2",
+      "texto": "Em dois mil e vinte e três, abrir uma trilha revelou um túmulo de cinco séculos."
+    },
+    "puente_narrativo": {
+      "hash": "fb70c95a52ea69c9",
+      "texto": "Agora entre com o olhar na Casa do Halach Uinic. Seu interior guardava outro segredo sob o chão."
+    },
+    "guion_corto": {
+      "hash": "182e1830c1dae4af",
+      "texto": "Bem perto daqui, entre a Casa das Colunas e a Casa do Halach Uinic, aconteceu uma das descobertas mais recentes de Tulum. Em dois mil e vinte e três, uma equipe do Instituto Nacional de Antropologia e História (INAH) trabalhava numa nova trilha. Ela encontrou a entrada de uma caverna fechada por uma rocha grande. Ao retirá-la, viram que a rocha havia partido o esqueleto de uma pessoa: metade do corpo ficou do lado de fora e a outra metade, dentro. Lá dentro havia pelo menos duas câmaras pequenas, com no máximo meio metro de altura, e oito sepultamentos. Havia também um almofariz, ossos de animais trabalhados como agulhas e um caracol marinho colado com estuque na parede. É um túmulo de entre mil e duzentos e mil quinhentos e cinquenta."
+    },
+    "guion_largo": {
+      "hash": "6e49020383212a72",
+      "texto": "Este lugar não se parece com nada do que você viu até agora. Não há templo nem palácio. Mas sob o chão, bem perto daqui, há uma caverna que ficou fechada durante séculos.\n\nA história começa em dois mil e vinte e três. O Instituto Nacional de Antropologia e História trabalhava em Tulum dentro de um programa de melhoria de zonas arqueológicas. Uma das tarefas era abrir uma nova trilha para os visitantes, entre os edifícios vinte e um e vinte e cinco. Ou seja, entre a Casa das Colunas e a Casa do Halach Uinic.\n\nAo limpar o terreno, apareceu a entrada de uma caverna, fechada com uma rocha grande. Ao retirá-la, a equipe viu algo inquietante. A rocha havia caído sobre o corpo de uma pessoa e partido seus restos em dois. A parte inferior do esqueleto ficou do lado de fora. A parte superior, dentro da caverna.\n\nLá dentro encontraram pelo menos duas câmaras. Nenhuma mede mais de três metros por dois, e sua altura é de cerca de cinquenta centímetros. Para se mover ali, é preciso rastejar. Nesses espaços havia oito sepultamentos, quase todos de pessoas adultas.\n\nJunto a três deles havia um almofariz, de um tipo de cerâmica que os arqueólogos chamam de Papacal Inciso. Também apareceram ossos de animais, alguns com marcas de corte e outros trabalhados como ferramentas: furadores, agulhas e cabos de leque.\n\nE há um detalhe muito delicado. No alto da parede do fundo, alguém colou um caracol marinho com estuque na rocha. Era parte da decoração do lugar. Numa cidade que vivia do mar, pôr um caracol no túmulo dos seus não parece casual.\n\nOs sepultamentos são do Pós-clássico tardio, entre os anos mil e duzentos e mil quinhentos e cinquenta. Ou seja, da época em que a cidade que você vê ao redor estava viva. Quem descansa ali caminhou por esta mesma rua.\n\nPor que numa caverna? Para os maias, as cavernas eram entradas para o submundo, o lugar dos ancestrais e dos deuses da água e da morte. Enterrar os mortos numa caverna era colocá-los perto desse mundo. E selá-la com uma rocha era fechar a porta.\n\nA equipe que fez a descoberta foi chefiada pelo arqueólogo José Antonio Reyes Solís. Com ele trabalharam Allan Ortega Muñoz, Jerónimo Avilés, Cristian Sánchez, Carolina Segura Carrillo e Patricia Meehan Hermanson.\n\nEsta descoberta lembra algo importante. Sob o chão da península há milhares de cavernas, grandes e pequenas. Muitas foram usadas pelos maias como túmulos, santuários ou depósitos. E muitas continuam sem ser exploradas.\n\nA caverna não pode ser visitada. Os restos e os objetos estão sendo estudados, e o espaço é pequeno e frágil demais para receber pessoas.\n\nPense nisso na próxima vez que você caminhar por uma trilha deste sítio. Tulum parece conhecida, fotografada mil vezes. E, no entanto, em dois mil e vinte e três ainda guardava um túmulo intacto a poucos passos de sua rua principal."
+    },
+    "retos_observacion": {
+      "hash": "b4ec828a9d09837f",
+      "texto": [
+        "Procure no terreno entre os dois edifícios algum afundamento ou rocha grande",
+        "Pense em quantas cavernas mais pode haver sob seus pés"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e7b2440c8dbbda39",
+      "texto": {
+        "Descoberta": "dezembro de dois mil e vinte e três, durante o Programa de Melhoria de Zonas Arqueológicas",
+        "Câmaras": "pelo menos duas, com no máximo três por dois metros e cerca de cinquenta centímetros de altura",
+        "Sepultamentos": "oito, quase todos adultos",
+        "Época": "Pós-clássico tardio, mil e duzentos a mil quinhentos e cinquenta"
+      }
+    },
+    "faq_mito": {
+      "hash": "80d01f2b9dc80e23",
+      "texto": {
+        "pregunta": "É possível entrar na caverna?",
+        "respuesta": "Não. Ela está em estudo e é pequena e frágil demais para receber visitantes."
+      }
+    }
+  }
+}

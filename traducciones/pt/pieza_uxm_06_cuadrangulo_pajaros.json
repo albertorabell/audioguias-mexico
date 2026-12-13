@@ -1,0 +1,58 @@
+{
+  "id": "uxm_06_cuadrangulo_pajaros",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "puente_narrativo": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "4ca56b27482b459d",
+      "texto": "O Quadrângulo dos Pássaros"
+    },
+    "frase_gancho": {
+      "hash": "d489eea1d0d450fd",
+      "texto": "Um pátio pequeno que quase todos deixam para trás sem notar, e que pode ter sido a casa do grande senhor de Uxmal."
+    },
+    "puente_narrativo": {
+      "hash": "e410fc3a098a5d9a",
+      "texto": "Siga em direção ao poente. Atrás destes cômodos abre-se o grande pátio do Quadrângulo das Freiras."
+    },
+    "guion_corto": {
+      "hash": "902f2b5ca65bbb2b",
+      "texto": "Você está no Quadrângulo dos Pássaros, um pátio colado ao pé do Adivinho. Muita gente passa direto, e é uma pena. Quatro edifícios rodeiam o pátio. O do norte tem um pórtico com três entradas. O do sul tem um altar no centro. Procure no alto dos muros o friso com aves e plumas esculpidas: é daí que vem o nome. E procure sobre a entrada principal um nicho. O INAH diz que ali ficava a figura do Senhor Chaak, o governante mais famoso de Uxmal. Segundo o INAH, este conjunto pode ter sido sua residência. Você já ouviu o nome dele no museu. Agora está, talvez, na casa dele. Nas próximas paradas você vai ver o que ele mandou construir."
+    },
+    "guion_largo": {
+      "hash": "eea2340a2b39b078",
+      "texto": "Você está no Quadrângulo dos Pássaros, um pátio colado ao pé da Pirâmide do Adivinho, do lado poente. Muita gente o atravessa sem parar, a caminho de Las Monjas. Fique alguns minutos.\n\nQuatro edifícios formam o pátio. Do lado leste, a própria pirâmide. Do lado norte, um pórtico pequeno com três entradas. Do lado sul, outro pórtico com um altar no centro. Repare em como o espaço se fecha. É um pátio íntimo, nada parecido com as grandes praças que você vai ver depois.\n\nAgora levante o olhar para a parte alta dos muros. No friso há aves e plumas esculpidas na pedra. É daí que vem o nome do conjunto. As aves eram mensageiras entre o céu e a terra. E as plumas finas, sobretudo as verdes do quetzal, eram um luxo reservado aos senhores.\n\nOutro detalhe de construção. No edifício do norte, os cômodos se dispõem em sequência: um atrás do outro, em duas fileiras. É uma forma de construir que você vai ver repetida nos palácios de Uxmal.\n\nE agora, o mais importante. Procure sobre a entrada principal um nicho, um vão no muro. Segundo o INAH, ali havia uma escultura do governante que os arqueólogos chamam de Senhor Chaak. O INAH propõe que este conjunto foi sua residência.\n\nApresento a você este personagem, porque você vai ouvi-lo ser mencionado durante todo o percurso. Ele é o único governante de Uxmal que conhecemos pelo nome nas inscrições de sua época. Governou no início do século dez, justamente no momento de maior esplendor.\n\nSeu nome completo, segundo os glifos, era K'ahk' Pulaj Chan Chaahk. Quer dizer algo como o deus da chuva que queima o céu com fogo. Por muito tempo ele foi chamado de Chan Chak K'ak'nal Ajaw. Essa última parte, K'ahk'nal Ajaw, poderia ser um título: senhor de K'ahk'nal. E K'ahk'nal poderia ser o nome antigo de Uxmal.\n\nRepare no nome do rei. Ele carrega dentro o nome de Chaak, o deus da chuva. Numa cidade que vivia da chuva, ter esse nome era uma declaração de poder.\n\nSob o governo dele foram erguidos, em apenas uma geração, o Quadrângulo das Freiras, o Jogo de Bola e o Palácio do Governador. São as três maiores obras da cidade, e você vai vê-las nessa ordem.\n\nUma pergunta para pensar enquanto você olha. Por que um rei viveria ao pé da pirâmide mais sagrada da cidade? Provavelmente por isso mesmo. Viver junto à montanha dos deuses o colocava, aos olhos de todos, perto do céu e da chuva.\n\nAntes de ir, imagine este pátio em seu tempo. Os muros pintados. Os cômodos com cortinas de tecido nas portas. Servidores entrando e saindo. E talvez, em uma dessas portas, o próprio senhor, olhando para o Adivinho.\n\nAgora siga em direção ao poente. Atrás destes cômodos abre-se um pátio muito maior. É o Quadrângulo das Freiras, a primeira grande obra do Senhor Chaak."
+    },
+    "retos_observacion": {
+      "hash": "9ee6da90fcd076a4",
+      "texto": [
+        "Encontre no friso uma ave ou uma pluma esculpida",
+        "Procure o nicho sobre a entrada principal",
+        "Repare no altar do pórtico sul"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e51c7ef9c5957a80",
+      "texto": {
+        "Conjunto": "quatro edifícios ao redor de um pátio, ao pé do lado poente do Adivinho",
+        "Friso": "aves e plumas",
+        "Nicho": "figura do Senhor Chaak sobre a entrada principal",
+        "Função proposta pelo INAH": "residência do governante"
+      }
+    },
+    "faq_mito": {
+      "hash": "65f48773885a3578",
+      "texto": {
+        "pregunta": "Sabe-se o nome de algum rei de Uxmal?",
+        "respuesta": "Sim, de um: aquele que os arqueólogos chamam de Senhor Chaak. Seu nome completo nos glifos é K'ahk' Pulaj Chan Chaahk."
+      }
+    }
+  }
+}

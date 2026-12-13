@@ -1,0 +1,60 @@
+{
+  "id": "tul_06_caleta_puerto",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "e0352b284e18ee26",
+      "texto": "Die Bucht: ein Hafen zwischen Korallen"
+    },
+    "frase_gancho": {
+      "hash": "efaa91dce84abf69",
+      "texto": "Hier legten die Kanus an, die die Welt nach Zamá brachten."
+    },
+    "puente_narrativo": {
+      "hash": "ef7f2080fac5a97e",
+      "texto": "Folge dem Rand der Klippe nach Süden. Während du gehst, erzähle ich dir, wie die Kanus reisten."
+    },
+    "guion_corto": {
+      "hash": "02e3dc90183a70ef",
+      "texto": "Dieser kleine Strand zwischen zwei Klippen war der Hafen von Zamá. Er ist die einzige Stelle der Anlage, an der sich der Fels öffnet und einen Streifen Sand freigibt. Hier konnten die Kanus an Land gehen. Doch um ihn zu erreichen, musste man das Riff überqueren, eine Korallenbarriere, die parallel zu dieser Küste verläuft. Gegenüber von El Castillo gibt es eine natürliche Öffnung in dieser Barriere. Wer sie kannte, konnte einfahren, ohne das Kanu zu zerschellen. Deshalb liegt die Stadt dort, wo sie liegt. Der Kurzführer des Nationalen Instituts für Anthropologie und Geschichte (INAH) beschreibt Tulum als einen Hafen, den Boote von der gesamten Halbinsel anliefen. Heute kommen auf diesem Sand die Meeresschildkröten, um ihre Eier abzulegen."
+    },
+    "guion_largo": {
+      "hash": "a4dfe50fd847e6aa",
+      "texto": "Schau nach unten. Zwischen zwei Felswänden liegt ein Streifen weißen Sandes und türkisfarbenen Wassers. Es ist eine der meistfotografierten Aussichten Mexikos. Doch bevor diese Bucht zur Postkarte wurde, war sie ein Hafen.\n\nAchte auf die Form der Küste. Fast der gesamte Rand der Anlage besteht aus Klippen. Nur hier öffnet sich der Fels und gibt einen geschützten Strand frei. Es ist der natürliche Ort, um ein Kanu aus dem Wasser zu ziehen, zu entladen und wieder ins Meer zu setzen.\n\nDie Ankunft war nicht so einfach. Vor dieser Küste verläuft ein Korallenriff, eine Barriere aus lebendem Fels, die die Wellen bricht, bevor sie das Ufer erreichen. Es gehört zum Mesoamerikanischen Riffsystem, das sich nach Süden über Hunderte von Kilometern erstreckt. Für ein Kanu aus Holz konnte ein Zusammenstoß mit den Korallen fatal sein.\n\nAber das Riff hat Lücken. Gegenüber von El Castillo gibt es eine natürliche Öffnung in der Barriere. Wer sie kannte, konnte sicher hindurchfahren und in ruhigem Wasser bis zu diesem Strand gelangen. Dieses Wissen war viel wert. Es war das Geheimnis des Hafens.\n\nDer Kurzführer des Nationalen Instituts für Anthropologie und Geschichte (INAH) sagt, Tulum sei die wichtigste Siedlung der Provinz Ecab gewesen. Er fügt hinzu, es sei ein Hafen gewesen, den Boote von der gesamten Halbinsel anliefen. Über diesen Sand gingen Waren aus weiter Ferne. Fisch, Salz, Honig, Wachs, Baumwolle, Edelsteine, vielleicht Kakao und Federn. Und auch Neuigkeiten, Ideen und Menschen.\n\nDenk an den Rhythmus dieses Ortes. Kanus, die aus dem Norden kommen, von Cozumel oder von der Küste von Yucatán. Andere, die aus dem Süden kommen, aus der Bucht von Chetumal oder noch von weiter her. Träger, die die Bündel den Pfad hinauftragen. Menschen, die am Ufer feilschen. Der Hafen ernährte die Stadt und verband sie mit der Welt.\n\nHeute hat dieser Strand andere Besucher. Etwa zwischen Mai und Oktober kommen die Meeresschildkröten an diese Strände, um ihre Eier abzulegen. Deshalb ist der Abstieg zum Sand manchmal gesperrt. Er kann auch wegen starken Wellengangs gesperrt sein oder weil Sargassum angeschwemmt wird, eine Alge, die das Meer in manchen Jahreszeiten bringt. Wenn er heute geöffnet ist, genieße ihn in Ruhe und ohne Müll zu hinterlassen. Wenn er gesperrt ist, gibt es ganz in der Nähe öffentliche Strände, im selben Jaguar-Park.\n\nBevor du gehst, schau noch einmal auf das Riff. Von hier aus erkennt man es an der Farbe: Dort, wo die Wellen weit vom Ufer entfernt brechen, liegt die Korallenbarriere. Dahinter das klare Wasser der Lagune. Stell dir ein langes Kanu vor, das nach der Öffnung sucht, und am Bug steht jemand, der den Weg kennt.\n\nDiese Landschaft erklärt die ganze Stadt. Eine Mauer zum Dschungel hin, ein Tempel des Windes auf dem Fels und ein Strand, der sich zum Meer öffnet. Alles in Tulum blickt zum Wasser.\n\nBeim nächsten Spaziergang erzähle ich dir, wie weit eines dieser Kanus kommen konnte."
+    },
+    "retos_observacion": {
+      "hash": "28cb28978edd1938",
+      "texto": [
+        "Finde heraus, wo die Wellen über dem Riff brechen",
+        "Suche die Öffnung gegenüber von El Castillo",
+        "Achte darauf, ob im Sand markierte Schildkrötennester zu sehen sind"
+      ]
+    },
+    "especificaciones": {
+      "hash": "92d0262bac18ed44",
+      "texto": {
+        "Funktion": "Hafen der Stadt",
+        "Riff": "Teil des Mesoamerikanischen Riffsystems",
+        "Nistzeit der Schildkröten": "etwa von Mai bis Oktober"
+      }
+    },
+    "faq_mito": {
+      "hash": "bd20c1b59e3fde2f",
+      "texto": {
+        "pregunta": "Kann man immer zum Strand hinuntergehen?",
+        "respuesta": "Nein. Der Zugang wird je nach Wellengang, Schildkrötennistzeit und Sargassum geöffnet und gesperrt."
+      }
+    }
+  }
+}

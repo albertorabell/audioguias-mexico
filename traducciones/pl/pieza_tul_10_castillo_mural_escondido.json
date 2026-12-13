@@ -1,0 +1,53 @@
+{
+  "id": "tul_10_castillo_mural_escondido",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "6fd562ac2ed437cd",
+      "texto": "Zamek: ukryty Bóg Kukurydzy"
+    },
+    "frase_gancho": {
+      "hash": "d59bb67012e3a27c",
+      "texto": "W korytarzu, którego nikt nie widzi, Zamek skrywa boga, który spada ku wodzie."
+    },
+    "puente_narrativo": {
+      "hash": "07d062b5ebe3365d",
+      "texto": "Zostań jeszcze przed Zamkiem. Teraz spojrzymy w górę, na niebo, które obserwowali jego budowniczowie."
+    },
+    "guion_corto": {
+      "hash": "6c61845d40ef28e7",
+      "texto": "To, co usłyszysz, wydarzyło się wewnątrz tego budynku i stąd nie można tego zobaczyć. Od dwa tysiące dziewiątego do dwa tysiące jedenastego roku zespół restauratorów z Narodowego Instytutu Antropologii i Historii (INAH) pracował w Zamku. W korytarzu ze sklepieniem w dawnym pałacu, tym, który został pogrzebany pod piramidą, odkryli malowidła ścienne. Jedno z nich przedstawia Zstępującego Boga jako Boga Kukurydzy. Z jego głowy wyrasta roślinność, która opada ku wodzie. Wyżej biegnie pas nieba z gwiazdami i strugami deszczu. Pojawiają się też ropucha lub żaba oraz wąż. Wielu uważa, że to odkrycie pomogło zrozumieć postać powtarzającą się w Tulum. To, co schodzi z nieba, przynosi życie na ziemię."
+    },
+    "guion_largo": {
+      "hash": "5da879e703c32f76",
+      "texto": "To, co usłyszysz, nie jest widoczne ze ścieżki. Znajduje się wewnątrz Zamku, w miejscu zamkniętym dla zwiedzających. Ale zmienia sposób, w jaki patrzy się na całe stanowisko.\n\nNa poprzednim przystanku opowiedziałem ci, że Zamek zaczął się jako pałac z podwójną galerią. Potem przykryto go piramidą i świątynią. Ten pałac nie zniknął. Został w środku, ze swoimi korytarzami i murami.\n\nOd dwa tysiące dziewiątego do dwa tysiące jedenastego roku zespół konserwatorów z Narodowego Instytutu Antropologii i Historii (INAH) pracował w tym budynku. W jego skład wchodziła restauratorka Mónica López Portillo. Gdy badali korytarz ze sklepieniem w tej substrukturze, znaleźli resztki malowidła ściennego. Po latach López Portillo i epigraf Octavio Esparza Olguín opublikowali to odkrycie w czasopiśmie specjalizującym się w sztuce Majów.\n\nCo tam jest namalowane? Główną postacią jest bohater głową w dół, w tej samej pozie co Zstępujący Bóg z nisz. Ale tutaj jest przedstawiony jako Bóg Kukurydzy. Z jego głowy wyrasta roślinność, jakby to z niego rodziła się roślina. Ta roślinność opada w dół, ku wodzie.\n\nWokół jest więcej wskazówek. Wyżej namalowano niebiański pas z gwiazdami, a z niego tryskają strugi deszczu. Pojawiają się też ropucha lub żaba, zwierzęta, które w świecie Majów zwiastują deszcze, oraz wąż.\n\nPoskładaj te elementy. Niebo spuszcza deszcz. Bóg Kukurydzy zstępuje głową w dół. Roślina rośnie ku wodzie. To scena płodności, siewu i pory deszczowej.\n\nWedług wielu badaczy ten mural pomógł zrozumieć postać, która powtarza się w całym Tulum. Jeśli Zstępujący Bóg może być Bogiem Kukurydzy, który schodzi w dół, to nisze miasta nie mówiły o zagrożeniu z nieba. Mówiły o błogosławieństwie. To, co schodzi w dół, przynosi życie.\n\nTo odczytanie pasuje do innego badania, opublikowanego w roku dwa tysiące dwudziestym pierwszym, o malowidłach w Świątyni Fresków. Tam również pojawiają się kukurydza, dary z plonów i bogowie obfitości. Na ulicy pałaców opowiem ci o tym ze szczegółami.\n\nJest jeszcze jedna lekcja w tym odkryciu. Malowidła przetrwały, bo zostały zamknięte. Piramida, która je przykryła, chroniła je przez stulecia przed słońcem, morską solą i deszczem. Za to malowidła na fasadach prawie zniknęły.\n\nDlatego wnętrze Zamku jest zamknięte. To nie kaprys. Tysiące osób dziennie przynoszą wilgoć, ciepło i kurz. Otwarcie tych korytarzy zniszczyłoby w kilka lat to, co kamień przechowywał przez stulecia.\n\nRestauratorzy pracują tam w środku przy zimnych lampach, z cienkimi pędzlami i z ogromną cierpliwością. Usuwają sole, utrwalają kolor i dokumentują każdy fragment. Dzięki tej powolnej pracy dziś wiemy, że bóg, który schodzi w dół, mógł być także kukurydzą.\n\nSpójrz więc na fasadę innymi oczami. Za tym kamieniem jest ciemny korytarz, w którym od ponad pięciuset lat Bóg Kukurydzy wciąż opada ku wodzie."
+    },
+    "retos_observacion": {
+      "hash": "adc47fa2e6774cea",
+      "texto": [
+        "Wyobraź sobie, gdzie znajdował się korytarz pałacu ukrytego wewnątrz piramidy",
+        "Poszukaj śladów malowideł na zewnątrz górnej świątyni"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e029926507974976",
+      "texto": {
+        "Odkrycie": "malowidła ścienne w sklepionym korytarzu substruktury",
+        "Lata prac": "od dwa tysiące dziewiątego do dwa tysiące jedenastego",
+        "Scena": "Zstępujący Bóg jako Bóg Kukurydzy, niebiański pas z gwiazdami i deszczem, ropucha lub żaba oraz wąż",
+        "Dostęp": "zamknięty dla zwiedzających"
+      }
+    },
+    "faq_mito": {
+      "hash": "802a3da503d1ecf4",
+      "texto": {
+        "pregunta": "Czy można zobaczyć te malowidła?",
+        "respuesta": "Nie. Znajdują się wewnątrz Zamku, w korytarzu zamkniętym dla zwiedzających, aby je zachować."
+      }
+    }
+  }
+}

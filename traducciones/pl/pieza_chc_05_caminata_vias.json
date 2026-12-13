@@ -1,0 +1,51 @@
+{
+  "id": "chc_05_caminata_vias",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d5d9b9fa2f4c3933",
+      "texto": "Spacer: w stronę dzielnicy elity"
+    },
+    "frase_gancho": {
+      "hash": "2c30ac607d81aca5",
+      "texto": "Opuszczasz place publiczne i zbliżasz się do domów tych, którzy rządzili."
+    },
+    "puente_narrativo": {
+      "hash": "67e43b94eeeb3f66",
+      "texto": "Dotarłeś do niskich platform. Zatrzymaj się na następnym przystanku."
+    },
+    "guion_corto": {
+      "hash": "b9aaf80ed91ab153",
+      "texto": "To jest spacer. Nie musisz się zatrzymywać. Idź ścieżką i zostaw za sobą przestrzenie publiczne. Zmierzasz do dzielnicy, w której mieszkali ci, którzy rządzili Chacchoben. Miasto Majów było społeczeństwem warstwowym: władcy i rody rządzące, rzemieślnicy i budowniczowie oraz rodziny, które uprawiały milpę. Wszyscy zależeli od tych samych lagun, tych samych deszczów i tych samych bogów. Nie wszyscy mieli taki sam dom ani te same obowiązki. Ta różnica odbija się w architekturze i zaraz ją zobaczysz. Idź spokojnie. Gdy zobaczysz niskie, wydłużone platformy, jedną obok drugiej, zatrzymaj się na następnym przystanku."
+    },
+    "guion_largo": {
+      "hash": "40fae28865f56e6e",
+      "texto": "To jest spacer. Nie musisz się zatrzymywać. Idź ścieżką i pozwól, by audio ci towarzyszyło.\n\nWłaśnie opuściłeś przestrzeń publiczną: plac, na którym spotykało się całe miasto. Teraz zbliżasz się do miejsca bardziej intymnego. To dzielnica, w której mieszkali ci, którzy rządzili.\n\nMiasto Majów nie było jednolitym blokiem. Było społeczeństwem warstwowym. Na górze stały rody rządzące, które dowodziły i prowadziły rytuały. Razem z nimi pracowali skrybowie, rzemieślnicy, budowniczowie i specjaliści. A niżej, podtrzymując wszystko, żyły rodziny, które siały kukurydzę, fasolę i dynię w milpie oraz łowiły ryby w lagunach.\n\nW Chacchoben te warstwy dzieliły to samo otoczenie. Region Jezior zapewniał słodką wodę przez cały rok, co było bardzo cenne na półwyspie bez rzek. Deszcze wyznaczały, kiedy siać. A świątynie wyznaczały, kiedy się modlić. Życie władców i życie chłopów zależało od tego samego.\n\nJest różnica, którą naprawdę widać w kamieniu. Świątynie budowano tak, by przetrwały wieki. Domy natomiast stawiano po to, by w nich mieszkać. Dlatego ze świątyń zostało wiele, a z domów zostały tylko podstawy. To nie znaczy, że domy były mniej ważne. Znaczy to, że zbudowano je z materiałów, wobec których czas jest bezlitosny.\n\nPomyśl o tym, kto szedł tą samą ścieżką wiele wieków temu. Ktoś, kto niósł wodę, ktoś, kto niósł ciężary, ktoś, kto wracał z milpy. A także, od czasu do czasu, ktoś, kto zmierzał do centrum miasta, na ceremonię.\n\nIdąc dalej, zwróć uwagę, jak zmienia się krajobraz. Przestrzenie stają się bardziej zamknięte i bardziej domowe. Budynki stają się niższe. Wchodzisz w miejsce stworzone do mieszkania.\n\nIdź we własnym tempie. Gdy zobaczysz niskie, wydłużone platformy, jedną obok drugiej, zatrzymaj się na następnym przystanku."
+    },
+    "retos_observacion": {
+      "hash": "38169faceda256f2",
+      "texto": [
+        "Zwróć uwagę, jak zmienia się wysokość budynków w miarę twojej wędrówki",
+        "Poszukaj niskich, wydłużonych platform, które zapowiadają dzielnicę"
+      ]
+    },
+    "especificaciones": {
+      "hash": "484a5e1982a38787",
+      "texto": {
+        "Typ": "spacer, bez stałego przystanku",
+        "Cel": "zespół Las Vías"
+      }
+    },
+    "faq_mito": {
+      "hash": "c9bfe20a20fb53e0",
+      "texto": {
+        "pregunta": "Czy wszyscy w mieście żyli tak samo?",
+        "respuesta": "Nie. Byli władcy, specjaliści i chłopi, z różnymi domami i obowiązkami, choć dzielili to samo otoczenie i te same wierzenia."
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "uxm_14_gobernador_mosaico",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7a4ca195b78724d3",
+      "texto": "Il Palazzo del Governatore: un mosaico di pietra"
+    },
+    "frase_gancho": {
+      "hash": "34762115be0c27d8",
+      "texto": "Cento metri di facciata composti da migliaia di pietre scolpite, come un monumentale puzzle."
+    },
+    "puente_narrativo": {
+      "hash": "20f189fc448d4eae",
+      "texto": "Resta davanti alla porta centrale. Alla prossima tappa ti racconto verso dove guarda questo palazzo e perché non somiglia a nessun altro edificio della città."
+    },
+    "guion_corto": {
+      "hash": "7e52e4bf9da4f45b",
+      "texto": "Sei davanti al Palazzo del Governatore, l’edificio che per molti è il capolavoro dell’architettura maya. La sua facciata misura quasi cento metri. In basso, il muro è liscio. In alto, il fregio è un enorme mosaico. Migliaia di pietre scolpite una per una formano greche, grate traforate e volti di Chaak. I volti procedono a zigzag, come un serpente che avanza. Cerca la porta centrale. Sopra c’è la figura di un governante seduto, con un enorme copricapo, circondato da serpenti a due teste. È, quasi con certezza, il Signore Chaak. Fu lui a far costruire questo palazzo all’inizio del decimo secolo. Quando l’esploratore Stephens lo vide, nel milleottocentoquaranta, scrisse che nel suo disegno non c’era nulla di rozzo né di barbaro."
+    },
+    "guion_largo": {
+      "hash": "1117d758b17521af",
+      "texto": "Sei davanti al Palazzo del Governatore. Mettiti a una certa distanza dalla facciata orientale, quella principale, per vederla per intero. Se puoi, cerca un po’ d’ombra.\n\nQuesto è, per molti archeologi, l’edificio più raffinato di tutta l’architettura maya. L’INAH afferma che molti lo considerano l’esempio più notevole di architettura precolombiana delle Americhe. Vediamo perché.\n\nPrima di tutto, le dimensioni. La facciata misura quasi cento metri di lunghezza. È divisa in tre parti. Tra l’una e l’altra c’erano due grandi passaggi a volta che attraversavano l’edificio e che in seguito vennero chiusi con dei muri. Cerca sulla facciata dove si trovavano: sono due aperture alte e strette, a forma di triangolo.\n\nOra, la regola Puuc. In basso, il muro è liscio e le porte sono semplici. In alto, sopra la cornice modanata, c’è il fregio. E qui il fregio raggiunge la sua massima espressione.\n\nGuardalo con calma. È un mosaico. Migliaia di pietre scolpite una per una, ciascuna con la sua forma, incastrate come un puzzle. Formano greche che si piegano a gradini. Grate che sembrano un tessuto. E, soprattutto, volti di Chaak.\n\nOsserva come sono disposti quei volti. Non sono in file dritte. Salgono e scendono a zigzag lungo il fregio. L’INAH afferma che quel movimento suggerisce il corpo di un serpente che avanza lungo tutto l’edificio. Segui lo zigzag con gli occhi, da un’estremità all’altra.\n\nOra cerca la porta centrale. Sopra di essa, nel fregio, c’è una figura umana seduta su un trono. Porta un enorme copricapo di piume che si apre come un ventaglio. Intorno ha serpenti a due teste, simbolo del potere regale. È quasi con certezza il ritratto del Signore Chaak, il governante che fece costruire questo palazzo all’inizio del decimo secolo.\n\nImmagina l’effetto. Arrivi dalla piattaforma, sali la scalinata e, proprio sopra la porta da cui stai per entrare, c’è lui. Circondato da serpenti e da volti del dio della pioggia. Non serve saper leggere per capire il messaggio.\n\nIl fregio aveva anche altre figure di governanti, su piani diversi. Molte sono andate perdute. Ma quello che resta basta per immaginare l’insieme.\n\nOra una storia. Nel milleottocentoquaranta arrivarono qui lo scrittore John Lloyd Stephens e il disegnatore Frederick Catherwood. La piattaforma era coperta di vegetazione. Stephens scrisse che in questo edificio non c’era nulla di rozzo né di barbaro. Che tutto aveva simmetria e grandiosità. Per un lettore del suo tempo, convinto che solo la Grecia e Roma avessero prodotto un’architettura classica, fu una sorpresa.\n\nNella loro seconda visita portarono via una trave di legno scolpita per esporla a New York. Qualche tempo dopo andò distrutta in un incendio, insieme ad altri pezzi della loro collezione. Quello che vedi oggi, invece, è ancora qui. Fu restaurato dall’INAH nel ventesimo secolo.\n\nPrima di andare, avvicinati un poco, senza oltrepassare i cordoni, e osserva un solo volto di Chaak. Conta quante pietre lo compongono. Ognuna fu tagliata a mano per quel punto esatto. Ora moltiplica per tutto il fregio.\n\nResta davanti alla porta centrale. Alla prossima tappa ti racconto verso dove guarda questo palazzo e perché non somiglia a nessun altro edificio della città."
+    },
+    "retos_observacion": {
+      "hash": "162abdb423db1bd7",
+      "texto": [
+        "Segui con gli occhi lo zigzag dei volti di Chaak lungo il fregio",
+        "Trova la figura seduta sopra la porta centrale",
+        "Cerca le due aperture alte dove si trovavano i passaggi a volta"
+      ]
+    },
+    "especificaciones": {
+      "hash": "31804cad87b794c7",
+      "texto": {
+        "Facciata": "quasi cento metri di lunghezza, in tre sezioni",
+        "Fregio": "mosaico di pietra con greche, grate traforate e volti di Chaak a zigzag",
+        "Figura centrale": "governante seduto con copricapo di piume e serpenti a due teste",
+        "Costruttore": "il Signore Chaak, inizio del decimo secolo"
+      }
+    },
+    "faq_mito": {
+      "hash": "8cfe91476a1e2224",
+      "texto": {
+        "pregunta": "Perché si chiama Palazzo del Governatore?",
+        "respuesta": "Il nome è coloniale, ma coglie nel segno: era la sede del potere del Signore Chaak e la sua figura si trova sopra la porta centrale."
+      }
+    }
+  }
+}

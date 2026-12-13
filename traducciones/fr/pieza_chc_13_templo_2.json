@@ -1,0 +1,53 @@
+{
+  "id": "chc_13_templo_2",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "8900700cd53213ca",
+      "texto": "Le Temple deux : le lieu le plus réservé"
+    },
+    "frase_gancho": {
+      "hash": "f7c47d39c2ffa2cc",
+      "texto": "De l’autre côté du passage surveillé, un temple conçu pour un petit nombre de personnes."
+    },
+    "puente_narrativo": {
+      "hash": "d7277de2f80b6afc",
+      "texto": "Suivez le sentier. Ce que cette cité a de plus grand ne se trouve pas sur cette plateforme."
+    },
+    "guion_corto": {
+      "hash": "ace36d8a2ed8bd71",
+      "texto": "Vous voici devant le Temple deux, le deuxième grand édifice de la plateforme. Pour arriver jusqu’ici, il fallait passer entre deux petits édifices qui surveillaient l’escalier monumental. C’est une construction sobre : des marches, des murs bas, un petit temple au sommet et un autel. Mais l’endroit où il se trouve dit tout. C’était l’espace le plus réservé de la cité. Regardez tranquillement son escalier et ses murs bas. C’est un lieu de quelques pas, conçu pour un petit nombre de personnes. Dans les temples principaux, on a retrouvé énormément d’encensoirs, et on y brûlait de l’encens, dont la fumée montait vers le ciel. Plus vous montiez à Chacchoben, moins il y avait de monde avec vous. Et ici, tout en haut, le silence devait être total."
+    },
+    "guion_largo": {
+      "hash": "e83ce24937efcfc0",
+      "texto": "De l’autre côté du passage surveillé se trouve un temple conçu pour un petit nombre de personnes. Vous êtes devant le Temple deux.\n\nC’est le deuxième grand édifice de la plateforme, à côté du Temple un. Selon la description de l’Institut national d’anthropologie et d’histoire (INAH), c’est une construction rectangulaire, à trois sections en gradins, avec un escalier monumental flanqué de murs bas. Dans la partie supérieure se trouvent un petit temple de plan rectangulaire et un autel bas.\n\nUn petit temple, un autel bas, un escalier flanqué de murs. Tout est sobre. Mais l’endroit où il se trouve dit tout. Pour arriver ici, il fallait passer entre les deux édifices qui surveillaient l’escalier monumental. Voici l’espace sacré qu’ils protégeaient.\n\nDans un temple comme celui-ci, les gens faisaient des offrandes. Les Mayas offraient de l’encens, des aliments, des objets et des prières. De tout cela, ce qui se conserve le mieux, ce sont les récipients où l’on brûlait l’encens. Les archéologues ont retrouvé une grande quantité d’encensoirs dans la partie haute du Grand Socle et dans les temples principaux. Beaucoup datent de la dernière période d’utilisation de la cité.\n\nDans l’encensoir brûlait le copal, une résine aromatique. La fumée montait vers le ciel, et pour les Mayas, cette fumée était une manière de communiquer avec le sacré. Certains encensoirs ont la forme de visages. On croit qu’ils représentent les divinités que l’on invoquait.\n\nRegardez comment l’espace est organisé. En bas, la grande place, pour tous. Plus haut, le passage surveillé. Et tout au bout, ce temple, le lieu le plus réservé de la cité. Plus vous montiez, moins il y avait de monde avec vous. Chaque marche de l’escalier était un degré de plus vers le sacré.\n\nImaginez le trajet complet. D’abord, vous traversez la grande place, ouverte à tous. Ensuite, vous montez l’escalier monumental. Puis vous passez entre les deux petits édifices, où quelqu’un pouvait vous arrêter. Enfin, vous arrivez ici.\n\nChaque étape exige davantage : plus d’effort, plus d’autorisation, plus de silence. C’est une manière de concevoir l’espace que l’on retrouve dans de nombreuses cités mayas. L’architecture ne se limitait pas à contenir un autel. Elle organisait le chemin qui y menait. Quand vous parcourez cet ordre avec votre propre corps, vous comprenez quelque chose qu’aucune explication ne donne tout à fait : arriver faisait partie du rituel.\n\nEntre les années mille deux cents et mille quatre cent cinquante, quand Chacchoben redevint un lieu de pèlerinage, ce devait être le point le plus vénéré. Le silence, la fumée, la hauteur, l’ombre des temples. Quand vous serez ici, restez un moment sans parler. C’est la meilleure manière de comprendre pourquoi ce lieu a été construit.\n\nAvant de partir, tournez le regard vers l’escalier monumental et pensez au nombre de pas qui séparent ce lieu de la place. Le sacré était aussi proche, et aussi lointain pour presque tous.\n\nEt pensez à ce que vous ne voyez pas. Tout ce que vous avez parcouru est ce qui a été étudié et présenté. Ce que vous ne voyez pas est encore plus vaste. Cette partie a un nom : le [Groupe Deux](chc_14_grupo_2)."
+    },
+    "retos_observacion": {
+      "hash": "f4300d6a5a0a963e",
+      "texto": [
+        "Cherchez l’escalier monumental flanqué de murs bas",
+        "Remarquez le petit temple qui couronne l’édifice",
+        "Voyez si vous parvenez à distinguer un autel bas"
+      ]
+    },
+    "especificaciones": {
+      "hash": "5c4616bac6dd5c85",
+      "texto": {
+        "Bâtiment": "Temple 2, sur le Grand Socle",
+        "Accès": "restreint par deux petits édifices",
+        "Éléments": "escalier monumental avec murs bas, petit temple et autel bas"
+      }
+    },
+    "faq_mito": {
+      "hash": "e2e6ce12a49850d1",
+      "texto": {
+        "pregunta": "Pourquoi l’appelle-t-on Temple deux et n’a-t-il pas de nom maya ?",
+        "respuesta": "Il s’agit d’un numéro d’enregistrement archéologique ; la fiche de l’INAH l’appelle ainsi parce que son nom ancien n’est pas connu."
+      }
+    }
+  }
+}

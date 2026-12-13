@@ -1,0 +1,54 @@
+{
+  "id": "uxm_15_gobernador_venus",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "26b0aa715d0ee821",
+      "texto": "Le Palais du Gouverneur : la ligne de Vénus"
+    },
+    "frase_gancho": {
+      "hash": "c4729dcbeb55630f",
+      "texto": "Un palais tourné à dessein pour suivre Vénus, l’astre qui annonçait les pluies."
+    },
+    "puente_narrativo": {
+      "hash": "0045ff435967770d",
+      "texto": "Maintenant, faites demi-tour et regardez la petite plateforme qui se trouve devant vous, à l’est. Dessus, un jaguar de pierre à deux têtes."
+    },
+    "guion_corto": {
+      "hash": "dd6d1571d9563eec",
+      "texto": "Vous êtes toujours devant la porte centrale du Palais du Gouverneur. Presque tous les édifices d’Uxmal partagent une même orientation. Pas celui-ci. Il est tourné vers le sud-est, comme s’il était sorti du rang. Ce n’est pas une erreur. Si vous tracez une ligne depuis la porte centrale vers le sud-est, elle pointe vers une pyramide lointaine, sur un site appelé Cehtzuc, à environ cinq kilomètres. C’est au-dessus de ce point de l’horizon que Vénus se levait lorsqu’elle atteignait sa position la plus au sud. Pour les Mayas, Vénus était essentielle : leurs prêtres la suivaient pour annoncer le début des pluies. Voilà pourquoi, sur la frise, sous les yeux de nombreux visages de Chaak, vous verrez un petit signe de Vénus. Le palais réunit, en une seule œuvre, le roi, la pluie et le ciel."
+    },
+    "guion_largo": {
+      "hash": "58c4ce999834e174",
+      "texto": "Vous êtes toujours devant la porte centrale du Palais du Gouverneur. Tournez le dos à la porte et regardez vers l’horizon, droit devant vous et un peu sur la droite. C’est le sud-est.\n\nVous allez voir la forêt, et peut-être quelques collines basses. Rien de plus. Pourtant, vous regardez le long de l’une des lignes astronomiques les plus étudiées de l’Amérique ancienne.\n\nCommençons par un indice. Presque tous les édifices du centre d’Uxmal partagent une orientation semblable. Le Devin, le Quadrilatère des Nonnes, le terrain de jeu de balle. Ce palais, en revanche, est tourné vers le sud-est. Si vous le regardez sur une carte, il semble sortir du rang.\n\nPendant longtemps, personne ne savait pourquoi. Puis des astronomes qui étudient les cultures anciennes ont fait des mesures. Ils ont découvert qu’une ligne tracée depuis cette porte vers le sud-est pointe tout droit vers une pyramide lointaine. Elle se trouve sur un site appelé Cehtzuc, à environ cinq kilomètres d’ici.\n\nEt voici le plus intéressant : au-dessus de ce point de l’horizon se levait la planète Vénus lorsqu’elle atteignait sa position la plus au sud. Vue à l’envers, depuis Cehtzuc en regardant vers ici, la même ligne marque l’endroit où Vénus se couchait à son point le plus au nord.\n\nPourquoi tant d’intérêt pour Vénus ?\n\nVénus est l’astre le plus brillant après le soleil et la lune. Tantôt elle apparaît à l’aube, tantôt au crépuscule, puis elle disparaît pendant des semaines. Les Mayas l’ont suivie pendant des siècles avec une immense précision. L’INAH explique que leurs prêtres utilisaient les mouvements de Vénus pour annoncer le début des pluies et la durée de la saison sèche.\n\nL’archéoastronome Ivan Šprajc a étudié cette relation. Il a constaté que les extrêmes de Vénus sur l’horizon coïncident, tous les huit ans, avec le début de la saison des pluies en Mésoamérique. Vénus, pluie et maïs étaient unis dans un même cycle.\n\nMaintenant, levez les yeux vers la frise. Cherchez un visage de Chaak et regardez sous ses yeux. Sur beaucoup d’entre eux, il y a un petit signe, comme une étoile ou un demi-cercle avec des points. C’est le glyphe de Vénus. Il est répété encore et encore dans le palais.\n\nPensez à ce que le Seigneur Chaak disait avec cet édifice. Mon palais regarde vers Vénus. Ma façade est couverte du dieu de la pluie, marqué du signe de Vénus. Je maîtrise le calendrier du ciel, et c’est pourquoi je sais quand l’eau arrivera. Dans une ville sans rivières, c’était le message le plus puissant qu’un roi pût donner.\n\nL’INAH ajoute que le palais enregistre aussi les positions extrêmes du soleil aux solstices. Autrement dit, ce n’était pas seulement un palais. C’était aussi un instrument pour lire le ciel.\n\nUn dernier détail. Devant vous, sur la plateforme, se trouve le trône du jaguar à deux têtes. Certaines études proposent qu’il fasse partie de la même ligne vers Vénus. Le trône, la porte et l’horizon, alignés.\n\nAvant de partir, restez un moment à regarder vers le sud-est. Si vous êtes ici avant l’aube à la bonne époque, Vénus pourrait apparaître juste au-dessus de cette ligne. Rarement l’architecture et le ciel sont aussi proches.\n\nMaintenant, faites demi-tour et regardez la petite plateforme qui se trouve devant vous, à l’est. Dessus, un jaguar de pierre à deux têtes."
+    },
+    "retos_observacion": {
+      "hash": "225056bc367bea38",
+      "texto": [
+        "Depuis la porte centrale, regardez vers le sud-est et cherchez une colline à l’horizon",
+        "Cherchez le signe de Vénus sous les yeux d’un visage de Chaak",
+        "Comparez l’orientation du palais avec celle du Quadrilatère des Nonnes"
+      ]
+    },
+    "especificaciones": {
+      "hash": "85d4b7bad5e90f69",
+      "texto": {
+        "Orientation": "tourné vers le sud-est, à environ cent dix-huit degrés",
+        "Repère": "pyramide de Cehtzuc, à environ cinq kilomètres",
+        "Astre": "Vénus à son lever le plus au sud et à son coucher le plus au nord",
+        "Enregistre aussi": "les solstices du soleil"
+      }
+    },
+    "faq_mito": {
+      "hash": "182881aac2c9575a",
+      "texto": {
+        "pregunta": "Le palais est-il de travers à cause d’une erreur ?",
+        "respuesta": "Non. Il est tourné à dessein pour s’aligner avec un extrême de Vénus sur l’horizon, vers la pyramide de Cehtzuc."
+      }
+    }
+  }
+}

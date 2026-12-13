@@ -1,0 +1,54 @@
+{
+  "id": "tul_18_frescos_murales",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4a8470d08aeaad0a",
+      "texto": "The Murals: Maize, Honey, and Xólotl"
+    },
+    "frase_gancho": {
+      "hash": "7958ff4455a962ec",
+      "texto": "Here appears Xólotl, the dog god who gives this guide its name."
+    },
+    "puente_narrativo": {
+      "hash": "8244087fb6e7c8b7",
+      "texto": "When you finish, follow the path toward the southwest corner of the wall."
+    },
+    "guion_corto": {
+      "hash": "02e912b3dae081c7",
+      "texto": "Peer into the temple’s interior from the rope. Those dark walls hold paintings about seven hundred years old. A study published in twenty twenty-one dates them between twelve hundred fifty and thirteen hundred fifty. The scenes are arranged in bands. Below, the waters of the underworld, with a fish and a stingray. Above, gods with offerings of maize. The one who appears most often is Kawiil, a god of power and abundance. The authors propose that this is an autumn festival: when the cornfield is bent over, the balché blooms, and the honey is harvested. And they found something no one had seen here before: Quetzalcóatl and Xólotl, the dog god. This guide takes its name from him. If the paintings look dark, it is not only the passing of time: it is a varnish from a century ago."
+    },
+    "guion_largo": {
+      "hash": "7ae248e05bdd2581",
+      "texto": "Step up to the rope and look into the interior of the temple, toward the lower part. Let your eyes adjust to the shadow. Little by little you will make out black lines and patches of blue on the stucco. These are mural paintings, among the best preserved of this period in the Maya world.\n\nFirst, why they look so dark. It is not only the passing of time. In the early twentieth century, an American expedition from the Carnegie Institution varnished these murals to protect them. They did so in nineteen sixteen, in nineteen eighteen, and in nineteen twenty-two. Over the years, that varnish darkened and covered the figures. In nineteen thirty-eight, the archaeologist Miguel Ángel Fernández removed it and retouched some areas. Since the nineteen eighties, the National Institute of Anthropology and History (INAH) has cared for them with modern techniques.\n\nNow, what is painted here. The scenes are arranged in bands, like the floors of a building. In the lower part, bands in the shape of jaws frame a world of water. A fish and a stingray swim there, animals of this very sea. It is the watery underworld, the place beneath everything.\n\nAbove, the gods appear. To understand them, let me tell you about a study published in twenty twenty-one by Eduardo Pérez de Heredia, Péter Bíró, and Sylviane Boucher. They carefully examined every figure in this temple and in the Temple of the Descending God.\n\nAccording to that work, the paintings were made between twelve hundred fifty and thirteen hundred fifty, when Zamá was at its height. The god who appears most often is Kawiil, a god of power and abundance. He appears four times in this temple. Also present are Chahk, the rain god, and the maize god (corn god), whom Kawiil sometimes holds as a small figure.\n\nAnd here comes what we like best. The authors identified, for the first time in Tulum, two gods that we usually associate with central Mexico. One is Quetzalcóatl, the Feathered Serpent. The other is his twin, Xólotl. He is the god with dog features who accompanies the sun and souls on their journey through the underworld. This guide takes its name from Xólotl. If you ever wondered why a dog accompanies you on this tour, there you have the answer.\n\nNow, the meaning of it all together. The authors noted offerings of maize in different forms, large pots for liquids, and some flowers and fruits that they identify with the balché tree. The balché blooms in September and October. That is the same time of year when farmers bend the corn stalk so the ear can finish drying. It is also when the first fruits of the harvest are offered to the gods. And in October, honey is gathered from a flower called tajonal, which is used to ferment the balché drink.\n\nTheir proposal is that this wall shows a great autumn festival. A public presentation of the first fruits to the gods, with maize, honey, and sacred drink.\n\nBefore you go, look at the blue once more. It is the famous Maya blue, a color that has withstood centuries of humidity and sun beside the sea. Imagine these walls freshly painted, with that brilliant blue, and the people of Zamá entering here with their ears of corn and their honey."
+    },
+    "retos_observacion": {
+      "hash": "efececa8caa483df",
+      "texto": [
+        "Look for a patch of blue inside",
+        "Try to make out lines that form a figure with an outstretched arm",
+        "Look on the facade for red handprints"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ca5ec21256baab1a",
+      "texto": {
+        "Building": "Structure Sixteen, Temple of the Frescoes",
+        "Proposed date of the murals": "twelve hundred fifty to thirteen hundred fifty AD",
+        "Style": "codex",
+        "Deities identified in twenty twenty-one": "Kawiil, Chahk, maize god, Quetzalcóatl, Xólotl, Ehécatl"
+      }
+    },
+    "faq_mito": {
+      "hash": "153e79f0dd3806e5",
+      "texto": {
+        "pregunta": "Myth: the murals are dark because they were painted that way.",
+        "respuesta": "Reality: the Carnegie Institution varnished them between nineteen sixteen and nineteen twenty-two, and the varnish darkened over time."
+      }
+    }
+  }
+}

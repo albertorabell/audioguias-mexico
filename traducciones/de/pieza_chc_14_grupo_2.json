@@ -1,0 +1,57 @@
+{
+  "id": "chc_14_grupo_2",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "51371595967ee263",
+      "texto": "Die Gruppe Zwei: das höchste Bauwerk, verborgen unter den Bäumen"
+    },
+    "frase_gancho": {
+      "hash": "a69cb5e6b0963b0b",
+      "texto": "Das höchste Bauwerk von Chacchoben ist keines von denen, die du gesehen hast."
+    },
+    "puente_narrativo": {
+      "hash": "3a7756956f197cd3",
+      "texto": "Folge dem Pfad. Es ist nicht mehr weit bis zum Ende des Rundgangs."
+    },
+    "guion_corto": {
+      "hash": "90d95f4f6e737d7e",
+      "texto": "Das höchste Bauwerk von Chacchoben ist keines von denen, die du gesehen hast. Es liegt in einem Komplex namens Gruppe Zwei und ist größtenteils noch unerforscht. Die Archäologen vermuten, dass es für Verwaltungszwecke und als Wohnstätte diente. Vielleicht siehst du es vom Pfad aus nicht, und genau das ist Teil der Pointe: Das Größte dieser Stadt liegt noch immer unter den Bäumen. Das bedeutet, dass der Plan der Stadt noch unvollständig ist. Was heute erzählt wird, kann sich durch neue Untersuchungen ändern. Das ist ein guter Grund wiederzukommen. Einen dichten Dschungel zu betrachten und zu wissen, dass er eine große Pyramide birgt, ist eine Art zu begreifen, wie viel es noch zu lernen gibt."
+    },
+    "guion_largo": {
+      "hash": "8af84a60bbf1d865",
+      "texto": "Das höchste Bauwerk von Chacchoben ist keines von denen, die du heute gesehen hast. Weder das Gebäude vierundzwanzig noch der Tempel eins. Es liegt in einem anderen Komplex, der Gruppe Zwei heißt.\n\nLaut dem offiziellen Datenblatt des Nationalen Instituts für Anthropologie und Geschichte (INAH) enthält diese Gruppe das höchste Bauwerk der gesamten Stätte. Die Archäologen vermuten, dass es Verwaltungsfunktionen erfüllte und als Wohnstätte diente. Das ist es, was man weiß. Der Rest ist eine offene Frage.\n\nVielleicht siehst du es vom Pfad aus nicht. Blick auf den Dschungel, der die Plattform umgibt. Stell dir vor, dass hinter den Bäumen eine riesige Pyramide liegt, noch von Vegetation bedeckt, über die wir sehr wenig wissen.\n\nWoher wissen wir dann, dass sie existiert? Durch den Plan. In den Siebzigerjahren zeichnete der Archäologe Peter Harrison die ersten Pläne der Stätte. Ein Plan zeigt die Hügel, ihre Formen und ihre Höhe. Wenn ein Hügel höher und regelmäßiger ist als die anderen, weiß ein Archäologe, dass darunter etwas Großes liegt, auch wenn niemand es ausgegraben hat.\n\nEs gibt noch andere Wege zu forschen, ohne zu graben. Man geht das Gelände ab und notiert die Keramikscherben, die aus dem Boden ragen. Man misst die Hänge. Man vergleicht die Formen mit denen anderer Städte. Jede Angabe hilft sich vorzustellen, was darunter liegt, ohne etwas anzurühren.\n\nWarum warten? Eine Regel der modernen Archäologie besagt, dass man nichts freilegen soll, was man nicht schützen kann. Ein ausgegrabenes Gebäude braucht Reinigung, Festigung und für immer Überwachung. Solange das Institut die Komplexe betreut, die bereits zugänglich sind, bleibt die Gruppe Zwei, wo sie war. Sie liegt unter dem Wald, geschützt von denselben Wurzeln, die sie bedecken.\n\nDas kann sich ändern. Alle paar Jahre gibt es neue Projekte, neue Budgets und neue Techniken. In einer Generation wird man vielleicht mehr von Chacchoben zeigen. Vielleicht entdeckt man, dass die Gruppe Zwei eine Funktion hatte, die wir uns heute nicht einmal vorstellen.\n\nDenk daran, was geschieht, wenn man gräbt. Man trägt Erde und Wurzeln ab, zeichnet jeden Stein, notiert jede Scherbe und entscheidet, was gesichert werden muss. Danach muss man das Gebäude jedes Jahr pflegen, denn Regen und Vegetation kehren immer wieder zurück.\n\nEin so ausgedehnter Komplex verlangt viel Personal und viel Geld. Es ist nicht ungewöhnlich, dass ein Teil jahrzehntelang ruht. Diese Pause ist kein Vergessen. Sie ist eine Art zu sagen, dass das Wichtige sich nicht in dem erschöpft, was man schon sieht.\n\nDazu bleibt eine Frage, die sich jeder stellen kann. Wenn das höchste Bauwerk der Stadt nicht im Zeremonialzentrum liegt, wo lag dann das wahre Zentrum des Lebens von Chacchoben? Vielleicht gibt es nicht nur eine Antwort.\n\nWenn es dein Rundgang erlaubt, halte hier einen Moment inne und lausche dem Dschungel.\n\nBevor du weitergehst, schau noch einmal auf die Bäume. Es hat etwas Schönes zu wissen, dass ein dichter Dschungel eine große Pyramide bergen kann und dass wir noch vieles zu lernen haben."
+    },
+    "retos_observacion": {
+      "hash": "217ee0ba373729c6",
+      "texto": [
+        "Schau auf den Dschungel seitlich der Plattform und suche zwischen den Bäumen nach einem sehr hohen Hügel",
+        "Achte auf die Silhouette am Horizont: Ragt irgendeine regelmäßige Form heraus?"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f672e22caa3fcbe6",
+      "texto": {
+        "Komplex": "Gruppe II",
+        "Enthält": "das höchste Bauwerk der Stätte",
+        "Zustand": "wenig erforscht",
+        "Vermutete Nutzung": "Verwaltung und Wohnstätte"
+      }
+    },
+    "faq_mito": {
+      "hash": "5bdf59bb38dc1475",
+      "texto": {
+        "pregunta": "Kann man die Gruppe Zwei besichtigen?",
+        "respuesta": "Das INAH beschreibt sie als wenig erforschten Komplex; vergewissere dich vor Ort, ob der Rundgang bis dorthin führt."
+      }
+    }
+  }
+}

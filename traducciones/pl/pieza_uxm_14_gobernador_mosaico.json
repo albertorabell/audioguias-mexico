@@ -1,0 +1,54 @@
+{
+  "id": "uxm_14_gobernador_mosaico",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7a4ca195b78724d3",
+      "texto": "Pałac Gubernatora: kamienna mozaika"
+    },
+    "frase_gancho": {
+      "hash": "34762115be0c27d8",
+      "texto": "Sto metrów fasady ułożonej z tysięcy ciosanych kamieni, jak monumentalna układanka."
+    },
+    "puente_narrativo": {
+      "hash": "20f189fc448d4eae",
+      "texto": "Zostań przed środkowymi drzwiami. Na następnym przystanku opowiem ci, w którą stronę patrzy ten pałac i dlaczego nie przypomina żadnego innego budynku w mieście."
+    },
+    "guion_corto": {
+      "hash": "7e52e4bf9da4f45b",
+      "texto": "Stoisz przed Pałacem Gubernatora, budowlą, którą wielu uważa za arcydzieło architektury Majów. Jego fasada ma prawie sto metrów. Na dole mur jest gładki. Wyżej fryz jest ogromną mozaiką. Tysiące kamieni, ciosanych jeden po drugim, tworzą meandry, ażurowe kratownice i twarze Chaaka. Twarze układają się zygzakiem, jak sunący wąż. Poszukaj środkowych drzwi. Nad nimi jest postać siedzącego władcy, w ogromnym nakryciu głowy, otoczonego wężami o dwóch głowach. To niemal na pewno Pan Chaak. On kazał zbudować ten pałac na początku dziesiątego wieku. Gdy badacz Stephens zobaczył go w roku tysiąc osiemset czterdziestym, napisał, że w jego projekcie nie ma nic prostackiego ani barbarzyńskiego."
+    },
+    "guion_largo": {
+      "hash": "1117d758b17521af",
+      "texto": "Stoisz przed Pałacem Gubernatora. Stań w pewnej odległości od wschodniej fasady, tej głównej, żeby zobaczyć ją w całości. Jeśli możesz, poszukaj cienia.\n\nTo dla wielu archeologów najbardziej wyrafinowany budynek całej architektury Majów. INAH podaje, że wielu uważa go za najwybitniejszy przykład architektury prekolumbijskiej w Ameryce. Zobaczmy dlaczego.\n\nNajpierw rozmiar. Fasada ma prawie sto metrów długości. Jest podzielona na trzy części. Między nimi były dwa duże sklepione przejścia, które przecinały budynek, a które później zamurowano. Poszukaj na fasadzie, gdzie się znajdowały: to dwie wysokie, wąskie wnęki w kształcie trójkąta.\n\nTeraz reguła Puuc. Na dole mur jest gładki, a drzwi proste. Wyżej, nad gzymsem, jest fryz. I tutaj fryz osiąga swój szczyt.\n\nPatrz na niego spokojnie. To mozaika. Tysiące kamieni ciosanych jeden po drugim, każdy o własnym kształcie, dopasowanych jak elementy układanki. Tworzą meandry załamujące się w stopnie. Kratownice niczym tkanina. A przede wszystkim twarze Chaaka.\n\nZwróć uwagę, jak te twarze są rozmieszczone. Nie stoją w prostych rzędach. Wznoszą się i opadają zygzakiem wzdłuż fryzu. INAH podaje, że ten ruch przywodzi na myśl ciało węża sunącego przez cały budynek. Śledź zygzak oczami, od jednego końca do drugiego.\n\nTeraz poszukaj środkowych drzwi. Nad nimi, we fryzie, jest ludzka postać siedząca na tronie. Ma ogromne nakrycie głowy z piór, rozwarte jak wachlarz. Wokół niej są węże o dwóch głowach, symbol władzy królewskiej. To niemal na pewno portret Pana Chaaka, władcy, który kazał zbudować ten pałac na początku dziesiątego wieku.\n\nWyobraź sobie ten efekt. Wchodzisz na platformę, wspinasz się po schodach i tuż nad drzwiami, którymi masz wejść, jest on. Otoczony wężami i twarzami boga deszczu. Nie trzeba umieć czytać, by zrozumieć przekaz.\n\nFryz miał także inne postacie władców, na różnych płaszczyznach. Wiele z nich zaginęło. Ale to, co zostało, wystarcza, by wyobrazić sobie całość.\n\nA teraz pewna historia. W roku tysiąc osiemset czterdziestym przybyli tu pisarz John Lloyd Stephens i rysownik Frederick Catherwood. Platforma była porośnięta roślinnością. Stephens napisał, że w tym budynku nie było nic prostackiego ani barbarzyńskiego. Że wszystko miało symetrię i wielkość. Dla czytelnika tamtych czasów, który uważał, że tylko Grecja i Rzym stworzyły architekturę klasyczną, było to zaskoczenie.\n\nPodczas drugiej wizyty zabrali rzeźbioną drewnianą belkę, by pokazać ją w Nowym Jorku. Po jakimś czasie spłonęła w pożarze, razem z innymi przedmiotami z ich kolekcji. To, co widzisz dziś, wciąż jednak tu stoi. Został odrestaurowany przez INAH w dwudziestym wieku.\n\nZanim odejdziesz, podejdź trochę bliżej, nie przekraczając sznurów, i przyjrzyj się jednej twarzy Chaaka. Policz, ile kamieni ją tworzy. Każdy został ociosany ręcznie dla dokładnie tego miejsca. Teraz pomnóż to przez cały fryz.\n\nZostań przed środkowymi drzwiami. Na następnym przystanku opowiem ci, w którą stronę patrzy ten pałac i dlaczego nie przypomina żadnego innego budynku w mieście."
+    },
+    "retos_observacion": {
+      "hash": "162abdb423db1bd7",
+      "texto": [
+        "Śledź oczami zygzak twarzy Chaaka wzdłuż fryzu",
+        "Odszukaj siedzącą postać nad środkowymi drzwiami",
+        "Znajdź dwie wysokie wnęki, w których były sklepione przejścia"
+      ]
+    },
+    "especificaciones": {
+      "hash": "31804cad87b794c7",
+      "texto": {
+        "Fasada": "prawie sto metrów długości, w trzech częściach",
+        "Fryz": "kamienna mozaika z meandrami, kratownicami i twarzami Chaaka ułożonymi zygzakiem",
+        "Postać centralna": "siedzący władca w nakryciu głowy z piór, z wężami dwugłowymi",
+        "Budowniczy": "Pan Chaak, początek dziesiątego wieku"
+      }
+    },
+    "faq_mito": {
+      "hash": "8cfe91476a1e2224",
+      "texto": {
+        "pregunta": "Dlaczego nazywa się Pałac Gubernatora?",
+        "respuesta": "Nazwa pochodzi z czasów kolonialnych, ale trafia w sedno: pałac był siedzibą władzy Pana Chaaka, a jego postać znajduje się nad środkowymi drzwiami."
+      }
+    }
+  }
+}

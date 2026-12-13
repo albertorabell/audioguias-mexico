@@ -1,0 +1,58 @@
+{
+  "id": "uxm_08_monjas_poniente",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "1d49943c60bfc07c",
+      "texto": "Las Monjas: as serpentes do Edifício Oeste"
+    },
+    "frase_gancho": {
+      "hash": "58f84563fdcd1fda",
+      "texto": "Duas serpentes de penas percorrem um edifício inteiro, e uma delas tem um rosto humano entre as mandíbulas."
+    },
+    "puente_narrativo": {
+      "hash": "005e3c3cd045e0af",
+      "texto": "Atravesse o pátio em direção ao lado leste. O edifício da frente tem uma data pintada que conhecemos quase ao dia."
+    },
+    "guion_corto": {
+      "hash": "9297d0012b8dc66b",
+      "texto": "Você está diante do Edifício Oeste de Las Monjas. Ele mede cerca de cinquenta e quatro metros de comprimento e tem sete pares de cômodos. Levante o olhar até o friso. Você vai ver duas grandes serpentes de penas que se enroscam ao longo de toda a fachada. Os corpos delas se cruzam sobre uma treliça, como se nadassem. Procure uma das cabeças: entre as mandíbulas aparece um rosto humano. No centro, sobre a porta principal, há uma figura sentada sob um pequeno teto. As serpentes emplumadas são associadas ao céu e aos governantes. Em mil oitocentos e quarenta e dois, o desenhista Frederick Catherwood copiou este friso com muito detalhe. Os desenhos dele ainda servem para saber como o friso era antes das restaurações."
+    },
+    "guion_largo": {
+      "hash": "83b1a7e965543afe",
+      "texto": "Você está diante do Edifício Oeste do Quadrângulo das Freiras. Posicione-se a certa distância, no pátio, para ver a fachada inteira.\n\nÉ o mais comprido dos dois edifícios laterais. Mede cerca de cinquenta e quatro metros e tem sete pares de cômodos, um atrás do outro. As portas de baixo são simples. Você já conhece a regra: embaixo, silêncio.\n\nAgora levante o olhar até o friso. Em cima, todo o barulho.\n\nA primeira coisa que você vai ver é um fundo de treliça, como um tecido trançado em pedra. Sobre esse fundo correm duas serpentes enormes. Os corpos delas são grossos e cobertos de penas. Elas se enroscam e se cruzam ao longo de toda a fachada, de uma ponta à outra.\n\nSiga o corpo de uma delas até a cabeça. Ela tem as mandíbulas abertas. E entre as mandíbulas aparece um rosto humano. É a mesma ideia que você viu na Rainha de Uxmal, na base do Adivinho. Um ser humano sai da boca de uma serpente sagrada.\n\nAs serpentes emplumadas se relacionam com o céu, com o vento que traz a chuva e com o poder dos governantes. No centro do México ela se chamava Quetzalcóatl, e em Chichén Itzá, Kukulcán. Aqui a vemos em uma versão própria, misturada com as treliças do estilo Puuc. Se você já esteve em Chichén, compare: lá as serpentes descem pelas escadarias; aqui correm ao longo de um palácio.\n\nProcure agora o centro da fachada, sobre a porta principal. Há uma figura humana sentada, sob uma espécie de pequeno teto. Provavelmente representa um senhor ou um ancestral, protegido por um dossel.\n\nHá mais figuras no friso. Algumas estão nuas ou amarradas, e os estudiosos as interpretaram como cativos. Outras são rostos de Chaac em colunas, como torres. Quanto mais você olha, mais coisas aparecem. Reserve um minuto só para olhar.\n\nAgora, uma história sobre como sabemos o que havia aqui. Em mil oitocentos e quarenta chegaram a Uxmal o escritor John Lloyd Stephens e o desenhista inglês Frederick Catherwood. Voltaram dois anos depois para ficar mais tempo. Catherwood se instalou diante destes edifícios com uma câmara lúcida, um aparelho com um prisma que o ajudava a traçar o que via. Ele desenhou as fachadas com um detalhe pouco comum para a sua época.\n\nEm mil oitocentos e quarenta e quatro publicou em Londres um livro de gravuras com essas vistas. Graças a elas, os arqueólogos podem saber quais partes deste friso estavam no lugar e quais caíram depois. Parte do que você vê hoje foi restaurada com a ajuda desses desenhos.\n\nPense nisso. Um homem com um lápis, há quase duzentos anos, sentado sob este mesmo sol. O trabalho dele continua servindo para cuidar do edifício.\n\nAntes de ir embora, conte as voltas das serpentes. Não é fácil, porque elas se perdem entre a treliça. Essa sensação de que tudo se move é exatamente o que os escultores buscavam.\n\nAgora atravesse o pátio em direção ao lado leste. O edifício da frente tem uma data que conhecemos quase ao dia."
+    },
+    "retos_observacion": {
+      "hash": "dd53e708bfd6d8c5",
+      "texto": [
+        "Siga o corpo de uma serpente de uma ponta à outra da fachada",
+        "Encontre o rosto humano entre as mandíbulas",
+        "Procure a figura sentada sobre a porta central"
+      ]
+    },
+    "especificaciones": {
+      "hash": "cb434fe5f5897c5b",
+      "texto": {
+        "Edifício Oeste": "cerca de cinquenta e quatro metros de comprimento",
+        "Cômodos": "sete pares",
+        "Friso": "duas serpentes emplumadas sobre treliça, figura sentada sob um dossel",
+        "Desenhado por": "Frederick Catherwood, mil oitocentos e quarenta e dois, publicado em mil oitocentos e quarenta e quatro"
+      }
+    },
+    "faq_mito": {
+      "hash": "5b5ed6504e27680e",
+      "texto": {
+        "pregunta": "Tudo o que vejo é original?",
+        "respuesta": "Boa parte, sim, mas o friso foi restaurado no século vinte, em parte com a ajuda dos desenhos de Catherwood."
+      }
+    }
+  }
+}

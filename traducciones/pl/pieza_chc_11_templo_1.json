@@ -1,0 +1,53 @@
+{
+  "id": "chc_11_templo_1",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7d60a70c8f89dd8e",
+      "texto": "Świątynia numer jeden i kalendarz na horyzoncie"
+    },
+    "frase_gancho": {
+      "hash": "b44c7e0e1dc15e26",
+      "texto": "Ta świątynia powstawała w trzech etapach, a między pierwszym a ostatnim minęły stulecia."
+    },
+    "puente_narrativo": {
+      "hash": "9ef9e58fbc6682dd",
+      "texto": "Spójrz na podstawę schodów. Stoi tam znacznie mniejsza budowla."
+    },
+    "guion_corto": {
+      "hash": "b2f589f121e4e59f",
+      "texto": "Stoisz przed główną piramidą Wielkiej Platformy, Świątynią numer jeden. Jej fasada zwraca się na zachód. Nie zbudowano jej za jednym razem: wznoszono ją w trzech etapach, od Wczesnego klasyku po Późny postklasyk, a między jednym etapem a drugim mijały stulecia. Ze względów konserwatorskich nie wchodzi się na nią, więc najlepiej podziwiać ją stąd. Majowie zwykle ustawiali swoje ważne budowle w stronę punktów na horyzoncie, w których Słońce wschodzi lub zachodzi w kluczowych dniach roku. Możliwe, że ta świątynia ma takie ustawienie, jak dzieje się to w wielu miastach Majów. To budowla złożona z warstw, jedna na drugiej. Każda opowiada o innej epoce. Pewne jest jedno: to było dzieło trwające stulecia."
+    },
+    "guion_largo": {
+      "hash": "136043766ac1325c",
+      "texto": "Ta budowla powstawała w trzech etapach, a między pierwszym a ostatnim minęły stulecia. Stoisz przed Świątynią numer jeden, główną piramidą Wielkiej Platformy.\n\nSpójrz na jej sylwetkę. To piramida o schodkowych tarasach, z wielkimi centralnymi schodami wznoszącymi się od frontu. Jej fasada zwraca się na zachód. Ze względów konserwatorskich nie wchodzi się na tę budowlę, więc najlepiej podziwiać ją stąd.\n\nBudowla powstająca w trzech etapach jest bardzo typowa dla świątyń Majów. Każde pokolenie, albo każdy nowy władca, zwykle przykrywał poprzednią świątynię większą, jak ktoś, kto dodaje kolejną warstwę. Archeolodzy potrafią te warstwy odróżnić. W tym przypadku etapy obejmują czas od okresu Wczesnego klasyku do Późnego postklasyku. Znaczy to, że przez bardzo długi czas ktoś nadal opiekował się tym samym miejscem i je powiększał.\n\nTa ciągłość jest najmocniejszą cechą Chacchoben. Choć miasto opustoszało niemal całkowicie około roku siedemsetnego, o tej świątyni nie zapomniano. Pięć wieków później wciąż oddawano jej cześć.\n\nWyżej, na platformie i w głównych świątyniach, archeolodzy odnaleźli ogromną liczbę fragmentów kadzielnic. To naczynia do palenia kadzidła. Te najpóźniejsze mają kształt twarzy. Opowiem ci o nich później, przy [Świątyni Przyległej](chc_12_templo_adosado).\n\nTeraz podnieś wzrok ku niebu. Majowie zwykle ustawiali swoje ważne budowle zgodnie z punktami na horyzoncie, w których Słońce wschodzi lub zachodzi w określonych dniach roku. Systematyczne badanie niżów Majów wykazało, że ta zasada powtarza się w bardzo wielu miastach. Chacchoben znajduje się wśród stanowisk objętych tym badaniem. To każe sądzić, że ta świątynia, jak wiele innych, mogła być ustawiona z zamysłem kalendarzowym.\n\nOpowiada się, że w czasie przesilenia letniego wschodzące słońce wyłania się nad szczytem tej świątyni. Przez pięć minut oświetla pewien punkt na placu. To opowieść bardzo często powtarzana. Ale oficjalne karty jej nie wspominają, więc trzeba ją przedstawić jako to, czym jest: czymś, co krąży wśród odwiedzających.\n\nPomyśl, ile czasu zajęło zbudowanie takiej świątyni. Najpierw trzeba było zebrać kamień, ociosać go i przetransportować. Potem wypełniano wnętrze, wznoszono mury i pokrywano całość stiukiem. Każdy etap wymagał lat organizacji i wspólnej pracy.\n\nA za każdym razem, gdy świątynię powiększano, poprzedniej nie niszczono. Zostawała w środku, jak serce cebuli. Dlatego te budowle są kamiennymi archiwami: kryją warstwy czasu, które widać dopiero wtedy, gdy bada się je od środka.\n\nZapamiętaj to, co jest pewne. Ta świątynia była dziełem trwającym stulecia. Każda dodana warstwa opowiada o innej epoce Chacchoben. A razem opowiadają historię miasta, które raz po raz budowało się na samym sobie.\n\nTuż przy jej stopniach stoi mniejsza i znacznie późniejsza budowla. To najlepszy dowód, że miasto znów ożyło."
+    },
+    "retos_observacion": {
+      "hash": "d905b200812e2b6a",
+      "texto": [
+        "Policz schodkowe tarasy piramidy",
+        "Znajdź centralne schody",
+        "Spróbuj dostrzec różnice w kamieniu, między jedną epoką a drugą"
+      ]
+    },
+    "especificaciones": {
+      "hash": "5c925cbc16d52dc4",
+      "texto": {
+        "Budowla": "Świątynia 1, zwana też Piramidą 1 lub Budowlą 1",
+        "Fasada": "zwrócona na zachód",
+        "Etapy budowy": "trzy, od Wczesnego klasyku do Późnego postklasyku"
+      }
+    },
+    "faq_mito": {
+      "hash": "66f370c8438cf165",
+      "texto": {
+        "pregunta": "Mit: „W czasie przesilenia letniego wschodzące słońce przez pięć minut oświetla pewien punkt na placu przez szczyt Świątyni 1.”",
+        "respuesta": "Rzeczywistość: sprawdzone oficjalne karty tego nie wspominają; udokumentowana jest historia trzech etapów budowy tej świątyni."
+      }
+    }
+  }
+}

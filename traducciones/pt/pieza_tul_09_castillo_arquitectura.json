@@ -1,0 +1,54 @@
+{
+  "id": "tul_09_castillo_arquitectura",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0e82b4d359146dcb",
+      "texto": "El Castillo: um templo sobre um palácio"
+    },
+    "frase_gancho": {
+      "hash": "25dad9e72ea7a6b7",
+      "texto": "Sob o templo mais famoso de Tulum há outro edifício inteiro."
+    },
+    "puente_narrativo": {
+      "hash": "4d3af6ba1fd67e7a",
+      "texto": "Fique diante de El Castillo. Na próxima parada, conto a você o que encontraram pintado em seu interior."
+    },
+    "guion_corto": {
+      "hash": "16782c1e0a5b5e4d",
+      "texto": "El Castillo é o edifício mais alto de Tulum e de quase toda a costa oriental da península. Ele se ergue à beira do penhasco, a uns doze metros acima do mar. Mas não foi construído de uma só vez. Primeiro houve um palácio de duas galerias sobre uma grande plataforma. Depois, os construtores o cobriram com uma plataforma mais alta e puseram um templo em cima. No final, acrescentaram dois santuários pequenos, um de cada lado da escadaria. Olhe para o templo do topo. Ele tem três entradas, e a do centro é dividida por duas colunas em forma de serpente. Acima dela há três nichos. No do centro volta a aparecer o Deus Descendente. O que você vê é a última camada de uma história de séculos."
+    },
+    "guion_largo": {
+      "hash": "7b332cd21e19a338",
+      "texto": "Este é o edifício que aparece em todas as fotos. Mas a foto engana: mostra um templo sobre uma pirâmide e nada mais. El Castillo é, na verdade, vários edifícios encaixados uns dentro dos outros.\n\nComecemos pelo que se sabe. O Instituto Nacional de Antropologia e História (INAH) o descreve como o mais alto de Tulum e de quase toda a costa oriental. Fora de Tulum, conhecem-se muito poucas pirâmides desta época nesta costa. El Castillo se ergue à beira do penhasco, a uns doze metros acima do mar. De lá, domina a cidade e a entrada do porto.\n\nOs arqueólogos reconstruíram sua história por etapas. No princípio não havia pirâmide. Havia um palácio de dupla galeria, ou seja, duas galerias longas, uma atrás da outra, sobre uma grande plataforma. Era um edifício para morar, receber ou governar, não um templo no alto.\n\nDepois veio uma grande mudança. Os construtores levantaram uma plataforma mais alta sobre o palácio e coroaram o conjunto com um templo. O palácio ficou dentro, como um esqueleto escondido. Em Mesoamérica isso era comum: não se demolia o antigo, cobria-se. Cada nova camada respeitava e enterrava a anterior.\n\nNo final, acrescentaram-se dois santuários pequenos, um de cada lado da escadaria. Assim ficou a forma que você vê hoje.\n\nPense no que significa essa mudança. Um edifício para a vida dos governantes se transformou na base de um templo. É como se a casa do poder tivesse se tornado o pedestal dos deuses. É uma forma possível de ler a história deste edifício: o poder dos governantes a serviço do culto.\n\nAgora olhe para o templo do topo. Ele tem dois cômodos, um atrás do outro. A fachada tem três entradas. A do centro é dividida por duas colunas em forma de serpente. A cabeça de cada serpente ficava embaixo e o corpo subia para sustentar a verga. É o mesmo recurso que se vê em Chichén Itzá, na entrada do seu próprio El Castillo e no Templo dos Guerreiros.\n\nAcima das entradas há três nichos. No do centro volta a aparecer o Deus Descendente, a figura que desce do céu e que você viu no templo anterior.\n\nImagine o edifício pintado. As paredes estavam cobertas de estuque e cor, com vermelhos, azuis e amarelos. Do mar, um navegante via uma mancha brilhante sobre a rocha cinzenta. Era um sinal inconfundível: ali estava Zamá, e ali estava a entrada do porto.\n\nHoje não é possível subir. Todo o recinto está isolado há anos para proteger os edifícios e as pinturas que ainda guardam. Você não perde quase nada: o melhor ângulo para entender El Castillo é justamente este, de frente, vendo como a escadaria leva o olhar até o templo.\n\nE há algo que não se vê daqui. Dentro das camadas deste edifício, em um corredor do palácio escondido, os restauradores encontraram pinturas que ninguém via havia séculos. É a próxima parada."
+    },
+    "retos_observacion": {
+      "hash": "0c1cccc90d37586c",
+      "texto": [
+        "Procure as duas colunas em forma de serpente do templo superior",
+        "Encontre os dois santuários dos lados da escadaria",
+        "Localize o nicho central com o Deus Descendente"
+      ]
+    },
+    "especificaciones": {
+      "hash": "da0dabad138e1f8a",
+      "texto": {
+        "Edifício": "Estrutura um",
+        "Altura do penhasco": "uns doze metros",
+        "Etapas": "palácio de dupla galeria, plataforma com templo e dois santuários laterais",
+        "Templo superior": "dois cômodos, três entradas, colunas serpentinas e três nichos"
+      }
+    },
+    "faq_mito": {
+      "hash": "9f176a9ce75867d3",
+      "texto": {
+        "pregunta": "Por que se chama El Castillo?",
+        "respuesta": "O nome foi dado pelos visitantes europeus por causa de seu aspecto; não é o nome maia do edifício, que não se conhece."
+      }
+    }
+  }
+}

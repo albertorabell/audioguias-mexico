@@ -1,0 +1,54 @@
+{
+  "id": "uxm_23_grupo_cementerio",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d834e18f48c81917",
+      "texto": "Il Gruppo del Cimitero"
+    },
+    "frase_gancho": {
+      "hash": "9286fe62d2d650a0",
+      "texto": "Teschi e ossa incrociate scolpiti nella pietra, in una piazza dove nessuno era sepolto."
+    },
+    "puente_narrativo": {
+      "hash": "8852110f44cabfcf",
+      "texto": "Prosegui verso nord. Alla tua destra resterà Las Monjas; davanti a te, il Gruppo Nord e ciò che resta della muraglia."
+    },
+    "guion_corto": {
+      "hash": "f076abe51d9d7bbe",
+      "texto": "Ti trovi nel Gruppo del Cimitero, a ovest della città. È un cortile con edifici su tutti e quattro i lati. La cosa più notevole è al centro: quattro piattaforme basse con rilievi di teschi con copricapi, ossa incrociate e geroglifici. Per questo i visitatori lo hanno battezzato «il Cimitero», anche se non risulta che sia stato un luogo di sepoltura. Nell’arte maya, i teschi e le ossa sono legati alla morte. Ma anche agli antenati e al mondo sotterraneo, da cui rinasce la vita. L’INAH data questo complesso tra l’anno seicentosettanta e l’anno settecentosettanta, nel Puuc iniziale. Osserva lo stile: è più antico di Las Monjas. Guarda i teschi da vicino, senza toccarli."
+    },
+    "guion_largo": {
+      "hash": "2defc05a94a0e949",
+      "texto": "Ti trovi nel Gruppo del Cimitero, a ovest della città, un po’ in disparte rispetto al centro. Raggiungi il cortile e cerca al centro alcune piattaforme basse.\n\nQuesto complesso è un quadrilatero, un cortile con edifici su tutti e quattro i lati. Alcuni sono molto in rovina. Ma ciò che vale la pena vedere si trova sul suolo del cortile.\n\nLì ci sono quattro piccole piattaforme, basse, come panche di pietra. Guardale da vicino, senza salirci sopra e senza toccarle. Sono scolpite con rilievi. Vedrai teschi di profilo, alcuni con copricapi sulla testa. Ossa incrociate, a forma di X. E geroglifici, segni della scrittura maya.\n\nPer queste immagini, i visitatori le hanno dato il nome di «il Cimitero». Ma non risulta che sia stato un luogo di sepoltura. Il nome è moderno, come quasi tutti a Uxmal.\n\nCosa significano allora quei teschi e quelle ossa?\n\nNell’arte maya, la morte non era soltanto una fine. I teschi e le ossa sono legati al mondo sotterraneo, il mondo di sotto, dove vivono gli antenati. E dal mondo sotterraneo, secondo la mitologia maya, rinasce la vita. Il dio del mais muore e rinasce dalla terra. I semi vengono sepolti e germogliano.\n\nPer questo, una piattaforma con teschi poteva servire a ricordare gli antenati. Anche a celebrare cerimonie o a mostrare il potere di un lignaggio. Alcuni studiosi la collegano anche alla guerra e ai prigionieri. Le iscrizioni di queste piattaforme potrebbero chiarirlo, ma non sono ancora state lette per intero.\n\nOra fai attenzione all’epoca. L’INAH data questo complesso tra l’anno seicentosettanta e l’anno settecentosettanta. È Puuc iniziale, della stessa epoca della Colombaia. Guarda le pietre degli edifici: sono più rozze di quelle del palazzo. Ormai sai riconoscerlo.\n\nSe vieni dal Messico, forse ti ricorderà qualcosa. Nel Templo Mayor di Città del Messico c’è un muro con centinaia di teschi scolpiti, il tzompantli. Appartiene a un’altra cultura e a un’altra epoca, diversi secoli dopo. Ma mostra che in Mesoamerica l’immagine del teschio aveva un enorme peso religioso. Non era qualcosa di macabro, come lo vediamo oggi. Era sacro.\n\nE un legame ancora più vicino. In Messico, ogni novembre, si celebrano i Giorni dei Morti, con teschi di zucchero e di carta. È una tradizione intrecciata con secoli di storia, non una copia diretta di questo. Ma è difficile non pensarci qui.\n\nOra guarda gli edifici del cortile. Sono più rovinati di quelli del centro, in parte perché sono stati restaurati meno. Ma se osservi bene, vedrai resti di muri di pietra più spessa e meno levigata. Sono indizi di un’epoca precedente al grande splendore, come nella Colombaia.\n\nPrima di andare via, cerca su una delle piattaforme un teschio con copricapo. Immagina chi fosse. Forse un antenato famoso, forse un nemico sconfitto. Milletrecento anni dopo, continua a guardarti.\n\nProsegui verso nord. Alla tua destra resterà Las Monjas; davanti a te, il Gruppo Nord e ciò che resta della muraglia."
+    },
+    "retos_observacion": {
+      "hash": "49cdf246be92ddf5",
+      "texto": [
+        "Trova un teschio con copricapo sulle piattaforme",
+        "Cerca le ossa incrociate",
+        "Guarda se riesci a vedere qualche geroglifico"
+      ]
+    },
+    "especificaciones": {
+      "hash": "3086673ff52f0759",
+      "texto": {
+        "Complesso": "quadrilatero con edifici su tutti e quattro i lati",
+        "Cortile": "quattro piattaforme con rilievi di teschi con copricapi, ossa incrociate e geroglifici",
+        "Data": "dal seicentosettanta al settecentosettanta dopo Cristo",
+        "Stile": "Puuc iniziale"
+      }
+    },
+    "faq_mito": {
+      "hash": "eeae6eb09673bfce",
+      "texto": {
+        "pregunta": "Qui seppellivano i morti?",
+        "respuesta": "Non risulta che sia stato un cimitero. Il nome è moderno e deriva dai teschi e dalle ossa scolpiti sulle piattaforme."
+      }
+    }
+  }
+}

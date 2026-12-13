@@ -1,0 +1,53 @@
+{
+  "id": "chc_11_templo_1",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7d60a70c8f89dd8e",
+      "texto": "Il Tempio uno e il calendario all’orizzonte"
+    },
+    "frase_gancho": {
+      "hash": "b44c7e0e1dc15e26",
+      "texto": "Questo tempio fu costruito in tre fasi, con secoli di distanza tra la prima e l’ultima."
+    },
+    "puente_narrativo": {
+      "hash": "9ef9e58fbc6682dd",
+      "texto": "Guarda la base della scalinata. Lì c’è una costruzione molto più piccola."
+    },
+    "guion_corto": {
+      "hash": "b2f589f121e4e59f",
+      "texto": "Sei davanti alla piramide principale del Grande Basamento, il Tempio uno. La sua facciata guarda a ovest. Non fu costruito in un’unica volta: fu innalzato in tre fasi, dal Classico antico al Postclassico recente, con secoli di distanza tra l’una e l’altra. Per ragioni di conservazione non si sale, quindi lo si apprezza meglio da qui. I Maya erano soliti orientare i loro edifici importanti verso punti dell’orizzonte in cui il Sole sorge o tramonta in date chiave. È possibile che questo tempio abbia un allineamento simile, come accade in molte città maya. È una costruzione fatta di strati, uno sull’altro. Ognuno racconta un’epoca diversa. Ciò che è certo è che fu un’opera di secoli."
+    },
+    "guion_largo": {
+      "hash": "136043766ac1325c",
+      "texto": "Questo edificio fu costruito in tre fasi, e tra la prima e l’ultima passarono secoli. Sei davanti al Tempio uno, la piramide principale del Grande Basamento.\n\nGuarda la sua sagoma. È una piramide a gradoni, con una grande scalinata centrale che sale lungo la facciata. La sua facciata guarda a ovest. Per ragioni di conservazione, questo edificio non si sale, quindi lo si apprezza meglio da qui.\n\nUn edificio in tre fasi è molto tipico dei templi maya. Ogni generazione, o ogni nuovo sovrano, era solita coprire il tempio precedente con uno più grande, come chi aggiunge uno strato. Gli archeologi riescono a distinguere questi strati. In questo caso, le fasi vanno dal periodo Classico antico al Postclassico recente. Cioè, per moltissimo tempo, qualcuno ha continuato a prendersi cura di questo stesso luogo e ad ampliarlo.\n\nQuesta continuità è il tratto più forte di Chacchoben. Anche se la città si svuotò quasi del tutto verso l’anno settecento, questo tempio non fu dimenticato. Cinque secoli più tardi, vi si rendeva ancora culto.\n\nIn alto, sulla piattaforma e nei templi principali, gli archeologi hanno recuperato una grande quantità di frammenti di incensieri. Sono recipienti per bruciare l’incenso. I più tardi hanno forma di volti. Te ne parlo più avanti, accanto al [Tempio Addossato](chc_12_templo_adosado).\n\nOra alza lo sguardo verso il cielo. I Maya erano soliti allineare i loro edifici importanti con punti dell’orizzonte in cui il Sole sorge o tramonta in certe date. Uno studio sistematico sulle terre basse maya ha rilevato che questa regola si ripete in moltissime città. Chacchoben compare tra i siti inclusi in quello studio. Questo fa pensare che questo tempio, come tanti altri, possa essere stato orientato con un’intenzione calendarica.\n\nSi racconta che, nel solstizio d’estate, il sole nascente si affacci sulla sommità di questo tempio. Illumina per cinque minuti un punto della piazza. È una storia molto ripetuta. Ma le schede ufficiali non la menzionano, quindi conviene raccontarla per ciò che è: qualcosa che circola tra i visitatori.\n\nPensa a quanto tempo ci volle per costruire un tempio così. Prima bisognava raccogliere la pietra, tagliarla e spostarla. Poi si riempiva l’interno, si innalzavano i muri e si ricopriva tutto di stucco. Ogni fase richiese anni di organizzazione e di lavoro comune.\n\nE ogni volta che un tempio veniva ampliato, quello precedente non veniva distrutto. Restava all’interno, come il centro di una cipolla. Per questo questi edifici sono archivi di pietra: custodiscono strati di tempo che si vedono solo quando li si studia dall’interno.\n\nTieni a mente ciò che è certo. Questo tempio fu un’opera di secoli. Ogni strato che gli fu aggiunto racconta un’epoca diversa di Chacchoben. E insieme raccontano la storia di una città che fu costruita più e più volte su se stessa.\n\nAddossata ai suoi gradini c’è una costruzione più piccola e molto più tarda. È la prova migliore che la città tornò a vivere."
+    },
+    "retos_observacion": {
+      "hash": "d905b200812e2b6a",
+      "texto": [
+        "Conta i gradoni della piramide",
+        "Cerca la scalinata centrale",
+        "Prova a notare se riesci a distinguere differenze nella pietra, da un’epoca all’altra"
+      ]
+    },
+    "especificaciones": {
+      "hash": "5c925cbc16d52dc4",
+      "texto": {
+        "Edificio": "Tempio 1, chiamato anche Piramide 1 o Edificio 1",
+        "Fachada": "a ovest",
+        "Etapas de construcción": "tre, dal Classico antico al Postclassico recente"
+      }
+    },
+    "faq_mito": {
+      "hash": "66f370c8438cf165",
+      "texto": {
+        "pregunta": "Mito: «Nel solstizio d’estate, il sole nascente illumina per cinque minuti un punto della piazza attraverso la sommità del Tempio 1.»",
+        "respuesta": "Realtà: le schede ufficiali consultate non lo menzionano; ciò che è documentato è la storia in tre fasi dell’edificio."
+      }
+    }
+  }
+}

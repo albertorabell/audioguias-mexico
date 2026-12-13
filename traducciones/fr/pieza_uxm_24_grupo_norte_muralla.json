@@ -1,0 +1,53 @@
+{
+  "id": "uxm_24_grupo_norte_muralla",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1ef4d08f3866f562",
+      "texto": "Le Groupe Nord et la muraille"
+    },
+    "frase_gancho": {
+      "hash": "6cfbd2036390b5a4",
+      "texto": "Les racines les plus anciennes d’Uxmal, et un mur qui dit que la ville avait peur."
+    },
+    "puente_narrativo": {
+      "hash": "b10b5547990de582",
+      "texto": "Pendant que vous marchez vers la sortie, je vous parle du chemin blanc qui reliait Uxmal à une autre ville."
+    },
+    "guion_corto": {
+      "hash": "ee7c13f58d08dfd4",
+      "texto": "Vous êtes près du Groupe Nord, au nord du Quadrilatère des Nonnes. C’est l’un des ensembles les plus anciens d’Uxmal. L’INAH y voit, comme dans la Grande Pyramide, l’empreinte du Petén, d’où sont venues les premières idées monumentales. Dans l’un de ses édifices, les constructeurs ont utilisé de longues dalles posées dans une seule direction. C’est une technique rare dans la région, propre à une époque ancienne. Cherchez maintenant les restes d’un mur bas. Uxmal a eu une muraille qui entourait son centre. Stephens et Catherwood l’ont déjà dessinée au dix-neuvième siècle. Une ville ne construit pas de murailles si elle n’a pas peur. À la fin de sa splendeur, au dixième siècle, le nord du Yucatán vivait des temps de tension et de guerre."
+    },
+    "guion_largo": {
+      "hash": "62f36d219f18b0a4",
+      "texto": "Vous êtes près du Groupe Nord, au nord du Quadrilatère des Nonnes. Si le sentier ne vous permet pas de vous approcher, regardez-le depuis le point le plus proche.\n\nC’est l’un des ensembles les plus anciens d’Uxmal. L’INAH explique qu’ici, comme dans la Grande Pyramide, on voit l’empreinte du Petén. C’est la région du Guatemala où sont nées les grandes villes mayas. Les premiers édifices monumentaux d’Uxmal ont été élevés selon cette tradition, vers les années quatre cents à six cents.\n\nUn de ses détails enchante les archéologues. Dans un édifice aux pièces en tandem, l’une derrière l’autre, la travée sud est faite de longues dalles, empilées dans une seule direction. C’est une technique peu courante dans la région. L’INAH pense qu’on l’employait dans des édifices du Classique ancien, bien antérieurs au Puuc que vous avez vu aujourd’hui. Si vous parvenez à apercevoir les murs, cherchez des pierres plus longues et plus plates que d’ordinaire.\n\nMaintenant, la muraille.\n\nCherchez autour de vous les restes d’un mur bas en pierre, qui court à travers le terrain. Uxmal a eu une muraille qui entourait son centre cérémoniel. Elle n’était pas aussi haute que les murailles des villes européennes, mais elle fermait l’espace sacré et de gouvernement.\n\nQuand Stephens et Catherwood ont visité Uxmal au dix-neuvième siècle, la végétation venait d’être brûlée pour semer du maïs. Cela leur a permis de voir et de dessiner sur leur plan les restes de cette muraille. D’après leur carte, elle allait de l’espace devant la pyramide du Devin jusqu’à la Maison de la Vieille, au sud.\n\nPensez maintenant à ce que cela signifie. Une ville ne construit pas de muraille si elle n’a pas peur. Pendant des siècles, Uxmal n’en a pas eu besoin. Mais à la fin de sa splendeur, au dixième siècle, le nord du Yucatán vivait des temps de tension. Les villes se disputaient les terres, l’eau et les routes commerciales. Il y a eu des guerres.\n\nL’INAH propose même que, vers l’année huit cent soixante-quatorze, Chichén Itzá soit intervenue à Uxmal. D’autres chercheurs pensent que les deux villes étaient alliées. La muraille dit, au moins, que le danger était réel.\n\nCe que nous savons, c’est qu’après l’an neuf cents, Uxmal est entrée dans un lent déclin. La population a diminué. On n’a plus construit de grands palais. Mais la ville n’a pas disparu d’un coup. Dans l’édifice Sud des Nonnes, vous avez vu que des gens ont vécu ici jusqu’au douzième siècle.\n\nUne image résume tout. À l’intérieur de la muraille, les palais les plus raffinés du monde maya. À l’extérieur, la ville ordinaire, les champs de maïs, les citernes, la forêt. Et entre les deux, un mur qui tentait de protéger ce qui avait été construit.\n\nAvant de partir, regardez vers le sud. D’ici, on voit une bonne partie de ce que vous avez parcouru : la pyramide du Devin, les Nonnes, la grande plateforme. Tout cela se trouvait du côté intérieur.\n\nPendant que vous marchez vers la sortie, je vous parle du chemin blanc qui reliait Uxmal à une autre ville."
+    },
+    "retos_observacion": {
+      "hash": "8a2a361085b275c9",
+      "texto": [
+        "Cherchez les restes d’un mur bas qui court à travers le terrain",
+        "Si vous voyez les murs du Groupe Nord, cherchez des dalles plus longues que la normale"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6df1507dfff5b929",
+      "texto": {
+        "Groupe Nord": "parmi les ensembles les plus anciens, de tradition du Petén",
+        "Technique": "longues dalles dans une seule direction, du Classique ancien",
+        "Muraille": "entourait le centre, depuis l’espace devant la pyramide du Devin jusqu’à la Maison de la Vieille",
+        "Contexte": "tensions dans le nord du Yucatán au dixième siècle"
+      }
+    },
+    "faq_mito": {
+      "hash": "24b8fd11f798e138",
+      "texto": {
+        "pregunta": "Uxmal a-t-elle été détruite lors d’une guerre ?",
+        "respuesta": "Il n’existe aucune preuve d’une destruction. Il y a eu des tensions et une muraille, puis, après l’an neuf cents, un lent déclin."
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "tul_04_casa_cenote",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Yukatekisches Maya\" para \"Maya Yucateco\" y no aparece",
+      "el glosario pide \"Haus des Cenote\" para \"Casa del Cenote\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "59b4ce2671e7fca0",
+      "texto": "Das Haus des Cenote"
+    },
+    "frase_gancho": {
+      "hash": "69c80862ed0b8b08",
+      "texto": "Ein Haus, direkt über einem Wasser errichtet, das man nicht sieht."
+    },
+    "puente_narrativo": {
+      "hash": "f64fbb6b16b61384",
+      "texto": "Geh nun weiter zum Rand der Klippe, wo ein kleiner Tempel aufs Meer blickt."
+    },
+    "guion_corto": {
+      "hash": "9571b221f3815b7e",
+      "texto": "Dieses Bauwerk heißt Haus des Cenote, und der Name ist wörtlich gemeint. Es erhebt sich über der Öffnung eines Cenote, eines natürlichen Brunnens, in dem die Decke einer Höhle eingestürzt ist. Sein Wasser ist brackig: eine Mischung aus dem Süßwasser, das unter der Erde fließt, und dem Meerwasser, das durch das Gestein eindringt. Auf dieser Halbinsel gibt es an der Oberfläche fast keine Flüsse. Das Wasser wandert unterirdisch, durch den Kalkstein, und die Cenotes sind die einzigen Fenster zu ihm. Im Inneren dieses Hauses fanden die Archäologen ein rechteckiges Grab. Wasser, Höhle und Tod an einem einzigen Ort. Für die Maya war das kein Zufall: Höhlen und Cenotes waren Eingänge zur Unterwelt, zur Welt unter uns."
+    },
+    "guion_largo": {
+      "hash": "d62d479ee720c372",
+      "texto": "Beuge dich vorsichtig zum Fuß dieses Bauwerks hinunter. Dort unten, unter den Steinen, ist Wasser. Dieses kleine Gebäude wurde direkt über einem Cenote errichtet.\n\nEin Cenote ist ein natürlicher Brunnen. Er entsteht, wenn die Decke einer Höhle einstürzt und das Wasser sichtbar wird, das darunter fließt. Das Wort stammt aus dem Maya: dzonot. Auf der Halbinsel Yucatán gibt es an der Oberfläche fast keine Flüsse. Der Regen versickert im Kalkstein und bildet unterirdische Flüsse und überflutete Höhlen. Die Cenotes sind die einzigen Fenster zu diesem Wasser.\n\nDer Cenote hier hat brackiges Wasser. Du bist nur wenige Meter vom Meer entfernt, und unter dem Gestein begegnen sich Süßwasser und Salzwasser. Das Süßwasser ist leichter und schwimmt auf dem salzigen. Taucher, die in die Cenotes an der Küste hinabsteigen, sehen manchmal eine verschwommene Schicht, in der sich beide berühren.\n\nFür eine Stadt ohne Flüsse war Wasser innerhalb der Mauer sehr wertvoll. Doch dieses Haus wirkt nicht wie bloß ein überdachter Brunnen. Es ist ein sorgfältig errichtetes Bauwerk auf einem Unterbau, neben der Gruppe der Hauptgebäude.\n\nHier kommt die interessanteste Angabe. Im Inneren des Hauses des Cenote fanden die Archäologen ein Grab von rechteckiger Form. Das heißt, dieser Ort vereinte drei Dinge: das Wasser, die Höhle und die Toten.\n\nFür die Maya ergab das Sinn. Höhlen und Cenotes waren Tore zur Unterwelt, die im Yukatekischen Maya Xibalbá heißt. Dort lebten die Götter des Regens und auch die des Todes. Aus der Tiefe der Erde kam das Wasser, das den Mais wachsen ließ, und dorthin gingen die Ahnen.\n\nEs ist nicht das einzige Grab in einer Höhle von Tulum. Weiter vorn, in der Straße der Paläste, lernst du eine versiegelte Höhle kennen, die im Jahr zweitausenddreiundzwanzig entdeckt wurde, mit mehreren Bestattungen darin. Und die Cenotes dieser Region bergen menschliche Überreste, die viel älter sind als die Stadt. Am Ende des Rundgangs erzähle ich dir von ihnen.\n\nEs gibt noch etwas, das zum Nachdenken lohnt. Die Stadt könnte zum Teil wegen dieses Cenote hier gegründet worden sein. Ein Hafen braucht Süßwasser für seine Bewohner und für die Besatzungen der Kanus. Dieser Brunnen am Rand des Meeres war eine kleine Quelle des Lebens.\n\nInnerhalb der Mauer gab es andere Möglichkeiten, Wasser und Vorräte aufzubewahren. Die Archäologen haben Chultunes gefunden, in den Fels gegrabene Speicher. Zwei davon, unter freiem Himmel, scheinen Regenwasser aufgefangen zu haben. Ein dritter, im Inneren eines Palastes, bewahrte etwas ganz anderes auf. Davon erzähle ich dir, wenn wir beim Haus des Halach Uinic ankommen.\n\nHeute ist das Wasser immer noch da, unter dem Stein, so wie vor Jahrhunderten. Der Cenote darf weder besucht noch berührt werden. Er ist ein geschützter Ort, und sein Gleichgewicht ist empfindlich. Ein wenig Sonnencreme oder Abfall genügt, um das Wasser zu schädigen, aus dem diese Stadt getrunken hat."
+    },
+    "retos_observacion": {
+      "hash": "7a50690ccc9785f8",
+      "texto": [
+        "Suche die Öffnung oder die Senke unter dem Bauwerk",
+        "Vergleiche die Größe dieses Hauses mit der der Paläste, die du später sehen wirst"
+      ]
+    },
+    "especificaciones": {
+      "hash": "01ceb8501e558bb2",
+      "texto": {
+        "Gebäude": "Struktur fünfunddreißig",
+        "Wasser": "brackig",
+        "Fund": "rechteckiges Grab in seinem Inneren"
+      }
+    },
+    "faq_mito": {
+      "hash": "9112db1ec1a2e068",
+      "texto": {
+        "pregunta": "Kann man in diesem Cenote schwimmen?",
+        "respuesta": "Nein. Er liegt innerhalb der archäologischen Zone und ist ein geschützter Ort."
+      }
+    }
+  }
+}

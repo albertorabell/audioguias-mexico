@@ -1,0 +1,26 @@
+{
+  "id": "chc-04-gran-basamento",
+  "tipo": "sala",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "introduccion_narrativa": [
+      "el glosario pide \"Postklassik\" para \"Posclásico\" y no aparece"
+    ]
+  },
+  "campos": {
+    "nombre_oficial": {
+      "hash": "b9a9ed46f7491683",
+      "texto": "Der Große Sockel und die Rückkehr in der Postklassik"
+    },
+    "frase_gancho": {
+      "hash": "93f555b8cfd81acf",
+      "texto": "Eine von Hand errichtete Plattform, Tempel aus verschiedenen Epochen und eine Stadt, die zurückkehrte."
+    },
+    "introduccion_narrativa": {
+      "hash": "b028ea62c0315a6f",
+      "texto": "Du steigst zum Großen Sockel hinauf, wo die Haupttempel stehen. Du siehst einen Kalendermarker, zwei Bauten, die den Zugang beschränkten, den Tempel eins, den angebauten Tempel der postklassischen Rückkehr, den Tempel zwei und das höchste Bauwerk, das noch immer unter den Bäumen verborgen liegt."
+    }
+  }
+}

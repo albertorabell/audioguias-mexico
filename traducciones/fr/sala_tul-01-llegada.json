@@ -1,0 +1,22 @@
+{
+  "id": "tul-01-llegada",
+  "tipo": "sala",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "nombre_oficial": {
+      "hash": "7811e4f67073847a",
+      "texto": "Arrivée : du parc à la cité de l’aube"
+    },
+    "frase_gancho": {
+      "hash": "072224fa84da0f66",
+      "texto": "Avant de voir la mer, comprenez quelle ville vous allez parcourir."
+    },
+    "introduccion_narrativa": {
+      "hash": "615863021c012244",
+      "texto": "Cette zone va du Parc du Jaguar jusqu’à la muraille. Ici, vous découvrez le plan du parcours, l’ancien nom de la ville et la jungle où vivait la majorité de ses habitants. Ce sont des étapes gratuites, à écouter pendant que vous arrivez."
+    }
+  }
+}

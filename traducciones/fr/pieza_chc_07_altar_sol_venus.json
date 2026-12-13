@@ -1,0 +1,53 @@
+{
+  "id": "chc_07_altar_sol_venus",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d5c934688e3b0f23",
+      "texto": "La chambre voûtée : le Soleil, Vénus et les quatre directions"
+    },
+    "frase_gancho": {
+      "hash": "8a67119ea1608e60",
+      "texto": "Ce bâtiment a changé de forme pour abriter un autel peint avec le temps, le Soleil et Vénus."
+    },
+    "puente_narrativo": {
+      "hash": "e3042da80c43f1f3",
+      "texto": "Suivez le sentier. La ville s’ouvre maintenant sur son plus grand espace."
+    },
+    "guion_corto": {
+      "hash": "40f95b5b0ba8a615",
+      "texto": "Placez-vous devant le bâtiment principal de l’ensemble Las Vías. À côté des grandes pyramides, il paraît discret, mais les archéologues y ont découvert une transformation remarquable. Cette structure n’a pas toujours été telle que vous la voyez : avec le temps, elle est devenue une chambre voûtée et fermée. À l’intérieur se trouve un autel central orné d’un motif peint. Les spécialistes le relient au décompte du temps, aux cycles du Soleil et de Vénus et aux quatre directions de l’univers. C’est un espace petit, pensé pour peu de personnes. Sa peinture unit le ciel et la terre. Pour les gouvernants, maîtriser le calendrier était une forme de pouvoir. Et ici, dans une petite pièce, ce savoir a été peint."
+    },
+    "guion_largo": {
+      "hash": "6892fa35270c256d",
+      "texto": "Ce bâtiment a changé de forme pour garder un secret. Placez-vous devant le bâtiment principal de l’ensemble Las Vías. À côté des grandes pyramides, il paraît discret. Mais les archéologues ont trouvé ici l’une des pièces les plus précieuses de Chacchoben.\n\nCette structure n’a pas toujours été telle que vous la voyez. Avec le temps, ses constructeurs l’ont transformée en une chambre voûtée, une pièce fermée dotée d’un toit de pierre. Une voûte maya se faisait en rapprochant peu à peu les pierres de chaque côté, jusqu’à fermer l’espace par le haut. C’est une technique qui exige beaucoup de calcul.\n\nÀ l’intérieur, au centre, se trouve un autel. Et sur cet autel, un motif a été peint. Selon la fiche officielle de l’Institut national d’anthropologie et d’histoire (INAH), la peinture touche à plusieurs idées. L’une est le décompte du temps. Les autres sont les cycles du Soleil et de Vénus et les quatre directions de l’univers.\n\nArrêtons-nous sur Vénus. Pour les Mayas, c’était l’un des astres les plus surveillés. On la voyait comme étoile du matin et comme étoile du soir, et chaque apparition avait un sens rituel. Dans le Codex de Dresde, un livre maya d’une époque postérieure, des tables suivent son cycle d’environ cinq cent quatre-vingt-quatre jours. Cela montre que suivre Vénus était une science.\n\nLes quatre directions étaient la manière maya d’ordonner le monde : l’est, le nord, l’ouest et le sud, avec le centre comme cinquième point. Un autel au centre d’une chambre fermée est une bonne façon de représenter cet ordre.\n\nMaintenant, pensez à ceux qui pouvaient entrer. Une pièce fermée et petite n’est pas une place. La foule n’y tenait pas. L’autel restait loin des regards du public, au sein d’un ensemble résidentiel. Cela laisse penser que la connaissance du calendrier était quelque chose que les lignages dirigeants gardaient jalousement.\n\nContrôler le temps, c’était contrôler la vie. Le calendrier disait quand semer, quand célébrer une cérémonie et quand une alliance était opportune. Celui qui savait le lire avait de l’autorité. Cette autorité était conservée ici, dans une pièce ornée d’une peinture.\n\nRegardez comme le sens de ce lieu se concentre. Une petite pièce réunit le calendrier, le ciel et l’ordre de l’univers. Nul besoin d’un grand édifice pour garder une grande idée. Parfois, il suffit d’un espace bien pensé et d’une peinture faite avec soin. On peut le comprendre comme un lieu de savoir plutôt que de spectacle.\n\nL’humidité de la région efface presque tout ce qui était peint sur la pierre. Il est possible que ce motif soit parvenu jusqu’à nous parce qu’il se trouvait à l’abri d’un toit, protégé du soleil et de la pluie.\n\nSelon l’endroit d’où vous regarderez, vous verrez peut-être l’autel ou seulement la pénombre d’une pièce fermée. En tout cas, vous savez désormais ce qu’il y a à l’intérieur.\n\nAvant de poursuivre, une dernière pensée. Voici une ville sans nom et sans textes lisibles. Pourtant, elle a gardé sa science du ciel dans une peinture, et un motif peint est parvenu jusqu’à nous."
+    },
+    "retos_observacion": {
+      "hash": "2c66219484c31821",
+      "texto": [
+        "Cherchez l’entrée de la chambre voûtée",
+        "Observez le toit de pierre : voyez-vous comme les pierres des côtés se rapprochent ?",
+        "Regardez si vous parvenez à apercevoir l’autel au centre"
+      ]
+    },
+    "especificaciones": {
+      "hash": "58dc893db1db7600",
+      "texto": {
+        "Bâtiment": "bâtiment principal de Las Vías",
+        "Élément": "chambre voûtée avec autel central",
+        "Motif peint lié à": "décompte du temps, cycles du Soleil et de Vénus, quatre directions"
+      }
+    },
+    "faq_mito": {
+      "hash": "fcf78957cb840ca3",
+      "texto": {
+        "pregunta": "Mythe : « Ici, il n’y a aucune peinture. »",
+        "respuesta": "Réalité : la fiche de l’INAH signale un motif peint sur l’autel de la chambre voûtée de Las Vías."
+      }
+    }
+  }
+}

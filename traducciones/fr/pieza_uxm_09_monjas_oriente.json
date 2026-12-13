@@ -1,0 +1,54 @@
+{
+  "id": "uxm_09_monjas_oriente",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "9fd6ef5ea319e3f1",
+      "texto": "Les Nonnes : l’Édifice Est et les dates peintes"
+    },
+    "frase_gancho": {
+      "hash": "dfbe96c75c79ff14",
+      "texto": "Une date peinte à l’intérieur d’un toit : le deux octobre de l’an neuf cent six."
+    },
+    "puente_narrativo": {
+      "hash": "a8487cbc77416c3c",
+      "texto": "Dirigez-vous maintenant vers le côté sud de la cour, l’édifice le plus bas. Par l’arc de son centre, vous sortirez vers le Jeu de balle."
+    },
+    "guion_corto": {
+      "hash": "b5a6e2a71e172fdd",
+      "texto": "Vous êtes face à l’Édifice Est des Nonnes. C’est le plus sobre des quatre, et c’est pourquoi il est l’un des plus élégants. Il mesure environ quarante-huit mètres de long et compte huit pièces dans chacune de ses deux rangées. Regardez la frise. Au lieu de serpents, elle présente des barres horizontales empilées qui forment des triangles, comme des toits superposés. Au centre, une tête de hibou et, en dessous, un visage humain. Cet édifice nous a livré une date très précise. Dans ses toits se trouvaient des pierres de fermeture peintes de glyphes. Grâce à elles et à des analyses au carbone, les archéologues le datent d’environ le deux octobre de l’an neuf cent six. C’est le moment de plus grand éclat d’Uxmal, à l’époque du Seigneur Chaak."
+    },
+    "guion_largo": {
+      "hash": "9387fd432aacb1ac",
+      "texto": "Vous êtes face à l’Édifice Est du Quadrilatère des Nonnes, du côté où le soleil se lève. Placez-vous devant son escalier.\n\nAprès les serpents de l’Édifice Ouest, celui-ci semble paisible. C’est le plus sobre des quatre. Et pour beaucoup, le plus élégant.\n\nIl mesure environ quarante-huit mètres de long et s’élève sur une plateforme basse, d’un peu plus de deux mètres. Il compte deux rangées de pièces, huit dans chacune. Les portes du bas sont simples, comme toujours.\n\nRegardez maintenant la frise. Il n’y a ni serpents ni figures enchevêtrées. Il y a des barres horizontales de pierre, empilées, qui forment peu à peu des triangles. On dirait des toits de palme posés les uns sur les autres. Certains y lisent des corps de serpent très simplifiés. D’autres, l’image d’un toit sacré. L’effet est celui de l’ordre et du calme.\n\nAu centre de ces triangles, cherchez une tête de hibou. Et en dessous, un visage humain. Le hibou, dans le monde maya, est associé aux messagers du monde souterrain. Sa présence ici reste un petit mystère.\n\nVoici maintenant ce qui rend cet édifice particulier. Les dates.\n\nLes voûtes mayas se ferment en haut par une pierre plate, un couvercle. Dans certains édifices du Puuc, ces couvercles étaient peints de glyphes, comme une plaque d’inauguration. Aux Nonnes, plusieurs couvercles peints sont apparus. Les épigraphistes les ont lus et comparés à des analyses au carbone quatorze.\n\nLe résultat est d’une précision peu commune. L’INAH date l’Édifice Est d’environ le deux octobre de l’an neuf cent six. L’Édifice Sud, d’environ le vingt-trois avril de cette même année. Et le trône de l’escalier nord, de janvier neuf cent neuf.\n\nPensez à ce que cela signifie. Presque toute la cour fut achevée en quelques années seulement. C’est l’œuvre d’une seule génération, celle du Seigneur Chaak, quand Uxmal était à son apogée.\n\nPour vous donner une idée de l’époque : en ces mêmes années, en Europe, les royaumes qui deviendraient plus tard la France et l’Allemagne commençaient à peine à se former. Et ici, on inaugurait des palais avec une date peinte au plafond.\n\nRemarquez aussi la façon dont il est construit. Regardez les angles : ils n’ont pas de visages de Chaak empilés, comme l’Édifice Nord. Cet édifice a choisi d’être différent. Chaque côté de la cour a sa propre personnalité, et pourtant tous forment un ensemble. Cela, c’est du design.\n\nSi vous vous approchez d’une des portes, sans franchir les cordons, regardez vers le haut. Vous verrez la forme de la voûte maya, qui se ferme en triangle. Les Mayas n’utilisaient pas l’arc en plein cintre. Ils fermaient les toits en rapprochant les pierres de chaque côté jusqu’à ce qu’elles se touchent presque. En haut, le couvercle couronnait l’ouvrage. C’est là, sur l’un de ces couvercles, que la date était peinte.\n\nAvant de partir, regardez de nouveau les triangles de la frise. Comptez combien de barres forment chacun d’eux. Ce jeu de lignes change d’aspect à chaque heure du jour, selon la position du soleil.\n\nDirigez-vous maintenant vers le côté sud de la cour, l’édifice le plus bas. Par l’arc de son centre, vous sortirez vers le Jeu de balle."
+    },
+    "retos_observacion": {
+      "hash": "9ad6e877bd1619f0",
+      "texto": [
+        "Comptez combien de barres forment chaque triangle de la frise",
+        "Cherchez la tête de hibou au centre",
+        "Depuis une porte, regardez la forme triangulaire de la voûte"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2a98dca6fcd8f9c4",
+      "texto": {
+        "Édifice Est": "environ quarante-huit mètres de long, dix mètres et demi de haut",
+        "Pièces": "huit dans chacune des deux rangées",
+        "Frise": "barres horizontales formant des triangles, tête de hibou",
+        "Date": "vers le deux octobre de l’an neuf cent six après Jésus-Christ"
+      }
+    },
+    "faq_mito": {
+      "hash": "ee218e8cee0429a3",
+      "texto": {
+        "pregunta": "Comment peut-on connaître la date exacte ?",
+        "respuesta": "Grâce aux couvercles des voûtes, peints de glyphes de date, comparés à des analyses au carbone quatorze."
+      }
+    }
+  }
+}

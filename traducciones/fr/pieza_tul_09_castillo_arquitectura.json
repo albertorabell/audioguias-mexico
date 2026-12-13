@@ -1,0 +1,54 @@
+{
+  "id": "tul_09_castillo_arquitectura",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-12",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0e82b4d359146dcb",
+      "texto": "Le Château : un temple sur un palais"
+    },
+    "frase_gancho": {
+      "hash": "25dad9e72ea7a6b7",
+      "texto": "Sous le temple le plus célèbre de Tulum se cache un autre édifice tout entier."
+    },
+    "puente_narrativo": {
+      "hash": "4d3af6ba1fd67e7a",
+      "texto": "Restez devant le Château. À la prochaine étape, je vous raconte ce qu’on a trouvé peint à l’intérieur."
+    },
+    "guion_corto": {
+      "hash": "16782c1e0a5b5e4d",
+      "texto": "Le Château est l’édifice le plus haut de Tulum et de presque toute la Côte orientale de la péninsule. Il se dresse au bord de la falaise, à environ douze mètres au-dessus de la mer. Mais il n’a pas été construit d’un seul coup. Il y eut d’abord un palais à deux galeries sur une grande plateforme. Ensuite, les constructeurs l’ont recouvert d’une plateforme plus haute et ont placé un temple au sommet. À la fin, ils ont ajouté deux petits sanctuaires, un de chaque côté de l’escalier. Regardez le temple du sommet. Il a trois entrées, et celle du centre est divisée par deux colonnes en forme de serpent. Au-dessus s’ouvrent trois niches. Dans celle du centre apparaît de nouveau le Dieu descendant. Ce que vous voyez est la dernière couche d’une histoire de plusieurs siècles."
+    },
+    "guion_largo": {
+      "hash": "7b332cd21e19a338",
+      "texto": "Voici l’édifice qui figure sur toutes les photos. Mais la photo trompe : elle montre un temple sur une pyramide, et rien de plus. Le Château est en réalité plusieurs édifices emboîtés les uns dans les autres.\n\nCommençons par ce que l’on sait. L’Institut national d’anthropologie et d’histoire (INAH) le décrit comme le plus haut de Tulum et de presque toute la Côte orientale. En dehors de Tulum, on connaît très peu de pyramides de cette époque sur cette côte. Le Château se dresse au bord de la falaise, à environ douze mètres au-dessus de la mer. De là, il domine la ville et l’entrée du port.\n\nLes archéologues ont reconstitué son histoire par étapes. Au début, il n’y avait pas de pyramide. Il y avait un palais à double galerie, c’est-à-dire deux longues galeries l’une derrière l’autre, sur une grande plateforme. C’était un édifice pour vivre, recevoir ou gouverner, et non un temple en hauteur.\n\nPuis vint un grand changement. Les constructeurs ont élevé une plateforme plus haute par-dessus le palais et ont couronné l’ensemble d’un temple. Le palais est resté à l’intérieur, comme un squelette caché. En Mésoamérique, c’était courant : on ne démolissait pas l’ancien, on le recouvrait. Chaque nouvelle couche respectait la précédente et l’enterrait.\n\nÀ la fin, on a ajouté deux petits sanctuaires, un de chaque côté de l’escalier. C’est ainsi qu’est apparue la forme que vous voyez aujourd’hui.\n\nRéfléchissez à ce que ce changement signifie. Un édifice destiné à la vie des gouvernants est devenu la base d’un temple. C’est comme si la maison du pouvoir était devenue le piédestal des dieux. C’est une façon possible de lire l’histoire de cet édifice : le pouvoir des gouvernants au service du culte.\n\nMaintenant, regardez le temple du sommet. Il a deux pièces, l’une derrière l’autre. La façade a trois entrées. Celle du centre est divisée par deux colonnes en forme de serpent. La tête de chaque serpent se trouvait en bas et le corps montait pour soutenir le linteau. C’est le même procédé que l’on voit à Chichén Itzá, à l’entrée de son propre Château et dans le temple des Guerriers.\n\nAu-dessus des entrées s’ouvrent trois niches. Dans celle du centre apparaît de nouveau le Dieu descendant, la figure qui descend du ciel et que vous avez vue dans le temple précédent.\n\nImaginez l’édifice peint. Les murs étaient couverts de stuc et de couleurs, avec des rouges, des bleus et des jaunes. Depuis la mer, un navigateur apercevait une tache brillante sur la roche grise. C’était un signal infaillible : là se trouvait Zamá, et là se trouvait l’entrée du port.\n\nAujourd’hui, on ne peut pas monter. Toute l’enceinte est bouclée depuis des années pour protéger les édifices et les peintures qu’ils conservent encore. Vous ne manquez presque rien : le meilleur angle pour comprendre le Château est justement celui-ci, de face, en voyant comment l’escalier conduit le regard vers le temple.\n\nEt il y a quelque chose que l’on ne voit pas d’ici. Dans les couches de cet édifice, dans un couloir du palais caché, les restaurateurs ont trouvé des peintures que personne n’avait vues depuis des siècles. C’est la prochaine étape."
+    },
+    "retos_observacion": {
+      "hash": "0c1cccc90d37586c",
+      "texto": [
+        "Cherchez les deux colonnes en forme de serpent du temple supérieur",
+        "Trouvez les deux sanctuaires de part et d’autre de l’escalier",
+        "Repérez la niche centrale avec le Dieu descendant"
+      ]
+    },
+    "especificaciones": {
+      "hash": "da0dabad138e1f8a",
+      "texto": {
+        "Édifice": "Structure un",
+        "Hauteur de la falaise": "environ douze mètres",
+        "Étapes": "palais à double galerie, plateforme avec temple et deux sanctuaires latéraux",
+        "Temple supérieur": "deux pièces, trois entrées, colonnes serpentines et trois niches"
+      }
+    },
+    "faq_mito": {
+      "hash": "9f176a9ce75867d3",
+      "texto": {
+        "pregunta": "Pourquoi l’appelle-t-on le Château ?",
+        "respuesta": "Ce nom lui a été donné par les visiteurs européens en raison de son aspect ; ce n’est pas le nom maya de l’édifice, qui n’est pas connu."
+      }
+    }
+  }
+}

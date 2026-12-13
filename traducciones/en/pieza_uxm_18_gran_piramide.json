@@ -1,0 +1,54 @@
+{
+  "id": "uxm_18_gran_piramide",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c63e02dc512f1eb6",
+      "texto": "The Great Pyramid and the Temple of the Macaws"
+    },
+    "frase_gancho": {
+      "hash": "dc23c832e8e8a8dd",
+      "texto": "Uxmal’s largest pyramid by volume holds a temple of macaws at its summit."
+    },
+    "puente_narrativo": {
+      "hash": "1740a14ece69d204",
+      "texto": "From the base of the pyramid, look for the path heading west, toward the walls with triangles at El Palomar."
+    },
+    "guion_corto": {
+      "hash": "e489e21726e6f469",
+      "texto": "You are standing at the foot of the Great Pyramid, southwest of the palace platform. It has nine stepped levels and a staircase on the north side. It is older than it looks: the INAH dates it to the seventh century, and it probably holds even older structures inside. Its form recalls the tradition of Petén, in Guatemala, where Uxmal’s first monumental ideas came from. At the top stands a temple called the Temple of the Macaws, named for the birds carved on its facade. Macaws were associated with the sun. If climbing is allowed today, the view of the city from the top is the best of the tour. If not, the guide works just as well from here. Look at the staircase and count the levels of the pyramid."
+    },
+    "guion_largo": {
+      "hash": "5ca04a14e853c504",
+      "texto": "You are standing at the foot of the Great Pyramid, southwest of the palace platform. Position yourself in front of its staircase, on the north side.\n\nIt is a pyramid with a square base and nine stepped levels, one on top of another. It is not as tall as the Adivino, but it is much larger in volume. That is why it is called the Great Pyramid.\n\nFirst, a surprise about its age. Although it stands next to the palace, it does not belong to the same era. The INAH dates it to the seventh century, about two hundred years before Lord Chaak. And it probably holds even older structures inside.\n\nLook at its form. Massive levels, a wide staircase, no fine mosaics on the walls. The INAH explains that the Great Pyramid and the North Group show the imprint of Petén. It is the jungle region of Guatemala where the great Maya cities of the Classic period flourished. Uxmal’s first ideas of monumental architecture came from there. Later, the city developed its own style, the Puuc.\n\nNow lift your gaze to the summit. There is a temple up there. It is called the Temple of the Macaws, for the birds that were carved on its facade. Look, if you can make them out, for some reliefs with curved beaks.\n\nRed macaws, with their feathers of fire, were associated with the sun. They are birds that fly high and call out loudly. For a people who watched the sky all the time, they were a natural image of light.\n\nThere is one more detail. On the west side of the pyramid there was a decoration from around the year eight hundred fifty. Later it was covered by a new stage of construction. It is another example of something you already know: in Uxmal, buildings grew on top of themselves.\n\nAbout the climb. In recent years, climbing this pyramid has been allowed, unlike the Adivino. But the rules can change. If it is open today and you feel energetic, climb slowly, sideways, taking care on the steps. From the top you can see the whole city: the Adivino to the north, the Nunnery, the palace, and the jungle all the way to the horizon. It is the best view of the tour.\n\nIf it is closed, or if it is very hot, do not worry. You can understand it just as well from here.\n\nFrom the base, an exercise. Look toward the palace and then toward this pyramid. One is delicate, horizontal, covered in mosaics. The other is massive and vertical. They are two moments in the same city, separated by two centuries. If you remember the walk at the beginning, you can already recognize the difference.\n\nNow think of those who climbed here before you. Priests with offerings, on days marked in the calendar. Up above, in the temple of the macaws, they burned copal and watched the sun rise.\n\nFrom the base of the pyramid, look for the path heading west, toward the walls with triangles at El Palomar."
+    },
+    "retos_observacion": {
+      "hash": "5cf8a7bc17250158",
+      "texto": [
+        "Count the nine levels of the pyramid",
+        "Look for reliefs of birds on the temple at the top",
+        "Compare its form with that of the Governor’s Palace"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6d364ac3c0c4439d",
+      "texto": {
+        "Shape": "pyramid with a square base and nine stepped levels",
+        "Staircase": "north side",
+        "Date": "seventh century AD, with probable earlier stages",
+        "Upper temple": "of the Macaws"
+      }
+    },
+    "faq_mito": {
+      "hash": "9c624101e82ec598",
+      "texto": {
+        "pregunta": "Can you climb the Great Pyramid?",
+        "respuesta": "Myth: Climbing the Great Pyramid is always allowed. Reality: In recent years it has been permitted, but the rules change without notice. Ask at the entrance that same day."
+      }
+    }
+  }
+}

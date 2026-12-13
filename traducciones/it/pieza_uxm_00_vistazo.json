@@ -1,0 +1,60 @@
+{
+  "id": "uxm_00_vistazo",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "c79028d1c0d79b9c",
+      "texto": "Uxmal in un colpo d’occhio"
+    },
+    "frase_gancho": {
+      "hash": "15756e9cf982f872",
+      "texto": "Una città innalzata per chiedere la pioggia al cielo: ecco che cosa vedrai e in quale ordine."
+    },
+    "puente_narrativo": {
+      "hash": "c4f5e206bb5180be",
+      "texto": "Prima di entrare negli edifici, vale la pena capire il problema che questa città doveva risolvere ogni giorno."
+    },
+    "guion_corto": {
+      "hash": "27d726b39fa76b1e",
+      "texto": "Benvenuto a Uxmal. Prima di cominciare, ti lascio una mappa in testa. Davanti a te, la prima mole che vedrai è la Piramide dell’Indovino. Dietro si trova il Quadrilatero delle Monache, quattro palazzi intorno a un cortile. A sud sale una grande piattaforma con il Palazzo del Governatore e, più in là, la Grande Piramide e la Colombaia. Nelle piazze non c’è quasi ombra. Bevi acqua prima di proseguire. Sull’Indovino non si sale. Se hai un’ora, segui il percorso Uxmal in un’ora. Se ne hai due, L’essenziale di Uxmal. Se sei arrivato presto e con voglia di fare, segui il percorso completo. Quando sei pronto, passa alla tappa successiva."
+    },
+    "guion_largo": {
+      "hash": "62b0a4be787a3ab3",
+      "texto": "Benvenuto a Uxmal. Prima di fare il primo passo, ti lascio una mappa in testa, perché questa città si capisce meglio se sai dove stai andando.\n\nQuello che stai per percorrere è il centro di una capitale maya. Nel suo momento migliore, qui e nei dintorni vivevano tra venticinque e trentamila persone. Era la città più potente di una regione di basse colline che i Maya chiamano Puuc.\n\nLa prima cosa che vedrai entrando è una piramide dagli angoli arrotondati, più alta di un edificio di dieci piani. È la Piramide dell’Indovino. Le dedicheremo due tappe, una per ogni lato, perché le sue due facce sembrano appartenere a edifici diversi.\n\nDietro l’Indovino si trova il Quadrilatero delle Monache. Sono quattro palazzi intorno a un cortile, ciascuno a un’altezza diversa. Lo percorrerai edificio per edificio e uscirai da un arco verso il Gioco della palla.\n\nPoi salirai su un’enorme piattaforma, costruita a mano. In cima si trova il Palazzo del Governatore, che per molti archeologi è l’edificio più elegante di tutta l’America antica. È orientato di proposito in modo obliquo, e ti racconterò verso dove guarda.\n\nA sud si trovano la Grande Piramide e, accanto a essa, la Colombaia, con la sua decorazione sommitale di triangoli. Dietro, nel duemilaventitré, è stata aperta una nuova area, dove è apparsa una pietra scolpita su entrambi i lati. Sulla strada di ritorno verso l’uscita passerai davanti al Gruppo del Cimitero e alla muraglia. Lì comincia anche un’antica strada verso la città di Kabah.\n\nOra, una chiave per tutto il percorso. Osserva le facciate. Vedrai un volto che si ripete centinaia di volte, con un naso lungo e curvo. È Chaac, il dio della pioggia. Presto ti racconto perché questa città ne avesse tanto bisogno.\n\nUn altro indizio. Uxmal non è un nome inventato dagli archeologi. È antico, anche se nessuno sa con certezza che cosa significhi. La gente della regione lo traduce come tre volte costruita. Le iscrizioni dell’epoca offrono un altro indizio: un luogo chiamato K'ahk'nal, che potrebbe voler dire luogo del fuoco. Molti pensano che fosse questo il nome della città nel suo tempo di gloria.\n\nAlcune semplici regole. Sulla Piramide dell’Indovino non si sale. Rispetta i cordoni e non sederti sui rilievi. Le piazze non hanno quasi ombra e, dopo le undici, il caldo si fa sentire. Bevi acqua adesso e cerca gli alberi quando puoi.\n\nVedrai delle iguane che prendono il sole sulle pietre. Fanno parte del paesaggio. Lasciale in pace.\n\nSul tempo. Se hai un’ora, segui il percorso Uxmal in un’ora. Se ne hai due, L’essenziale di Uxmal. Se sei arrivato presto e vuoi vedere tutto, segui il percorso completo, che dura più di tre ore.\n\nUn ultimo consiglio. Questa città non è stata costruita in un solo momento. Ci sono edifici anteriori all’anno seicento e altri posteriori al novecento. Imparerai a distinguerli dalla forma delle loro facciate. Quando avrai finito, potrai guardare qualsiasi rovina di questa regione e dire più o meno di quale epoca sia.\n\nQuando sei pronto, passa alla tappa successiva. Cominciamo dal problema che questa città doveva risolvere ogni giorno: l’acqua."
+    },
+    "retos_observacion": {
+      "hash": "2e2c3d6a5273fb97",
+      "texto": [
+        "Conta quanti volti dal naso curvo vedi nella prima facciata che hai vicino",
+        "Cerca da qui la decorazione sommitale di triangoli della Colombaia, a sud"
+      ]
+    },
+    "especificaciones": {
+      "hash": "36cf605cde4b7cfe",
+      "texto": {
+        "Città": "Uxmal, capitale della regione Puuc",
+        "Popolazione al culmine": "tra venticinque e trentamila persone",
+        "Epoca di maggiore costruzione": "dall’ottocentottanta al novecentodieci dopo Cristo",
+        "Patrimonio Mondiale": "dal millenovecentonovantasei"
+      }
+    },
+    "faq_mito": {
+      "hash": "30ad11c28cc028f7",
+      "texto": {
+        "pregunta": "Uxmal significa tre volte costruita?",
+        "respuesta": "È la traduzione popolare. Il significato del nome non è provato, e le antiche iscrizioni parlano di un luogo chiamato K'ahk'nal."
+      }
+    }
+  }
+}

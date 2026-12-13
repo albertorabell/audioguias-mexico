@@ -1,0 +1,51 @@
+{
+  "id": "chc_02_caminata_selva",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3f216e1cd5d0ff6c",
+      "texto": "Balade : la jungle sur la ville"
+    },
+    "frase_gancho": {
+      "hash": "0f9b49ac9b0ace4f",
+      "texto": "Cette jungle a poussé sur une ville, et elle la garde encore presque entière."
+    },
+    "puente_narrativo": {
+      "hash": "def2f355f78d0207",
+      "texto": "Vous êtes arrivé à la première grande pyramide. Sélectionnez l’arrêt suivant."
+    },
+    "guion_corto": {
+      "hash": "c03f33b8bd4d8909",
+      "texto": "Ceci est une balade. Inutile de vous arrêter. Suivez le sentier sous les arbres et écoutez. Cette jungle n’a pas toujours été ainsi : elle a poussé sur la ville quand les gens sont partis. Aujourd’hui, elle recouvre presque tout ce qui furent des quartiers, des vergers et des chemins. De part et d’autre, vous verrez des buttes arrondies. Beaucoup cachent des édifices mayas que personne n’a fouillés. Si vous avez de la chance, vous entendrez peut-être des singes hurleurs. Écoutez l’air, les insectes et vos propres pas. Imaginez ce même son il y a de nombreux siècles, sous les mêmes arbres. Marchez à votre rythme. Quand une grande pyramide à gradins apparaîtra devant vous, près d’une place ouverte, sélectionnez l’arrêt suivant."
+    },
+    "guion_largo": {
+      "hash": "b8445d97da3a8511",
+      "texto": "Ceci est une balade. Inutile de vous arrêter. Suivez le sentier sous les arbres et laissez l’audio vous accompagner.\n\nÉcoutez un instant. La cime des arbres filtre la lumière. Il y a de l’ombre, de l’humidité et, presque toujours, un bourdonnement d’insectes. Si vous avez de la chance, on entend au loin des singes hurleurs, qui vivent dans cette région.\n\nRegardez la pierre calcaire qui affleure entre la terre. Elle est blanche et poreuse, et c’est le même matériau avec lequel la ville a été bâtie. Cette péninsule est une grande dalle de calcaire. C’est pourquoi il n’y a presque pas de rivières, et c’est pourquoi l’eau compte tant.\n\nPensez maintenant à ce que vous foulez. Il y a mille cinq cents ans, des chemins passaient ici entre des places, des patios et des vergers. La jungle que vous voyez a poussé plus tard, quand la ville a cessé de croître. Certains arbres de cette région, comme le sapotillier et le noyer maya, étaient déjà connus des Mayas. Du sapotillier vient le chicle. Du noyer maya, on tirait parti des fruits et des graines.\n\nDe part et d’autre du sentier, vous remarquerez des buttes arrondies. Elles ressemblent à des collines, mais beaucoup cachent des édifices. Les archéologues les reconnaissent à leur forme, aux pierres qui affleurent et à la manière dont elles s’alignent. Quand on fouille un édifice, on ne peut plus recommencer. C’est pourquoi beaucoup sont laissés tels quels, sous la forêt, qui les protège aussi.\n\nCela signifie quelque chose d’important. Ce que vous allez parcourir n’est qu’une partie de Chacchoben. Le reste demeure sous les arbres, en attente.\n\nContinuez à votre rythme. Quand une grande pyramide à gradins apparaîtra devant vous, près d’une place ouverte, sélectionnez l’arrêt suivant."
+    },
+    "retos_observacion": {
+      "hash": "b8bf2670f2eb137e",
+      "texto": [
+        "Cherchez des buttes arrondies entre les arbres",
+        "Remarquez la pierre calcaire claire qui affleure du sol"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f19f91ae49f6c76e",
+      "texto": {
+        "Type": "balade, sans arrêt fixe",
+        "Végétation": "forêt tropicale moyenne de la région"
+      }
+    },
+    "faq_mito": {
+      "hash": "775e8290d30daccb",
+      "texto": {
+        "pregunta": "Ces buttes sont-elles des collines naturelles ?",
+        "respuesta": "Beaucoup cachent des édifices mayas non fouillés ; pas toutes, et seule la fouille permet de le confirmer."
+      }
+    }
+  }
+}

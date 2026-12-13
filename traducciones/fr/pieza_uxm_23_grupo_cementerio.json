@@ -1,0 +1,54 @@
+{
+  "id": "uxm_23_grupo_cementerio",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d834e18f48c81917",
+      "texto": "Le Groupe du Cimetière"
+    },
+    "frase_gancho": {
+      "hash": "9286fe62d2d650a0",
+      "texto": "Des crânes et des os croisés sculptés dans la pierre, sur une place où personne n’était enterré."
+    },
+    "puente_narrativo": {
+      "hash": "8852110f44cabfcf",
+      "texto": "Poursuivez vers le nord. Vous aurez les Nonnes sur votre droite ; devant vous, le Groupe Nord et ce qui reste de la muraille."
+    },
+    "guion_corto": {
+      "hash": "f076abe51d9d7bbe",
+      "texto": "Vous êtes dans le Groupe du Cimetière, à l’ouest de la cité. C’est une cour entourée d’édifices sur ses quatre côtés. Le plus frappant se trouve au centre : quatre plateformes basses ornées de reliefs de crânes coiffés de parures, d’os croisés et de glyphes. C’est pour cela que les visiteurs l’ont baptisé Le Cimetière, bien qu’on ne sache pas qu’il ait été un lieu de sépulture. Dans l’art maya, les crânes et les os sont associés à la mort. Mais aussi aux ancêtres et au monde souterrain, d’où renaît la vie. L’INAH date cet ensemble des années six cent soixante-dix à sept cent soixante-dix, au début de la période Puuc. Observez le style : il est plus ancien que celui des Nonnes. Regardez les crânes de près, sans les toucher."
+    },
+    "guion_largo": {
+      "hash": "2defc05a94a0e949",
+      "texto": "Vous êtes dans le Groupe du Cimetière, à l’ouest de la cité, un peu à l’écart du centre. Entrez dans la cour et cherchez au centre quelques plateformes basses.\n\nCet ensemble est un quadrilatère, une cour entourée d’édifices sur ses quatre côtés. Certains sont très délabrés. Mais ce qui vaut la peine d’être vu se trouve au sol de la cour.\n\nIl y a là quatre petites plateformes, basses, comme des bancs de pierre. Regardez-les de près, sans monter dessus ni les toucher. Elles sont sculptées de reliefs. Vous allez voir des crânes de profil, certains avec des coiffes sur la tête. Des os croisés, en forme de X. Et des glyphes, les signes de l’écriture maya.\n\nÀ cause de ces images, les visiteurs lui ont donné le nom de Le Cimetière. Mais on ne sait pas qu’il ait été un lieu de sépulture. Le nom est moderne, comme presque tous ceux d’Uxmal.\n\nQue signifient alors ces crânes et ces os ?\n\nDans l’art maya, la mort n’était pas seulement une fin. Les crânes et les os sont associés au monde souterrain, le monde d’en bas, où vivent les ancêtres. Et du monde souterrain, selon la mythologie maya, renaît la vie. Le Dieu du Maïs meurt et renaît de la terre. Les graines sont enterrées et germent.\n\nAussi, une plateforme ornée de crânes pouvait servir à honorer la mémoire des aïeux. Mais aussi à célébrer des cérémonies ou à montrer le pouvoir d’un lignage. Certains spécialistes la relient aussi à la guerre et aux captifs. Les inscriptions de ces plateformes pourraient l’éclaircir, mais elles n’ont pas encore été entièrement lues.\n\nMaintenant, intéressez-vous à l’époque. L’INAH date cet ensemble des années six cent soixante-dix à sept cent soixante-dix. C’est le début de la période Puuc, la même époque que le Pigeonnier. Regardez les pierres des édifices : elles sont plus grossières que celles du palais. Vous savez désormais le reconnaître.\n\nSi vous venez de Mexico, cela vous rappellera peut-être quelque chose. Au Templo Mayor de Mexico, il y a un mur de centaines de crânes sculptés, le Tzompantli. Il appartient à une autre culture et à une autre époque, plusieurs siècles plus tard. Mais il montre qu’en Mésoamérique, l’image du crâne avait un poids religieux énorme. Ce n’était pas quelque chose de macabre, comme nous le voyons aujourd’hui. C’était sacré.\n\nEt un lien plus proche encore. Au Mexique, chaque mois de novembre, on célèbre les Jours des Morts, avec des têtes de mort en sucre et en papier. C’est une tradition mêlée à des siècles d’histoire, et non une copie directe de ce que vous voyez ici. Mais il est difficile de ne pas y penser en ce lieu.\n\nMaintenant, regardez les édifices de la cour. Ils sont plus ruinés que ceux du centre, en partie parce qu’ils ont été moins restaurés. Mais si vous observez bien, vous verrez des restes de murs en pierre plus épaisse et moins polie. Ce sont des indices d’une époque antérieure au grand apogée, comme au Pigeonnier.\n\nAvant de partir, cherchez sur l’une des plateformes un crâne coiffé d’une parure. Imaginez qui il était. Peut-être un ancêtre célèbre, peut-être un ennemi vaincu. Mille trois cents ans plus tard, il vous regarde encore.\n\nPoursuivez vers le nord. Vous aurez les Nonnes sur votre droite ; devant vous, le Groupe Nord et ce qui reste de la muraille."
+    },
+    "retos_observacion": {
+      "hash": "49cdf246be92ddf5",
+      "texto": [
+        "Trouvez un crâne coiffé d’une parure sur les plateformes",
+        "Cherchez les os croisés",
+        "Regardez si vous parvenez à distinguer un glyphe"
+      ]
+    },
+    "especificaciones": {
+      "hash": "3086673ff52f0759",
+      "texto": {
+        "Ensemble": "quadrilatère avec des édifices sur les quatre côtés",
+        "Cour": "quatre plateformes ornées de reliefs de crânes coiffés de parures, d’os croisés et de glyphes",
+        "Date": "six cent soixante-dix à sept cent soixante-dix après J.-C.",
+        "Style": "Puuc ancien"
+      }
+    },
+    "faq_mito": {
+      "hash": "eeae6eb09673bfce",
+      "texto": {
+        "pregunta": "Enterrait-on les morts ici ?",
+        "respuesta": "Mythe : on enterrait les morts ici. Réalité : on ne sait pas qu’il ait été un cimetière. Le nom est moderne et vient des crânes et des os sculptés sur les plateformes."
+      }
+    }
+  }
+}

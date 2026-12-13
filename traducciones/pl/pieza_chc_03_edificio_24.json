@@ -1,0 +1,53 @@
+{
+  "id": "chc_03_edificio_24",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "72ebda0aa3773e5e",
+      "texto": "Budynek dwadzieścia cztery: ślad Petén"
+    },
+    "frase_gancho": {
+      "hash": "d2261dd1f1024ff6",
+      "texto": "Ta piramida mówi językiem kamienia, który narodził się daleko stąd."
+    },
+    "puente_narrativo": {
+      "hash": "8bd853ced9203aa7",
+      "texto": "Idź dalej ścieżką. Kawałek dalej skala miasta się zmienia."
+    },
+    "guion_corto": {
+      "hash": "d7f19ae1b56968e3",
+      "texto": "Zwróć uwagę na formę tego budynku. To piramida o schodkowych kondygnacjach, ze skośnymi murami i bardzo starannie wykonanymi narożnikami. Ten sposób budowania pochodzi z Petén, regionu na północy Gwatemali. Tutaj połączył się z cechami dwóch innych tradycji, Río Bec i Chenes. Dlatego Chacchoben jest miastem na rozdrożu. Nazwa budynku to tylko numer, który nadali mu archeolodzy podczas rejestracji. Nie wiemy też, kto rządził tym miastem. Przypuszcza się, że zależało od większej stolicy, być może w orbicie Dzibanché i Kohunlich, ale to tylko hipoteza. To, co naprawdę widzimy, to ręka budowniczych, którzy doskonale opanowali swoje rzemiosło."
+    },
+    "guion_largo": {
+      "hash": "7fd9a9d95ab21aeb",
+      "texto": "Zwróć uwagę na narożniki tego budynku. To, co wygląda na drobny szczegół, jest ogromną wskazówką. W stylu Petén najstarsze budynki mają narożniki wcięte, jakby ktoś odjął im kawałek. Te najpóźniejsze mają je zaokrąglone. Wystarczy spojrzeć na jeden narożnik, by archeolog mógł zbliżyć się do epoki, z której pochodzi budynek.\n\nPetén to region na północy Gwatemali. Leżą tam miasta takie jak Tikal, które przez stulecia wyznaczały, jak buduje się piramidę. Ten sposób budowania dotarł aż tutaj. Chacchoben podąża za tradycją Petén w swoich najstarszych budynkach. Użyte w nich materiały bardziej przypominają te z Gwatemali i z północnego Belize niż te z północy Yucatán.\n\nSpójrz teraz na mur. Jest podzielony na trzy części: podstawę, pas ściany i pochyły fragment, który nazywa się skarpą. To połączenie powtarza się w stylu Petén. To sposób, by nadać porządek i skalę wielkiej masie kamienia. Nie ma tu fasad pełnych postaci. Linie są proste, a siła płynie z proporcji.\n\nWażne przypomnienie: to, co widzisz, jest nagie. W swojej epoce taki budynek pokrywano stiukiem i malowano. Na stanowisku odnotowano resztki czerwonej farby. Wyobraź sobie te gładkie ściany, białe albo czerwone, lśniące pośród zieleni.\n\nTeraz o mieszaniu stylów. Przez około pięćset lat miasto stale się rozrastało. W tym czasie Petén nie był jego jedynym źródłem wpływów. Dotarły także cechy dwóch tradycji, które rozkwitały bardziej na zachodzie, Río Bec i Chenes. Architektura Río Bec słynie z wież. Ta z Chenes słynie z portali w kształcie paszczy potwora. Archeolodzy rozpoznają te mieszanki w szczegółach budynków Chacchoben.\n\nDlaczego miasto tak się miesza? Bo leżało na skrzyżowaniu dróg. Laguny tego regionu otwierają się na zatokę Chetumal i na Karaiby. Prawdopodobnie idee podróżowały razem z ludźmi i z towarami.\n\nZostaje jedno pytanie: kto tu rządził? Hieroglify nie mogą tego powiedzieć, bo stele są zatarte. Specjaliści przypuszczają, że Chacchoben zależało od większej stolicy regionalnej. Wymienia się Dzibanché i Kohunlich, dwa wielkie miasta na południu Quintana Roo. To tylko hipoteza, a ta więź mogła się z czasem zmieniać.\n\nJeszcze jedna uwaga o nazwie. Ten budynek nazywa się dwadzieścia cztery, bo archeolodzy numerują to, co rejestrują. To etykieta rejestrowa, a nie dawna nazwa.\n\nJeśli masz czas, obejdź piramidę powoli dookoła. Porównaj jedną stronę z drugą. Zobacz, jak światło podkreśla każdy stopień i jak kondygnacje zmniejszają się ku górze. Ta proporcja jest owocem rzemiosła przekazywanego z pokolenia na pokolenie.\n\nZanim ruszysz dalej, zapamiętaj trzy rzeczy: narożnik, skarpę i proporcje. Dzięki nim potrafisz już odczytać dużą część tego miasta."
+    },
+    "retos_observacion": {
+      "hash": "8696b206de891fc8",
+      "texto": [
+        "Spójrz na narożniki: czy są proste, wcięte, czy zaokrąglone?",
+        "Znajdź mur podzielony na trzy pasy: podstawę, ścianę i pochyłą skarpę",
+        "Wyobraź sobie budynek pokryty białym albo czerwonym stiukiem"
+      ]
+    },
+    "especificaciones": {
+      "hash": "da2c9ea4981c90df",
+      "texto": {
+        "Budynek": "Struktura 24, obok Placu B",
+        "Styl": "Petén, z cechami Río Bec i Chenes",
+        "Narożniki": "wcięte w wczesnych budynkach tego stylu i zaokrąglone w późnych"
+      }
+    },
+    "faq_mito": {
+      "hash": "aab146076e350620",
+      "texto": {
+        "pregunta": "Dlaczego nazywa się Budynek dwadzieścia cztery i nie ma mayańskiej nazwy?",
+        "respuesta": "To numer z rejestru archeologicznego; dawna nazwa budynku nie jest znana."
+      }
+    }
+  }
+}

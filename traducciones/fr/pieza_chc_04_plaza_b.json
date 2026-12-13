@@ -1,0 +1,53 @@
+{
+  "id": "chc_04_plaza_b",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c1ff3f066cc97a4c",
+      "texto": "La place B : les monticules qui attendent"
+    },
+    "frase_gancho": {
+      "hash": "ba42085e22f449b9",
+      "texto": "Vous vous trouvez sur une place entourée d’édifices qui dorment toujours sous la terre."
+    },
+    "puente_narrativo": {
+      "hash": "dc207617383bc9fe",
+      "texto": "Suivez le sentier. Les quartiers de la cité se trouvent plus loin."
+    },
+    "guion_corto": {
+      "hash": "0a3372b23dbb9dff",
+      "texto": "Pourquoi une place aussi dégagée est-elle cernée de buttes couvertes d’arbres ? Ces buttes sont des édifices qui encadraient cet espace et qui n’ont toujours pas été fouillés. Une place maya était la scène de la ville : c’est là que les gens se réunissaient, que l’on célébrait des cérémonies et que l’on accueillait ceux qui arrivaient. Celle-ci a en son centre un autel bas. Imaginez cette place balayée, au sol blanc et pleine de voix. Comptez les buttes que vous parvenez à apercevoir. Aujourd’hui, la forêt recouvre presque tout ce qui l’entoure. Ce n’est pas une négligence. Fouiller est irréversible, et laisser certains édifices sous terre est une manière de les préserver pour ceux qui viendront après, avec de meilleures méthodes et de meilleures questions."
+    },
+    "guion_largo": {
+      "hash": "be663940ad0afcde",
+      "texto": "Pourquoi une place aussi dégagée est-elle cernée de buttes couvertes d’arbres ? Regardez autour de vous. Ces buttes ne sont pas des collines naturelles. Ce sont les édifices qui encadraient cet espace, et ils sont toujours sous la terre et la végétation.\n\nCe lieu s’appelle la place B. C’est une cour ouverte, entourée de constructions. D’un côté, vous avez la grande pyramide que vous venez de voir. Sur les autres côtés, il y a des monticules. Et au centre, il y a un autel bas, simple, presque au ras du sol.\n\nUne place était la scène d’une cité maya. C’est là que les gens se réunissaient pour les cérémonies. C’est là que l’on accueillait ceux qui arrivaient. C’est là que l’on annonçait les nouvelles et que l’on célébrait les fêtes. Le sol était en stuc blanc et lisse, et il brillait au soleil.\n\nPensez au son. Un espace ouvert, entouré de murs de pierre, fait résonner les voix et les tambours. Un coquillage sonné depuis le sommet d’une pyramide s’entendrait dans toute la place.\n\nVoyons maintenant les buttes. Pour un archéologue, une butte de forme régulière, avec des pierres alignées qui affleurent dans la terre, est presque toujours un édifice enseveli. Ici, les monticules entourent la place comme un anneau. C’est pourquoi nous savons que cet espace était construit de tous les côtés, même si aujourd’hui vous ne voyez que du vert.\n\nPourquoi ne les fouille-t-on pas ? Parce que fouiller est irréversible. Lorsque l’on enlève la terre, on change à jamais le contexte de ce qui se trouve dessous. Les archéologues d’aujourd’hui pensent que ce que l’on ne fouille pas se conserve intact pour ceux qui viendront après, avec de meilleures techniques et de meilleures questions. De plus, un édifice mis au jour demande un entretien constant, contre la pluie, le soleil et les racines.\n\nDans d’autres régions mayas, on peut aujourd’hui voir des édifices cachés sous la forêt sans déplacer une seule pierre, grâce à des mesures au laser réalisées depuis les airs. Cela permet d’étudier toute une cité sans la fouiller. C’est une autre façon de préserver.\n\nPlacez-vous au milieu de la place et tournez lentement. Mesurez du regard l’espace qui reste libre entre les édifices. Une place comme celle-ci n’est pas un vide laissé là par hasard. Elle a été conçue comme un centre de circulation, avec des endroits d’où voir et être vu.\n\nPensez aussi à l’entretien quotidien. À la saison des pluies, une esplanade de cette taille se remplit d’eau et de boue si elle n’est pas bien nivelée. L’entretenir était un travail de toutes les années : balayer, réparer le stuc et repeindre. Une cité s’entretenait chaque jour.\n\nC’est pourquoi Chacchoben se conserve en deux moitiés : celle que l’on voit et celle que l’on garde. Ce que vous parcourez est la partie qui a été montrée. L’autre est toujours là, entre les racines, avec ses escaliers et ses cours intacts.\n\nComptez les buttes que vous parvenez à apercevoir d’ici. Chacune est un édifice que quelqu’un a élevé pierre après pierre. Et aucune n’a bougé de place depuis plus de mille ans."
+    },
+    "retos_observacion": {
+      "hash": "2c832cf3c63f7618",
+      "texto": [
+        "Comptez les buttes que vous parvenez à apercevoir autour de la place",
+        "Cherchez l’autel bas au centre",
+        "Regardez si une pierre affleure sur les buttes"
+      ]
+    },
+    "especificaciones": {
+      "hash": "fbfcd47e7123c2b9",
+      "texto": {
+        "Espace": "Place B",
+        "Édifices environnants": "monticules non fouillés",
+        "Élément central": "autel bas"
+      }
+    },
+    "faq_mito": {
+      "hash": "9a93a37e8a9e9218",
+      "texto": {
+        "pregunta": "Pourquoi ne fouille-t-on pas tous les édifices ?",
+        "respuesta": "Parce que fouiller est irréversible et qu’un édifice mis au jour demande un entretien constant ; beaucoup sont laissés pour l’avenir."
+      }
+    }
+  }
+}

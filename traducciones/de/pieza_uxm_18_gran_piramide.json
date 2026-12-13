@@ -1,0 +1,58 @@
+{
+  "id": "uxm_18_gran_piramide",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "retos_observacion": [
+      "el glosario pide \"Gouverneurspalast\" para \"Palacio del Gobernador\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "c63e02dc512f1eb6",
+      "texto": "Die Große Pyramide und der Tempel der Aras"
+    },
+    "frase_gancho": {
+      "hash": "dc23c832e8e8a8dd",
+      "texto": "Die volumenmäßig größte Pyramide von Uxmal birgt auf ihrer Spitze einen Tempel der Aras."
+    },
+    "puente_narrativo": {
+      "hash": "1740a14ece69d204",
+      "texto": "Suche von der Basis der Pyramide aus den Pfad nach Westen, in Richtung der Mauern mit den Dreiecken des Taubenschlags."
+    },
+    "guion_corto": {
+      "hash": "e489e21726e6f469",
+      "texto": "Du stehst am Fuß der Großen Pyramide, südwestlich der Palastplattform. Sie hat neun abgestufte Ebenen und eine Freitreppe auf der Nordseite. Sie ist älter, als sie aussieht: Das INAH datiert sie ins siebte Jahrhundert, und wahrscheinlich birgt sie in ihrem Inneren noch ältere Bauten. Ihre Form erinnert an die Tradition des Petén in Guatemala, woher die ersten monumentalen Ideen von Uxmal kamen. Oben steht ein Tempel, der Tempel der Aras genannt wird, nach den Vögeln, die in seine Fassade gemeißelt sind. Die Aras wurden mit der Sonne in Verbindung gebracht. Wenn das Besteigen heute erlaubt ist, ist der Blick von oben auf die Stadt der beste des ganzen Rundgangs. Wenn nicht, funktioniert die Führung von hier aus genauso. Betrachte die Freitreppe und zähle die Ebenen der Pyramide."
+    },
+    "guion_largo": {
+      "hash": "5ca04a14e853c504",
+      "texto": "Du stehst am Fuß der Großen Pyramide, südwestlich der Palastplattform. Stelle dich vor ihre Freitreppe auf der Nordseite.\n\nEs ist eine Pyramide mit quadratischer Grundfläche und neun abgestuften Ebenen, eine über der anderen. Sie ist nicht so hoch wie die Wahrsagerpyramide, aber im Volumen viel größer. Deshalb heißt sie die Große Pyramide.\n\nZuerst eine Überraschung, was das Alter betrifft. Auch wenn sie neben dem Palast steht, stammt sie nicht aus dessen Zeit. Das INAH datiert sie ins siebte Jahrhundert, etwa zweihundert Jahre vor dem Herrscher Chaak. Und wahrscheinlich birgt sie in ihrem Inneren noch ältere Bauten.\n\nSieh dir ihre Form an. Wuchtige Ebenen, eine breite Freitreppe, keine feinen Mosaike an den Mauern. Das INAH erklärt, dass die Große Pyramide und die Nordgruppe die Spuren des Petén zeigen. Das ist die Region im Dschungel von Guatemala, in der die großen Maya-Städte der Klassik aufblühten. Die ersten Ideen monumentaler Architektur kamen von dort nach Uxmal. Später entwickelte die Stadt ihren eigenen Stil, den Puuc.\n\nJetzt hebe den Blick bis zur Spitze. Dort steht ein Tempel. Er heißt der Tempel der Aras, nach den Vögeln, die in seine Fassade gemeißelt wurden. Suche, wenn du sie erkennen kannst, Reliefs mit gebogenen Schnäbeln.\n\nDie roten Aras mit ihrem feurigen Gefieder wurden mit der Sonne in Verbindung gebracht. Es sind Vögel, die hoch fliegen und laut schreien. Für ein Volk, das ständig den Himmel beobachtete, waren sie ein natürliches Bild des Lichts.\n\nNoch ein Detail. Auf der Westseite der Pyramide gab es eine Verzierung aus etwa dem Jahr achthundertfünfzig. Später wurde sie von einer neuen Bauphase überdeckt. Das ist ein weiteres Beispiel für etwas, das du schon kennst: In Uxmal wuchsen die Gebäude über sich selbst hinaus.\n\nZum Aufstieg. In den letzten Jahren war es erlaubt, diese Pyramide zu besteigen, anders als bei der Wahrsagerpyramide. Aber die Regeln können sich ändern. Wenn sie heute geöffnet ist und du dich kräftig fühlst, steige langsam und seitlich hinauf, und achte auf die Stufen. Von oben sieht man die ganze Stadt: die Wahrsagerpyramide im Norden, Las Monjas, den Palast und den Dschungel bis zum Horizont. Es ist die beste Aussicht des Rundgangs.\n\nWenn sie geschlossen ist oder es sehr heiß ist, mach dir keine Sorgen. Von hier aus versteht man es genauso gut.\n\nVon der Basis aus eine Übung. Schau zum Palast und dann zu dieser Pyramide. Der eine ist fein, horizontal, mit Mosaiken bedeckt. Die andere ist wuchtig und vertikal. Es sind zwei Momente derselben Stadt, getrennt durch zwei Jahrhunderte. Wenn du dich an den Spaziergang vom Anfang erinnerst, kannst du den Unterschied schon erkennen.\n\nJetzt denke an die, die vor dir hier hinaufgestiegen sind. Priester mit Opfergaben, an besonderen Tagen des Kalenders. Oben im Tempel der Aras zündeten sie Copal an und sahen die Sonne aufgehen.\n\nSuche von der Basis der Pyramide aus den Pfad nach Westen, in Richtung der Mauern mit den Dreiecken des Taubenschlags."
+    },
+    "retos_observacion": {
+      "hash": "5cf8a7bc17250158",
+      "texto": [
+        "Zähle die neun Ebenen der Pyramide",
+        "Suche im Tempel auf der Spitze nach Reliefs von Vögeln",
+        "Vergleiche ihre Form mit der des Gouverneurspalasts"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6d364ac3c0c4439d",
+      "texto": {
+        "Form": "Pyramide mit quadratischer Grundfläche und neun abgestuften Ebenen",
+        "Freitreppe": "Nordseite",
+        "Datierung": "siebtes Jahrhundert nach Christus, mit wahrscheinlich früheren Bauphasen",
+        "Oberer Tempel": "der Aras"
+      }
+    },
+    "faq_mito": {
+      "hash": "9c624101e82ec598",
+      "texto": {
+        "pregunta": "Kann man die Große Pyramide besteigen?",
+        "respuesta": "In den letzten Jahren war es erlaubt, aber die Regeln ändern sich ohne Vorankündigung. Frage am selben Tag am Eingang nach."
+      }
+    }
+  }
+}

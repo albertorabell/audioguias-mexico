@@ -1,0 +1,54 @@
+{
+  "id": "chc_01_maiz_colorado",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1f8e18673d95d24b",
+      "texto": "Le lieu du maïs rouge"
+    },
+    "frase_gancho": {
+      "hash": "ab53551268d80417",
+      "texto": "Personne ne sait comment s’appelait cette ville, et les pierres qui auraient pu le dire se sont effacées."
+    },
+    "puente_narrativo": {
+      "hash": "e33a6f1b9d61f4bc",
+      "texto": "Suivez le sentier. Entre les arbres, la ville commence à apparaître."
+    },
+    "guion_corto": {
+      "hash": "ced9545eadee3af3",
+      "texto": "Personne ne sait comment s’appelait cette ville. Les stèles à glyphes retrouvées ici sont si érodées qu’on ne peut pas les lire. C’est pourquoi le nom actuel est moderne : Chacchoben, qui en maya veut dire lieu du maïs rouge, du nom de l’ejido où se trouve le site. Ce que nous connaissons, en revanche, c’est sa longue histoire. Les premiers villages sont apparus au bord des lagunes il y a plus de deux mille ans. Vers l’an deux cent cinquante de notre ère, la ville s’est agrandie et le noyau que vous parcourez aujourd’hui a été tracé. Vers l’an sept cents, on a cessé de construire. Et cinq siècles plus tard, les gens sont revenus. Une ville sans nom, avec deux vies."
+    },
+    "guion_largo": {
+      "hash": "6654f3c8a1039615",
+      "texto": "Personne ne sait comment s’appelait cette ville. Ceux qui ont vécu ici avaient un nom pour elle, mais il n’est pas parvenu jusqu’à nous.\n\nD’ordinaire, le nom d’une ville maya apparaît par écrit. Les gouvernants faisaient tailler des stèles portant des dates, des noms et des exploits. Ici aussi, il y a eu des stèles à glyphes. Mais celles que l’on a retrouvées sont si usées qu’on ne peut plus lire ce qu’elles disaient. L’humidité, la pluie et les siècles ont effacé la voix de cette ville.\n\nAlors le nom que nous utilisons est moderne. Quand l’archéologue Peter Harrison a enregistré le site, en mille neuf cent soixante-douze, il l’a appelé du nom de l’ejido où il se trouve. Chacchoben veut dire lieu du maïs rouge. Nous ne savons pas si ce nom a quelque chose à voir avec ce que l’on cultivait ici il y a des siècles. C’est simplement le nom qui est resté.\n\nCe que nous savons, en revanche, est considérable. Les recherches systématiques de l’Institut national d’anthropologie et d’histoire (INAH) ont commencé en mille neuf cent quatre-vingt-quatorze. Depuis, la ville sort peu à peu de la forêt. Grâce à elles, les archéologues ont pu ordonner son histoire en cinq moments.\n\nLe premier se situe entre le troisième et le deuxième siècle avant notre ère. C’étaient de petits villages, au bord de lagunes d’eau douce. Il n’y avait pas encore de pyramides. Il y avait des gens qui cultivaient, pêchaient et se réunissaient autour de l’eau.\n\nLe deuxième arrive vers l’an deux cent cinquante de notre ère. C’est le grand bond en avant. Quelqu’un a décidé de tracer une ville avec des places et des édifices publics, et une bonne partie de ce que vous voyez est née à cette époque.\n\nLe troisième est une longue période de croissance, d’environ cinq cents ans. La ville est devenue grande et s’est ouverte aux idées de régions voisines. Plus loin, vous verrez comment cela se remarque dans la pierre.\n\nLe quatrième est le silence. Vers l’an sept cents, la grande activité de construction a diminué. L’Institut signale que le recul n’a peut-être pas été total dans toute la zone, mais la ville a cessé de croître et s’est presque vidée.\n\nLe cinquième est le retour. Entre les années mille deux cents et mille quatre cent cinquante, d’autres communautés sont revenues aux anciens temples et les ont utilisés pour le culte. Les encensoirs qu’elles ont laissés racontent cette seconde vie.\n\nCette liste de cinq moments ne provient pas d’un texte ancien. Elle provient de couches de construction, de restes de céramique et des encensoirs laissés par les derniers visiteurs. C’est une histoire reconstituée avec ce qui est resté dans le sol et dans les murs.\n\nPensez à ce que cela signifie. Cette ville a accumulé près de dix-sept siècles d’histoire, avec de longues pauses. Et de tout ce temps, ce qui se conserve le mieux, ce ne sont pas les textes, mais l’architecture.\n\nUn nom perdu ne veut pas dire une ville oubliée. Cela veut dire qu’il faut la lire autrement : dans la forme des escaliers, dans l’ordre des places, dans ce qui a changé d’une époque à l’autre. C’est ce que nous allons faire."
+    },
+    "retos_observacion": {
+      "hash": "8fb7e3754f41c882",
+      "texto": [
+        "Cherchez au cours de la visite une pierre sculptée très usée",
+        "Regardez si vous voyez des édifices présentant deux époques de construction distinctes"
+      ]
+    },
+    "especificaciones": {
+      "hash": "0db677035110b2d3",
+      "texto": {
+        "Nom actuel": "Chacchoben, « lieu du maïs rouge »",
+        "Nom ancien": "inconnu",
+        "Enregistrement": "Peter Harrison, 1972",
+        "Recherches systématiques de l’INAH": "depuis 1994",
+        "Occupation": "du Préclassique récent au Postclassique récent"
+      }
+    },
+    "faq_mito": {
+      "hash": "34dd8eb70f7024ce",
+      "texto": {
+        "pregunta": "Chacchoben est-il le nom ancien de cette ville ?",
+        "respuesta": "Non. C’est un nom moderne ; comme il n’existe aucune inscription lisible, le nom d’origine reste inconnu."
+      }
+    }
+  }
+}

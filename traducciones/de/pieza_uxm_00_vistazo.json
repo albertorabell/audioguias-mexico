@@ -1,0 +1,62 @@
+{
+  "id": "uxm_00_vistazo",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece",
+      "el glosario pide \"Ballspielplatz\" para \"Juego de Pelota\" y no aparece",
+      "el glosario pide \"Ballspiel\" para \"juego de pelota\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "c79028d1c0d79b9c",
+      "texto": "Uxmal auf einen Blick"
+    },
+    "frase_gancho": {
+      "hash": "15756e9cf982f872",
+      "texto": "Eine Stadt, erbaut, um den Himmel um Regen zu bitten: Das wirst du sehen, und zwar in dieser Reihenfolge."
+    },
+    "puente_narrativo": {
+      "hash": "c4f5e206bb5180be",
+      "texto": "Bevor du die Gebäude betrittst, lohnt es sich, das Problem zu verstehen, das diese Stadt jeden Tag lösen musste."
+    },
+    "guion_corto": {
+      "hash": "27d726b39fa76b1e",
+      "texto": "Willkommen in Uxmal. Bevor wir beginnen, gebe ich dir eine Karte im Kopf mit. Vor dir erhebt sich der erste Koloss, den du sehen wirst: die Pyramide des Wahrsagers. Dahinter liegt das Nonnenviereck, vier Paläste rund um einen Hof. Im Süden steigt eine große Plattform an, auf der der Gouverneurspalast steht, und weiter hinten die Große Pyramide und der Taubenschlag. Auf den Plätzen gibt es kaum Schatten. Trink Wasser, bevor du weitergehst. Auf den Wahrsager steigt man nicht hinauf. Wenn du eine Stunde Zeit hast, folge der Route „Uxmal in einer Stunde“. Wenn du zwei hast, der Route „Das Wesentliche von Uxmal“. Wenn du früh gekommen bist und Lust hast, geh den vollständigen Rundgang. Wenn du bereit bist, starte den nächsten Halt."
+    },
+    "guion_largo": {
+      "hash": "62b0a4be787a3ab3",
+      "texto": "Willkommen in Uxmal. Bevor du den ersten Schritt machst, gebe ich dir eine Karte im Kopf mit, denn diese Stadt versteht man besser, wenn man weiß, wohin man geht.\n\nDu wirst das Zentrum einer Maya-Hauptstadt durchstreifen. In ihrer Blütezeit lebten hier und in der Umgebung zwischen fünfundzwanzig- und dreißigtausend Menschen. Sie war die mächtigste Stadt einer Region niedriger Hügel, die die Maya Puuc nennen.\n\nDas Erste, was du beim Eintreten siehst, ist eine Pyramide mit abgerundeten Ecken, höher als ein zehnstöckiges Gebäude. Es ist die Pyramide des Wahrsagers. Wir widmen ihr zwei Stationen, eine auf jeder Seite, denn ihre beiden Seiten wirken wie die zweier verschiedener Gebäude.\n\nHinter dem Wahrsager liegt das Nonnenviereck. Es sind vier Paläste rund um einen Hof, jeder auf einer anderen Höhe. Du gehst es Gebäude für Gebäude ab und verlässt es durch einen Bogen in Richtung des Ballspielplatzes.\n\nDanach steigst du auf eine riesige Plattform, von Hand errichtet. Darauf steht der Gouverneurspalast, der für viele Archäologen das eleganteste Gebäude des gesamten antiken Amerika ist. Er ist mit Absicht gedreht, und ich verrate dir, wohin er blickt.\n\nIm Süden liegt die Große Pyramide und neben ihr der Taubenschlag mit seinem Dachkamm aus Dreiecken. Dahinter wurde zweitausenddreiundzwanzig ein neuer Bereich geöffnet, in dem ein beidseitig behauener Stein zum Vorschein kam. Auf dem Rückweg zum Ausgang kommst du an der Friedhofsgruppe und der Mauer vorbei. Dort beginnt auch ein alter Weg zur Stadt Kabah.\n\nJetzt ein Schlüssel für den ganzen Rundgang. Achte auf die Fassaden. Du wirst ein Gesicht sehen, das sich hundertfach wiederholt, mit einer langen, gebogenen Nase. Das ist Chaac, der Regengott. Bald erzähle ich dir, warum diese Stadt ihn so dringend brauchte.\n\nNoch ein Hinweis. Uxmal ist kein Name, den sich die Archäologen ausgedacht haben. Er ist alt, auch wenn niemand sicher weiß, was er bedeutet. Die Menschen der Region übersetzen ihn als „dreimal erbaut“. Die Inschriften jener Zeit geben einen weiteren Hinweis: einen Ort namens K'ahk'nal, was vielleicht „Ort des Feuers“ bedeuten könnte. Viele glauben, dass die Stadt in ihrer glanzvollen Zeit so hieß.\n\nEinige einfache Regeln. Die Pyramide des Wahrsagers darf man nicht besteigen. Respektiere die Absperrseile und setz dich nicht auf die Reliefs. Auf den Plätzen gibt es kaum Schatten, und nach elf Uhr brennt die Hitze. Trink jetzt Wasser und such dir Bäume, wann immer du kannst.\n\nDu wirst Leguane sehen, die sich auf den Steinen sonnen. Sie gehören zur Landschaft. Lass sie in Ruhe.\n\nZur Zeit. Wenn du eine Stunde hast, folge der Route „Uxmal in einer Stunde“. Wenn du zwei hast, der Route „Das Wesentliche von Uxmal“. Wenn du früh gekommen bist und alles sehen willst, geh den vollständigen Rundgang, der über drei Stunden dauert.\n\nEin letzter Rat. Diese Stadt entstand nicht auf einmal. Es gibt Gebäude aus der Zeit vor dem Jahr sechshundert und andere aus der Zeit nach neunhundert. Du wirst lernen, sie an der Form ihrer Fassaden zu unterscheiden. Wenn du fertig bist, wirst du jede Ruine dieser Region betrachten und ungefähr sagen können, aus welcher Epoche sie stammt.\n\nWenn du bereit bist, starte den nächsten Halt. Wir beginnen mit dem Problem, das diese Stadt jeden Tag lösen musste: dem Wasser."
+    },
+    "retos_observacion": {
+      "hash": "2e2c3d6a5273fb97",
+      "texto": [
+        "Zähle, wie viele Gesichter mit gebogener Nase du an der ersten Fassade in deiner Nähe siehst",
+        "Suche von hier aus den Dachkamm aus Dreiecken des Taubenschlags im Süden"
+      ]
+    },
+    "especificaciones": {
+      "hash": "36cf605cde4b7cfe",
+      "texto": {
+        "Stadt": "Uxmal, Hauptstadt der Region Puuc",
+        "Bevölkerung auf dem Höhepunkt": "zwischen fünfundzwanzig- und dreißigtausend Menschen",
+        "Zeit der größten Bautätigkeit": "achthundertachtzig bis neunhundertzehn nach Christus",
+        "Welterbe": "seit neunzehnhundertsechsundneunzig"
+      }
+    },
+    "faq_mito": {
+      "hash": "30ad11c28cc028f7",
+      "texto": {
+        "pregunta": "Bedeutet Uxmal „dreimal erbaut“?",
+        "respuesta": "Das ist die volkstümliche Übersetzung. Die bedeutung des Namens ist nicht belegt, und die alten Inschriften sprechen von einem Ort namens K'ahk'nal."
+      }
+    }
+  }
+}

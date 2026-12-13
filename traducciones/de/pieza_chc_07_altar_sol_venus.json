@@ -1,0 +1,57 @@
+{
+  "id": "chc_07_altar_sol_venus",
+  "tipo": "pieza",
+  "idioma": "de",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Nationales Institut für Anthropologie und Geschichte\" para \"Instituto Nacional de Antropología e Historia\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "d5c934688e3b0f23",
+      "texto": "Der Gewölberaum: die Sonne, die Venus und die vier Himmelsrichtungen"
+    },
+    "frase_gancho": {
+      "hash": "8a67119ea1608e60",
+      "texto": "Dieses Gebäude veränderte seine Form, um einen bemalten Altar zu bewahren, auf dem die Zeit, die Sonne und die Venus dargestellt sind."
+    },
+    "puente_narrativo": {
+      "hash": "e3042da80c43f1f3",
+      "texto": "Folge dem Pfad. Die Stadt öffnet sich nun zu ihrem größten Platz."
+    },
+    "guion_corto": {
+      "hash": "40f95b5b0ba8a615",
+      "texto": "Stell dich vor das Hauptgebäude der Gruppe Las Vías. Neben den großen Pyramiden wirkt es unscheinbar, doch die Archäologen entdeckten hier eine bemerkenswerte Umwandlung. Dieses Bauwerk sah nicht immer so aus, wie du es siehst: Mit der Zeit wurde es zu einem gewölbten, geschlossenen Raum. Im Inneren blieb ein zentraler Altar mit einem aufgemalten Motiv. Die Fachleute bringen es mit der Zeitrechnung in Verbindung, mit den Zyklen der Sonne und der Venus und mit den vier Himmelsrichtungen des Universums. Es ist ein kleiner Raum, gedacht für wenige Menschen. Seine Malerei verbindet den Himmel mit der Erde. Für die Herrscher war es eine Form von Macht, den Kalender zu beherrschen. Und hier, in einem kleinen Raum, wurde dieses Wissen gemalt."
+    },
+    "guion_largo": {
+      "hash": "6892fa35270c256d",
+      "texto": "Dieses Gebäude veränderte seine Form, um ein Geheimnis zu bewahren. Stell dich vor das Hauptgebäude der Gruppe Las Vías. Neben den großen Pyramiden wirkt es unscheinbar. Aber die Archäologen fanden hier eines der wertvollsten Stücke von Chacchoben.\n\nDieses Bauwerk sah nicht immer so aus, wie du es siehst. Mit der Zeit verwandelten seine Erbauer es in einen Gewölberaum, einen geschlossenen Raum mit einer Decke aus Stein. Ein Maya-Gewölbe entstand, indem man die Steine von beiden Seiten nach und nach näher aneinanderrückte, bis sich der Raum nach oben schloss. Es ist eine Technik, die viel Berechnung erfordert.\n\nIm Inneren, in der Mitte, blieb ein Altar. Und auf diesem Altar wurde ein Motiv aufgemalt. Laut dem offiziellen Datenblatt des Nationalen Instituts für Anthropologie und Geschichte (INAH) hat die Malerei mit mehreren Vorstellungen zu tun. Eine ist die Zeitrechnung. Weitere sind die Zyklen der Sonne und der Venus und die vier Himmelsrichtungen des Universums.\n\nVerweilen wir bei der Venus. Für die Maya war sie eines der am genauesten beobachteten Gestirne. Man sah sie als Morgenstern und als Abendstern, und jedes Erscheinen hatte rituelle Bedeutung. Im Dresdner Kodex, einem Maya-Buch aus späterer Zeit, finden sich Tafeln, die ihrem Zyklus von etwa fünfhundertvierundachtzig Tagen folgen. Das zeigt, dass die Beobachtung der Venus eine Wissenschaft war.\n\nDie vier Himmelsrichtungen waren die Art der Maya, die Welt zu ordnen: Osten, Norden, Westen und Süden, mit der Mitte als fünftem Punkt. Ein Altar in der Mitte eines geschlossenen Raums ist eine gute Möglichkeit, diese Ordnung darzustellen.\n\nJetzt denk darüber nach, wer hier eintreten konnte. Ein kleiner, geschlossener Raum ist kein Platz. Hier hatte keine Menschenmenge Platz. Der Altar lag fern vom Blick der Öffentlichkeit, innerhalb einer Wohnanlage. Das lässt vermuten, dass das Wissen über den Kalender etwas war, das die herrschenden Linien hüteten.\n\nDie Zeit zu kontrollieren hieß, das Leben zu kontrollieren. Der Kalender sagte, wann man säen sollte, wann man eine Zeremonie abhalten sollte und wann ein Bündnis ratsam war. Wer ihn zu lesen verstand, besaß Autorität. Diese Autorität wurde hier bewahrt, in einem Raum mit einer Malerei.\n\nSieh, wie sich der Sinn dieses Ortes verdichtet. Ein kleiner Raum vereint den Kalender, den Himmel und die Ordnung des Universums. Man braucht kein großes Gebäude, um einen großen Gedanken zu bewahren. Manchmal genügen ein gut durchdachter Raum und eine sorgfältig ausgeführte Malerei. Eine Möglichkeit, ihn zu verstehen, ist als einen Ort des Wissens, weniger als einen Ort des Spektakels.\n\nDie Feuchtigkeit der Region löscht fast alles aus, was auf Stein gemalt wurde. Möglicherweise gelangte dieses Motiv bis zu uns, weil es unter einem Dach lag, geschützt vor Sonne und Regen.\n\nJe nachdem, von wo aus du hineinschaust, siehst du vielleicht den Altar oder nur das Halbdunkel eines geschlossenen Raums. Jedenfalls weißt du jetzt, was sich darin befindet.\n\nBevor du weitergehst, noch ein letzter Gedanke. Dies ist eine Stadt ohne Namen und ohne lesbare Texte. Aber sie bewahrte ihre Wissenschaft vom Himmel in einer Malerei, und ein aufgemaltes Motiv hat es bis zu uns geschafft."
+    },
+    "retos_observacion": {
+      "hash": "2c66219484c31821",
+      "texto": [
+        "Suche den Eingang des Gewölberaums",
+        "Achte auf die Steindecke: Siehst du, wie sich die Steine von den Seiten her annähern?",
+        "Schau, ob du den Altar in der Mitte erkennen kannst"
+      ]
+    },
+    "especificaciones": {
+      "hash": "58dc893db1db7600",
+      "texto": {
+        "Gebäude": "Hauptgebäude von Las Vías",
+        "Element": "Gewölberaum mit zentralem Altar",
+        "Gemaltes Motiv mit Bezug zu": "Zeitrechnung, Zyklen der Sonne und der Venus, vier Himmelsrichtungen"
+      }
+    },
+    "faq_mito": {
+      "hash": "fcf78957cb840ca3",
+      "texto": {
+        "pregunta": "Mythos: „Hier gibt es keine Malerei.“",
+        "respuesta": "Realität: Das Datenblatt des INAH verzeichnet ein aufgemaltes Motiv auf dem Altar des Gewölberaums von Las Vías."
+      }
+    }
+  }
+}
