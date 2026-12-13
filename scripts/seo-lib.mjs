@@ -1468,10 +1468,11 @@ export function separarGlosario(md) {
   return { cuerpo: texto.slice(0, m.index), glosario };
 }
 
+const CREDITO_FOTO = { es: 'Foto:', en: 'Photo:', fr: 'Photo :', pl: 'Fot.', de: 'Foto:', pt: 'Foto:', it: 'Foto:' };
 const FOTO_MD = /^!\[([^\]]*)\]\((\/images\/[^)\s]+)(?:\s+"([^"]*)")?\)\s*$/;
 
 /** Markdown sencillo a HTML. Devuelve { html, indice: [{ id, texto }] } con los títulos «## ». */
-export function mdEnHtml(md, { enlaceGuia } = {}) {
+export function mdEnHtml(md, { enlaceGuia, lang = 'es' } = {}) {
   const { cuerpo, glosario } = separarGlosario(md);
   const ctx = { enlaceGuia, glosario, usados: new Set() };
   const ctxTitulo = { ...ctx, sinTerminos: true };
@@ -1490,7 +1491,7 @@ export function mdEnHtml(md, { enlaceGuia } = {}) {
       const [, pie, src, credito = ''] = m;
       const [autor, licencia, fuente] = credito.split('|').map((c) => c.trim());
       const nombreAutor = autor ? (fuente && /^https:\/\//.test(fuente) ? `<a href="${esc(fuente)}">${esc(autor)}</a>` : esc(autor)) : '';
-      const cred = nombreAutor ? ` <small>Foto: ${nombreAutor}${licencia ? `, ${esc(licencia)}` : ''}</small>` : '';
+      const cred = nombreAutor ? ` <small>${CREDITO_FOTO[lang] || 'Foto:'} ${nombreAutor}${licencia ? `, ${esc(licencia)}` : ''}</small>` : '';
       out.push(`<figure class="foto"><img src="${esc(src)}" alt="${esc(pie)}" loading="lazy">\n<figcaption>${esc(pie)}${cred}</figcaption></figure>`);
       i++;
     } else if ((m = l.match(/^(#{2,3})\s+(.+)$/))) {
@@ -1544,7 +1545,7 @@ export function armarGuiaDestino({ lang, versiones, enlaceGuia, hub = null }) {
   const alternativas = idiomas.map((l) => ({ l, href: `${DOMINIO}${direccionDestino(versiones[l].meta, l)}` }));
   const hreflang = [...alternativas.map((a) => `<link rel="alternate" hreflang="${a.l}" href="${a.href}">`), `<link rel="alternate" hreflang="x-default" href="${alternativas.find((a) => a.l === 'es')?.href || url}">`].join('\n');
   const selector = idiomas.length > 1 ? `<nav class="idiomas" data-nosnippet aria-label="Idioma">${alternativas.map((a) => (a.l === lang ? `<span aria-current="true">${a.l.toUpperCase()}</span>` : `<a href="${a.href}" hreflang="${a.l}" lang="${a.l}">${a.l.toUpperCase()}</a>`)).join('')}</nav>` : '';
-  const { html, indice } = mdEnHtml(cuerpo, { enlaceGuia });
+  const { html, indice } = mdEnHtml(cuerpo, { enlaceGuia, lang });
   const descripcion = elegirCompleta([meta.descripcion]);
   const migas = [{ name: 'Xolotli', item: `${DOMINIO}${lang === 'es' ? '/' : `/${lang}/`}` }];
   if (hub) migas.push({ name: hub.nombre, item: `${DOMINIO}${hub.url}` });
