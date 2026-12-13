@@ -1,0 +1,54 @@
+{
+  "id": "uxm_08_monjas_poniente",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1d49943c60bfc07c",
+      "texto": "Mniszki: węże Budynku Zachodniego"
+    },
+    "frase_gancho": {
+      "hash": "58f84563fdcd1fda",
+      "texto": "Dwa pierzaste węże oplatają cały budynek, a jeden z nich ma między szczękami ludzką twarz."
+    },
+    "puente_narrativo": {
+      "hash": "005e3c3cd045e0af",
+      "texto": "Przejdź przez dziedziniec na stronę wschodnią. Budynek naprzeciwko ma namalowaną datę, którą znamy niemal co do dnia."
+    },
+    "guion_corto": {
+      "hash": "9297d0012b8dc66b",
+      "texto": "Stoisz przed Budynkiem Zachodnim Mniszek. Ma około pięćdziesięciu czterech metrów długości i siedem par pomieszczeń. Wznieś wzrok na fryz. Zobaczysz dwa wielkie pierzaste węże, które owijają się wzdłuż całej fasady. Ich ciała krzyżują się na kratownicy, jakby płynęły. Poszukaj jednej z głów: między jej szczękami wyłania się ludzka twarz. Pośrodku, nad głównymi drzwiami, siedzi postać pod małym daszkiem. Pierzaste węże wiąże się z niebem i z władcami. W roku tysiąc osiemset czterdziestym drugim rysownik Frederick Catherwood bardzo szczegółowo skopiował ten fryz. Jego rysunki wciąż pomagają ustalić, jak wyglądał przed restauracjami."
+    },
+    "guion_largo": {
+      "hash": "83b1a7e965543afe",
+      "texto": "Stoisz przed Budynkiem Zachodnim Czworoboku Mniszek. Odejdź na pewną odległość, na dziedziniec, żeby objąć wzrokiem całą fasadę.\n\nTo dłuższy z dwóch budynków bocznych. Ma około pięćdziesięciu czterech metrów i siedem par pomieszczeń, jedno za drugim. Drzwi na dole są proste. Znasz już zasadę: na dole cisza.\n\nTeraz wznieś wzrok na fryz. Na górze cały hałas.\n\nNajpierw zobaczysz tło z kratownicy, jak tkaninę utkaną z kamienia. Na tym tle biegną dwa ogromne węże. Ich ciała są grube i pokryte piórami. Owijają się i krzyżują wzdłuż całej fasady, od jednego końca do drugiego.\n\nPrześledź ciało jednego z nich aż do głowy. Ma otwarte szczęki. A między szczękami wyłania się ludzka twarz. To ten sam pomysł, który widziałeś w Królowej z Uxmal, u podstawy Wróżbity. Człowiek wychodzi z paszczy świętego węża.\n\nPierzaste węże wiąże się z niebem, z wiatrem, który przynosi deszcz, i z władzą panujących. W centralnym Meksyku nazywano go Quetzalcóatlem, a w Chichén Itzá Kukulcánem. Tutaj widzimy go w wersji własnej, zmieszanej z kratownicami w stylu Puuc. Jeśli znasz już Chichén, porównaj: tam węże zstępują po schodach, a tu biegną wzdłuż pałacu.\n\nPoszukaj teraz środka fasady, nad głównymi drzwiami. Siedzi tam ludzka postać pod czymś w rodzaju daszku. Prawdopodobnie przedstawia władcę albo przodka, osłoniętego baldachimem.\n\nNa fryzie jest więcej postaci. Niektóre są nagie albo związane, a badacze interpretują je jako jeńców. Inne to twarze Chaac na kolumnach, jak wieże. Im dłużej patrzysz, tym więcej się pojawia. Poświęć minutę tylko na patrzenie.\n\nTeraz opowieść o tym, skąd wiemy, co tu było. W roku tysiąc osiemset czterdziestym przybyli do Uxmal pisarz John Lloyd Stephens i angielski rysownik Frederick Catherwood. Dwa lata później wrócili, żeby zostać dłużej. Catherwood rozstawił się przed tymi budynkami z camera lucida, przyrządem z pryzmatem, który pomagał mu odwzorowywać to, co widział. Narysował fasady z dokładnością rzadką jak na jego czasy.\n\nW roku tysiąc osiemset czterdziestym czwartym wydał w Londynie księgę rycin z tymi widokami. Dzięki nim archeolodzy mogą ustalić, które części tego fryzu stały na swoim miejscu, a które spadły później. Część tego, co widzisz dziś, odrestaurowano z pomocą tych rysunków.\n\nPomyśl o tym. Człowiek z ołówkiem, prawie dwieście lat temu, siedzący pod tym samym słońcem. Jego praca wciąż służy ochronie budynku.\n\nZanim odejdziesz, policz zwoje węży. To niełatwe, bo gubią się wśród kratownicy. To poczucie, że wszystko się porusza, jest dokładnie tym, do czego dążyli rzeźbiarze.\n\nTeraz przejdź przez dziedziniec na stronę wschodnią. Budynek naprzeciwko ma datę, którą znamy niemal co do dnia."
+    },
+    "retos_observacion": {
+      "hash": "dd53e708bfd6d8c5",
+      "texto": [
+        "Prześledź ciało jednego węża od jednego końca fasady do drugiego",
+        "Znajdź ludzką twarz między szczękami",
+        "Poszukaj siedzącej postaci nad środkowymi drzwiami"
+      ]
+    },
+    "especificaciones": {
+      "hash": "cb434fe5f5897c5b",
+      "texto": {
+        "Budynek Zachodni": "około pięćdziesięciu czterech metrów długości",
+        "Pomieszczenia": "siedem par",
+        "Fryz": "dwa pierzaste węże na kratownicy, postać siedząca pod baldachimem",
+        "Narysował": "Frederick Catherwood, tysiąc osiemset czterdziesty drugi rok, opublikowane w tysiąc osiemset czterdziestym czwartym roku"
+      }
+    },
+    "faq_mito": {
+      "hash": "5b5ed6504e27680e",
+      "texto": {
+        "pregunta": "Czy to, co widzę, jest w całości oryginalne?",
+        "respuesta": "W dużej części tak, ale fryz odrestaurowano w dwudziestym wieku, częściowo z pomocą rysunków Catherwooda."
+      }
+    }
+  }
+}

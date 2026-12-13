@@ -1,0 +1,53 @@
+{
+  "id": "uxm_24_grupo_norte_muralla",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1ef4d08f3866f562",
+      "texto": "Grupa Północna i mur obronny"
+    },
+    "frase_gancho": {
+      "hash": "6cfbd2036390b5a4",
+      "texto": "Najstarsze korzenie Uxmal i mur, który mówi, że miasto się bało."
+    },
+    "puente_narrativo": {
+      "hash": "b10b5547990de582",
+      "texto": "Gdy idziesz w stronę wyjścia, opowiem ci o białej drodze, która łączyła Uxmal z innym miastem."
+    },
+    "guion_corto": {
+      "hash": "ee7c13f58d08dfd4",
+      "texto": "Jesteś blisko Grupy Północnej, na północ od Czworoboku Mniszek. To jeden z najstarszych zespołów budowli w Uxmal. INAH widzi w nim, podobnie jak w Wielkiej Piramidzie, ślad Petén, skąd przybyły pierwsze monumentalne idee. W jednym z jego budynków budowniczowie użyli długich płyt ułożonych w jednym kierunku. To technika rzadka w tym regionie i charakterystyczna dla wczesnej epoki. Teraz poszukaj resztek niskiego muru. Uxmal miało mur, który otaczał jego centrum. Stephens i Catherwood narysowali go już w dziewiętnastym wieku. Miasto nie buduje murów, jeśli się nie boi. U schyłku swojej świetności, w dziesiątym wieku, północ Yucatán przeżywała czasy napięć i wojen."
+    },
+    "guion_largo": {
+      "hash": "62f36d219f18b0a4",
+      "texto": "Jesteś blisko Grupy Północnej, na północ od Czworoboku Mniszek. Jeśli ścieżka nie pozwala ci podejść bliżej, obejrzyj go z najbliższego miejsca.\n\nTo jeden z najstarszych zespołów budowli w Uxmal. INAH wyjaśnia, że tutaj, tak samo jak w Wielkiej Piramidzie, widać ślad Petén. To region Gwatemali, w którym narodziły się wielkie miasta Majów. Pierwsze monumentalne budowle Uxmal wznoszono zgodnie z tą tradycją, mniej więcej między rokiem czterysta a sześćset.\n\nJeden z jego szczegółów zachwyca archeologów. W budynku z pomieszczeniami w układzie tandemowym, jedno za drugim, południowe skrzydło zbudowano z długich płyt, ułożonych w jednym kierunku. To technika niezbyt częsta w tym regionie. INAH uważa, że stosowano ją w budynkach z wczesnego klasyku, znacznie starszych od stylu Puuc, który widziałeś dzisiaj. Jeśli uda ci się zobaczyć mury, poszukaj kamieni dłuższych i bardziej płaskich niż zwykle.\n\nA teraz mur obronny.\n\nPoszukaj wokół siebie resztek niskiego kamiennego muru, który biegnie przez teren. Uxmal miało mur, który otaczał jego centrum ceremonialne. Nie był tak wysoki jak mury miast europejskich, ale zamykał przestrzeń świętą i przestrzeń władzy.\n\nGdy Stephens i Catherwood odwiedzili Uxmal w dziewiętnastym wieku, roślinność została akurat wypalona pod uprawę kukurydzy. Dzięki temu mogli zobaczyć i narysować na swoim planie pozostałości tego muru. Według ich mapy biegł od miejsca naprzeciw Wróżbity aż do Domu Starej Kobiety, na południu.\n\nPomyśl teraz, co to oznacza. Miasto nie buduje muru, jeśli się nie boi. Przez całe wieki Uxmal go nie potrzebowało. Ale u schyłku swojej świetności, w dziesiątym wieku, północ Yucatán przeżywała czasy napięć. Miasta rywalizowały o ziemię, o wodę i o szlaki handlowe. Były wojny.\n\nINAH proponuje nawet, że około roku osiemset siedemdziesiątego czwartego doszło do interwencji Chichén Itzá w Uxmal. Inni badacze uważają, że oba miasta były sojusznikami. Mur mówi przynajmniej, że niebezpieczeństwo było realne.\n\nWiemy, że po roku dziewięćsetnym Uxmal weszło w powolny upadek. Ludność się zmniejszyła. Nie wznoszono już wielkich pałaców. Ale miasto nie zniknęło nagle. W Budynku Południowym Mniszek widziałeś, że ludzie mieszkali tu jeszcze do dwunastego wieku.\n\nJest jeden obraz, który podsumowuje wszystko. Wewnątrz muru najpiękniejsze pałace świata Majów. Na zewnątrz zwykłe miasto, pola kukurydzy, cysterny, dżungla. A pomiędzy nimi mur, który próbował chronić to, co zostało zbudowane.\n\nZanim odejdziesz, spójrz na południe. Stąd widać dużą część tego, co przeszedłeś: Wróżbitę, Mniszki, wielką platformę. Wszystko to znajdowało się po wewnętrznej stronie.\n\nGdy idziesz w stronę wyjścia, opowiem ci o białej drodze, która łączyła Uxmal z innym miastem."
+    },
+    "retos_observacion": {
+      "hash": "8a2a361085b275c9",
+      "texto": [
+        "Poszukaj resztek niskiego muru, który biegnie przez teren",
+        "Jeśli zobaczysz mury Grupy Północnej, poszukaj płyt dłuższych niż zwykle"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6df1507dfff5b929",
+      "texto": {
+        "Grupa Północna": "jeden z najstarszych zespołów budowli, z tradycją Petén",
+        "Technika": "długie płyty w jednym kierunku, z wczesnego klasyku",
+        "Mur obronny": "otaczał centrum, od miejsca naprzeciw Wróżbity aż do Domu Starej Kobiety",
+        "Kontekst": "napięcia na północy Yucatán w dziesiątym wieku"
+      }
+    },
+    "faq_mito": {
+      "hash": "24b8fd11f798e138",
+      "texto": {
+        "pregunta": "Czy Uxmal zostało zniszczone w wojnie?",
+        "respuesta": "Nie ma dowodów na zniszczenie. Były napięcia i mur, a po roku dziewięćsetnym powolny upadek."
+      }
+    }
+  }
+}

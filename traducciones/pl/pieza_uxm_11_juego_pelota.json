@@ -1,0 +1,54 @@
+{
+  "id": "uxm_11_juego_pelota",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "5ab808efab4c8515",
+      "texto": "Boisko do gry w piłkę Pana Chaaka"
+    },
+    "frase_gancho": {
+      "hash": "4d2354cad29eb005",
+      "texto": "Wąskie boisko, dwa kamienne pierścienie i gra, w której toczyło się o wiele więcej niż zwykły mecz."
+    },
+    "puente_narrativo": {
+      "hash": "16612ba89fb45afd",
+      "texto": "Teraz poszukaj schodów prowadzących na wielką platformę, na południu. W trakcie wspinaczki opowiem ci, po czym stąpasz."
+    },
+    "guion_corto": {
+      "hash": "15b8eb8ec62d74c3",
+      "texto": "Stoisz na boisku do gry w piłkę w Uxmal. Dwa długie, równoległe budynki zamykają boisko o długości około trzydziestu czterech metrów i szerokości dziesięciu. Spójrz na mury: w połowie wysokości, po każdej stronie, wystaje kamienny pierścień. Gracze musieli odbijać pełną kauczukową piłkę biodrem, łokciami lub kolanami, nigdy rękami. Przerzucenie jej przez pierścień było piekielnie trudne. Ta gra była rytuałem: wiązała się z ciałami niebieskimi, płodnością i władzą władców. Na pierścieniach widnieją inskrypcje. Według najczęściej cytowanego odczytania boisko poświęcono w roku dziewięćset pierwszym, za czasów Pana Chaaka. Porównaj je z tym w Chichén Itzá: tamto jest ogromne, a to jest kameralne, niemal dla garstki osób."
+    },
+    "guion_largo": {
+      "hash": "b4d8f086260fb7bf",
+      "texto": "Stoisz na boisku do gry w piłkę w Uxmal. Stań na jednym końcu boiska, żeby widzieć je wzdłuż.\n\nDwa długie, równoległe budynki zamykają je od północy do południa. Między nimi powstaje korytarz o długości około trzydziestu czterech metrów i szerokości dziesięciu. To było właśnie boisko.\n\nSpójrz na boczne mury. Najpierw jest pochyła ławka, od której odbijała się piłka. Wyżej mur wznosi się prosto. A w połowie wysokości, pośrodku każdej ze stron, wystaje kamienny pierścień z otworem.\n\nA teraz wyobraź sobie grę. Pełna kauczukowa piłka wielkości głowy, ciężka jak mały kamień. Gracze nie mogli dotykać jej ani rękami, ani stopami. Odbijali ją biodrem, łokciami lub kolanami, chronieni grubymi pasami ze skóry i drewna. Celem było utrzymanie piłki w ruchu i, jeśli się dało, przerzucenie jej przez pierścień. Zdarzało się to rzadko. Kiedy do tego dochodziło, mecz mógł skończyć się nagle.\n\nZanim weszli na boisko, gracze się przygotowywali. Spotykali się ze swoją drużyną, składali ofiary i modlili się. Boczne budynki miały pomieszczenia, które mogły do tego służyć.\n\nTa gra nie była tylko sportem. Była rytuałem. Wiązała się z ruchem słońca i ciał niebieskich. Także z walką światła z ciemnością i z płodnością ziemi. Dla władcy zorganizowanie jej oznaczało pokazanie swojej potęgi. I nie jest przypadkiem, że to boisko leży dokładnie między wielkim dziedzińcem Mniszek a Pałacem Gubernatora.\n\nNa pierścieniach są inskrypcje. Według najczęściej cytowanego odczytania boisko poświęcono w roku dziewięćset pierwszym. Było to za rządów Pana Chaaka. To kolejne z jego dzieł. W tym samym okresie do budynków boiska dodano rzeźbione węże.\n\nJeśli byłeś już w Chichén Itzá, porównaj. Tam znajduje się największe boisko w Mezoameryce, z ogromnymi murami i reliefami przedstawiającymi ściętych graczy. To jest małe, niemal kameralne. Tutaj publiczność była nieliczna, prawdopodobnie ludzie bliscy władzy. Dwa współczesne sobie miasta, dwa sposoby przeżywania tego samego rytuału.\n\nZwróć też uwagę na kształt boiska. Ma kształt litery I, z nieco szerszymi końcami, choć tutaj widać to słabo. W wielu miastach Majów boisko pojmowano jako szczelinę w ziemi, wejście do podziemnego świata. Grać znaczyło więc w pewnym sensie zstąpić do świata zmarłych i wrócić.\n\nJeszcze jeden szczegół. Pierścienie, które widzisz dziś, mogą być replikami. Wiele oryginalnych elementów ze stanowisk Majów przechowuje się, żeby chronić je przed pogodą. Jeśli chcesz, zapytaj przy wejściu albo w muzeum.\n\nZanim odejdziesz, zrób proste ćwiczenie. Spójrz na wysokość pierścienia i oblicz, ile razy musiałbyś uderzyć ciężką piłkę biodrem, żeby ją tam wrzucić. Zrozumiesz, dlaczego najlepsi gracze byli ważnymi postaciami.\n\nTeraz poszukaj schodów prowadzących na wielką platformę, na południu. W trakcie wspinaczki opowiem ci, po czym stąpasz."
+    },
+    "retos_observacion": {
+      "hash": "a95a8f56770ae379",
+      "texto": [
+        "Znajdź oba pierścienie i porównaj ich wysokość ze swoją",
+        "Przyjrzyj się pochyłej ławce u podstawy murów",
+        "Poszukaj śladów rzeźbionych węży na bocznych budynkach"
+      ]
+    },
+    "especificaciones": {
+      "hash": "d056e14cb0529cff",
+      "texto": {
+        "Boisko": "około trzydzieści cztery na dziesięć metrów",
+        "Budynki": "dwa, równoległe, od północy do południa",
+        "Pierścienie": "kamienne, z inskrypcjami",
+        "Poświęcenie": "około roku dziewięćset pierwszego, za czasów Pana Chaaka"
+      }
+    },
+    "faq_mito": {
+      "hash": "69fd45b030bda006",
+      "texto": {
+        "pregunta": "Czy poświęcano drużynę, która przegrała?",
+        "respuesta": "W niektórych miejscach istniały ofiary związane z grą, ale nie wiadomo, by była to reguła, a w Uxmal nie ma na to dowodów."
+      }
+    }
+  }
+}

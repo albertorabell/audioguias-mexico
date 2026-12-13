@@ -1,0 +1,54 @@
+{
+  "id": "uxm_21_el_palomar",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bc3297668216141b",
+      "texto": "Gołębnik: dziewięć trójkątów na tle nieba"
+    },
+    "frase_gancho": {
+      "hash": "89ccdf2cd7572e15",
+      "texto": "Dziewięć kamiennych trójkątów na tle nieba i wieki historii w jednym zespole."
+    },
+    "puente_narrativo": {
+      "hash": "1d29e967658e304d",
+      "texto": "Jeśli masz siłę, Dom Starej Kobiety leży na południu, przy osobnej ścieżce. Jeśli nie, wróć na północ, w stronę wyjścia, zachodnią stroną miasta."
+    },
+    "guion_corto": {
+      "hash": "1e5c6a8bcfc00532",
+      "texto": "Stoisz przed Gołębnikiem. Zostały z niego centralny mur i ogromny grzebień dachowy na szczycie: dziewięć ażurowych, schodkowych trójkątów z kamienia, opartych na filarach. Przez liczne otwory odwiedzającym z dziewiętnastego wieku przypominał gołębnik i tak już zostało. To wczesny styl Puuc, z lat mniej więcej od sześćset siedemdziesiątego do siedemset siedemdziesiątego: starszy niż mozaika pałacu. Gołębnik był częścią ciągu dziedzińców. W głębi stoi Świątynia Południowa, podstawa z trzema budowlami na szczycie, jak w Petén. W tym zespole widać nałożone na siebie wieki historii: to, co najstarsze w Uxmal, i to, co najnowsze, udostępnione zwiedzającym."
+    },
+    "guion_largo": {
+      "hash": "9071777f7775a70d",
+      "texto": "Stoisz przed Gołębnikiem. Stań w pewnej odległości, żeby zobaczyć cały grzebień dachowy na tle nieba.\n\nZ tego budynku zostały centralny mur i połowa sklepień. Ale uwagę przykuwa to, co na górze. Nad dachem wznosi się ogromny grzebień dachowy, ażurowy mur, jak kamienny grzebień do włosów. Tworzy go dziewięć schodkowych trójkątów, opartych na filarach i pełnych otworów.\n\nTe otwory dały budowli nazwę. Odwiedzającym z dziewiętnastego wieku przypominała gołębnik, dom dla gołębi. I gołębie rzeczywiście tam gnieżdżą się do dziś. Nazwa przylgnęła.\n\nTeraz wiek. Jeśli pamiętasz spacer z początku, wiesz, że grzebienie dachowe były powszechne w najstarszych budynkach Puuc. INAH klasyfikuje ten jako wczesny Puuc, z lat mniej więcej od sześćset siedemdziesiątego do siedemset siedemdziesiątego. To znaczy, około sto pięćdziesiąt lat przed Pałacem Gubernatora. Nie ma tu jeszcze subtelnych mozaik. Jest bardziej surowy kamień i inna idea piękna: wznieść ażurowy mur ku niebu.\n\nPopatrz uważnie na trójkąty. Każdy z nich jest jak mała, pusta w środku piramida. Razem tworzą sylwetkę, którą rozpoznasz niemal z każdego miejsca w mieście. W swoich czasach był to znak widoczny z daleka.\n\nTeraz zrozum, gdzie jesteś. Gołębnik nie stał sam. Był częścią ciągu przestrzeni, które po części już znasz. Najpierw Zapadnięty Dziedziniec, który właśnie zobaczyłeś. Potem ta podstawa z Gołębnikiem. Dalej kolejny czworobok. A w głębi Świątynia Południowa, wysoka podstawa z trzema budowlami na szczycie.\n\nTaki układ trzech świątyń na jednej podstawie nazywa się triadycznym. Jest typowy dla wielkich miast Petén, w Gwatemali, sprzed wielu wieków. To, że pojawia się tutaj, potwierdza to, co opowiedziałem ci przy Wielkiej Piramidzie: Uxmal zaczynało od spoglądania na południe.\n\nW tej grupie budowli INAH odkrył etapy od czasów pierwszych monumentalnych budowli aż po wielki rozkwit Puuc. To znaczy, wieki historii nałożone na siebie w jednym zespole. Jeśli jest w Uxmal miejsce, w którym widać, jak rosło miasto, to właśnie to.\n\nJeszcze jedna ciekawostka. Wysunięte schody, schody wystające z muru, łączą Świątynię Triadyczną z Zapadniętym Dziedzińcem. Poszukaj ich, jeśli ścieżka na to pozwoli.\n\nZanim odejdziesz, porównaj grzebień dachowy z Domem Żółwi, który widziałeś wyżej. Dwa budynki tego samego miasta, dzieli je półtora wieku. Jeden wznosi się ku niebu trójkątami. Drugi stoi spokojnie, z kolumnami i żółwiami. Uxmal bardzo się w tym czasie zmieniło.\n\nI ostatni obraz. Zachód słońca. Słońce schodzi za grzebień dachowy, a światło przenika przez otwory trójkątów jak przez koronkę. Jeśli będziesz tu późnym popołudniem, zostań i zobacz to.\n\nJeśli masz siłę, Dom Starej Kobiety leży na południu, przy osobnej ścieżce. Jeśli nie, wróć na północ, w stronę wyjścia, zachodnią stroną miasta."
+    },
+    "retos_observacion": {
+      "hash": "7a7300a6fd0ab068",
+      "texto": [
+        "Policz dziewięć trójkątów grzebienia dachowego",
+        "Znajdź Świątynię Południową w głębi zespołu",
+        "Znajdź wysunięte schody prowadzące na Zapadnięty Dziedziniec"
+      ]
+    },
+    "especificaciones": {
+      "hash": "0f7de02443c3e0d7",
+      "texto": {
+        "Grzebień dachowy": "dziewięć ażurowych, schodkowych trójkątów na filarach",
+        "Styl": "wczesny Puuc, od sześciuset siedemdziesiątego do siedmiuset siedemdziesiątego roku n.e.",
+        "Zespół": "Zapadnięty Dziedziniec, Gołębnik, czworobok i triadyczna Świątynia Południowa",
+        "Otwarty jako pełny zespół": "listopad dwa tysiące dwudziestego trzeciego roku"
+      }
+    },
+    "faq_mito": {
+      "hash": "80c981d57c2acada",
+      "texto": {
+        "pregunta": "Czy Gołębnik był gołębnikiem?",
+        "respuesta": "Nie. Nazwa pochodzi od otworów w grzebieniu dachowym, które podróżnym z dziewiętnastego wieku przypominały gołębnik."
+      }
+    }
+  }
+}

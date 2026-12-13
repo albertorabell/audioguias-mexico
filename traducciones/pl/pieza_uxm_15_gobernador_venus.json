@@ -1,0 +1,54 @@
+{
+  "id": "uxm_15_gobernador_venus",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "26b0aa715d0ee821",
+      "texto": "Pałac Gubernatora: linia Wenus"
+    },
+    "frase_gancho": {
+      "hash": "c4729dcbeb55630f",
+      "texto": "Pałac obrócony celowo, by podążać za Wenus, gwiazdą zapowiadającą deszcze."
+    },
+    "puente_narrativo": {
+      "hash": "0045ff435967770d",
+      "texto": "Teraz odwróć się i spójrz na małą platformę przed sobą, na wschodzie. Na jej szczycie stoi kamienny jaguar o dwóch głowach."
+    },
+    "guion_corto": {
+      "hash": "dd6d1571d9563eec",
+      "texto": "Nadal stoisz przed centralnymi drzwiami Pałacu Gubernatora. Prawie wszystkie budynki Uxmal mają tę samą orientację. Ten nie. Jest obrócony na południowy wschód, jakby wyszedł z szeregu. To nie pomyłka. Jeśli poprowadzisz linię od centralnych drzwi na południowy wschód, wskaże odległą piramidę w miejscu zwanym Cehtzuc, jakieś pięć kilometrów stąd. Nad tym punktem horyzontu wschodziła Wenus, gdy docierała do swojego najbardziej wysuniętego na południe położenia. Dla Majów Wenus miała kluczowe znaczenie: ich kapłani śledzili ją, by zapowiadać początek deszczów. Dlatego na fryzie, pod oczami wielu twarzy Chaak, zobaczysz mały znak Wenus. Pałac łączy w jednym dziele władcę, deszcz i niebo."
+    },
+    "guion_largo": {
+      "hash": "58c4ce999834e174",
+      "texto": "Nadal stoisz przed centralnymi drzwiami Pałacu Gubernatora. Stań plecami do drzwi i spójrz w stronę horyzontu, prosto przed siebie i trochę w prawo. To południowy wschód.\n\nZobaczysz dżunglę i może kilka niskich wzgórz. Nic więcej. Ale patrzysz wzdłuż jednej z najczęściej badanych linii astronomicznych dawnej Ameryki.\n\nZacznijmy od wskazówki. Prawie wszystkie budynki w centrum Uxmal mają podobną orientację. Piramida Wróżbity, Czworobok Mniszek, boisko do gry w piłkę. Ten pałac natomiast jest obrócony na południowy wschód. Jeśli spojrzysz na niego na mapie, wygląda, jakby wychodził z szeregu.\n\nPrzez długi czas nikt nie wiedział dlaczego. Potem astronomowie badający dawne kultury wykonali pomiary. Odkryli, że linia poprowadzona od tych drzwi na południowy wschód wskazuje prosto na odległą piramidę. Znajduje się w miejscu zwanym Cehtzuc, jakieś pięć kilometrów stąd.\n\nI co najciekawsze: nad tym punktem horyzontu wschodziła planeta Wenus, gdy docierała do swojego najbardziej wysuniętego na południe położenia. Patrząc w drugą stronę, z Cehtzuc ku temu miejscu, ta sama linia wskazuje, gdzie zachodziła Wenus w swoim najbardziej wysuniętym na północ punkcie.\n\nDlaczego Wenus budziła aż takie zainteresowanie?\n\nWenus jest najjaśniejszym ciałem niebieskim po słońcu i księżycu. Czasem pojawia się o świcie, czasem o zmierzchu, a potem znika na całe tygodnie. Majowie śledzili ją przez stulecia z ogromną dokładnością. INAH wyjaśnia, że ich kapłani wykorzystywali ruchy Wenus, by zapowiadać początek deszczów i długość pory suchej.\n\nArcheoastronom Ivan Šprajc badał tę zależność. Odkrył, że skrajne położenia Wenus na horyzoncie pokrywają się, co osiem lat, z początkiem pory deszczowej w Mezoameryce. Wenus, deszcz i kukurydza łączyły się w jeden cykl.\n\nTeraz unieś wzrok na fryz. Poszukaj twarzy Chaak i przyjrzyj się miejscu pod jej oczami. Na wielu z nich widnieje mały znak, jak gwiazda albo półkole z kropkami. To glif Wenus. Powtarza się w pałacu raz po raz.\n\nPomyśl, co Władca Chaak mówił tym budynkiem. Mój pałac patrzy ku Wenus. Moja fasada jest pełna boga deszczu, naznaczonego znakiem Wenus. Ja panuję nad kalendarzem nieba, dlatego wiem, kiedy nadejdzie woda. W mieście bez rzek było to najpotężniejsze przesłanie, jakie mógł przekazać król.\n\nINAH dodaje, że pałac rejestruje także skrajne położenia słońca podczas przesileń. To znaczy, że nie był tylko pałacem. Był również narzędziem do odczytywania nieba.\n\nJeszcze jeden szczegół. Przed tobą, na platformie, stoi tron jaguara o dwóch głowach. Niektóre badania sugerują, że należy on do tej samej linii ku Wenus. Tron, drzwi i horyzont, ustawione w jednej linii.\n\nZanim odejdziesz, zatrzymaj się na chwilę i popatrz na południowy wschód. Jeśli będziesz tu przed świtem we właściwej porze roku, Wenus może pojawić się dokładnie nad tą linią. Rzadko architektura i niebo bywają tak blisko siebie.\n\nTeraz odwróć się i spójrz na małą platformę przed sobą, na wschodzie. Na jej szczycie stoi kamienny jaguar o dwóch głowach."
+    },
+    "retos_observacion": {
+      "hash": "225056bc367bea38",
+      "texto": [
+        "Spójrz od centralnych drzwi na południowy wschód i poszukaj jakiegoś wzgórza na horyzoncie",
+        "Poszukaj pod oczami twarzy Chaak znaku Wenus",
+        "Porównaj orientację pałacu z orientacją Czworoboku Mniszek"
+      ]
+    },
+    "especificaciones": {
+      "hash": "85d4b7bad5e90f69",
+      "texto": {
+        "Orientación": "obrócony na południowy wschód, o około sto osiemnaście stopni",
+        "Referencia": "piramida w Cehtzuc, około pięć kilometrów stąd",
+        "Astro": "Wenus w najbardziej południowym wschodzie i najbardziej północnym zachodzie",
+        "También registra": "przesilenia słońca"
+      }
+    },
+    "faq_mito": {
+      "hash": "182881aac2c9575a",
+      "texto": {
+        "pregunta": "Czy pałac jest przekrzywiony przez pomyłkę?",
+        "respuesta": "Nie. Jest obrócony celowo, by ustawić się zgodnie ze skrajnym położeniem Wenus na horyzoncie, w stronę piramidy w Cehtzuc."
+      }
+    }
+  }
+}

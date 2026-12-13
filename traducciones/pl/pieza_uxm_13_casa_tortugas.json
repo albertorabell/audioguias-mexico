@@ -1,0 +1,53 @@
+{
+  "id": "uxm_13_casa_tortugas",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "f41d436815b67ec9",
+      "texto": "Dom Żółwi"
+    },
+    "frase_gancho": {
+      "hash": "d87d01424132fed1",
+      "texto": "Najprostszy budynek Uxmal opowiada o wodzie i o początku świata."
+    },
+    "puente_narrativo": {
+      "hash": "086ba9dab661d351",
+      "texto": "Teraz idź w stronę wielkiego pałacu tuż obok. Stań przed jego główną fasadą, zwróconą na wschód."
+    },
+    "guion_corto": {
+      "hash": "47321930e0748ac8",
+      "texto": "Stoisz przed Domem Żółwi, niewielkim budynkiem na skraju wielkiej platformy. Zbudowano go około roku dziewięćsetnego. Po gwarze Czworoboku Mniszek tutaj panuje cisza. Fryz to tylko rząd kolumienek, jak pnie w domu z drewna. Teraz spójrz na gzyms u góry. Poszukaj wyrzeźbionych żółwi, które wędrują wokół budynku. Dla Majów żółw wiązał się z wodą i ze stworzeniem świata. Na niektórych wizerunkach Bóg Kukurydzy odradza się z pękniętego pancerza żółwia. Dlatego ten prosty budynek ma tak wielką głębię. Mówi o deszczu, o ziemi i o odrodzeniu."
+    },
+    "guion_largo": {
+      "hash": "aef9a189584cb3f9",
+      "texto": "Stoisz przed Domem Żółwi, na północnym skraju wielkiej platformy. Jest niewielki. Stań przed jego fasadą, ale nie podchodź zbyt blisko.\n\nZbudowano go około roku dziewięćsetnego, na rozbudowanej części wielkiej platformy. Czyli w tym samym okresie świetności co Czworobok Mniszek i pałac. A mimo to nie jest do nich podobny.\n\nZwróć uwagę na fryz. Nie ma tu kratownic, wężów ani twarzy Chaaca na narożnikach. Jest tylko jedno powtarzane motywem: kolumienki. To małe kamienne kolumny, ustawione jedna obok drugiej, jak rząd pni. Przypominają ściany drewnianych domów Majów, zrobione z powiązanych kijów.\n\nTeraz unieś wzrok na górny gzyms, ten, który biegnie nad fryzem. Poszukaj małych figur, które wystają. To żółwie. Wędrują wokół budynku, jeden za drugim. Stąd jego nazwa.\n\nDlaczego żółwie?\n\nDla Majów żółw miał szczególne miejsce w historii świata. Na niektórych dawnych wizerunkach ziemia ukazuje się jako pancerz wielkiego żółwia unoszącego się na morzu. A z tego pękniętego pancerza odradza się Bóg Kukurydzy, który niesie życie.\n\nŻółw wiązał się też z wodą i z deszczem. Żyje pomiędzy wodą a lądem. Kiedy pada deszcz, się pojawia. W mieście bez rzek i cenot był dobrym symbolem do umieszczenia na budynku.\n\nJest jeszcze jedna myśl, która może ci się spodobać. Na niebie Majów istniał gwiazdozbiór żółwia, w pobliżu tego, co my nazywamy Pasem Oriona. Niektórzy badacze sądzą, że te żółwie również patrzą w niebo. To propozycja, a nie pewność.\n\nTeraz spójrz na cały budynek. Jest przeciwieństwem pałacu, który masz obok. Tam mozaika z tysięcy kamieni. Tutaj rząd kolumn i kilka żółwi. Oba pochodzą z tego samego czasu i z tego samego miasta. To mówi nam, że architekci Uxmal umieli wybierać. Nie wszystko musiało krzyczeć. Niektóre budynki mówiły cichym głosem.\n\nWielu architektów odwiedzających Uxmal mówi, że to ich ulubiona budowla. Za jej proporcje, za jej spokój, za to, jak pięknie rysuje się na tle nieba.\n\nJeszcze jeden szczegół budowlany. Przyjrzyj się z bliska kolumienkom, ale ich nie dotykaj. Każda z nich jest zrobiona z kilku kamiennych elementów ułożonych jeden na drugim, a nie z jednego bloku. Wycięto je z precyzją, tak aby pasowały do siebie i wyglądały jak ciągłe pnie. To ta sama staranność co w mozaice, tyle że zastosowana do czegoś prostego.\n\nI jeszcze jedno. Ten budynek stoi dokładnie na brzegu platformy. Z jego drzwi widać było w dole Boisko do Gry w Piłkę i Czworobok Mniszek. Było to miejsce, z którego patrzyło się na miasto.\n\nZanim odejdziesz, policz żółwie, które stąd dostrzegasz. Niektóre zniknęły z biegiem czasu. Te, które zostały, nadal wędrują wokół budynku, tak jak ponad tysiąc lat temu.\n\nTeraz idź w stronę wielkiego pałacu tuż obok. Stań przed jego główną fasadą, zwróconą na wschód."
+    },
+    "retos_observacion": {
+      "hash": "fbe3a0e1cd71ca7d",
+      "texto": [
+        "Policz żółwie, które widzisz na gzymsie",
+        "Porównaj fryz z kolumienek z fryzem sąsiedniego pałacu"
+      ]
+    },
+    "especificaciones": {
+      "hash": "d6b5fb11c7bde5dc",
+      "texto": {
+        "Budowla": "Dom Żółwi",
+        "Data": "około roku dziewięćsetnego po Chrystusie",
+        "Fryz": "kolumienki",
+        "Gzyms": "rzeźbione żółwie, związane z wodą i stworzeniem"
+      }
+    },
+    "faq_mito": {
+      "hash": "9c1b00d70d8d5f51",
+      "texto": {
+        "pregunta": "Dlaczego tak prosty budynek stoi obok najbardziej wyszukanego pałacu?",
+        "respuesta": "Pochodzą z tego samego okresu. Architekci Uxmal łączyli style w zależności od przesłania każdego budynku."
+      }
+    }
+  }
+}

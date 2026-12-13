@@ -1,0 +1,54 @@
+{
+  "id": "uxm_18_gran_piramide",
+  "tipo": "pieza",
+  "idioma": "pl",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "c63e02dc512f1eb6",
+      "texto": "Wielka Piramida i Świątynia Ar"
+    },
+    "frase_gancho": {
+      "hash": "dc23c832e8e8a8dd",
+      "texto": "Największa pod względem objętości piramida Uxmal skrywa na swoim szczycie świątynię ar."
+    },
+    "puente_narrativo": {
+      "hash": "1740a14ece69d204",
+      "texto": "Od podstawy piramidy poszukaj ścieżki na zachód, w stronę murów z trójkątami w Gołębniku."
+    },
+    "guion_corto": {
+      "hash": "e489e21726e6f469",
+      "texto": "Stoisz u stóp Wielkiej Piramidy, na południowy zachód od platformy pałacu. Ma dziewięć stopniowanych kondygnacji i schody od strony północnej. Jest starsza, niż się wydaje: INAH datuje ją na siódmy wiek, a wewnątrz prawdopodobnie kryje jeszcze starsze budowle. Jej forma przypomina tradycję Petén w Gwatemali, skąd przyszły pierwsze monumentalne idee Uxmal. Na szczycie stoi świątynia zwana Świątynią Ar, od ptaków wyrzeźbionych na jej fasadzie. Ary kojarzono ze słońcem. Jeśli dziś wolno się wspinać, widok na miasto z góry jest najlepszy na całej trasie. Jeśli nie, przewodnik działa tak samo stąd. Spójrz na schody i policz kondygnacje piramidy."
+    },
+    "guion_largo": {
+      "hash": "5ca04a14e853c504",
+      "texto": "Stoisz u stóp Wielkiej Piramidy, na południowy zachód od platformy pałacu. Stań przed jej schodami, od strony północnej.\n\nTo piramida o kwadratowej podstawie, z dziewięcioma stopniowanymi kondygnacjami, jedna na drugiej. Nie jest tak wysoka jak Piramida Wróżbity, ale jest znacznie większa pod względem objętości. Dlatego nazywa się Wielką Piramidą.\n\nNa początek niespodzianka dotycząca wieku. Choć stoi obok pałacu, nie pochodzi z jego epoki. INAH datuje ją na siódmy wiek, jakieś dwieście lat przed Władcą Chaakiem. I jest prawdopodobne, że wewnątrz kryje jeszcze starsze budowle.\n\nSpójrz na jej formę. Masywne kondygnacje, szerokie schody, żadnych delikatnych mozaik na murach. INAH wyjaśnia, że Wielka Piramida i Grupa Północna noszą ślad Petén. To region w dżungli Gwatemali, gdzie rozkwitły wielkie miasta Majów z okresu Klasyku. Pierwsze idee monumentalnej architektury Uxmal przybyły stamtąd. Potem miasto wypracowało własny styl, Puuc.\n\nTeraz unieś wzrok aż na szczyt. Stoi tam świątynia. Nazywa się Świątynią Ar, od ptaków, które wyrzeźbiono na jej fasadzie. Poszukaj, jeśli zdołasz dojrzeć, reliefów z zakrzywionymi dziobami.\n\nCzerwone ary, z piórami jak ogień, kojarzono ze słońcem. To ptaki, które latają wysoko i głośno krzyczą. Dla ludu, który cały czas spoglądał w niebo, były naturalnym obrazem światła.\n\nJest jeszcze jeden szczegół. Po zachodniej stronie piramidy była dekoracja z roku osiemset pięćdziesiątego, mniej więcej. Później przykryła ją nowa faza budowy. To kolejny przykład czegoś, co już znasz: w Uxmal budowle rosły na samych sobie.\n\nTeraz o wspinaczce. W ostatnich latach pozwalano wchodzić na tę piramidę, inaczej niż na Piramidę Wróżbity. Ale zasady mogą się zmienić. Jeśli dziś jest otwarta i czujesz w sobie energię, wchodź powoli, bokiem, uważnie stawiając stopy na stopniach. Z góry widać całe miasto: Piramidę Wróżbity na północy, Czworokąt Zakonnic, pałac i dżunglę aż po horyzont. To najlepszy widok na całej trasie.\n\nJeśli jest zamknięta albo jeśli panuje upał, nie martw się. Stąd też wszystko dobrze zrozumiesz.\n\nOd podstawy proponuję ćwiczenie. Spójrz na pałac, a potem na tę piramidę. Jeden jest delikatny, poziomy, pokryty mozaikami. Druga jest masywna i pionowa. To dwa momenty tego samego miasta, rozdzielone dwoma wiekami. Jeśli pamiętasz spacer z początku, potrafisz już dostrzec różnicę.\n\nTeraz pomyśl o tych, którzy wchodzili tu przed tobą. Kapłanach z ofiarami, w dni wyznaczone w kalendarzu. Na górze, w Świątyni Ar, palili kopal i patrzyli, jak wschodzi słońce.\n\nOd podstawy piramidy poszukaj ścieżki na zachód, w stronę murów z trójkątami w Gołębniku."
+    },
+    "retos_observacion": {
+      "hash": "5cf8a7bc17250158",
+      "texto": [
+        "Policz dziewięć kondygnacji piramidy",
+        "Poszukaj w świątyni na szczycie reliefów z ptakami",
+        "Porównaj jej formę z formą Pałacu Gubernatora"
+      ]
+    },
+    "especificaciones": {
+      "hash": "6d364ac3c0c4439d",
+      "texto": {
+        "Forma": "piramida o kwadratowej podstawie z dziewięcioma stopniowanymi kondygnacjami",
+        "Schody": "strona północna",
+        "Data": "siódmy wiek naszej ery, z prawdopodobnymi wcześniejszymi etapami",
+        "Świątynia na szczycie": "Świątynia Ar"
+      }
+    },
+    "faq_mito": {
+      "hash": "9c624101e82ec598",
+      "texto": {
+        "pregunta": "Czy można wejść na Wielką Piramidę?",
+        "respuesta": "W ostatnich latach na to pozwalano, ale zasady zmieniają się bez uprzedzenia. Zapytaj przy wejściu tego samego dnia."
+      }
+    }
+  }
+}
