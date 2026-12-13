@@ -1,0 +1,51 @@
+{
+  "id": "chc_05_caminata_vias",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d5d9b9fa2f4c3933",
+      "texto": "Walk: Toward the Elite Neighborhood"
+    },
+    "frase_gancho": {
+      "hash": "2c30ac607d81aca5",
+      "texto": "You leave the public plazas behind and approach the homes of those who ruled."
+    },
+    "puente_narrativo": {
+      "hash": "67e43b94eeeb3f66",
+      "texto": "You have reached the low platforms. Set your next stop."
+    },
+    "guion_corto": {
+      "hash": "b9aaf80ed91ab153",
+      "texto": "This is a walk. You don’t need to stop. Follow the path and leave the public spaces behind. You are heading to the neighborhood where those who governed Chacchoben lived. A Maya city was a layered society: rulers and leading lineages, artisans and builders, and the families who planted the cornfields. All of them depended on the same lagoons, the same rains, and the same gods. Not everyone had the same house or the same tasks. That difference is reflected in the architecture, and you will see it right away. Take it slowly. When you see low, elongated platforms, one beside another, set your next stop."
+    },
+    "guion_largo": {
+      "hash": "40fae28865f56e6e",
+      "texto": "This is a walk. You don’t need to stop. Follow the path and let the audio keep you company.\n\nYou have just left a public space: a plaza where the city gathered. Now you are approaching a more intimate place. It is the neighborhood where those who governed lived.\n\nA Maya city was not a single block. It was a layered society. At the top were the leading lineages, who ruled and led the rituals. Working with them were scribes, artisans, builders, and specialists. And below, holding everything up, were the families who planted corn, beans, and squash in the cornfield, and fished in the lagoons.\n\nIn Chacchoben, these layers shared the same environment. The lakes region offered fresh water all year round, something valuable on a peninsula without rivers. The rains marked when to plant. And the temples marked when to pray. The lives of the rulers and of the farmers depended on the same things.\n\nThere is one difference that does show in the stone. The temples were built to last for centuries. The houses, on the other hand, were built to be lived in. That is why much remains of the temples, while of the houses only the foundations remain. That does not mean the houses mattered less. It means they were made with materials that time does not spare.\n\nThink about who walked along this very path many centuries ago. Someone carrying water, someone carrying loads, someone returning from the cornfield. And also, now and then, someone on the way to the center of the city, to a ceremony.\n\nAs you move forward, notice how the landscape changes. The spaces become more enclosed and more domestic. The buildings become lower. You are entering a place designed for living.\n\nGo at your own pace. When you see low, elongated platforms, one beside another, set your next stop."
+    },
+    "retos_observacion": {
+      "hash": "38169faceda256f2",
+      "texto": [
+        "Notice how the height of the buildings changes as you move forward",
+        "Look for the low, elongated platforms that announce the neighborhood"
+      ]
+    },
+    "especificaciones": {
+      "hash": "484a5e1982a38787",
+      "texto": {
+        "Type": "walk, no fixed stop",
+        "Destination": "Las Vías complex"
+      }
+    },
+    "faq_mito": {
+      "hash": "c9bfe20a20fb53e0",
+      "texto": {
+        "pregunta": "Did everyone in the city live the same way?",
+        "respuesta": "No. There were rulers, specialists, and farmers, with different houses and tasks, although they shared the same environment and the same beliefs."
+      }
+    }
+  }
+}

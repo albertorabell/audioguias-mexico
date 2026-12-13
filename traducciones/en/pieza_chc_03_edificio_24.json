@@ -1,0 +1,53 @@
+{
+  "id": "chc_03_edificio_24",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "72ebda0aa3773e5e",
+      "texto": "Building Twenty-Four: The Mark of the Petén"
+    },
+    "frase_gancho": {
+      "hash": "d2261dd1f1024ff6",
+      "texto": "This pyramid speaks a language of stone that was born far from here."
+    },
+    "puente_narrativo": {
+      "hash": "8bd853ced9203aa7",
+      "texto": "Follow the path. Farther on, the city changes scale."
+    },
+    "guion_corto": {
+      "hash": "d7f19ae1b56968e3",
+      "texto": "Take a look at the shape of this building. It is a pyramid of stepped tiers, with sloping walls and carefully finished corners. This way of building comes from the Petén, a region in northern Guatemala. Here it was blended with features from two other traditions, Río Bec and Chenes. That is why Chacchoben is a city at a crossroads. The building's name is just a number, the one archaeologists gave it when they recorded it. We also don't know who ruled this city. It is proposed that it depended on a larger capital, perhaps in the orbit of Dzibanché and Kohunlich, but that is a hypothesis. What we can see is the hand of builders who had mastered their craft."
+    },
+    "guion_largo": {
+      "hash": "7fd9a9d95ab21aeb",
+      "texto": "Take a look at the corners of this building. What seems like a small detail is an enormous clue. In the Petén style, the oldest buildings have recessed corners, as if a piece had been cut away. The later ones have rounded corners. Just by looking at a corner, an archaeologist can get close to the age of a building.\n\nThe Petén is a region in northern Guatemala. There you find cities like Tikal, which for centuries set the standard for how a pyramid was built. That way of building reached this place. Chacchoben follows the Petén tradition in its oldest buildings. Its materials resemble those of Guatemala and northern Belize more than those of northern Yucatán.\n\nNow look at the wall. It is organized in three parts: a base, a band of vertical wall, and a sloping section, which is called a talus. This combination repeats in the Petén style. It is a way of giving order and scale to a great mass of stone. There are no facades full of figures. The lines are simple, and the strength comes from the proportions.\n\nAn important reminder: what you see is bare. In its day, a building like this was covered with stucco and painted. Traces of red paint have been reported at the site. Imagine these smooth walls, white or red, shining among the green.\n\nNow, the mix of styles. For about five hundred years, the city kept growing. In that time, the Petén was not its only influence. Features also arrived from two traditions that flourished farther west, Río Bec and Chenes. The architecture of Río Bec is famous for its towers. That of the Chenes, for its doorways shaped like monster jaws. Archaeologists recognize these blends in the details of Chacchoben's buildings.\n\nWhy would a city blend styles like this? Because it stood at a crossroads. The lagoons of this region open toward Chetumal Bay and toward the Caribbean. It is likely that ideas traveled with people and with goods.\n\nA question remains: who ruled here? The hieroglyphs cannot say, because the stelae are worn away. Specialists propose that Chacchoben depended on a larger regional capital. Dzibanché and Kohunlich are mentioned, two great cities of southern Quintana Roo. That is a hypothesis, and the connection may have changed over time.\n\nA note about the name. This building is called twenty-four because archaeologists number what they record. It is a registry label, not an ancient name.\n\nIf you have time, take a slow walk around the pyramid. Compare one side with another. Notice how the light marks each step and how the tiers shrink toward the top. That proportion is the fruit of a craft passed down from generation to generation.\n\nBefore moving on, keep three things in mind: the corner, the talus and the proportion. With them you can already read a good part of this city."
+    },
+    "retos_observacion": {
+      "hash": "8696b206de891fc8",
+      "texto": [
+        "Look at the corners: are they straight, recessed or rounded?",
+        "Find the wall divided into three bands: base, wall and sloping talus",
+        "Imagine the building covered in white or red stucco"
+      ]
+    },
+    "especificaciones": {
+      "hash": "da2c9ea4981c90df",
+      "texto": {
+        "Building": "Structure 24, next to Plaza B",
+        "Style": "Petén, with features from Río Bec and Chenes",
+        "Corners": "recessed in the early buildings of the style and rounded in the later ones"
+      }
+    },
+    "faq_mito": {
+      "hash": "4e3b0f7d046da32a",
+      "texto": {
+        "pregunta": "Why is it called Building Twenty-Four?",
+        "respuesta": "It is an archaeological registry number, not an ancient name."
+      }
+    }
+  }
+}

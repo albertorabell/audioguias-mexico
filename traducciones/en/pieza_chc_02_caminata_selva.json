@@ -1,0 +1,51 @@
+{
+  "id": "chc_02_caminata_selva",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "3f216e1cd5d0ff6c",
+      "texto": "Walk: The Jungle Over the City"
+    },
+    "frase_gancho": {
+      "hash": "0f9b49ac9b0ace4f",
+      "texto": "This jungle grew over a city, and it still keeps almost all of it."
+    },
+    "puente_narrativo": {
+      "hash": "def2f355f78d0207",
+      "texto": "You have reached the first great pyramid. Set the next stop."
+    },
+    "guion_corto": {
+      "hash": "c03f33b8bd4d8909",
+      "texto": "This is a walk. You don't need to stop. Follow the path under the trees and listen. This jungle was not always like this: it grew over the city after the people left. Today it covers almost everything that once was neighborhoods, orchards and roads. On both sides you will see rounded mounds. Many hide Maya buildings that no one has excavated. If you are lucky, you may hear howler monkeys. Listen to the air, the insects and your own footsteps. Imagine that same sound many centuries ago, under the same trees. Walk at your own pace. When a great stepped pyramid appears in front of you, beside an open plaza, set the next stop."
+    },
+    "guion_largo": {
+      "hash": "b8445d97da3a8511",
+      "texto": "This is a walk. You don't need to stop. Follow the path under the trees and let the audio keep you company.\n\nListen for a moment. The treetops filter the light. There is shade, humidity and, almost always, a hum of insects. If you are lucky, howler monkeys can be heard in the distance; they live in this region.\n\nLook at the limestone peeking out of the soil. It is white and porous, and it is the same material the city was built from. This peninsula is one great slab of limestone. That is why there are almost no rivers, and why water matters so much.\n\nNow think about what you are walking on. Fifteen hundred years ago, roads ran through here between plazas, courtyards and orchards. The jungle you see grew afterward, when the city stopped growing. Some trees of this region, such as the sapodilla and the breadnut, were already known to the Maya. Chicle comes from the sapodilla. From the breadnut, the fruits and seeds were put to use.\n\nOn both sides of the path you will notice rounded mounds. They look like hills, but many hide buildings. Archaeologists recognize them by their shape, by the stones peeking out and by the way they line up. Once a building is excavated, you cannot start over. That is why many are left as they are, under the forest, which also protects them.\n\nThis means something important. What you are about to walk through is only a part of Chacchoben. The rest remains beneath the trees, waiting.\n\nKeep going at your own pace. When a great stepped pyramid appears in front of you, beside an open plaza, set the next stop."
+    },
+    "retos_observacion": {
+      "hash": "b8bf2670f2eb137e",
+      "texto": [
+        "Look for rounded mounds among the trees",
+        "Notice the pale limestone peeking out of the ground"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f19f91ae49f6c76e",
+      "texto": {
+        "Type": "walk, no fixed stop",
+        "Vegetation": "medium forest of the region"
+      }
+    },
+    "faq_mito": {
+      "hash": "775e8290d30daccb",
+      "texto": {
+        "pregunta": "Are those mounds natural hills?",
+        "respuesta": "Many hide unexcavated Maya buildings; not all of them, and only excavation can confirm it."
+      }
+    }
+  }
+}

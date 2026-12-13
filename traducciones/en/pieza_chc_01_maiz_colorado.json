@@ -1,0 +1,54 @@
+{
+  "id": "chc_01_maiz_colorado",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1f8e18673d95d24b",
+      "texto": "The Place of the Red Corn"
+    },
+    "frase_gancho": {
+      "hash": "ab53551268d80417",
+      "texto": "No one knows what this city was called, and the stones that could have told us have worn away."
+    },
+    "puente_narrativo": {
+      "hash": "e33a6f1b9d61f4bc",
+      "texto": "Follow the path. Among the trees, the city begins to appear."
+    },
+    "guion_corto": {
+      "hash": "ced9545eadee3af3",
+      "texto": "No one knows what this city was called. The stelae with hieroglyphs found here are so eroded that they can no longer be read. That is why the current name is modern: Chacchoben, which in Maya means place of the red corn, the name of the communal landholding where the site lies. What we do know is its long history. The first villages appeared beside the lagoons more than two thousand years ago. Around the year two hundred fifty of our era, the city grew and the core you walk through today was laid out. Around the year seven hundred, building stopped. And five centuries later, people returned. A city without a name, with two lives."
+    },
+    "guion_largo": {
+      "hash": "6654f3c8a1039615",
+      "texto": "No one knows what this city was called. Those who lived here had a name for it, but it has not reached us.\n\nNormally, the name of a Maya city appears in writing. Rulers had stelae carved with dates, names, and great deeds. Here, too, there were stelae with hieroglyphs. But the ones that have been found are so worn that what they said can no longer be read. Humidity, rain, and the centuries erased the voice of this city.\n\nSo the name we use is modern. When the archaeologist Peter Harrison recorded the site, in nineteen seventy-two, he named it after the communal landholding where it stands. Chacchoben means place of the red corn. We do not know whether that name has anything to do with what was grown here centuries ago. It is simply the name that stuck.\n\nWhat we do know is quite a lot. Systematic research by the National Institute of Anthropology and History (INAH) began in nineteen ninety-four. Since then, the city has been emerging from the jungle. Through that work, archaeologists have been able to arrange its history into five moments.\n\nThe first takes place between the third and second centuries before our era. These were small villages beside freshwater lagoons. There were no pyramids yet. There were people who farmed, fished, and gathered around the water.\n\nThe second arrives around the year two hundred fifty of our era. It is the great leap. Someone decided to lay out a city with plazas and public buildings, and much of what you see was born in that period.\n\nThe third is a long period of growth, lasting about five hundred years. The city became large and opened itself to ideas from neighboring regions. Further along, you will see how this shows in the stone.\n\nThe fourth is the silence. Around the year seven hundred, major construction activity declined. The Institute notes that the decline may not have been total throughout the area, but the city stopped growing and almost emptied.\n\nThe fifth is the return. Between the years twelve hundred and fourteen fifty, other communities came back to the ancient temples and used them for worship. The incense burners they left behind tell of that second life.\n\nThat list of five moments does not come from an ancient text. It comes from layers of construction, from fragments of pottery, and from the incense burners left by the last visitors. It is a history reconstructed from what remained in the ground and in the walls.\n\nThink about what that means. This city accumulated nearly seventeen centuries of history, with long pauses. And of all that time, what survives best is not texts, but architecture.\n\nA lost name does not mean a forgotten city. It means that it must be read in another way: in the shape of the staircases, in the order of the plazas, in what changed from one era to the next. That is what we are going to do."
+    },
+    "retos_observacion": {
+      "hash": "8fb7e3754f41c882",
+      "texto": [
+        "Look along the route for a carved stone that is heavily worn",
+        "See if you can spot buildings from two different periods of construction"
+      ]
+    },
+    "especificaciones": {
+      "hash": "0db677035110b2d3",
+      "texto": {
+        "Current name": "Chacchoben, “place of the red corn”",
+        "Ancient name": "unknown",
+        "Recorded by": "Peter Harrison, 1972",
+        "Systematic research by INAH": "since 1994",
+        "Occupation": "Late Preclassic to Late Postclassic"
+      }
+    },
+    "faq_mito": {
+      "hash": "34dd8eb70f7024ce",
+      "texto": {
+        "pregunta": "Is Chacchoben the ancient name of this city?",
+        "respuesta": "No. It is a modern name; since there are no legible inscriptions, the original name is unknown."
+      }
+    }
+  }
+}

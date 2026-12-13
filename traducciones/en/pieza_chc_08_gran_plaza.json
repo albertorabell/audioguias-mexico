@@ -1,0 +1,53 @@
+{
+  "id": "chc_08_gran_plaza",
+  "tipo": "pieza",
+  "idioma": "en",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0c059eadf52ace68",
+      "texto": "The Great Plaza and the Voiceless Stelae"
+    },
+    "frase_gancho": {
+      "hash": "98e533e8d78bd0b3",
+      "texto": "A plaza made for seeing and being seen, and stelae that can no longer speak."
+    },
+    "puente_narrativo": {
+      "hash": "ee0528500adf1cdb",
+      "texto": "The staircase is right in front of you. When you are ready, climb toward the temples."
+    },
+    "guion_corto": {
+      "hash": "1c0da18fb0cbd9d1",
+      "texto": "You are in the Great Plaza, the civic space of Chacchoben. It is an open esplanade, stretched out at the foot of the great platform. The city gathered here while, above, religious and public ceremonies were held. Imagine this esplanade full of people, all with their eyes fixed on the heights. The plaza is the orchestra seating and the platform is the stage. Look toward the far end: the staircase climbs toward the main temples. This city also had stelae, those stones where rulers recorded dates and names. The ones that have been found bear hieroglyphs, but they are so eroded that they can no longer be read. That is why we know Chacchoben mostly through its buildings, and hardly at all through its words."
+    },
+    "guion_largo": {
+      "hash": "a24b15814039ee72",
+      "texto": "Imagine that this plaza is full. A great crowd, standing, looking upward. Before them rises a grand staircase, and at the top of it, the temples.\n\nYou are in the Great Plaza, the civic space of Chacchoben. It is an open esplanade, stretched out at the foot of the great platform. If you look toward the far end, you will see the staircase that climbs toward the main temples.\n\nAccording to the National Institute of Anthropology and History (INAH), the Great Platform was the main stage for the city's religious and public ceremonies. That explains the architecture. The plaza is the orchestra seating. The platform is the stage. Whoever climbed up onto it stood above everyone else.\n\nFrom below, people would follow the ceremony with their eyes. They would see the silhouettes of those who officiated, the smoke of the incense, and the colors of the buildings. From above, the officiants would see the entire city gathered. It was a way of ordering who watches and who is watched.\n\nNow, the stelae. A stela is a tall, flat stone, standing like a vertical page. Maya rulers had their names, their dates, and their triumphs carved into them. It was their way of leaving a written record: I was here, this is what I did. They were set up in plazas, in full view of everyone.\n\nChacchoben also had stelae. Fragments with hieroglyphs have been found, but they are very eroded. Limestone is a soft stone, the rain is constant, and many centuries have passed. Of their texts, little more than a shadow remains.\n\nThink about what was lost. With a legible stela, we would know what the city was called. We would know who ruled it. We would know which cities it allied with, or which ones it fought. Without that voice, archaeologists have to reach the same questions by another path: the staircases, the pottery, the layout of the plazas.\n\nThat changes how a city's story is told. In Chacchoben there is no named king to follow. There is a place that speaks in stone, and those stones say different things in each era.\n\nTake a moment to measure this plaza with your steps. An esplanade of this size took many hands to level and maintain. The rains in the region wash away soil, and the stucco of a floor wears down. From time to time it had to be renewed. That means the plaza was not built just once. It was cared for over centuries, just like the temples.\n\nThose who swept it and repaired it were also part of the city's life, even though no one remembers their names. Perhaps the scene that best describes it is not that of a great festival. It is that of a quiet morning, with the plaza empty and clean, waiting for the people.\n\nThat is why what lies above matters so much. There is a stone that marked the calendar, there are buildings that controlled passage, and there are greater temples. It is the part of the city where its voice can still be heard most clearly."
+    },
+    "retos_observacion": {
+      "hash": "723a7568fdbd8b05",
+      "texto": [
+        "Notice how the plaza opens toward the staircase, like a theater",
+        "Imagine how many people could stand on this esplanade",
+        "Look at the staircase and work out from where someone standing at the top would be seen"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea1b887da541fbd0",
+      "texto": {
+        "Space": "Great Plaza",
+        "Function": "civic space at the foot of the Great Platform",
+        "Stelae": "with hieroglyphs, heavily eroded"
+      }
+    },
+    "faq_mito": {
+      "hash": "789adbc8a082a588",
+      "texto": {
+        "pregunta": "Can the inscriptions on the stelae be read?",
+        "respuesta": "No. They are so eroded that the hieroglyphs are illegible; that is why the city's original name is unknown."
+      }
+    }
+  }
+}
