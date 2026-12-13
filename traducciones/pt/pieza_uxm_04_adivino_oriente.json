@@ -1,0 +1,53 @@
+{
+  "id": "uxm_04_adivino_oriente",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "8a6a1994eeca5771",
+      "texto": "O Adivinho: cinco templos e a lenda do anão"
+    },
+    "frase_gancho": {
+      "hash": "6df27634ccb7b8de",
+      "texto": "Uma pirâmide que, segundo a lenda, foi erguida em uma única noite, e que na verdade levou séculos."
+    },
+    "puente_narrativo": {
+      "hash": "33d79a985a6b3705",
+      "texto": "Agora contorne a pirâmide pelo lado sul até a face oeste. Ali a pirâmide tem outra face."
+    },
+    "guion_corto": {
+      "hash": "91672d69bf0e8a52",
+      "texto": "Você está diante da Pirâmide do Adivinho, pelo lado leste, o que se vê ao entrar. É a estrutura mais alta de Uxmal, com mais de trinta metros. Repare nos cantos: não são retos, são arredondados. Vista de cima, a pirâmide é quase um oval, algo muito raro no mundo maia. Ela não foi feita de uma vez. Por dentro guarda pelo menos cinco templos, construídos um sobre o outro ao longo de uns quatro séculos. A lenda conta outra coisa. Diz que foi erguida em uma noite por um anão nascido de um ovo, para ganhar uma aposta do governante. Por isso também é chamada de Pirâmide do Anão. Hoje não é possível subir. Olhe a escadaria e pense que por ela subiam os sacerdotes até o templo mais alto."
+    },
+    "guion_largo": {
+      "hash": "56e53d38a1afd5b5",
+      "texto": "Você está diante da Pirâmide do Adivinho, pelo lado leste, o que se vê ao entrar. Pare onde possa tê-la inteira no olhar.\n\nÉ a estrutura mais alta de Uxmal. Mede mais de trinta metros, mais do que um prédio de dez andares. Repare nos cantos. Não são ângulos retos. São curvas. Vista de cima, a pirâmide tem forma quase oval. No mundo maia há pouquíssimas assim.\n\nAgora olhe a escadaria. É muito íngreme e sobe direto até um templo no alto. Há anos não é permitido subir, para proteger a estrutura e as pessoas. Mas imagine um sacerdote subindo por ali, degrau a degrau, com o sol da manhã nas costas.\n\nO que você tem à frente não foi construído de uma só vez. É como uma cebola de pedra. Por dentro há pelo menos cinco templos, levantados um sobre o outro. A obra durou uns quatro séculos, mais ou menos entre o ano seiscentos e o mil. Cada nova etapa envolvia a anterior ou se apoiava nela. Os arqueólogos abriram túneis para conhecê-las, mas eles não estão abertos ao público.\n\nNa próxima parada, do outro lado, você vai ver dois desses templos antigos aparecerem. Adianto um truque dos construtores. Em vez de cobrir por completo o que era velho, muitas vezes eles deslocavam o novo um pouco para o lado. Assim, pela frente oeste ainda se veem etapas anteriores.\n\nO INAH relaciona esta pirâmide com os níveis do céu maia, que eram treze. Subir seus degraus era subir simbolicamente da terra ao céu.\n\nE agora, a lenda. Quando o explorador John Lloyd Stephens visitou Uxmal, em mil oitocentos e quarenta, as pessoas da região lhe contaram esta história. Há muitas versões. Vou contar a mais conhecida.\n\nUma anciã que vivia sozinha, a quem alguns chamam de bruxa, encontrou um ovo. Cuidou dele e dele nasceu um menino pequeno, que nunca cresceu. Esse anão acabou revelando poderes mágicos, e sua mãe o incentivou a desafiar o governante de Uxmal.\n\nO governante aceitou, mas lhe impôs provas impossíveis. A primeira foi construir em uma só noite um edifício mais alto do que qualquer outro da cidade. Ao amanhecer, a pirâmide estava terminada.\n\nA prova final foi a mais cruel. Cada um devia suportar que lhe quebrassem na cabeça um feixe de cocoyoles, uns frutos de casca durísssima. O anão, protegido pela magia de sua mãe, resistiu. O governante não. Assim o anão se tornou senhor de Uxmal, e esta pirâmide ficou como sua casa.\n\nPor isso a chamam de Pirâmide do Adivinho, ou do Anão. É um conto, claro. Mas ainda se conta nos povoados da região. E diz algo verdadeiro: para as pessoas daqui, esta pirâmide era o coração da cidade.\n\nAntes de ir, mais uma ideia. Alguns estudos propõem que a face oeste olha para o ponto do horizonte onde o sol se põe no solstício de verão. Essa é a face que você vai ver agora.\n\nContorne a pirâmide pelo lado sul. Quando chegar à face oeste, avance para a próxima parada."
+    },
+    "retos_observacion": {
+      "hash": "6fa7a02d8a453e07",
+      "texto": [
+        "Procure a curva dos cantos e compare-a com qualquer outro edifício que você veja",
+        "Conte quantos corpos você distingue na escadaria"
+      ]
+    },
+    "especificaciones": {
+      "hash": "8b9d126b1638f0f0",
+      "texto": {
+        "Altura": "mais de trinta metros",
+        "Planta": "quase oval, com cantos arredondados",
+        "Etapas": "pelo menos cinco templos sobrepostos, entre o ano seiscentos e o mil",
+        "Ascenso": "não permitido"
+      }
+    },
+    "faq_mito": {
+      "hash": "47927383c3694d68",
+      "texto": {
+        "pregunta": "Foi um anão que a construiu em uma única noite?",
+        "respuesta": "Mito: É a lenda que se conta na região há séculos. Realidade: A arqueologia mostra que ela foi construída em várias etapas ao longo de uns quatrocentos anos."
+      }
+    }
+  }
+}

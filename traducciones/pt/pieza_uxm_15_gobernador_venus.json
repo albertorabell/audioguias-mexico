@@ -1,0 +1,61 @@
+{
+  "id": "uxm_15_gobernador_venus",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "26b0aa715d0ee821",
+      "texto": "O Palácio do Governador: a linha de Vênus"
+    },
+    "frase_gancho": {
+      "hash": "c4729dcbeb55630f",
+      "texto": "Um palácio girado de propósito para seguir Vênus, o astro que anunciava as chuvas."
+    },
+    "puente_narrativo": {
+      "hash": "0045ff435967770d",
+      "texto": "Agora vire-se e olhe para a pequena plataforma que está à sua frente, a leste. Em cima dela há um jaguar de pedra com duas cabeças."
+    },
+    "guion_corto": {
+      "hash": "dd6d1571d9563eec",
+      "texto": "Você continua diante da porta central do Palácio do Governador. Quase todos os edifícios de Uxmal compartilham a mesma orientação. Este não. Ele está girado para o sudeste, como se tivesse saído da fila. Não é um erro. Se você traçar uma linha da porta central em direção ao sudeste, ela aponta para uma pirâmide distante, em um lugar chamado Cehtzuc, a uns cinco quilômetros. Sobre esse ponto do horizonte, Vênus nascia quando chegava à sua posição mais ao sul. Para os maias, Vênus era fundamental: seus sacerdotes o acompanhavam para anunciar o começo das chuvas. Por isso, no friso, sob os olhos de muitos rostos de Chaak, você verá um pequeno sinal de Vênus. O palácio une, em uma única obra, o rei, a chuva e o céu."
+    },
+    "guion_largo": {
+      "hash": "58c4ce999834e174",
+      "texto": "Você continua diante da porta central do Palácio do Governador. Fique de costas para a porta e olhe para o horizonte, à frente e um pouco à direita. É o sudeste.\n\nVocê vai ver selva, e talvez algumas colinas baixas. Nada mais. Mas está olhando ao longo de uma das linhas astronômicas mais estudadas da América antiga.\n\nVamos começar por uma pista. Quase todos os edifícios do centro de Uxmal compartilham uma orientação parecida. O Adivinho, Las Monjas, a quadra do jogo de bola. Este palácio, ao contrário, está girado para o sudeste. Se você o observar em um mapa, ele parece sair da fila.\n\nDurante muito tempo ninguém sabia por quê. Depois, os astrônomos que estudam as culturas antigas fizeram medições. Descobriram que uma linha traçada desta porta em direção ao sudeste aponta direto para uma pirâmide distante. Ela fica em um lugar chamado Cehtzuc, a uns cinco quilômetros daqui.\n\nE o mais interessante: sobre esse ponto do horizonte nascia o planeta Vênus quando chegava à sua posição mais ao sul. Visto ao contrário, de Cehtzuc olhando para cá, a mesma linha marca onde Vênus se punha em seu ponto mais ao norte.\n\nPor que tanto interesse em Vênus?\n\nVênus é o astro mais brilhante depois do sol e da lua. Às vezes aparece ao amanhecer, outras ao anoitecer, e depois desaparece por semanas. Os maias o acompanharam durante séculos com uma precisão enorme. O INAH explica que seus sacerdotes usavam os movimentos de Vênus para anunciar o começo das chuvas e a duração da estação seca.\n\nO arqueoastrônomo Ivan Šprajc estudou essa relação. Descobriu que os extremos de Vênus no horizonte coincidem, a cada oito anos, com o início da estação das chuvas na Mesoamérica. Vênus, chuva e milho ficavam unidos em um mesmo ciclo.\n\nAgora levante o olhar para o friso. Procure um rosto de Chaak e repare sob os olhos dele. Em muitos deles há um pequeno sinal, como uma estrela ou um meio círculo com pontos. É o glifo de Vênus. Ele se repete várias vezes pelo palácio.\n\nPense no que o Senhor Chaak estava dizendo com este edifício. Meu palácio olha para Vênus. Minha fachada está cheia do deus da chuva, marcado com o sinal de Vênus. Eu controlo o calendário do céu, e por isso sei quando a água vai chegar. Em uma cidade sem rios, essa era a mensagem mais poderosa que um rei podia dar.\n\nO INAH acrescenta que o palácio também registra as posições extremas do sol nos solstícios. Ou seja, não era apenas um palácio. Era também um instrumento para ler o céu.\n\nMais um detalhe. À sua frente, na plataforma, está o trono do jaguar de duas cabeças. Alguns estudos propõem que ele faz parte da mesma linha em direção a Vênus. O trono, a porta e o horizonte, alinhados.\n\nAntes de ir embora, fique um momento olhando para o sudeste. Se você estiver aqui antes do amanhecer, na época certa, Vênus poderá aparecer bem sobre essa linha. Poucas vezes a arquitetura e o céu estão tão próximos.\n\nAgora vire-se e olhe para a pequena plataforma que está à sua frente, a leste. Em cima dela há um jaguar de pedra com duas cabeças."
+    },
+    "retos_observacion": {
+      "hash": "225056bc367bea38",
+      "texto": [
+        "Da porta central, olhe para o sudeste e procure alguma colina no horizonte",
+        "Procure, sob os olhos de um rosto de Chaak, o sinal de Vênus",
+        "Compare a orientação do palácio com a de Las Monjas"
+      ]
+    },
+    "especificaciones": {
+      "hash": "85d4b7bad5e90f69",
+      "texto": {
+        "Orientação": "girada para o sudeste, a uns cento e dezoito graus",
+        "Referência": "pirâmide de Cehtzuc, a uns cinco quilômetros",
+        "Astro": "Vênus em seu nascer mais ao sul e seu poente mais ao norte",
+        "Também registra": "os solstícios do sol"
+      }
+    },
+    "faq_mito": {
+      "hash": "182881aac2c9575a",
+      "texto": {
+        "pregunta": "O palácio está torto por causa de um erro?",
+        "respuesta": "Não. Ele está girado de propósito para se alinhar com um extremo de Vênus no horizonte, em direção à pirâmide de Cehtzuc."
+      }
+    }
+  }
+}

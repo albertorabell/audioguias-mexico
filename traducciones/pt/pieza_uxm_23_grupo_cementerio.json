@@ -1,0 +1,54 @@
+{
+  "id": "uxm_23_grupo_cementerio",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d834e18f48c81917",
+      "texto": "O Grupo do Cemitério"
+    },
+    "frase_gancho": {
+      "hash": "9286fe62d2d650a0",
+      "texto": "Crânios e ossos cruzados talhados na pedra, em uma praça onde ninguém estava enterrado."
+    },
+    "puente_narrativo": {
+      "hash": "8852110f44cabfcf",
+      "texto": "Siga em direção ao norte. À sua direita ficará Las Monjas; adiante, o Grupo Norte e o que resta da muralha."
+    },
+    "guion_corto": {
+      "hash": "f076abe51d9d7bbe",
+      "texto": "Você está no Grupo do Cemitério, a oeste da cidade. É um pátio com edifícios nos quatro lados. O que mais chama a atenção está no centro: quatro plataformas baixas com relevos de crânios com toucados, ossos cruzados e hieróglifos. Por isso os visitantes o batizaram de O Cemitério, embora não se saiba se foi um lugar de sepultamentos. Na arte maia, os crânios e os ossos se relacionam com a morte. Mas também com os ancestrais e com o submundo, de onde a vida renasce. O INAH data este conjunto entre os anos seiscentos e setenta e setecentos e setenta, no Puuc inicial. Repare no estilo: é mais antigo que Las Monjas. Olhe os crânios de perto, sem tocar."
+    },
+    "guion_largo": {
+      "hash": "2defc05a94a0e949",
+      "texto": "Você está no Grupo do Cemitério, a oeste da cidade, um pouco afastado do centro. Chegue ao pátio e procure, no centro, umas plataformas baixas.\n\nEste conjunto é um quadrilátero, um pátio com edifícios nos quatro lados. Alguns estão muito arruinados. Mas o que vale a pena está no chão do pátio.\n\nAli há quatro plataformas pequenas, baixas, como bancos de pedra. Olhe-as de perto, sem subir nelas nem tocá-las. Estão talhadas com relevos. Você vai ver crânios de perfil, alguns com toucados na cabeça. Ossos cruzados, em forma de xis. E hieróglifos, signos da escrita maia.\n\nPor causa dessas imagens, os visitantes lhe deram o nome de O Cemitério. Mas não se sabe se foi um lugar de sepultamentos. O nome é moderno, como quase todos em Uxmal.\n\nO que significam, então, esses crânios e ossos?\n\nNa arte maia, a morte não era apenas um fim. Os crânios e os ossos se relacionam com o submundo, o mundo de baixo, onde vivem os ancestrais. E do submundo, segundo a mitologia maia, a vida renasce. O Deus do Milho morre e nasce de novo da terra. As sementes são enterradas e brotam.\n\nPor isso, uma plataforma com crânios podia servir para lembrar os antepassados. Também para realizar cerimônias ou mostrar o poder de uma linhagem. Alguns estudiosos também a relacionam com a guerra e com os cativos. As inscrições dessas plataformas poderiam esclarecer isso, mas ainda não foram lidas por completo.\n\nAgora repare na época. O INAH data este conjunto entre os anos seiscentos e setenta e setecentos e setenta. É Puuc inicial, da mesma época que El Palomar. Olhe as pedras dos edifícios: são mais toscas que as do palácio. Você já consegue reconhecê-lo.\n\nSe você é do México, talvez isto lhe lembre algo. No Templo Mayor da Cidade do México há um muro com centenas de crânios talhados, o Tzompantli. É de outra cultura e de outra época, vários séculos depois. Mas mostra que, em Mesoamérica, a imagem do crânio tinha um peso religioso enorme. Não era algo macabro, como o vemos hoje. Era sagrado.\n\nE uma conexão mais próxima. No México, todo novembro, celebram-se os Dias dos Mortos, com caveiras de açúcar e de papel. É uma tradição misturada com séculos de história, não uma cópia direta disto. Mas é difícil não pensar nela aqui.\n\nAgora olhe os edifícios do pátio. Estão mais arruinados que os do centro, em parte porque foram menos restaurados. Mas, se você reparar bem, vai ver restos de muros de pedra mais grossa e menos polida. São pistas de uma época anterior ao grande esplendor, como em El Palomar.\n\nAntes de ir embora, procure em uma das plataformas um crânio com toucado. Imagine quem era. Talvez um ancestral famoso, talvez um inimigo vencido. Mil e trezentos anos depois, ele continua olhando para você.\n\nSiga em direção ao norte. À sua direita ficará Las Monjas; adiante, o Grupo Norte e o que resta da muralha."
+    },
+    "retos_observacion": {
+      "hash": "49cdf246be92ddf5",
+      "texto": [
+        "Encontre um crânio com toucado nas plataformas",
+        "Procure os ossos cruzados",
+        "Veja se consegue enxergar algum hieróglifo"
+      ]
+    },
+    "especificaciones": {
+      "hash": "3086673ff52f0759",
+      "texto": {
+        "Conjunto": "quadrilátero com edifícios nos quatro lados",
+        "Pátio": "quatro plataformas com relevos de crânios com toucados, ossos cruzados e hieróglifos",
+        "Data": "seiscentos e setenta a setecentos e setenta depois de Cristo",
+        "Estilo": "Puuc inicial"
+      }
+    },
+    "faq_mito": {
+      "hash": "eeae6eb09673bfce",
+      "texto": {
+        "pregunta": "Mito: Aqui enterravam os mortos?",
+        "respuesta": "Realidade: Não se sabe se foi um cemitério. O nome é moderno e vem dos crânios e ossos talhados nas plataformas."
+      }
+    }
+  }
+}

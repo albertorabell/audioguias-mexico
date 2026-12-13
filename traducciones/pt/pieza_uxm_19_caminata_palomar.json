@@ -1,0 +1,53 @@
+{
+  "id": "uxm_19_caminata_palomar",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4341c8de84e28dec",
+      "texto": "Caminhada: rumo ao Uxmal mais novo"
+    },
+    "frase_gancho": {
+      "hash": "6a542247714483e2",
+      "texto": "Você caminha em direção à parte de Uxmal que ficou escondida por mais tempo."
+    },
+    "puente_narrativo": {
+      "hash": "9a8d6d88b7aed6d2",
+      "texto": "Quando você chegar a uma praça baixa cercada de cômodos de pedra, dê play na próxima parada."
+    },
+    "guion_corto": {
+      "hash": "59a9356579c58de4",
+      "texto": "Esta é uma caminhada. Escute enquanto você avança para o oeste, em direção aos muros com triângulos que você vê ao longe. Esse é O Palomar. Durante décadas, os visitantes só o fotografavam de longe. Atrás dele havia conjuntos cobertos de selva. Entre dois mil e vinte e dois e dois mil e vinte e três, uma equipe do INAH explorou e restaurou esta parte da cidade. Ela foi dirigida pelo arqueólogo José Huchim, com gente dos povoados vizinhos. Em dezessete de novembro de dois mil e vinte e três, o conjunto foi aberto ao público. Com isso, a área que pode ser visitada cresceu um quinto. Você vai entrar em uma das áreas mais antigas de Uxmal e, ao mesmo tempo, na mais nova para os visitantes."
+    },
+    "guion_largo": {
+      "hash": "228e518cc1bfa5a3",
+      "texto": "Esta é uma caminhada. Não é preciso parar. Deixe que o áudio acompanhe você enquanto avança para o oeste, rumo aos muros com triângulos que você vê entre as árvores.\n\nEsse que desponta é O Palomar. Durante muito tempo foi uma silhueta famosa, mas distante. Os visitantes o fotografavam daqui e davam meia-volta. O que havia atrás estava coberto de selva.\n\nIsso mudou há muito pouco tempo.\n\nEntre dois mil e vinte e dois e dois mil e vinte e três, o INAH trabalhou nesta zona. Foi parte de um programa para melhorar as zonas arqueológicas próximas à rota do Trem Maia. A equipe foi dirigida pelo arqueólogo José Huchim, que está há décadas à frente de Uxmal.\n\nHá um detalhe importante. O trabalho não foi feito apenas por arqueólogos. Mulheres e homens dos povoados ao redor, como Santa Elena, San Simón e Muna, limparam, escavaram e restauraram os edifícios. Muitos deles são descendentes de quem viveu aqui. O INAH destacou esse trabalho como parte essencial do projeto.\n\nEm dezessete de novembro de dois mil e vinte e três, o conjunto foi aberto ao público. Com isso, o espaço que pode ser visitado em Uxmal cresceu cerca de um quinto.\n\nO que você vai encontrar? Primeiro, um pátio afundado, uma praça mais baixa que o terreno, cercada de cômodos. Depois, O Palomar, com sua crestaria. Em seguida, outro quadrângulo. E, no final, um templo sobre uma base, com três construções em cima, à maneira das cidades antigas do Petén.\n\nO interessante é a idade. Enquanto o palácio que você acabou de ver é do século dez, aqui há etapas muito mais antigas. Parte deste conjunto é anterior ao grande esplendor de Uxmal e ao próprio estilo Puuc. É como caminhar para trás no tempo.\n\nE há uma descoberta que tornou este lugar famoso. Na próxima parada, eu conto sobre uma pedra entalhada dos dois lados, encontrada aqui no fim de dois mil e vinte e dois. Hoje ela tem uma réplica monumental na cidade de Mérida.\n\nEnquanto caminha, olhe para o chão. Em alguns trechos você vai pisar em um sacbé, um caminho branco interno que conectava este grupo ao centro da cidade. Os maias pavimentavam seus caminhos com pedra e estuque branco. À noite, com a lua, eles brilhavam.\n\nUma nota sobre como se trabalha hoje. Junto com a escavação, o INAH usou escâneres a laser e drones para registrar Uxmal em três dimensões. Assim, os edifícios são documentados antes e depois de serem restaurados. Se algum dia uma tempestade danificar um muro, esse registro ajuda a repará-lo tal como era.\n\nE um convite. Perceba como o ambiente muda. O centro de Uxmal é aberto, ensolarado, cheio de gente. Esta parte é mais silenciosa e mais fechada. Assim se sentia boa parte da cidade antiga: pátios pequenos, cômodos, trilhas entre as árvores.\n\nCaminhe no seu ritmo sob as árvores. Aqui costuma haver mais sombra e menos gente.\n\nQuando você chegar a uma praça baixa cercada de cômodos de pedra, dê play na próxima parada."
+    },
+    "retos_observacion": {
+      "hash": "cb7ded456134e45d",
+      "texto": [
+        "Enquanto caminha, procure a crestaria de triângulos entre as árvores",
+        "Perceba se o chão do caminho é mais plano e elevado, como um sacbé"
+      ]
+    },
+    "especificaciones": {
+      "hash": "1a7af0f90b44ebd8",
+      "texto": {
+        "Tipo": "caminhada, para ouvir enquanto se caminha",
+        "Conjunto": "Grupo O Palomar, com Pátio Afundado, O Palomar, quadrângulo e Templo Sul",
+        "Aberto ao público": "dezessete de novembro de dois mil e vinte e três",
+        "Trabalhos": "INAH, dirigidos por José Huchim, com gente de Santa Elena, San Simón e Muna"
+      }
+    },
+    "faq_mito": {
+      "hash": "567d364e3deac9fc",
+      "texto": {
+        "pregunta": "Esta parte sempre pôde ser visitada?",
+        "respuesta": "Mito: Esta parte sempre pôde ser visitada. Realidade: Não. O Pátio Afundado e o Grupo Tardio foram abertos em novembro de dois mil e vinte e três, após os trabalhos do Promeza."
+      }
+    }
+  }
+}

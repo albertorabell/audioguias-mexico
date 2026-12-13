@@ -1,0 +1,54 @@
+{
+  "id": "uxm_12_caminata_gran_plataforma",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7b9322d687e1c075",
+      "texto": "Caminhada: subindo à Grande Plataforma"
+    },
+    "frase_gancho": {
+      "hash": "f752d32030b7dd2f",
+      "texto": "Você está subindo uma montanha feita à mão, maior que quatro campos de futebol."
+    },
+    "puente_narrativo": {
+      "hash": "4f877a60306bff3a",
+      "texto": "Quando chegar lá em cima, procure à sua esquerda um edifício pequeno e sóbrio. É a Casa das Tartarugas."
+    },
+    "guion_corto": {
+      "hash": "22d8dfa5b84db981",
+      "texto": "Esta é uma caminhada. Escute enquanto sobe. Sob os seus pés não há um morro natural. É uma plataforma construída à mão, de cerca de cento e oitenta e sete metros por cento e setenta, e entre oito e doze metros de altura. Sua superfície equivale a mais de quatro campos de futebol. Para construí-la, milhares de pessoas carregaram pedra e terra durante anos, à mão e sem animais de carga. No alto há outras duas plataformas menores, uma sobre a outra, e, no topo, o Palácio do Governador. A ideia é clara: quem governava vivia acima de todos. Lá de cima, domina-se a cidade inteira. Suba devagar e beba água. Quando chegar, procure um edifício pequeno à sua esquerda: a Casa das Tartarugas."
+    },
+    "guion_largo": {
+      "hash": "bd92aaaeadb0e34a",
+      "texto": "Esta é uma caminhada. Não é preciso parar. Escute enquanto sobe em direção à grande plataforma.\n\nTenho uma proposta. Enquanto sobe, sinta cada degrau. O que você está pisando não é um morro. É uma montanha feita à mão.\n\nA grande plataforma do Palácio do Governador mede cerca de cento e oitenta e sete metros de um lado e cento e setenta do outro. Em alguns pontos chega a doze metros de altura. Sua superfície equivale a mais de quatro campos de futebol juntos. É uma das maiores plataformas artificiais do mundo maia.\n\nPense em como ela foi feita. Não havia rodas para carregar nem animais de tração. Tudo foi movido nas costas de pessoas, com mecapales, aquelas faixas que se apoiam na testa. Pedra de enchimento, terra, cal para a argamassa. Milhares de viagens, durante anos.\n\nQuem fazia esse trabalho? Provavelmente camponeses da cidade e dos povoados vizinhos, que deviam ao seu senhor uma parte do seu tempo. Nos meses em que o campo não exigia tanto, eles vinham construir.\n\nE não é uma plataforma só. Sobre esta, que é a maior, há uma segunda, menor. E sobre a segunda, uma terceira, onde está o palácio. Cada nível afastava um pouco mais o governante do resto. Para chegar até ele, era preciso subir, e subir, e subir.\n\nEnquanto caminha, repare nas bordas. Os muros da plataforma não são verticais: são inclinados, em talude, para suportar o peso do enchimento. São obras de engenharia pensadas para durar mais de mil anos. E conseguiram.\n\nHá outra função, menos visível. Uma superfície tão grande, com pisos de estuque, era também um enorme coletor de chuva. A água que caía aqui podia ser conduzida para cisternas. Nesta cidade, até uma plataforma de poder servia para guardar água. Conto isso com mais detalhes em outra parada.\n\nHá mais uma coisa para pensar enquanto sobe. Uma obra assim não se improvisa. Alguém precisou planejá-la, calcular quanta pedra era necessária, organizar as pessoas em turnos e dar-lhes de comer. Por trás desta plataforma havia arquitetos, capatazes e uma administração capaz de mobilizar milhares de pessoas. Isso também é poder.\n\nE pense no tempo. O palácio foi concluído por volta do ano novecentos, mas a plataforma cresceu em várias etapas. Sob o que você pisa há ampliações de diferentes épocas. A Casa das Tartarugas, por exemplo, está sobre uma dessas ampliações.\n\nQuando chegar lá em cima, vire-se. Você verá o Adivinho, Las Monjas, o jogo de bola e, ao sul, a Grande Pirâmide. Daqui, o senhor de Uxmal via a sua cidade inteira. E a cidade inteira o via.\n\nSuba no seu ritmo. Beba água e procure sombra, se houver. Quando chegar, procure à sua esquerda um edifício pequeno e sóbrio. É a Casa das Tartarugas."
+    },
+    "retos_observacion": {
+      "hash": "2522978ea1bb846f",
+      "texto": [
+        "Conte os degraus enquanto sobe",
+        "Repare na inclinação dos muros da plataforma",
+        "Quando chegar lá em cima, vire-se e procure o Adivinho"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c2deed2557f97f79",
+      "texto": {
+        "Tipo": "caminhada, para ouvir enquanto se sobe",
+        "Gran plataforma": "cerca de cento e oitenta e sete por cento e setenta metros",
+        "Altura": "entre oito e doze metros",
+        "Niveles": "três plataformas sobrepostas"
+      }
+    },
+    "faq_mito": {
+      "hash": "e1c102910c6a7620",
+      "texto": {
+        "pregunta": "A plataforma é um morro natural?",
+        "respuesta": "Não. Ela foi construída à mão, com enchimento de pedra e terra e muros em talude."
+      }
+    }
+  }
+}

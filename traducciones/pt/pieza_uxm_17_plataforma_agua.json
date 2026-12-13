@@ -1,0 +1,54 @@
+{
+  "id": "uxm_17_plataforma_agua",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d1e8f444919c7d28",
+      "texto": "A plataforma que bebe a chuva"
+    },
+    "frase_gancho": {
+      "hash": "1153f2910ec1dff8",
+      "texto": "Em Uxmal, até uma plataforma de poder servia para guardar a chuva."
+    },
+    "puente_narrativo": {
+      "hash": "96db7828564d5d3a",
+      "texto": "Agora procure, ao sul, a grande pirâmide de corpos escalonados. Desça da plataforma por esse lado e vá até a base dela."
+    },
+    "guion_corto": {
+      "hash": "13dc6bc720ffd970",
+      "texto": "Você está sobre a grande plataforma do Palácio do Governador. Olhe o chão. Hoje ele é irregular, mas em seu tempo era coberto de estuque liso e inclinado. Uma superfície assim, de mais de trinta mil metros quadrados, era também um enorme telhado para captar a chuva. A água corria para as bocas de cisternas escavadas na rocha, os chultunes. O INAH explica que, entre os séculos sete e dez, o povo do Puuc construiu chultunes, tanques, cisternas, dutos e cavernas para guardar água. Veja se encontra alguma boca redonda no chão, tampada ou com uma pedra por cima. Nesta região dizia-se que quem controlava a água controlava o mundo. Este palácio controlava tudo: o céu, a chuva e o lugar onde ela era guardada."
+    },
+    "guion_largo": {
+      "hash": "fc2000436f9d87bd",
+      "texto": "Você está sobre a grande plataforma do Palácio do Governador. Afaste-se um pouco do edifício e olhe o chão ao seu redor.\n\nHoje ele parece irregular, com pedras soltas e capim. Mas imagine esta superfície no seu tempo. Ela estava coberta por um piso de estuque, liso e claro, com uma leve inclinação. Brilhava ao sol.\n\nAgora pense no tamanho. Esta plataforma mede mais de trinta mil metros quadrados. Quando chovia, toda essa superfície recebia água. Era, na prática, um enorme telhado para captar a chuva.\n\nPara onde ia essa água? Para as cisternas. Já te contei que em Uxmal não há rios nem cenotes. O povo escavou na rocha os chultunes, cisternas em forma de garrafa, revestidas por dentro com estuque. As praças, os pátios e as plataformas eram construídos com inclinações que levavam a água até as suas bocas.\n\nO INAH explica que, entre os séculos sete e dez, o povo do Puuc criou um sistema completo. Chultunes, tanques, cisternas, dutos para conduzir a água e até cavernas para armazená-la. Além disso, havia as aguadas, depressões naturais seladas com barro, que o arqueólogo José Huchim estudou nos arredores de Uxmal.\n\nProcure ao seu redor alguma boca redonda no chão. Às vezes ela está tampada com uma pedra plana, outras vezes com uma grade. Se vir uma, não chegue perto demais. Imagine a câmara que há embaixo, escura e fresca, cheia de água de chuva.\n\nPense no que isso significava para o poder. Durante os meses de seca, a água guardada era a diferença entre a vida e a morte. Quem controlava as grandes cisternas controlava algo mais valioso que o ouro.\n\nPor isso a frase que o INAH usa resume tão bem esta cidade: no Puuc, quem controlava a água controlava o mundo.\n\nAgora junte todas as peças que você viu nesta plataforma. O palácio olha para Vênus, o astro que anunciava as chuvas. Sua fachada está cheia de rostos de Chaac, o deus da chuva. Sobre a porta está o rei, que leva o nome desse deus. E sob os pés dele, a plataforma recolhia a chuva e a guardava.\n\nTudo em um só lugar. O céu que anuncia, o deus que dá, o rei que intercede e a pedra que guarda. É uma ideia muito completa do poder.\n\nHoje, os arqueólogos continuam estudando esta plataforma com tecnologia nova. Com o programa do INAH para melhorar as zonas arqueológicas, foram usados escâneres a laser e drones para fazer modelos em três dimensões de Uxmal. Esses modelos ajudam a entender como a água corria e como os edifícios são cuidados.\n\nAntes de ir embora, volte-se para o palácio mais uma vez. Imagine-o sob uma tempestade de verão. A água descendo pelas fachadas, correndo pelo estuque, desaparecendo nas bocas das cisternas. E no dia seguinte, o sol de novo. Assim, ano após ano, durante séculos.\n\nAgora procure, ao sul, a grande pirâmide de corpos escalonados. Desça da plataforma por esse lado e vá até a base dela."
+    },
+    "retos_observacion": {
+      "hash": "77606383dfd1775d",
+      "texto": [
+        "Procure uma boca redonda no chão da plataforma",
+        "Observe para onde corre a inclinação do chão",
+        "Imagine por onde descia a água das fachadas"
+      ]
+    },
+    "especificaciones": {
+      "hash": "d6dadf3e6f2a76cf",
+      "texto": {
+        "Superfície da grande plataforma": "mais de trinta mil metros quadrados",
+        "Sistema de água": "chultunes, tanques, cisternas, dutos, cavernas e aguadas",
+        "Época": "séculos sete a dez depois de Cristo",
+        "Estudo recente": "escâner a laser e drones do INAH"
+      }
+    },
+    "faq_mito": {
+      "hash": "1b757893ffb99c84",
+      "texto": {
+        "pregunta": "Será que não havia mesmo água em Uxmal?",
+        "respuesta": "Mito: não havia água em Uxmal. Realidade: havia água de chuva, muita no verão. O que não havia era água permanente em rios ou cenotes, por isso era preciso guardá-la."
+      }
+    }
+  }
+}

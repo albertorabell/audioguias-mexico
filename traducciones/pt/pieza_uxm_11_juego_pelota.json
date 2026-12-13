@@ -1,0 +1,58 @@
+{
+  "id": "uxm_11_juego_pelota",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "5ab808efab4c8515",
+      "texto": "O Jogo de Bola do Senhor Chaak"
+    },
+    "frase_gancho": {
+      "hash": "4d2354cad29eb005",
+      "texto": "Uma quadra estreita, dois anéis de pedra e um jogo em que se disputava muito mais do que uma partida."
+    },
+    "puente_narrativo": {
+      "hash": "16612ba89fb45afd",
+      "texto": "Agora procure a escadaria que sobe à grande plataforma, ao sul. Na subida, eu conto o que você está pisando."
+    },
+    "guion_corto": {
+      "hash": "15b8eb8ec62d74c3",
+      "texto": "Você está no Jogo de Bola de Uxmal. Dois edifícios longos e paralelos cercam uma quadra de uns trinta e quatro metros de comprimento e dez de largura. Olhe os muros: na metade da altura, de cada lado, sobressai um anel de pedra. Os jogadores tinham que golpear uma bola de borracha maciça com o quadril, os cotovelos ou os joelhos, nunca com as mãos. Passá-la pelo anel era dificílimo. O jogo era um ritual: tinha a ver com os astros, a fertilidade e o poder dos governantes. Os anéis têm inscrições. Segundo a leitura mais citada, a quadra foi dedicada no ano novecentos e um, nos tempos do Senhor Chaak. Compare-a com a de Chichén Itzá: aquela é enorme; esta é íntima, quase para poucos."
+    },
+    "guion_largo": {
+      "hash": "b4d8f086260fb7bf",
+      "texto": "Você está no Jogo de Bola de Uxmal. Posicione-se em uma das extremidades da quadra, para vê-la no sentido do comprimento.\n\nDois edifícios longos e paralelos a cercam, de norte a sul. Entre eles fica um corredor de uns trinta e quatro metros de comprimento e dez de largura. Essa era a quadra.\n\nOlhe os muros laterais. Primeiro há um talude inclinado, que fazia a bola quicar. Acima, o muro sobe reto. E na metade da altura, no centro de cada lado, sobressai um anel de pedra com um buraco.\n\nAgora imagine o jogo. Uma bola de borracha maciça, do tamanho de uma cabeça, pesada como uma pedra pequena. Os jogadores não podiam tocá-la com as mãos nem com os pés. Golpeavam-na com o quadril, os cotovelos ou os joelhos, protegidos com cintos grossos de couro e madeira. O objetivo era mantê-la em movimento e, se possível, passá-la pelo anel. Isso acontecia raramente. Quando acontecia, a partida podia terminar de repente.\n\nAntes de entrar na quadra, os jogadores se preparavam. Encontravam-se com sua equipe, faziam oferendas e rezavam. Os edifícios laterais tinham cômodos que podem ter servido para isso.\n\nEste jogo não era só esporte. Era um ritual. Estava relacionado ao movimento do sol e dos astros. Também à luta entre a luz e a escuridão, e à fertilidade da terra. Para um governante, organizá-lo era mostrar seu poder. E não é por acaso que esta quadra fique bem entre o grande pátio de Las Monjas e o Palácio do Governador.\n\nOs anéis têm inscrições. Segundo a leitura mais citada, a quadra foi dedicada no ano novecentos e um. Foi durante o governo do Senhor Chaak. É mais uma de suas obras. No mesmo período, foram acrescentadas serpentes esculpidas aos edifícios da quadra.\n\nSe você já esteve em Chichén Itzá, compare. Lá está a maior quadra de Mesoamérica, com muros enormes e relevos de jogadores decapitados. Esta é pequena, quase íntima. Aqui o público era reduzido, provavelmente as pessoas próximas ao poder. Duas cidades contemporâneas, duas formas de viver o mesmo ritual.\n\nPreste atenção também na forma da quadra. Ela tem forma de letra I, com as extremidades um pouco mais largas, embora aqui isso quase não se note. Em muitas cidades maias, a quadra era concebida como uma fenda na terra, uma entrada para o submundo. Jogar era, de certo modo, descer ao mundo dos mortos e voltar.\n\nUm detalhe a mais. Os anéis que você vê hoje podem ser réplicas. Muitas peças originais dos sítios maias são guardadas para protegê-las do clima. Se quiser, pergunte na entrada ou no museu.\n\nAntes de ir embora, faça um exercício simples. Olhe a altura do anel e calcule quantas vezes você teria que golpear uma bola pesada com o quadril para colocá-la ali. Você vai entender por que os melhores jogadores eram personagens importantes.\n\nAgora procure a escadaria que sobe à grande plataforma, ao sul. Na subida, eu conto o que você está pisando."
+    },
+    "retos_observacion": {
+      "hash": "a95a8f56770ae379",
+      "texto": [
+        "Procure os dois anéis e compare a altura deles com a sua",
+        "Observe o talude inclinado ao pé dos muros",
+        "Procure restos de serpentes esculpidas nos edifícios laterais"
+      ]
+    },
+    "especificaciones": {
+      "hash": "d056e14cb0529cff",
+      "texto": {
+        "Quadra": "uns trinta e quatro por dez metros",
+        "Edifícios": "dois, paralelos, de norte a sul",
+        "Anéis": "de pedra, com inscrições",
+        "Dedicação": "por volta do ano novecentos e um, nos tempos do Senhor Chaak"
+      }
+    },
+    "faq_mito": {
+      "hash": "69fd45b030bda006",
+      "texto": {
+        "pregunta": "Sacrificavam a equipe que perdia?",
+        "respuesta": "Em alguns lugares houve sacrifícios ligados ao jogo, mas não se sabe que fosse a regra, e em Uxmal não há provas disso."
+      }
+    }
+  }
+}

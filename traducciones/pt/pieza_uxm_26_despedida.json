@@ -1,0 +1,60 @@
+{
+  "id": "uxm_26_despedida",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ],
+    "faq_mito": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "d50109c39c396127",
+      "texto": "Despedida: o silêncio do Puuc"
+    },
+    "frase_gancho": {
+      "hash": "761f42d9ff60ae0b",
+      "texto": "A cidade que pedia chuva ficou em silêncio, mas nunca foi esquecida."
+    },
+    "puente_narrativo": {
+      "hash": "018552aa35e4ac29",
+      "texto": "Obrigado por percorrer Uxmal com Xolotli. Se você seguir para Kabah, o Museu do Puuc espera por você."
+    },
+    "guion_corto": {
+      "hash": "8cfa07aed52840c8",
+      "texto": "Você chega ao final do percurso. Depois do ano novecentos, Uxmal começou a perder gente e poder. Não houve uma destruição: foi um declínio lento. As famílias continuaram vivendo por algum tempo entre os palácios, e a cidade permaneceu na memória. Séculos depois, as crônicas maias contavam que a linhagem Xiu havia fundado Uxmal e que a cidade formou uma aliança com Chichén Itzá e Mayapán. A arqueologia conta outra história, mais antiga. As duas fazem parte do que Uxmal significou. Em mil quinhentos e oitenta e oito, um frade a descreveu já em ruínas. No século dezenove, chegaram Stephens e Catherwood. Hoje é Patrimônio Mundial. Se você ainda tiver energia, siga para Kabah e para o Museu do Puuc. Obrigado por percorrer Uxmal conosco."
+    },
+    "guion_largo": {
+      "hash": "4ac603f19decb1db",
+      "texto": "Você chega ao final do percurso. Procure uma sombra, beba água e olhe mais uma vez para a cidade.\n\nHoje você viu uma capital que se ergueu num lugar sem rios nem cenotes. Que captava a chuva em cisternas e em plataformas. Que encheu suas fachadas com o deus da chuva. Que teve um rei com o nome desse deus, e um palácio girado para olhar Vênus.\n\nO que aconteceu depois?\n\nDepois do ano novecentos, o INAH descreve um declínio lento, mas contínuo. A população foi diminuindo. Já não se levantaram grandes palácios. As cidades do Puuc, uma após a outra, perderam força. As causas provavelmente se somaram: secas, guerras, mudanças nas rotas de comércio, a ascensão de outras cidades.\n\nMas Uxmal não morreu de repente. Você já viu que, entre os anos novecentos e cinquenta e mil cento e cinquenta, havia famílias morando sobre o Edifício Sul de Las Monjas. Cozinhavam e dormiam junto aos palácios de seus antepassados.\n\nSéculos depois, a cidade continuava na memória. Os livros do Chilam Balam, escritos pelos maias de Yucatán depois da conquista espanhola, contam que a linhagem dos Xiu fundou Uxmal. E que a cidade formou uma aliança com Chichén Itzá e com Mayapán. Algumas histórias falam dos séculos treze e catorze.\n\nA arqueologia conta outra história, mais antiga. As primeiras aldeias têm mais de dois mil anos, e o grande esplendor aconteceu no século dez. As crônicas maias recordam algo diferente: a Uxmal da memória política dos Xiu, os senhores que governavam a região quando os espanhóis chegaram. As duas histórias são verdadeiras à sua maneira. Uma conta o que aconteceu. A outra, o que Uxmal significava.\n\nEm mil quinhentos e oitenta e oito, o frade Alonso Ponce passou por aqui numa visita de inspeção. Seu secretário, Antonio de Ciudad Real, escreveu uma descrição das ruínas. Elas já estavam abandonadas havia muito tempo.\n\nDepois vieram séculos de selva. Uma fazenda ocupou estas terras. Em mil oitocentos e quarenta, chegaram John Lloyd Stephens e Frederick Catherwood. Seus livros e suas gravuras deram a conhecer Uxmal ao mundo.\n\nNo século vinte, o governo do México começou a restaurar os edifícios. E em mil novecentos e noventa e seis, a UNESCO declarou Uxmal Patrimônio Mundial, junto com sua região. Hoje, o trabalho continua. Em dois mil e vinte e três, o Palomar foi aberto, e estuda-se com laser o caminho branco até Kabah.\n\nE o povo maia continua aqui. Muitas das pessoas que trabalham na zona e na restauração falam maia. São herdeiras de quem ergueu esta cidade. Uxmal não é só passado.\n\nSe você ainda tiver energia, siga para o sul pela Rota Puuc. A uns vinte minutos fica Kabah, com sua fachada coberta de rostos de Chaac e o arco onde terminava o sacbé. Ali abriu, em julho de dois mil e vinte e seis, o Museu Arqueológico do Puuc, com umas duzentas e cinquenta peças de toda a região. Mais ao sul ficam Sayil, Labná e Xlapak. O museu fecha às segundas-feiras.\n\nE se você for a Chichén Itzá, no Xolotli também tem o guia de lá. Você vai ver a outra face da história. Lá, uma cidade nascida junto a um cenote. Aqui, uma que teve de pedir água ao céu.\n\nObrigado por percorrer Uxmal conosco. Que você leve na lembrança a imagem desses rostos de Chaac olhando para o céu, esperando a chuva. Bom caminho."
+    },
+    "retos_observacion": {
+      "hash": "7d38a613f6aa1b54",
+      "texto": [
+        "Antes de sair, vire-se e procure uma última vez o Adivinho",
+        "Lembre quantos rostos de Chaac você viu hoje"
+      ]
+    },
+    "especificaciones": {
+      "hash": "512b97a81dc3cd7f",
+      "texto": {
+        "Declínio": "lento, depois do ano novecentos",
+        "Ocupação tardia": "até mil cento e cinquenta",
+        "Crônicas": "Chilam Balam, linhagem Xiu, aliança com Chichén Itzá e Mayapán",
+        "Patrimônio Mundial": "mil novecentos e noventa e seis"
+      }
+    },
+    "faq_mito": {
+      "hash": "249ba1032f358878",
+      "texto": {
+        "pregunta": "Os Xiu fundaram Uxmal?",
+        "respuesta": "Mito: Foi o que contaram as crônicas maias da época colonial. Realidade: a arqueologia mostra que a cidade era muito mais antiga e que seu apogeu aconteceu no século dez."
+      }
+    }
+  }
+}

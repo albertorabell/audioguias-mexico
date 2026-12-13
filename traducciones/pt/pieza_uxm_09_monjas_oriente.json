@@ -1,0 +1,54 @@
+{
+  "id": "uxm_09_monjas_oriente",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "9fd6ef5ea319e3f1",
+      "texto": "Las Monjas: o Edifício Leste e as datas pintadas"
+    },
+    "frase_gancho": {
+      "hash": "dfbe96c75c79ff14",
+      "texto": "Uma data pintada dentro de um teto: o dia dois de outubro do ano novecentos e seis."
+    },
+    "puente_narrativo": {
+      "hash": "a8487cbc77416c3c",
+      "texto": "Agora olhe para o lado sul do pátio, o edifício mais baixo. Pelo arco do centro dele, você vai sair em direção ao Jogo de Bola."
+    },
+    "guion_corto": {
+      "hash": "b5a6e2a71e172fdd",
+      "texto": "Você está diante do Edifício Leste de Las Monjas. É o mais sóbrio dos quatro e, por isso, um dos mais elegantes. Mede cerca de quarenta e oito metros de comprimento e tem oito cômodos em cada uma de suas duas fileiras. Olhe o friso. Em vez de serpentes, ele tem barras horizontais empilhadas que formam triângulos, como telhados sobrepostos. No centro, uma cabeça de coruja e, embaixo, um rosto humano. Este edifício nos deu uma data muito precisa. Dentro dos seus tetos havia pedras de fecho pintadas com glifos. Graças a elas e a testes de carbono, os arqueólogos o datam por volta do dia dois de outubro do ano novecentos e seis. É o momento de maior esplendor de Uxmal, nos tempos do Senhor Chaak."
+    },
+    "guion_largo": {
+      "hash": "9387fd432aacb1ac",
+      "texto": "Você está diante do Edifício Leste do Quadrângulo das Freiras, do lado por onde nasce o sol. Fique de frente para a escadaria.\n\nDepois das serpentes do Edifício Oeste, este parece tranquilo. É o mais sóbrio dos quatro. E, para muita gente, o mais elegante.\n\nMede cerca de quarenta e oito metros de comprimento e se ergue sobre uma plataforma baixa, de pouco mais de dois metros. Tem duas fileiras de cômodos, oito em cada uma. As portas de baixo são simples, como sempre.\n\nAgora olhe o friso. Não há serpentes nem figuras entrelaçadas. Há barras horizontais de pedra, empilhadas, que vão formando triângulos. Parecem telhados de palha colocados uns sobre os outros. Alguns os leem como corpos de serpente muito simplificados. Outros, como a imagem de um teto sagrado. O efeito é de ordem e de calma.\n\nNo centro desses triângulos, procure uma cabeça de coruja. E, embaixo, um rosto humano. A coruja, no mundo maia, está associada aos mensageiros do mundo inferior. Sua presença aqui continua sendo um pequeno mistério.\n\nAgora, a parte que torna este edifício especial. As datas.\n\nAs abóbadas maias se fecham no alto com uma pedra plana, uma tampa. Em alguns edifícios do Puuc, essas tampas eram pintadas com glifos, como uma placa de inauguração. Em Las Monjas apareceram várias tampas pintadas. Os epigrafistas as leram e as compararam com testes de carbono quatorze.\n\nO resultado tem uma precisão pouco comum. O INAH data o Edifício Leste por volta do dia dois de outubro do ano novecentos e seis. O Edifício Sul, por volta do dia vinte e três de abril desse mesmo ano. E o trono da escadaria norte, em janeiro de novecentos e nove.\n\nPense no que isso significa. Quase todo o pátio foi concluído em poucos anos. É a obra de uma só geração, a do Senhor Chaak, quando Uxmal estava no auge.\n\nPara lhe dar uma ideia da época: nesses mesmos anos, na Europa, estavam apenas começando a se formar os reinos que depois seriam a França e a Alemanha. E aqui se inauguravam palácios com a data pintada no teto.\n\nRepare também em como ele foi construído. Olhe as esquinas: não têm rostos de Chaak empilhados, como o Edifício Norte. Este edifício decidiu ser diferente. Cada lado do pátio tem sua própria personalidade, e mesmo assim todos formam um conjunto. Isso é design.\n\nSe você se aproximar de uma das portas, sem passar dos cordões, olhe para cima. Vai ver a forma da abóbada maia, que se fecha em triângulo. Os maias não usavam o arco de meio ponto. Fechavam os tetos aproximando as pedras de cada lado até quase se tocarem. No alto, a tampa arrematava o trabalho. Ali, em alguma dessas tampas, estava pintada a data.\n\nAntes de ir embora, olhe de novo os triângulos do friso. Conte quantas barras formam cada um. Esse jogo de linhas parece diferente a cada hora do dia, conforme a posição do sol.\n\nAgora olhe para o lado sul do pátio, o edifício mais baixo. Pelo arco do centro dele, você vai sair em direção ao Jogo de Bola."
+    },
+    "retos_observacion": {
+      "hash": "9ad6e877bd1619f0",
+      "texto": [
+        "Conte quantas barras formam cada triângulo do friso",
+        "Procure a cabeça de coruja no centro",
+        "Olhe de uma porta a forma triangular da abóbada"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2a98dca6fcd8f9c4",
+      "texto": {
+        "Edifício Leste": "cerca de quarenta e oito metros de comprimento, dez metros e meio de altura",
+        "Cômodos": "oito em cada uma de duas fileiras",
+        "Friso": "barras horizontais em triângulos, cabeça de coruja",
+        "Data": "por volta de dois de outubro de novecentos e seis depois de Cristo"
+      }
+    },
+    "faq_mito": {
+      "hash": "ee218e8cee0429a3",
+      "texto": {
+        "pregunta": "Como é possível saber a data exata?",
+        "respuesta": "Pelas tampas das abóbadas, pintadas com glifos de data, comparadas com testes de carbono quatorze."
+      }
+    }
+  }
+}

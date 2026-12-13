@@ -1,0 +1,64 @@
+{
+  "id": "uxm_10_monjas_sur_arco",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ],
+    "guion_largo": [
+      "el glosario pide \"Las Monjas\" para \"Las Monjas\" y no aparece"
+    ],
+    "faq_mito": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "7c254bfaa431b816",
+      "texto": "Las Monjas: o Edifício Sul e o arco de saída"
+    },
+    "frase_gancho": {
+      "hash": "8a1618057663a07a",
+      "texto": "O edifício mais baixo do pátio guarda a porta mais teatral de Uxmal."
+    },
+    "puente_narrativo": {
+      "hash": "c26ad5e10f66e2ed",
+      "texto": "Atravesse o arco e desça em direção à quadra que você tem à frente. São poucos passos."
+    },
+    "guion_corto": {
+      "hash": "b97396407047341c",
+      "texto": "Você está diante do Edifício Sul de Las Monjas, o mais baixo dos quatro. Ele tem dezesseis quartos e, em seu centro, um grande arco aberto. Esse arco é a porta do pátio. Por ele entrava a gente que vinha do Jogo de Bola e do Palácio do Governador. Olhe o arco por dentro: os lados se fecham para cima em forma de triângulo. Assim os maias construíam seus tetos e suas passagens. Agora posicione-se bem no arco e olhe para fora. Você vai ver emolduradas a quadra de jogo de bola e, mais acima, a grande plataforma. É uma vista calculada. O Edifício Sul é datado de abril do ano novecentos e seis. Séculos depois, quando Uxmal já havia perdido seu poder, gente simples construiu casas pequenas sobre a sua base."
+    },
+    "guion_largo": {
+      "hash": "3c61f074e3e4b14b",
+      "texto": "Você está diante do Edifício Sul do Quadrângulo das Freiras. Se você vem do Edifício Leste, caminhe até o centro da fachada, onde se abre o arco.\n\nEste é o mais baixo dos quatro palácios do pátio. Tem dezesseis quartos. Mais tarde, acrescentaram mais dois em cada extremo. Seu friso é simples comparado aos demais: treliças e, sobre cada porta, uma pequena casa de palma entalhada, como as do Edifício Norte.\n\nMas o que importa aqui é o arco. Olhe bem para ele. É uma passagem abobadada que atravessa o edifício de um lado ao outro. Era a entrada principal do pátio pelo sul.\n\nRepare na forma. As paredes sobem retas e depois vão se aproximando, pedra sobre pedra, até quase se tocarem no alto. É a abóbada maia, que os arqueólogos chamam de abóbada falsa ou de pedras salientes. Cada fileira de pedras sobressai um pouco em relação à de baixo. No alto, uma laje plana fecha o vão. Não há uma pedra central que sustente tudo, como nos arcos romanos. Ela funciona pelo peso e pelo contrapeso das paredes.\n\nAgora faça isto. Posicione-se bem no arco, de costas para o pátio, e olhe para fora. À sua frente está a quadra do Jogo de Bola. Mais acima, à esquerda, a grande plataforma do Palácio do Governador. E ao fundo, a Casa das Tartarugas. É como uma janela que emoldura o coração político da cidade.\n\nPense no que vivia alguém que entrava por aqui. Vinha da quadra ou da plataforma e cruzava a sombra do arco. De repente o pátio se abria, com o Edifício Norte no alto, ao fundo. Era uma entrada pensada como um palco. Primeiro estreita e escura. Depois, todo o espaço e toda a luz.\n\nEste edifício também tem data. O INAH o data por volta de vinte e três de abril do ano novecentos e seis, alguns meses antes do Edifício Leste. Todo o pátio é obra do mesmo momento.\n\nE agora, um dado que quase ninguém conta. Depois do grande esplendor, Uxmal foi perdendo aos poucos sua população e seu poder. Mas não se esvaziou de uma vez. Entre os anos novecentos e cinquenta e mil cento e cinquenta, gente que vivia aqui construiu casas pequenas sobre a base deste mesmo edifício. Eram casas simples, com planta em forma de letra C.\n\nImagine a cena. Famílias cozinhando e dormindo ao lado de um palácio que ninguém mais usava como tal. Vivendo entre as ruínas de seus avós. Uxmal continuou viva, ainda que de outra maneira.\n\nUma dica para a foto. A melhor imagem deste arco se faz a partir do pátio, olhando para o sul, com a quadra e a plataforma ao fundo. É uma das vistas mais fotografadas de Uxmal.\n\nAntes de atravessar, toque com o olhar as pedras do arco. Muitas mãos passaram por aqui ao longo dos séculos. Algumas levavam oferendas. Outras, lenha para o fogo.\n\nAgora atravesse o arco e desça em direção à quadra que você tem à frente. São poucos passos."
+    },
+    "retos_observacion": {
+      "hash": "d9e91e48b6899ae9",
+      "texto": [
+        "Posicione-se no centro do arco e olhe o que ele emoldura em direção ao sul",
+        "Observe como as pedras da abóbada se aproximam para cima",
+        "Procure as casinhas entalhadas sobre as portas"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2c3099cc0fa3c322",
+      "texto": {
+        "Edifício Sul": "dezesseis quartos, mais dois acrescentados em cada extremo",
+        "Arco": "passagem abobadada central, entrada sul do pátio",
+        "Data": "por volta de vinte e três de abril de novecentos e seis depois de Cristo",
+        "Ocupação tardia": "casas pequenas sobre sua base, novecentos e cinquenta a mil cento e cinquenta"
+      }
+    },
+    "faq_mito": {
+      "hash": "6caaa1daf38760b6",
+      "texto": {
+        "pregunta": "Os maias conheciam o arco?",
+        "respuesta": "Eles usavam a abóbada de pedras salientes, que se fecha com uma laje no alto. Não usavam o arco de meio ponto dos romanos."
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "uxm_03_caminata_fachada_puuc",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_largo": [
+      "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "a8600460a6066f51",
+      "texto": "Caminhada: como ler uma fachada Puuc"
+    },
+    "frase_gancho": {
+      "hash": "7cb074e842650b2f",
+      "texto": "Uma fachada Puuc se lê como um livro de duas linhas: embaixo, silêncio; em cima, todo o barulho."
+    },
+    "puente_narrativo": {
+      "hash": "bd70183ced0a471f",
+      "texto": "Quando você tiver a pirâmide arredondada à sua frente, ative a próxima parada."
+    },
+    "guion_corto": {
+      "hash": "54cb6dff35d0183f",
+      "texto": "Esta é uma caminhada. Não é preciso parar: escute enquanto avança em direção à pirâmide. Vou lhe dar uma regra para ler qualquer fachada desta região. Repare em duas faixas. Embaixo, o muro é liso, de pedras bem cortadas e quase sem adornos. Em cima, sobre uma moldura, o friso explode: treliças, gregas, serpentes e rostos de Chaac. Embaixo, silêncio; em cima, todo o barulho. Essa é a assinatura do estilo Puuc. Com o tempo, o friso se tornou mais rico e as pedras mais finas. Nos edifícios antigos você verá pedras mais toscas e adornos mais simples. Nos do grande momento, por volta do ano novecentos, mosaicos inteiros de pedra entalhada. Com essa regra, você vai poder datar a olho quase tudo o que vir hoje."
+    },
+    "guion_largo": {
+      "hash": "c2367e5d3afde52a",
+      "texto": "Esta é uma caminhada. Não é preciso parar. Deixe que o áudio acompanhe você enquanto avança em direção à grande pirâmide arredondada que desponta entre as árvores.\n\nVou lhe dar uma ferramenta para o dia todo. Com ela, você vai poder olhar uma fachada e adivinhar a sua idade. Trata-se de ler o estilo Puuc.\n\nPrimeiro, a regra básica. Divida qualquer edifício daqui em duas faixas horizontais.\n\nA faixa de baixo é o muro onde ficam as portas. Quase sempre é lisa. É feita com pedras bem cortadas, colocadas com cuidado, quase sem adornos. É a parte tranquila do edifício.\n\nPor cima há uma moldura, uma espécie de cornija que corre ao longo de toda a fachada. E acima dela está o friso. Ali tudo muda. Treliças que parecem tecidas em pedra. Gregas que se dobram em degraus. Serpentes. Pequenas colunas em fila. E rostos, muitos rostos de Chaac, com seu nariz curvo.\n\nEmbaixo, silêncio. Em cima, todo o barulho. Essa é a assinatura do estilo Puuc. Quando você a vir em Kabah, em Sayil ou em Labná, vai saber que está na mesma região.\n\nAgora, o segundo passo: a idade. O estilo não nasceu completo. Foi mudando ao longo de séculos.\n\nNos edifícios mais antigos, as pedras dos muros são mais toscas e desiguais. Os adornos do friso são poucos e simples. Às vezes o mais chamativo é uma crista, um muro vazado que se ergue sobre o teto como um pente de cabelo. O Palomar, ao sul da cidade, tem uma dessas.\n\nCom o tempo, os muros se tornaram mais finos. As pedras foram cortadas com mais precisão, quase como tijolos. Apareceram as colunelas, pequenas colunas em fila que imitam os troncos das casas de madeira.\n\nE no grande momento de Uxmal, por volta do ano novecentos, chegou o que os arqueólogos chamam de mosaico. O friso era montado com milhares de pedras entalhadas uma a uma. Cada peça era um fragmento de um desenho maior: um olho, uma pena, um degrau de uma greca. Encaixavam-se no muro como um quebra-cabeça. O resultado é o que você vai ver em Las Monjas e no Palácio do Governador.\n\nHá outra pista que pode ajudar você. Olhe os cantos dos frisos. No período de maior esplendor, quase sempre levam rostos de Chaac empilhados, um em cima do outro. Os narizes se projetam no ar como ganchos.\n\nUm detalhe a mais. O que você vê hoje é pedra cinza ou dourada. Mas estas fachadas eram cobertas de estuque e pintadas. Vermelho, azul, amarelo. Imagine-as brilhando sob o sol da manhã.\n\nCom estas três pistas, pedras toscas ou finas, friso simples ou mosaico, cantos com ou sem Chaac, você já pode brincar de datar os edifícios. Às vezes vai acertar e às vezes não, porque os maias também reutilizavam e reparavam. Mas você vai olhar de outro jeito.\n\nContinue caminhando. Quando tiver a pirâmide à sua frente, ative a próxima parada."
+    },
+    "retos_observacion": {
+      "hash": "da5316cafe9b65f1",
+      "texto": [
+        "Enquanto caminha, procure um muro onde se veja claramente o corte entre a parte lisa e o friso",
+        "Quando vir um canto, observe se ele tem rostos empilhados"
+      ]
+    },
+    "especificaciones": {
+      "hash": "c8d37213cdd3c94f",
+      "texto": {
+        "Tipo": "caminhada, para ouvir enquanto se caminha",
+        "Estilo": "Puuc, muro inferior liso e friso superior decorado",
+        "Etapas": "Puuc Inicial, colunelas e mosaico",
+        "Mosaico": "por volta do ano novecentos"
+      }
+    },
+    "faq_mito": {
+      "hash": "12290f7edb851d3d",
+      "texto": {
+        "pregunta": "Os edifícios eram cinzentos?",
+        "respuesta": "Mito: os edifícios eram cinzentos. Realidade: não. Eram cobertos de estuque e pintados de cores. A pedra que você vê hoje é o que restou por baixo."
+      }
+    }
+  }
+}

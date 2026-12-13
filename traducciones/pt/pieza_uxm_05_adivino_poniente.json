@@ -1,0 +1,54 @@
+{
+  "id": "uxm_05_adivino_poniente",
+  "tipo": "pieza",
+  "idioma": "pt",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "adc35ef6cd9e49f8",
+      "texto": "O Adivinho: a boca do monstro e a Rainha de Uxmal"
+    },
+    "frase_gancho": {
+      "hash": "1192b928dcbc06ad",
+      "texto": "Entrar pela boca de um monstro de pedra: o templo que veio do sul."
+    },
+    "puente_narrativo": {
+      "hash": "7a9d4c2bddc4a32a",
+      "texto": "Agora siga para o norte, junto ao pé da pirâmide. A poucos passos há um pequeno pátio cercado de cômodos: o Quadrângulo dos Pássaros."
+    },
+    "guion_corto": {
+      "hash": "8de37f309d255707",
+      "texto": "Você está diante da face oeste da Pirâmide do Adivinho. Parece outro edifício, não é? No alto, no fim da escadaria, há uma fachada coberta de relevos. Toda ela forma o rosto de um ser sagrado, e a porta é a sua boca aberta. É o estilo Chenes, que vem das terras de Campeche, ao sul. Entrar por essa porta era entrar no interior da montanha sagrada. Agora baixe o olhar até quase o nível do chão. Ali está o templo mais antigo que se vê da pirâmide. De sua fachada saiu uma escultura famosa: um rosto humano que emerge das fauces de uma serpente. Chamam-na de Rainha de Uxmal, embora provavelmente represente um homem jovem. Hoje ela está na Sala Maia do Museu Nacional de Antropologia, na Cidade do México."
+    },
+    "guion_largo": {
+      "hash": "75d6d4ba64f6725d",
+      "texto": "Você está diante da face oeste da Pirâmide do Adivinho. Procure um lugar de onde você enxergue bem a parte alta da escadaria.\n\nSe você vem do outro lado, a mudança é enorme. A face leste é sóbria. Esta, ao contrário, sobe em direção a um templo coberto de relevos de cima a baixo.\n\nOlhe a fachada desse templo. Não é um muro com enfeites. Toda ela é um rosto. No alto, os olhos. Nas laterais, as bochechas e as orelhas. E no centro, a porta, que é a boca aberta da criatura, com presas ao redor. Para um maia, uma pirâmide era uma montanha sagrada e um templo no seu cume era uma caverna. Entrar por essa porta era entrar no ventre da terra.\n\nEsse modo de construir não é típico de Uxmal. Vem do sul, de uma região de Campeche chamada Chenes, onde as fachadas em forma de monstro são a norma. Aqui o adotaram para um dos templos mais importantes da cidade. É uma prova de que Uxmal observava e copiava o que se fazia em outras regiões.\n\nDe cada lado da escadaria, repare nos rostos de Chaac empilhados. Eles sobem acompanhando quem sobe, como guardiões.\n\nAgora lembre-se do truque que contei do outro lado. Quando os construtores levantavam um templo novo sobre um antigo, às vezes não o cobriam por completo. Por isso, aqui você pode ver, em uma só face, partes de épocas diferentes.\n\nBaixe o olhar até quase o nível do chão. Ali, na base, há outro templo, mais antigo. Os arqueólogos o chamam de Templo Um. É uma das primeiras etapas visíveis da pirâmide.\n\nSobre a porta central desse templo havia uma escultura que hoje é famosa no mundo todo. É um rosto humano que desponta das fauces abertas de uma serpente. Tem o rosto marcado com escarificações, umas cicatrizes decorativas que os maias faziam de propósito.\n\nEssa peça foi batizada de Rainha de Uxmal. O nome é moderno, e provavelmente equivocado. O próprio Museu Nacional de Antropologia explica que ela representa um homem jovem, um iniciado, que sai da boca de uma divindade serpente. Sair dessa boca era renascer, passar de um estado a outro.\n\nSe você viajar à Cidade do México, pode vê-la. Ela está na Sala Maia do Museu Nacional de Antropologia. E se você tiver o guia desse museu no Xolotli, lá também contamos a sua história. Em Mérida, no Museu Regional do Palácio Cantón, há outra peça parecida, menos detalhada.\n\nOlhe mais uma vez a boca da fachada, no alto, e a boca da serpente, embaixo. São a mesma ideia repetida em dois tamanhos. Entrar por uma boca sagrada e sair transformado.\n\nAntes de ir, vire-se para o oeste, às suas costas. Por esse lado o sol se põe. Alguns estudos propõem que esta face olha para o poente do solstício de verão. Se você vier em junho, à tarde, a luz cai de frente sobre a escadaria.\n\nAgora caminhe para o norte, junto ao pé da pirâmide. A poucos passos há um pequeno pátio cercado de cômodos. É o Quadrângulo dos Pássaros."
+    },
+    "retos_observacion": {
+      "hash": "3a759c566e509b27",
+      "texto": [
+        "Encontre os olhos e a boca do grande rosto de pedra",
+        "Siga com o olhar a fileira de rostos de Chaac junto à escadaria",
+        "Procure embaixo o templo mais antigo, quase ao nível do chão"
+      ]
+    },
+    "especificaciones": {
+      "hash": "67222a001561441d",
+      "texto": {
+        "Lado": "oeste",
+        "Templo alto": "fachada em forma de boca de monstro, estilo Chenes",
+        "Templo bajo": "Templo Um, de onde vem a Rainha de Uxmal",
+        "Reina de Uxmal": "Clássico Tardio, seiscentos a novecentos depois de Cristo, hoje no Museu Nacional de Antropologia"
+      }
+    },
+    "faq_mito": {
+      "hash": "3dd99a6711cfc94f",
+      "texto": {
+        "pregunta": "A Rainha de Uxmal é uma rainha?",
+        "respuesta": "O nome é moderno. O Museu Nacional de Antropologia a descreve como um homem jovem iniciado que sai de uma divindade serpente."
+      }
+    }
+  }
+}
