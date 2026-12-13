@@ -1,0 +1,53 @@
+{
+  "id": "chc_14_grupo_2",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "51371595967ee263",
+      "texto": "Le Groupe Deux : le plus haut édifice, sous les arbres"
+    },
+    "frase_gancho": {
+      "hash": "a69cb5e6b0963b0b",
+      "texto": "Le plus haut édifice de Chacchoben n’est aucun de ceux que vous avez vus."
+    },
+    "puente_narrativo": {
+      "hash": "3a7756956f197cd3",
+      "texto": "Suivez le sentier. Il ne reste plus très longtemps avant la fin du parcours."
+    },
+    "guion_corto": {
+      "hash": "90d95f4f6e737d7e",
+      "texto": "Le plus haut édifice de Chacchoben n’est aucun de ceux que vous avez vus. Il se trouve dans un ensemble appelé Groupe Deux, et il reste en grande partie inexploré. Les archéologues présument qu’il a eu des usages administratifs et d’habitation. Peut-être ne le verrez-vous pas depuis le sentier, et c’est justement là une partie du propos : la plus grande construction de cette cité reste sous les arbres. Cela veut dire que la carte de la cité est encore incomplète. Ce que l’on raconte aujourd’hui peut changer avec de nouvelles études. C’est une bonne raison de revenir. Regarder une jungle épaisse et savoir qu’elle abrite une grande pyramide, c’est une façon de comprendre tout ce qu’il reste à apprendre."
+    },
+    "guion_largo": {
+      "hash": "8af84a60bbf1d865",
+      "texto": "Le plus haut édifice de Chacchoben n’est aucun de ceux que vous avez vus aujourd’hui. Ni l’Édifice vingt-quatre ni le Temple un. Il se trouve dans un autre ensemble, appelé Groupe Deux.\n\nSelon la fiche officielle de l’Institut national d’anthropologie et d’histoire (INAH), ce groupe contient l’édifice le plus élevé de tout le site. Les archéologues présument qu’il a rempli des fonctions administratives et d’habitation. Voilà ce que l’on sait. Le reste est une question ouverte.\n\nPeut-être ne le verrez-vous pas depuis le sentier. Regardez la jungle qui entoure la plateforme. Pensez qu’au-delà des arbres se trouve une pyramide énorme, encore recouverte de végétation, dont nous savons très peu de choses.\n\nComment savons-nous alors qu’elle existe ? Grâce à la carte. Dans les années soixante-dix, l’archéologue Peter Harrison a dessiné les premiers plans du site. Un plan montre les monticules, leurs formes et leur hauteur. Lorsqu’un monticule est plus haut et plus régulier que les autres, un archéologue sait qu’il cache quelque chose de grand, même si personne ne l’a fouillé.\n\nIl existe d’autres façons d’étudier sans fouiller. On parcourt le terrain et l’on note les fragments de céramique qui affleurent. On mesure les pentes. On compare les formes avec celles d’autres cités. Chaque donnée aide à imaginer ce qu’il y a dessous, sans rien toucher.\n\nPourquoi attendre ? Une règle de l’archéologie moderne veut que l’on n’ouvre pas ce que l’on ne peut pas protéger. Un édifice fouillé a besoin de nettoyage, de consolidation et de surveillance pour toujours. Tant que l’Institut s’occupe des ensembles déjà ouverts au public, le Groupe Deux reste là où il était. Il est sous la forêt, protégé par les racines mêmes qui le recouvrent.\n\nCela peut changer. Tous les quelques ans surgissent de nouveaux projets, de nouveaux budgets et de nouvelles techniques. Dans une génération, on montrera peut-être davantage de Chacchoben. Peut-être découvrira-t-on que le Groupe Deux avait une fonction que nous n’imaginons même pas aujourd’hui.\n\nPensez à ce qui se passe lorsque l’on fouille. On retire la terre et les racines, on dessine chaque pierre, on note chaque fragment et l’on décide quoi renforcer. Ensuite, il faut entretenir l’édifice chaque année, car la pluie et la végétation reviennent toujours.\n\nUn ensemble aussi étendu exige beaucoup de personnel et beaucoup d’argent. Il n’est pas rare qu’une partie reste en suspens pendant des décennies. Cette pause n’est pas un oubli. C’est une manière de dire que l’essentiel ne s’épuise pas avec ce que l’on voit déjà.\n\nEn attendant, il reste une question que chacun peut se poser. Si le plus haut édifice de la cité ne se trouve pas dans le centre cérémoniel, où était le véritable centre de la vie de Chacchoben ? Il n’y a peut-être pas une seule réponse.\n\nSi votre parcours vous le permet, faites une pause ici et écoutez la jungle.\n\nAvant de poursuivre, regardez encore les arbres. Il y a quelque chose de beau à savoir qu’une jungle épaisse peut abriter une grande pyramide, et qu’il nous reste encore des choses à apprendre."
+    },
+    "retos_observacion": {
+      "hash": "217ee0ba373729c6",
+      "texto": [
+        "Regardez la jungle de chaque côté de la plateforme et cherchez un monticule très haut parmi les arbres",
+        "Observez la silhouette de l’horizon : une forme régulière en émerge-t-elle ?"
+      ]
+    },
+    "especificaciones": {
+      "hash": "f672e22caa3fcbe6",
+      "texto": {
+        "Ensemble": "Groupe II",
+        "Contient": "le plus haut édifice du site",
+        "État": "peu exploré",
+        "Usage présumé": "administratif et d’habitation"
+      }
+    },
+    "faq_mito": {
+      "hash": "5bdf59bb38dc1475",
+      "texto": {
+        "pregunta": "Peut-on visiter le Groupe Deux ?",
+        "respuesta": "L’INAH le décrit comme un ensemble peu exploré ; vérifiez sur place si le parcours y mène."
+      }
+    }
+  }
+}

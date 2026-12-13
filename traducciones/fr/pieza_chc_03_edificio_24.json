@@ -1,0 +1,53 @@
+{
+  "id": "chc_03_edificio_24",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "72ebda0aa3773e5e",
+      "texto": "L’Édifice vingt-quatre : l’empreinte du Petén"
+    },
+    "frase_gancho": {
+      "hash": "d2261dd1f1024ff6",
+      "texto": "Cette pyramide parle une langue de pierre née loin d’ici."
+    },
+    "puente_narrativo": {
+      "hash": "8bd853ced9203aa7",
+      "texto": "Suivez le sentier. Un peu plus loin, la ville change d’échelle."
+    },
+    "guion_corto": {
+      "hash": "d7f19ae1b56968e3",
+      "texto": "Observez la forme de cet édifice. C’est une pyramide à corps étagés, avec des murs inclinés et des angles très soignés. Cette manière de construire vient du Petén, une région du nord du Guatemala. Ici, elle s’est mêlée aux traits de deux autres traditions, Río Bec et Chenes. C’est pourquoi Chacchoben est une ville de carrefour. Le nom de l’édifice n’est qu’un numéro, celui que les archéologues lui ont donné en l’enregistrant. Nous ne savons pas non plus qui gouvernait cette ville. On avance qu’elle dépendait d’une capitale plus importante, peut-être dans l’orbite de Dzibanché et de Kohunlich, mais ce n’est qu’une hypothèse. Ce que nous voyons, en revanche, c’est la main de constructeurs qui maîtrisaient leur métier."
+    },
+    "guion_largo": {
+      "hash": "7fd9a9d95ab21aeb",
+      "texto": "Observez les angles de cet édifice. Ce qui ressemble à un petit détail est un indice énorme. Dans le style du Petén, les édifices les plus anciens ont des angles en retrait, comme si l’on en avait retiré un morceau. Les plus tardifs les ont arrondis. En regardant simplement un angle, un archéologue peut se rapprocher de l’époque d’un édifice.\n\nLe Petén est une région du nord du Guatemala. On y trouve des villes comme Tikal, qui, pendant des siècles, ont défini la manière de construire une pyramide. Cette manière de construire est arrivée jusqu’ici. Chacchoben suit la tradition du Petén dans ses édifices les plus anciens. Ses matériaux ressemblent davantage à ceux du Guatemala et du nord du Belize qu’à ceux du nord du Yucatán.\n\nRegardez maintenant le mur. Il est organisé en trois parties : une base, une bande de paroi et un tronçon incliné, que l’on appelle talus. Cette combinaison se répète dans le style du Petén. C’est une façon de donner de l’ordre et de l’échelle à une grande masse de pierre. Il n’y a pas de façades chargées de figures. Les lignes sont simples, et la force vient des proportions.\n\nUn rappel important : ce que vous voyez est à nu. À son époque, un édifice comme celui-ci était recouvert de stuc et peint. On signale des restes de peinture rouge sur le site. Imaginez ces parois lisses, blanches ou rouges, qui brillent au milieu du vert.\n\nVenons-en au mélange des styles. Pendant environ cinq cents ans, la ville a continué de croître. Durant cette période, le Petén n’a pas été son unique influence. Sont aussi arrivés des traits de deux traditions qui ont fleuri plus à l’ouest, Río Bec et Chenes. L’architecture de Río Bec est célèbre pour ses tours. Celle des Chenes, pour ses portails en forme de gueules de monstre. Les archéologues reconnaissent ces mélanges dans les détails des édifices de Chacchoben.\n\nPourquoi une ville se mélange-t-elle ainsi ? Parce qu’elle se trouvait à un carrefour. Les lagunes de cette région s’ouvrent vers la baie de Chetumal et vers les Caraïbes. Il est probable que les idées voyageaient avec les gens et avec les marchandises.\n\nUne question demeure : qui commandait ici ? Les hiéroglyphes ne peuvent pas le dire, car les stèles sont effacées. Les spécialistes proposent que Chacchoben dépendait d’une capitale régionale plus grande. On mentionne Dzibanché et Kohunlich, deux grandes villes du sud de Quintana Roo. Ce n’est qu’une hypothèse, et le lien a pu changer avec le temps.\n\nUne précision sur le nom. Cet édifice s’appelle vingt-quatre parce que les archéologues numérotent ce qu’ils enregistrent. C’est une étiquette d’enregistrement, non un nom ancien.\n\nSi vous avez le temps, faites un tour lent autour de la pyramide. Comparez un côté avec l’autre. Observez comment la lumière marque chaque degré et comment les corps rétrécissent vers le haut. Cette proportion est le fruit d’un savoir-faire transmis de génération en génération.\n\nAvant de poursuivre, retenez trois choses : l’angle, le talus et la proportion. Avec elles, vous pouvez déjà lire une bonne partie de cette ville."
+    },
+    "retos_observacion": {
+      "hash": "8696b206de891fc8",
+      "texto": [
+        "Regardez les angles : sont-ils droits, en retrait ou arrondis ?",
+        "Cherchez le mur divisé en trois bandes : base, paroi et talus incliné",
+        "Imaginez l’édifice recouvert de stuc blanc ou rouge"
+      ]
+    },
+    "especificaciones": {
+      "hash": "da2c9ea4981c90df",
+      "texto": {
+        "Édifice": "Structure 24, près de la place B",
+        "Style": "Petén, avec des traits de Río Bec et de Chenes",
+        "Angles": "en retrait dans les édifices précoces du style et arrondis dans les tardifs"
+      }
+    },
+    "faq_mito": {
+      "hash": "4e3b0f7d046da32a",
+      "texto": {
+        "pregunta": "Pourquoi l’appelle-t-on Édifice vingt-quatre ?",
+        "respuesta": "C’est un numéro d’enregistrement archéologique, non un nom ancien."
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "chc_06_las_vias",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "46c7883562f5f9ed",
+      "texto": "Les Voies : vivre sur des plateformes"
+    },
+    "frase_gancho": {
+      "hash": "fbd64d1173fff3c4",
+      "texto": "Des maisons de l’élite, il ne reste que les bases, mais elles permettent d’imaginer le reste."
+    },
+    "puente_narrativo": {
+      "hash": "c0d789fc17d44cd7",
+      "texto": "Suivez le sentier. Au milieu de l’ensemble se trouve un édifice qui renferme un secret."
+    },
+    "guion_corto": {
+      "hash": "0c23ee2b2b5382ff",
+      "texto": "Imaginez une matinée ordinaire en ce lieu : une cour balayée, de la fumée de cuisine, des voix qui se mêlent. Ici, il n’y a pas de temples, il y a des maisons. Cet ensemble s’appelle Les Voies. Il comprend des plateformes basses en pierre, construites en parallèle, sur plusieurs niveaux. Sur elles s’élevaient des pièces faites de matériaux qui ne durent pas, comme le bois et la palme. C’est pourquoi vous ne voyez aujourd’hui que les bases. Regardez comme les plateformes se répètent, l’une à côté de l’autre, comme de très larges marches. Les archéologues interprètent cet ensemble comme la résidence du groupe dirigeant de la ville. Et au milieu de tout cela se trouve un édifice qui a changé de forme pour garder quelque chose de très spécial. C’est le prochain arrêt."
+    },
+    "guion_largo": {
+      "hash": "b13b8892a1ed891e",
+      "texto": "Imaginez une matinée ordinaire en ce lieu. Quelqu’un balaie une cour. De la fumée monte d’une cuisine. Les voix, les pas et le bruit des tâches de la journée se mêlent. Ici, il n’y a pas de temples. Il y a des maisons.\n\nCet ensemble s’appelle Les Voies. Il comprend des plateformes basses en pierre, construites en parallèle, l’une à côté de l’autre, sur plusieurs niveaux. Elles ressemblent à de très larges marches. Ces plateformes étaient les fondations des maisons.\n\nAu-dessus s’élevaient des pièces faites de matériaux qui ne durent pas, comme le bois et la palme. C’est pourquoi vous ne voyez aujourd’hui que les bases. C’est la raison pour laquelle il est si difficile d’imaginer une maison maya : ce qui survit, c’est ce qui se trouvait dessous, non ce que l’on habitait.\n\nLes archéologues interprètent cet ensemble comme la résidence du groupe dirigeant. C’est une interprétation, car les maisons elles-mêmes ont disparu. Ce que nous voyons, en revanche, c’est une zone soigneusement construite, à peu de distance du centre de la ville. Il est logique de penser que vivre ici, c’était être proche du pouvoir.\n\nUne maison maya n’était pas une simple pièce. Il s’agissait d’un ensemble de constructions autour d’une cour : des chambres, une cuisine, un entrepôt et, parfois, un petit autel. Une grande partie de la vie se déroulait en plein air, dans cette cour. Ce que vous voyez aujourd’hui comme une plateforme basse était une scène du quotidien.\n\nPensez à ce qu’il y avait dans une cour comme celle-ci. Il y avait du feu pour cuisiner, des pierres pour moudre le maïs et des récipients d’argile pour conserver l’eau. Il y avait des enfants, des tissus et des outils de travail. De tout cela, il ne reste presque aucune trace, car ce que l’on utilise chaque jour se casse, se répare et se jette.\n\nMalgré tout, les archéologues peuvent reconstituer beaucoup de choses. Un fragment de céramique peut donner des indices sur ce que l’on mangeait. Une pierre à moudre peut indiquer qui travaillait là. C’est pourquoi les maisons, même si elles n’attirent pas l’attention, offrent des informations qu’aucun temple ne donne. Les temples parlent de ce que l’on voulait montrer. Les maisons parlent de la manière dont on vivait.\n\nComparez cette échelle avec celle de la pyramide que vous avez vue auparavant. Là-bas, un édifice immense et presque sans espace habité. Ici, des plateformes basses pensées pour le quotidien. Une ville a besoin des deux : ce que l’on admire et ce que l’on habite. Sans les maisons, les temples seraient vides.\n\nUn dernier détail sur le nom. Les Voies est le nom que l’on donne aujourd’hui à cet ensemble. Nous ne savons pas comment l’appelaient ceux qui ont vécu ici. On a raconté de très jolies explications du nom, mais aucune n’est appuyée par la fiche officielle.\n\nMaintenant, faites attention au centre de l’ensemble. Il y a un édifice qui n’a pas toujours été tel que vous le voyez. Il est né comme une chose et a fini par en être une autre. Ses constructeurs l’ont transformé en un espace fermé, avec une voûte, et à l’intérieur ils ont placé un autel avec une peinture. C’est l’une des pièces les plus spéciales de Chacchoben, et c’est ce que vous allez écouter tout de suite."
+    },
+    "retos_observacion": {
+      "hash": "b8180e24752444a7",
+      "texto": [
+        "Comptez les niveaux des plateformes basses",
+        "Imaginez où se trouvait la cour et où se trouvait la cuisine",
+        "Comparez la taille de ces plateformes avec celle des pyramides que vous avez déjà vues"
+      ]
+    },
+    "especificaciones": {
+      "hash": "112639089d6e55ef",
+      "texto": {
+        "Ensemble": "Les Voies",
+        "Plateformes": "basses, en maçonnerie, en parallèle et sur plusieurs niveaux",
+        "Fonction proposée": "résidence du groupe dirigeant"
+      }
+    },
+    "faq_mito": {
+      "hash": "bdf1e5b0171e465c",
+      "texto": {
+        "pregunta": "Mythe : « Les Voies vient des wayob, les esprits protecteurs mayas. »",
+        "respuesta": "Réalité : la fiche officielle n’explique pas le nom ; elle décrit seulement l’ensemble comme la résidence du groupe dirigeant."
+      }
+    }
+  }
+}

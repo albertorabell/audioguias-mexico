@@ -1,0 +1,52 @@
+{
+  "id": "chc_10_monumento_gemelos",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0ee40fe2cf705eca",
+      "texto": "Le Monument un et les deux édifices du passage"
+    },
+    "frase_gancho": {
+      "hash": "c5674d9d25dcb5d3",
+      "texto": "Une pierre qui marquait le calendrier et deux édifices qui décidaient qui pouvait passer."
+    },
+    "puente_narrativo": {
+      "hash": "f6237b403958f7e6",
+      "texto": "Poursuivez vers le centre de la plateforme. C’est là que s’élève l’édifice principal."
+    },
+    "guion_corto": {
+      "hash": "82293911695bb3fb",
+      "texto": "Vous venez de franchir un seuil. Sur l’un des escaliers de cette plateforme se trouve un monument que les archéologues appellent Monument un. Il semble avoir servi à marquer des dates du calendrier, surtout les équinoxes et les solstices, et avec elles le début des périodes agricoles. Plus haut, deux petits édifices couronnent l’escalier. Leur fonction était de restreindre le passage vers le Temple deux et vers l’espace sacré de la plateforme. Pour y parvenir, il faut monter, et cette hauteur compte aussi. Du haut d’une plateforme, on voit mieux le ciel. Ici, le ciel et le pouvoir se touchaient. Une pierre qui compte l’année. Deux édifices qui décident qui entre."
+    },
+    "guion_largo": {
+      "hash": "6d58073f8e885bba",
+      "texto": "Il y a une histoire que l’on raconte beaucoup sur cette plateforme : un trou dans une pierre, par où le soleil du solstice dessine un rayon de lumière sur la place. C’est une belle histoire. Mais ce qui est réellement documenté est encore plus intéressant.\n\nVous êtes sur le bord supérieur de l’escalier du Grand Soubassement. Vous venez de franchir un seuil. Regardez d’abord derrière vous : en bas se trouve la Grande Place. Et observez maintenant les côtés du passage.\n\nSur l’un des escaliers du Grand Soubassement subsiste un monument que les archéologues appellent Monument un. Selon la fiche de l’Institut national d’anthropologie et d’histoire (INAH), il semble avoir servi de marqueur de dates du calendrier. Il s’agissait surtout des équinoxes et des solstices. On pense qu’il signalait le début des périodes agricoles.\n\nPourquoi ces dates étaient-elles importantes ? Les équinoxes et les solstices sont les moments où le Soleil marque les extrêmes et le point médian de l’année. Pour une société qui vivait du maïs, savoir à quel moment de l’année on se trouvait, c’était savoir quand nettoyer le terrain. C’était aussi savoir quand attendre les pluies et quand semer. Un calendrier bien mesuré, c’était de la nourriture sur la table.\n\nVoyons maintenant les deux petits édifices qui couronnent l’escalier. C’étaient des constructions simples. Mais leur position disait tout : ils se trouvaient juste en haut de l’escalier, de chaque côté du passage. Leur fonction, selon l’Institut, était de restreindre l’accès au Temple deux et à l’espace sacré de la plateforme.\n\nC’est de l’architecture du pouvoir. Nul besoin d’un mur ou d’une porte. Il suffit de deux édifices qui rétrécissent le chemin et obligent à passer par petits groupes. Il est probable que, d’en bas, la foule n’ait vu que la fumée et les silhouettes, et qu’en haut seuls quelques-uns aient approché des autels.\n\nRevenons à l’histoire du trou. Certaines sources racontent que l’un des piliers du sommet porte une perforation par où entrait le soleil couchant du solstice d’hiver. Ce rayon éclairait un point de la Grande Place. C’est une image très séduisante. Mais les fiches officielles ne la mentionnent pas. Tant qu’aucune étude ne la confirme, mieux vaut la raconter pour ce qu’elle est : une histoire qui circule parmi les visiteurs.\n\nObservez aussi l’endroit où vous vous trouvez. Un marqueur du calendrier a besoin d’un point d’observation et d’un horizon dégagé. Une plateforme élevée aidait à voir loin. Les spécialistes mayas du calendrier pouvaient suivre le parcours du Soleil d’un solstice à l’autre. C’est une explication générale sur la façon de travailler des Mayas. Nous ne savons pas avec exactitude comment ce monument en particulier était utilisé.\n\nRetenez ce qui est sûr. Ici, le ciel et le pouvoir se touchaient. Une pierre qui compte l’année. Deux édifices qui décident qui entre. Plus loin, le [Temple deux](chc_13_templo_2) vous raconte ce qu’il y avait de l’autre côté du passage."
+    },
+    "retos_observacion": {
+      "hash": "26bbbd611c797a52",
+      "texto": [
+        "Cherchez une pierre encastrée dans un escalier",
+        "Observez les deux petits édifices qui rétrécissent le passage",
+        "Regardez derrière vous et comparez la hauteur avec celle de la Grande Place"
+      ]
+    },
+    "especificaciones": {
+      "hash": "bf2bbf43444c7647",
+      "texto": {
+        "Éléments": "Monument 1, marqueur calendaire, et deux petits édifices qui restreignaient l’accès",
+        "Dates associées": "équinoxes et solstices"
+      }
+    },
+    "faq_mito": {
+      "hash": "f150139f6ba47aa2",
+      "texto": {
+        "pregunta": "Mythe : « Un des piliers a un trou qui projette le soleil du solstice sur la Grande Place. »",
+        "respuesta": "Réalité : la fiche de l’INAH ne le mentionne pas ; ce qu’elle documente, c’est le Monument un comme marqueur des équinoxes et des solstices, ainsi que les deux édifices qui restreignaient le passage."
+      }
+    }
+  }
+}
