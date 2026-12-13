@@ -3,7 +3,7 @@
   "tipo": "pieza",
   "idioma": "pt",
   "modelo": "claude-sonnet-5-5",
-  "fecha": "2026-12-12",
+  "fecha": "2026-12-13",
   "avisos": {
     "guion_corto": [
       "el glosario pide \"Maia\" para \"Mayas\" y no aparece"
@@ -47,10 +47,10 @@
       }
     },
     "faq_mito": {
-      "hash": "40e375f527b64bae",
+      "hash": "965d4dee6e22f7a4",
       "texto": {
-        "pregunta": "Mito: Tulum era uma cidade enorme?",
-        "respuesta": "Realidade: o recinto murado era apenas o centro de poder; a maioria das pessoas vivia do lado de fora, no meio da selva."
+        "pregunta": "Mito: Tulum era uma cidade enorme, como Chichén Itzá ou Cobá?",
+        "respuesta": "Realidade: Não. O recinto amuralhado era apenas o centro de poder; a maioria das pessoas vivia do lado de fora, em meio à selva."
       }
     }
   }
