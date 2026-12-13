@@ -1,0 +1,53 @@
+{
+  "id": "chc_08_gran_plaza",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "0c059eadf52ace68",
+      "texto": "La Grande Piazza e le stele senza voce"
+    },
+    "frase_gancho": {
+      "hash": "98e533e8d78bd0b3",
+      "texto": "Una piazza fatta per vedere ed essere visti, e alcune stele che ormai non possono più parlare."
+    },
+    "puente_narrativo": {
+      "hash": "ee0528500adf1cdb",
+      "texto": "Davanti a te c’è la scalinata. Quando sei pronto, sali verso i templi."
+    },
+    "guion_corto": {
+      "hash": "1c0da18fb0cbd9d1",
+      "texto": "Ti trovi nella Grande Piazza, lo spazio civico di Chacchoben. È una spianata aperta, distesa ai piedi della grande piattaforma. Qui si radunava la città mentre, in alto, si celebravano atti religiosi e pubblici. Immagina questa spianata piena di gente, con lo sguardo rivolto verso l’alto. La piazza è la platea e la piattaforma è il palcoscenico. Guarda in fondo: la scalinata sale verso i templi principali. In questa città c’erano anche delle stele, quelle pietre su cui i governanti registravano date e nomi. Quelle ritrovate hanno dei geroglifici, ma sono così erose che non si possono più leggere. Per questo conosciamo Chacchoben soprattutto per i suoi edifici, e quasi per nulla per le sue parole."
+    },
+    "guion_largo": {
+      "hash": "a24b15814039ee72",
+      "texto": "Immagina che questa piazza sia piena. Tantissima gente, in piedi, con lo sguardo rivolto verso l’alto. Davanti a sé ha una grande scalinata e, in cima, i templi.\n\nTi trovi nella Grande Piazza, lo spazio civico di Chacchoben. È una spianata aperta, distesa ai piedi della grande piattaforma. Se guardi verso il fondo, vedrai la scalinata che sale verso i templi principali.\n\nIl Grande Basamento fu, secondo l’Istituto Nazionale di Antropologia e Storia (INAH), il palcoscenico principale degli atti religiosi e pubblici della città. Questo spiega l’architettura. La piazza è la platea. La piattaforma è il palcoscenico. Chi vi saliva si trovava al di sopra di tutti.\n\nDal basso, la gente seguirebbe la cerimonia con gli occhi. Vedrebbe le sagome di chi officiava, il fumo dell’incenso e i colori degli edifici. Dall’alto, gli officianti vedrebbero l’intera città riunita. Era un modo di stabilire chi guarda e chi è guardato.\n\nOra, le stele. Una stele è una pietra alta e piatta, piantata come una pagina verticale. I governanti maya facevano scolpire su di esse i loro nomi, le loro date e i loro trionfi. Era il loro modo di lasciare scritto: qui sono stato, questo ho fatto. Venivano collocate nelle piazze, sotto gli occhi di tutti.\n\nAnche a Chacchoben c’erano delle stele. Sono stati ritrovati frammenti con geroglifici, ma sono molto erosi. Il calcare è una pietra tenera, la pioggia è costante e sono passati molti secoli. Dei loro testi resta poco più di un’ombra.\n\nPensa a ciò che è andato perduto. Con una stele leggibile sapremmo come si chiamava la città. Sapremmo chi la governò. Sapremmo con quali città si alleò o con quali si scontrò. Poiché manca quella voce, gli archeologi devono arrivare alle stesse domande per un’altra strada: le scalinate, la ceramica, l’ordine delle piazze.\n\nQuesto cambia il modo di raccontare una città. A Chacchoben non c’è un re con un nome da seguire. C’è un luogo che parla con le pietre, e quelle pietre dicono cose diverse in ogni epoca.\n\nDedica un momento a misurare questa piazza con i tuoi passi. Una spianata di queste dimensioni richiese molte mani per essere livellata e mantenuta. Le piogge della regione trascinano via la terra, e lo stucco di un pavimento si consuma. Ogni tanto bisognava rinnovarlo. Questo significa che la piazza non fu costruita una sola volta. Fu curata per secoli, proprio come i templi.\n\nChi la spazzava e la riparava faceva anch’esso parte della vita della città, anche se nessuno ricorda i suoi nomi. Forse la scena che meglio la descrive non è quella di una grande festa. È quella di una mattina tranquilla, con la piazza vuota e pulita, in attesa della gente.\n\nPer questo è così importante ciò che viene più in alto. C’è una pietra che segnava il calendario, ci sono edifici che controllavano il passaggio e ci sono templi maggiori. È la parte della città in cui la sua voce si sente ancora più chiara."
+    },
+    "retos_observacion": {
+      "hash": "723a7568fdbd8b05",
+      "texto": [
+        "Osserva come la piazza si apre verso la scalinata, come un teatro",
+        "Immagina quante persone potessero stare in piedi su questa spianata",
+        "Guarda la scalinata e calcola da dove si vedrebbe chi si trovava in cima"
+      ]
+    },
+    "especificaciones": {
+      "hash": "ea1b887da541fbd0",
+      "texto": {
+        "Spazio": "Grande Piazza",
+        "Funzione": "spazio civico ai piedi del Grande Basamento",
+        "Stele": "con geroglifici, molto erose"
+      }
+    },
+    "faq_mito": {
+      "hash": "789adbc8a082a588",
+      "texto": {
+        "pregunta": "Si può leggere ciò che dicono le stele?",
+        "respuesta": "No. Sono così erose che i geroglifici sono illeggibili; per questo il nome originale della città è sconosciuto."
+      }
+    }
+  }
+}

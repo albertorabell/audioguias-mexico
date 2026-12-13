@@ -1,0 +1,51 @@
+{
+  "id": "chc_09_caminata_ascenso",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "06389bde79a4d348",
+      "texto": "Camminata: salire sulla montagna costruita"
+    },
+    "frase_gancho": {
+      "hash": "6ea2b20bbe5f3594",
+      "texto": "Sali con calma: questa montagna non esisteva finché qualcuno non la costruì."
+    },
+    "puente_narrativo": {
+      "hash": "2035b1e4e0f81806",
+      "texto": "Sei arrivato in cima alla scalinata. Avvia la prossima tappa."
+    },
+    "guion_corto": {
+      "hash": "2a97bdd409aa87cc",
+      "texto": "Questa è una camminata. Non serve fermarti. Salirai lungo la scalinata del Grande Basamento, una grande piattaforma costruita a mano, con tre corpi a gradoni. Nella sua fase finale, questi tre livelli sostengono gli edifici cerimoniali. Salire qui significava passare dallo spazio di tutti allo spazio sacro. È un’opera fatta pietra su pietra, senza ruote né animali da soma. Ogni gradino ti avvicina a uno spazio più riservato. Cammina con calma e approfittane per prendere fiato. Se guardi indietro, vedrai la piazza farsi piccola. Quando arrivi in cima e vedi due piccoli edifici ai lati del passaggio, avvia la prossima tappa."
+    },
+    "guion_largo": {
+      "hash": "6a465c0aae1227df",
+      "texto": "Questa è una camminata. Non serve fermarti. Sali al tuo ritmo e lascia che l’audio ti accompagni.\n\nQuello che hai davanti sembra una collina, ma non lo è. È il Grande Basamento, una grande piattaforma costruita a mano, pietra su pietra. Nella sua fase finale ha tre corpi a gradoni, come tre piani di una stessa montagna, e sopra di essi poggiano gli edifici cerimoniali.\n\nPensa al lavoro che è stato necessario. Bisognava tagliare la pietra, trasportarla, sistemarla e riempire l’interno. Tutto con la forza dell’uomo, senza animali da soma né ruote. È il risultato di generazioni di lavoro organizzato, e questo dice molto sul potere di chi lo faceva costruire.\n\nLa piattaforma non fu costruita in una sola volta. Gli archeologi distinguono diverse fasi. Fino all’edificio principale che la corona, la piattaforma fu ampliata nel corso di molti secoli, dal Classico antico al Postclassico recente. Ogni strato racconta un’epoca.\n\nMentre sali, fai attenzione a una cosa. Stai passando da uno spazio all’altro. In basso, la grande piazza, il luogo di tutti. In alto, lo spazio sacro, dove solo pochi potevano stare. La scalinata non serve soltanto a salire. È un confine.\n\nSe ti stanchi, fai una pausa e guarda indietro. La piazza sembra più piccola, e la selva più grande. È un buon modo per capire la scala della città. Da questa altezza, chi officiava vedeva tutti, e tutti vedevano lui.\n\nVai al tuo ritmo. Quando arrivi in cima e vedi due piccoli edifici ai lati del passaggio, avvia la prossima tappa."
+    },
+    "retos_observacion": {
+      "hash": "2cfce8e1eb202adb",
+      "texto": [
+        "Conta quanti corpi a gradoni riesci a distinguere",
+        "Guarda indietro da metà salita e confronta le dimensioni della piazza"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e96acd92f10b5f3f",
+      "texto": {
+        "Tipo": "camminata, senza sosta fissa",
+        "Struttura": "Grande Basamento, con tre corpi a gradoni nella sua fase finale"
+      }
+    },
+    "faq_mito": {
+      "hash": "0b573a7ff37e5723",
+      "texto": {
+        "pregunta": "È una collina naturale?",
+        "respuesta": "No. Il Grande Basamento è una piattaforma costruita; l’INAH descrive tre corpi a gradoni sui quali poggiano gli edifici cerimoniali."
+      }
+    }
+  }
+}

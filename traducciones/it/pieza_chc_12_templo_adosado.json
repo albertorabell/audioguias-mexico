@@ -1,0 +1,58 @@
+{
+  "id": "chc_12_templo_adosado",
+  "tipo": "pieza",
+  "idioma": "it",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {
+    "guion_corto": [
+      "el glosario pide \"Templo Mayor\" para \"Templo Mayor\" y no aparece"
+    ]
+  },
+  "campos": {
+    "titulo": {
+      "hash": "7f86f8fcdb372f0c",
+      "texto": "Il Tempio Addossato: la città che tornò"
+    },
+    "frase_gancho": {
+      "hash": "5cd5c156bdf9d68e",
+      "texto": "Un piccolo tempio addossato alla scalinata di uno più grande dimostra che la città non morì del tutto."
+    },
+    "puente_narrativo": {
+      "hash": "64465b790907dd60",
+      "texto": "Alza lo sguardo verso il centro della piattaforma. C’è un altro tempio, dall’accesso ancora più riservato."
+    },
+    "guion_corto": {
+      "hash": "79d06506b9c64814",
+      "texto": "Guarda la base del Tempio uno. Addossata alla sua scalinata c’è una costruzione più piccola: il Tempio Addossato. È una delle costruzioni più tarde e meglio conservate del sito, innalzata sui gradini del tempio maggiore. Fu costruita quando la città era ormai quasi abbandonata, tra gli anni milleduecento e millequattrocentocinquanta. È la prova che qualcuno è tornato. È piccola, ma racconta molto del ritorno della gente. Poggia su una storia più antica di lei. Gli specialisti pensano che potesse servire da soglia per gli iniziati e come indicatore astronomico. Tutt’intorno sono stati trovati molti incensieri a forma di volti. La città non era più quella di un tempo, ma continuava a essere sacra."
+    },
+    "guion_largo": {
+      "hash": "1eb23fa149efc52b",
+      "texto": "Un piccolo tempio, addossato alla scalinata di uno più grande. È quello che hai davanti: il Tempio Addossato. E la sua storia dice su Chacchoben più di qualsiasi piramide.\n\nVerso l’anno settecento, questa città smise di costruire in grande. La sua popolazione diminuì molto, e la selva cominciò a coprire le piazze. Per circa cinquecento anni, il Grande Basamento rimase quasi in silenzio. Ma tra gli anni milleduecento e millequattrocentocinquanta, qualcosa cambiò. Altre comunità tornarono a queste rovine, già antiche, e le usarono di nuovo.\n\nSecondo l’Istituto Nazionale di Antropologia e Storia (INAH), Chacchoben tornò a essere un centro di culto e di pellegrinaggio. La grande città non fu ricostruita. Fu riattivato il sacro.\n\nQuesto tempio è il testimone migliore. Fu edificato direttamente sui gradini del Tempio uno, cioè su una scalinata che aveva già secoli. È una delle costruzioni più tarde e meglio conservate del sito.\n\nÈ una costruzione piccola, su una piattaforma quadrata. Ha una porta in ciascuno dei suoi quattro muri, anche se quella del lato orientale fu chiusa dopo la costruzione. Una porta chiusa è una decisione. Non sappiamo perché fu presa.\n\nGli specialisti propongono due usi. Poteva essere una soglia, un passaggio simbolico per chi stava per iniziarsi. Oppure poteva essere un nuovo indicatore astronomico. Non serve scegliere. I Maya combinavano con facilità il rituale e l’astronomico.\n\nE c’è dell’altro, che aiuta a immaginare la scena. Sulla sommità degli edifici e sulla piattaforma sono stati recuperati moltissimi frammenti di incensieri. Alcuni sono di tipo effigie o ritratto: vasi modellati con volti, che rappresentano divinità o personaggi sacri. In essi si bruciava l’incenso. Immagina il fumo che sale lungo questa scalinata, tra le rovine della città antica.\n\nConfronta questo tempio con quelli che hai visto prima. Qui non ci sono grandi dimensioni, e non servono. Un tempio piccolo, ben collocato, poteva pesare più di uno grande. Ciò che contava era il luogo. Costruire proprio sulla scalinata di un tempio antico è un modo per dire che si appartiene a quella storia.\n\nChi lo fece non ripartì da zero. Si appoggiò, letteralmente, su ciò che già esisteva. È un gesto che si ripete in molte culture. Forse cercavano di ereditare qualcosa della forza dell’antico, anche se questo non si può dimostrare. Ciò che si vede con chiarezza è la posizione dell’edificio.\n\nPensa a cosa significa. Quelli che arrivarono qui non erano più coloro che avevano innalzato la città. Erano persone che avevano ereditato un luogo sacro e decisero di continuare a onorarlo. Invece di cancellare il vecchio, costruirono accanto a esso.\n\nQuesta decisione di tornare e di costruire qui merita di essere osservata con calma. Fermati un momento davanti a questa piccola costruzione e confrontala con il grande edificio che ha alle spalle.\n\nIl Tempio Addossato ci ricorda che una città vuota non è una città dimenticata. Qui, cinque secoli dopo il silenzio, contava ancora."
+    },
+    "retos_observacion": {
+      "hash": "c10d849e155f76b9",
+      "texto": [
+        "Cerca la piccola costruzione addossata alla scalinata del Tempio uno",
+        "Conta le porte che riesci a vedere nei suoi muri",
+        "Confronta la scala del tempio piccolo con quella del tempio grande"
+      ]
+    },
+    "especificaciones": {
+      "hash": "71461fdb968bd285",
+      "texto": {
+        "Edificio": "Tempio Addossato",
+        "Ubicazione": "sui gradini del Tempio 1",
+        "Epoca": "Postclassico recente, tra il 1200 e il 1450",
+        "Uso proposto": "soglia per gli iniziati e indicatore astronomico"
+      }
+    },
+    "faq_mito": {
+      "hash": "35aa36e8d49dab81",
+      "texto": {
+        "pregunta": "Chacchoben rimase vuota dopo l’anno settecento?",
+        "respuesta": "Mito: Chacchoben rimase vuota dopo l’anno settecento. Realtà: quasi. L’INAH avverte che il calo forse non fu totale in tutta la zona, e tra il 1200 e il 1450 il sito tornò a essere un centro di culto e di pellegrinaggio."
+      }
+    }
+  }
+}
