@@ -1,0 +1,54 @@
+{
+  "id": "uxm_21_el_palomar",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "bc3297668216141b",
+      "texto": "Le Pigeonnier : neuf triangles contre le ciel"
+    },
+    "frase_gancho": {
+      "hash": "89ccdf2cd7572e15",
+      "texto": "Neuf triangles de pierre contre le ciel, et des siècles d’histoire réunis en un seul ensemble."
+    },
+    "puente_narrativo": {
+      "hash": "1d29e967658e304d",
+      "texto": "Si vous avez de l’énergie, la Maison de la Vieille se trouve au sud, par un sentier à part. Sinon, retournez vers le nord, en direction de la sortie, par le côté ouest de la ville."
+    },
+    "guion_corto": {
+      "hash": "1e5c6a8bcfc00532",
+      "texto": "Vous êtes devant le Pigeonnier. Ce qu’il en reste, c’est un mur central surmonté d’une énorme crête faîtière : neuf triangles de pierre ajourée, étagés, appuyés sur des piliers. Avec ses nombreux creux, elle a rappelé un pigeonnier aux visiteurs du dix-neuvième siècle, et le nom est resté. C’est du style Puuc ancien, d’environ les années six cent soixante-dix à sept cent soixante-dix : antérieur à la mosaïque du palais. Le Pigeonnier faisait partie d’une succession de cours. Au fond se trouve le Temple Sud, une base portant trois constructions, comme dans le Petén. Dans cet ensemble se superposent des siècles d’histoire : ce qu’il y a de plus ancien à Uxmal et de plus récent parmi ce qui a été ouvert au public."
+    },
+    "guion_largo": {
+      "hash": "9071777f7775a70d",
+      "texto": "Vous êtes devant le Pigeonnier. Placez-vous à une certaine distance pour voir la crête faîtière tout entière se découper contre le ciel.\n\nCe qui reste de cet édifice, c’est un mur central et la moitié de ses voûtes. Mais ce qui attire l’attention, c’est ce qui se trouve au-dessus. Sur le toit se dresse une énorme crête faîtière, un mur ajouré, comme un peigne de pierre. Elle est formée de neuf triangles étagés, appuyés sur des piliers, percés de creux.\n\nCes creux lui ont donné son nom. Aux visiteurs du dix-neuvième siècle, elle a rappelé un pigeonnier, une maison pour les pigeons. Et les pigeons, de fait, y nichent. Le nom est resté.\n\nParlons maintenant de son âge. Si vous vous souvenez de la promenade du début, vous savez que les crêtes faîtières étaient courantes sur les édifices les plus anciens du Puuc. L’INAH classe celle-ci comme Puuc ancien, d’environ les années six cent soixante-dix à sept cent soixante-dix. C’est-à-dire environ cent cinquante ans avant le Palais du Gouverneur. Ici, pas encore de mosaïques raffinées. Il y a une pierre plus rude et une autre idée de la beauté : élever un mur ajouré vers le ciel.\n\nRegardez bien les triangles. Chacun ressemble à une petite pyramide creuse. Ensemble, ils forment une silhouette que l’on reconnaît de presque n’importe quel point de la ville. C’était, en son temps, un signal visible de loin.\n\nComprenez maintenant où vous vous trouvez. Le Pigeonnier n’était pas isolé. Il faisait partie d’une succession d’espaces que vous connaissez déjà en partie. D’abord, la Cour Enfoncée que vous venez de voir. Ensuite, cette base avec le Pigeonnier. Puis un autre quadrilatère. Et au fond, le Temple Sud, une haute base surmontée de trois constructions.\n\nCet agencement de trois temples sur une base s’appelle triadique. Il est typique des grandes cités du Petén, au Guatemala, des siècles plus tôt. Qu’il apparaisse ici confirme ce que je vous ai raconté à la Grande Pyramide : Uxmal a commencé par regarder vers le sud.\n\nDans ce groupe, l’INAH a trouvé des étapes qui vont de l’époque des premières constructions monumentales jusqu’au grand moment du Puuc. C’est-à-dire des siècles d’histoire superposés dans un seul ensemble. S’il y a un endroit à Uxmal où l’on voit comment la ville a grandi, c’est celui-ci.\n\nUn détail de plus. Un escalier en saillie, une volée de marches qui dépasse du mur, relie le Temple Triadique à la Cour Enfoncée. Cherchez-le si le sentier vous le permet.\n\nAvant de partir, comparez la crête faîtière avec la Maison des Tortues que vous avez vue plus haut. Deux édifices de la même ville, séparés par un siècle et demi. L’un monte vers le ciel avec des triangles. L’autre reste tranquille, avec ses colonnes et ses tortues. Uxmal a beaucoup changé en si peu de temps.\n\nEt une dernière image. Le coucher du soleil. Le soleil descend derrière la crête faîtière et la lumière passe par les creux des triangles, comme à travers une dentelle. Si vous êtes ici en fin de journée, restez pour le voir.\n\nSi vous avez de l’énergie, la Maison de la Vieille se trouve au sud, par un sentier à part. Sinon, retournez vers le nord, en direction de la sortie, par le côté ouest de la ville."
+    },
+    "retos_observacion": {
+      "hash": "7a7300a6fd0ab068",
+      "texto": [
+        "Comptez les neuf triangles de la crête faîtière",
+        "Cherchez le Temple Sud au fond de l’ensemble",
+        "Cherchez l’escalier en saillie qui mène à la Cour Enfoncée"
+      ]
+    },
+    "especificaciones": {
+      "hash": "0f7de02443c3e0d7",
+      "texto": {
+        "Crête faîtière": "neuf triangles ajourés et étagés sur des piliers",
+        "Style": "Puuc ancien, six cent soixante-dix à sept cent soixante-dix après Jésus-Christ",
+        "Ensemble": "Cour Enfoncée, Pigeonnier, quadrilatère et Temple Sud triadique",
+        "Ouvert en tant qu’ensemble complet": "novembre deux mille vingt-trois"
+      }
+    },
+    "faq_mito": {
+      "hash": "80c981d57c2acada",
+      "texto": {
+        "pregunta": "Le Pigeonnier était-il un pigeonnier ?",
+        "respuesta": "Non. Le nom vient des creux de sa crête faîtière, qui ont rappelé un pigeonnier aux voyageurs du dix-neuvième siècle."
+      }
+    }
+  }
+}

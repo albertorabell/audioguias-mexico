@@ -1,0 +1,54 @@
+{
+  "id": "uxm_10_monjas_sur_arco",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "7c254bfaa431b816",
+      "texto": "Les Nonnes : le Bâtiment Sud et l’arc de sortie"
+    },
+    "frase_gancho": {
+      "hash": "8a1618057663a07a",
+      "texto": "Le bâtiment le plus bas de la cour abrite la porte la plus théâtrale d’Uxmal."
+    },
+    "puente_narrativo": {
+      "hash": "c26ad5e10f66e2ed",
+      "texto": "Franchissez l’arc et descendez vers le terrain qui se trouve devant vous. Quelques pas suffisent."
+    },
+    "guion_corto": {
+      "hash": "b97396407047341c",
+      "texto": "Vous voici devant le Bâtiment Sud des Nonnes, le plus bas des quatre. Il compte seize chambres et, en son centre, un grand arc ouvert. Cet arc est la porte de la cour. Par là entraient les gens qui venaient du Jeu de balle et du Palais du Gouverneur. Regardez l’arc de l’intérieur : les côtés se referment vers le haut en forme de triangle. C’est ainsi que les Mayas construisaient leurs plafonds et leurs passages. Maintenant, placez-vous exactement sous l’arc et regardez vers l’extérieur. Vous verrez encadrés le terrain de jeu de balle et, plus haut, la grande plateforme. C’est une vue calculée. Le Bâtiment Sud est daté d’avril de l’année neuf cent six. Des siècles plus tard, quand Uxmal avait déjà perdu son pouvoir, des gens simples ont construit de petites maisons sur sa base."
+    },
+    "guion_largo": {
+      "hash": "3c61f074e3e4b14b",
+      "texto": "Vous voici devant le Bâtiment Sud du Quadrilatère des Nonnes. Si vous venez du Bâtiment Est, marchez jusqu’au centre de la façade, là où s’ouvre l’arc.\n\nC’est le plus bas des quatre palais de la cour. Il compte seize chambres. Plus tard, on en a ajouté deux de plus à chaque extrémité. Sa frise est simple comparée aux autres : des treillis et, au-dessus de chaque porte, une petite hutte de palme sculptée, comme celles du Bâtiment Nord.\n\nMais ce qui compte ici, c’est l’arc. Regardez-le bien. C’est un passage voûté qui traverse le bâtiment de part en part. C’était l’entrée principale de la cour par le sud.\n\nObservez sa forme. Les murs montent droit, puis se rapprochent, pierre sur pierre, jusqu’à presque se toucher en haut. C’est la voûte maya, que les archéologues appellent fausse voûte ou voûte à pierres en saillie. Chaque rangée de pierres dépasse un peu celle du dessous. En haut, une dalle plate ferme l’ouverture. Il n’y a pas de pierre centrale qui soutienne l’ensemble, comme dans les arcs romains. Elle tient par le poids et par le contrepoids des murs.\n\nMaintenant, faites ceci. Placez-vous exactement sous l’arc, le dos tourné à la cour, et regardez vers l’extérieur. Devant vous se trouve le terrain du Jeu de balle. Plus haut, à gauche, la grande plateforme du Palais du Gouverneur. Et au fond, la Maison des Tortues. C’est comme une fenêtre qui encadre le cœur politique de la cité.\n\nImaginez ce que vivait quelqu’un qui entrait par ici. Il venait du terrain ou de la plateforme et traversait l’ombre de l’arc. Soudain, la cour s’ouvrait, avec le Bâtiment Nord en hauteur, au fond. C’était une entrée pensée comme une scène de théâtre. D’abord étroite et sombre. Puis, tout l’espace et toute la lumière.\n\nCe bâtiment a lui aussi une date. L’INAH le date d’environ le vingt-trois avril de l’année neuf cent six, quelques mois avant le Bâtiment Est. Toute la cour est l’œuvre du même moment.\n\nEt maintenant, un détail que presque personne ne raconte. Après la grande splendeur, Uxmal a perdu peu à peu sa population et son pouvoir. Mais elle ne s’est pas vidée d’un coup. Entre les années neuf cent cinquante et mille cent cinquante, des gens qui vivaient ici ont construit de petites maisons sur la base de ce même bâtiment. C’étaient des maisons simples, au plan en forme de lettre C.\n\nImaginez la scène. Des familles qui cuisinent et dorment près d’un palais que plus personne n’utilisait comme tel. Vivant parmi les ruines de leurs ancêtres. Uxmal est restée vivante, même si c’était d’une autre manière.\n\nUn conseil pour la photo. La meilleure image de cet arc se prend depuis la cour, en regardant vers le sud, avec le terrain et la plateforme au fond. C’est l’une des vues les plus photographiées d’Uxmal.\n\nAvant de passer, touchez du regard les pierres de l’arc. Bien des mains sont passées par ici pendant des siècles. Certaines portaient des offrandes. D’autres, du bois pour le foyer.\n\nMaintenant, franchissez l’arc et descendez vers le terrain qui se trouve devant vous. Quelques pas suffisent."
+    },
+    "retos_observacion": {
+      "hash": "d9e91e48b6899ae9",
+      "texto": [
+        "Placez-vous au centre de l’arc et regardez ce qu’il encadre vers le sud",
+        "Observez comment les pierres de la voûte se rapprochent vers le haut",
+        "Cherchez les petites huttes sculptées au-dessus des portes"
+      ]
+    },
+    "especificaciones": {
+      "hash": "2c3099cc0fa3c322",
+      "texto": {
+        "Bâtiment Sud": "seize chambres, plus deux ajoutées à chaque extrémité",
+        "Arc": "passage voûté central, entrée sud de la cour",
+        "Date": "vers le vingt-trois avril neuf cent six apr. J.-C.",
+        "Occupation tardive": "petites maisons sur sa base, de neuf cent cinquante à mille cent cinquante"
+      }
+    },
+    "faq_mito": {
+      "hash": "6caaa1daf38760b6",
+      "texto": {
+        "pregunta": "Les Mayas connaissaient-ils l’arc ?",
+        "respuesta": "Ils utilisaient la voûte à pierres en saillie, que l’on referme par une dalle en haut. Ils n’utilisaient pas l’arc en plein cintre des Romains."
+      }
+    }
+  }
+}

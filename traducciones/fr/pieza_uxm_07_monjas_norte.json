@@ -1,0 +1,54 @@
+{
+  "id": "uxm_07_monjas_norte",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "667102042d59b814",
+      "texto": "Les Nonnes : la cour et l’Édifice Nord"
+    },
+    "frase_gancho": {
+      "hash": "30b9a2ab5b37dfeb",
+      "texto": "Quatre palais à quatre hauteurs : le plus élevé dominait du regard tous les autres."
+    },
+    "puente_narrativo": {
+      "hash": "c0e5bfba96a19a03",
+      "texto": "Maintenant, tournez-vous vers votre gauche, du côté ouest de la cour. Là, deux serpents de pierre courent sur toute la longueur d’un édifice."
+    },
+    "guion_corto": {
+      "hash": "bf9d7244f7d1cd6f",
+      "texto": "Vous êtes dans la cour du Quadrilatère des Nonnes. Quatre édifices la ferment, et aucun n’est à la même hauteur. Celui du nord, devant vous si vous regardez dans cette direction, est le plus haut. Il s’élève sur une plateforme de sept mètres, avec un escalier de trente mètres de large. Celui du sud est le plus bas. Cette différence n’a rien de fortuit : elle marque une hiérarchie. Le nom de nonnes a été donné par les Espagnols, qui imaginèrent ici un couvent. En réalité, c’était un ensemble de pouvoir, construit du temps du Seigneur Chaak. Sur la frise de l’Édifice Nord, cherchez de petites maisons sculptées, avec leur toit de palmes. Ce sont les maisons ordinaires des Mayas, mises en pierre sur le palais. Et aux angles, des rangées de visages de Chaak."
+    },
+    "guion_largo": {
+      "hash": "294fa7eb6ac9caa0",
+      "texto": "Vous êtes dans la cour du Quadrilatère des Nonnes. Placez-vous au centre, si vous le pouvez, et tournez lentement. Vous allez voir quatre édifices qui enferment une immense cour, de presque cent mètres de côté.\n\nRemarquez d’abord quelque chose qui ne se voit pas au premier regard. Aucun des quatre édifices n’est à la même hauteur. Celui du sud, par où vous sortirez, est le plus bas. Celui de l’est et celui de l’ouest se trouvent entre les deux. Et celui du nord est le plus haut de tous. Il s’élève sur une plateforme d’environ sept mètres, avec un escalier de trente mètres de large.\n\nPour les Mayas, le nord était associé à ce qui est en haut, au ciel et aux ancêtres. Celui qui montait dans cet édifice montait aussi en rang. Beaucoup d’archéologues voient dans cette cour une carte du monde faite d’édifices, chaque côté à sa place.\n\nVoyons maintenant le nom. Les Espagnols arrivés au seizième siècle virent tant de petites pièces autour d’une cour qu’ils pensèrent à un couvent. C’est pourquoi ils l’appelèrent Les Nonnes. C’est un nom erroné, mais il est resté. Ce que vous avez devant vous était un ensemble de gouvernement et de cérémonies, construit du temps du Seigneur Chaak. Une inscription sur l’escalier de l’Édifice Nord donne une date de l’année neuf cent neuf.\n\nRegardez l’Édifice Nord. Il mesure plus de quatre-vingts mètres de long et compte vingt-deux pièces sur deux rangées. Levez maintenant les yeux vers la frise. Cherchez des figures qui ressemblent à de petites maisons, avec des murs droits et un toit haut et pointu. Ce sont les maisons de palmes que l’on voit encore dans les villages du Yucatán. Elles ont été taillées dans la pierre, au-dessus des portes du palais.\n\nPourquoi un palais porte-t-il des maisons simples sur sa façade ? Une idée est qu’elles rappelaient l’origine : la maison maya de toujours, devenue temple. Une autre est que chaque porte était l’entrée d’une maison sacrée. Les deux idées peuvent être vraies à la fois.\n\nRegardez maintenant les angles de l’édifice. Là, on retrouve les visages de Chaak, empilés les uns sur les autres, le nez tourné vers l’extérieur. Vous savez pourquoi : dans cette cité, la pluie était la première préoccupation.\n\nAux extrémités de l’Édifice Nord, les spécialistes ont reconnu aussi des visages différents. Ils ont de grands anneaux autour des yeux. Ils rappellent Tláloc, le dieu de la pluie du centre du Mexique. L’INAH propose que vers l’an huit cent soixante-quatorze, des gens liés à Chichén Itzá soient arrivés à Uxmal. Ces gens auraient apporté certaines de ces images. C’est un sujet qui fait encore débat. Ce qui est sûr, en revanche, c’est qu’Uxmal ne vivait pas isolée.\n\nUn dernier détail. Devant l’escalier de l’Édifice Nord, il y a les restes d’un petit temple plus ancien, qui est resté sur le côté quand le palais a été élevé. C’est un autre indice que cette cour s’est constituée par étapes.\n\nAvant de poursuivre, imaginez la cour pleine de monde. Des musiciens, des dignitaires coiffés de plumes, le seigneur en haut de l’escalier. Depuis l’Édifice Nord, quiconque parlait était vu et entendu dans toute la cour. C’était une scène de pouvoir.\n\nMaintenant, tournez-vous vers votre gauche, du côté ouest de la cour. Là, deux serpents de pierre courent sur toute la longueur d’un édifice."
+    },
+    "retos_observacion": {
+      "hash": "b9ba17b241b9cb42",
+      "texto": [
+        "Comparez la hauteur des quatre édifices et classez-les du plus haut au plus bas",
+        "Cherchez sur la frise de l’Édifice Nord les petites maisons au toit de palmes",
+        "Cherchez aux extrémités des visages avec des anneaux autour des yeux"
+      ]
+    },
+    "especificaciones": {
+      "hash": "231814aa07f6b610",
+      "texto": {
+        "Ensemble": "quatre édifices sur une plateforme artificielle, à différentes hauteurs",
+        "Édifice Nord": "plus de quatre-vingts mètres de long, vingt-deux pièces sur deux rangées",
+        "Plateforme nord": "environ sept mètres de haut, escalier de trente mètres",
+        "Date sur l’escalier nord": "neuf cent neuf après Jésus-Christ"
+      }
+    },
+    "faq_mito": {
+      "hash": "52faca503394ce40",
+      "texto": {
+        "pregunta": "Des nonnes ou des prêtresses vivaient-elles ici ?",
+        "respuesta": "Non. Ce nom a été donné par les Espagnols. C’était un ensemble de gouvernement et de cérémonies du temps du Seigneur Chaak."
+      }
+    }
+  }
+}

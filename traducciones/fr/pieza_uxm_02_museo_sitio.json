@@ -1,0 +1,53 @@
+{
+  "id": "uxm_02_museo_sitio",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "f10dfce34a7a208d",
+      "texto": "Le musée de site"
+    },
+    "frase_gancho": {
+      "hash": "5ef8e50e1846150c",
+      "texto": "Avant les ruines, une salle qui explique comment on conservait la pluie et quels sculpteurs ont travaillé ici."
+    },
+    "puente_narrativo": {
+      "hash": "a8a782955807e93a",
+      "texto": "En sortant du musée, prenez le sentier qui mène à la grande pyramide arrondie. En chemin, je vous apprends à lire une façade Puuc."
+    },
+    "guion_corto": {
+      "hash": "9edcf2ed26fb4af8",
+      "texto": "Vous êtes au musée de site d’Uxmal, près de l’entrée. Il est petit et se visite en une quinzaine de minutes. Il vaut le détour pour deux raisons. La première, c’est l’eau : on y explique comment fonctionnaient les citernes, les bassins, les conduits et les évacuations qui maintenaient la ville en vie. La seconde, c’est la sculpture. Vous verrez de près des pièces de style Puuc que, dehors, on ne voit qu’en hauteur : des visages, des glyphes et des figures de l’époque de plus grand éclat. Prêtez attention au détail de la taille. Chaque pierre était sculptée séparément, puis encastrée dans le mur. Vous voulez voir les stèles les plus célèbres d’Uxmal ? Gardez de l’énergie pour la fin. Le nouveau musée du Puuc, à Kabah, se trouve à une vingtaine de minutes."
+    },
+    "guion_largo": {
+      "hash": "cede165cc972c103",
+      "texto": "Vous êtes au musée de site d’Uxmal, à côté de l’entrée. C’est une petite salle, et si vous avez peu de temps ou très chaud, vous pouvez la garder pour la fin. Mais si vous y entrez maintenant, vous en ressortirez avec deux clés pour comprendre la ville.\n\nLa première clé, c’est l’eau. À l’étape précédente, je vous ai raconté qu’ici il n’y a ni rivières ni cénotes. Au musée, on voit comment ils ont résolu le problème. Il y a des explications sur les citernes creusées dans la roche, les chultúns, ainsi que sur les bassins, les conduits et les évacuations. Regardez bien comment on construisait l’ouverture d’un chultún et comment on aplanissait les sols pour diriger l’eau de pluie. Quand vous sortirez sur les places, vous verrez ces pentes dans le sol.\n\nLa seconde clé, c’est la sculpture. Là-bas, dehors, presque tout ce qui est sculpté se trouve en haut des façades, à plusieurs mètres de distance. Ici, vous l’avez à hauteur d’yeux. Il y a des visages, des figures, des pièces des frises et des exemples d’écriture. C’est la meilleure occasion de la journée pour voir de près le travail des sculpteurs Puuc.\n\nRemarquez une chose. Beaucoup de ces pièces ne sont pas des sculptures complètes. Ce sont des morceaux d’une mosaïque. Dans le style Puuc, les façades étaient assemblées avec des milliers de pierres sculptées une à une. Certaines formaient un œil, d’autres un sourcil, d’autres un morceau de nez. Ensuite, on les encastrait dans le mur comme les pièces d’un énorme puzzle. Quand vous serez face au Palais du Gouverneur, souvenez-vous de ce que vous avez vu ici.\n\nLe musée expose aussi des stèles, de grandes pierres plates que les gouvernants faisaient tailler pour garder le souvenir de dates et de cérémonies. À Uxmal, plusieurs sont liées à Chaac, le dieu de la pluie, et à un gouvernant qui prit son nom. Vous le connaîtrez bientôt, car il a fait construire presque tout ce que vous allez voir.\n\nUne remarque pratique. Les deux stèles les plus célèbres d’Uxmal sont la quatorze et la dix-huit. La quatorze montre le portrait de ce gouvernant. La dix-huit a été découverte en deux mille vingt-deux et elle est sculptée des deux côtés. En juillet deux mille vingt-six, le nouveau musée archéologique du Puuc a ouvert à Kabah. Il a été conçu pour les exposer avec des pièces de toute la région. Kabah se trouve à une vingtaine de minutes au sud. Si vous le pouvez, poursuivez jusque-là en sortant.\n\nAvant de sortir, cherchez une vitrine contenant une pièce de mosaïque et essayez de deviner à quelle partie d’un visage elle appartenait. Un œil ? Une canine ? Un morceau du nez de Chaac ? C’est le même exercice que vous ferez dehors, mais ici, de près.\n\nUne dernière chose. Ce musée est petit, et la grande salle de la région se trouve désormais à Kabah. Considérez cette visite comme une introduction : ici, vous apprenez à regarder, et pendant le reste du parcours, vous mettez cela à l’épreuve.\n\nDans la salle, le flash n’est pas autorisé. Il est également interdit d’entrer avec de la nourriture.\n\nQuand vous aurez terminé, sortez vers le sentier. Vous marcherez quelques minutes vers la pyramide du Devin. Sur ce trajet, je vous apprends à lire une façade Puuc, pour que chaque édifice vous raconte son âge."
+    },
+    "retos_observacion": {
+      "hash": "bccf8a71c7fc2188",
+      "texto": [
+        "Cherchez une pièce qui a fait partie d’un visage de Chaac et essayez d’imaginer où elle se trouvait dans le mur",
+        "Découvrez dans la salle comment on construisait l’ouverture d’un chultún"
+      ]
+    },
+    "especificaciones": {
+      "hash": "9ec865ea742d725e",
+      "texto": {
+        "Salle": "Musée de site d’Uxmal, près de l’entrée",
+        "Thèmes": "captation de l’eau de pluie et sculpture Puuc",
+        "Durée suggérée": "quinze minutes",
+        "Règle": "sans flash et sans nourriture"
+      }
+    },
+    "faq_mito": {
+      "hash": "e75906471c765c45",
+      "texto": {
+        "pregunta": "L’entrée du musée est-elle payante à part ?",
+        "respuesta": "Les sources ne concordent pas. Le plus souvent, elle est comprise dans le billet du site, mais confirmez-le au guichet."
+      }
+    }
+  }
+}

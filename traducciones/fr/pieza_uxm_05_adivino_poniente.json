@@ -1,0 +1,54 @@
+{
+  "id": "uxm_05_adivino_poniente",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "adc35ef6cd9e49f8",
+      "texto": "El Adivino : la bouche du monstre et la Reine d’Uxmal"
+    },
+    "frase_gancho": {
+      "hash": "1192b928dcbc06ad",
+      "texto": "Entrer par la bouche d’un monstre de pierre : le temple venu du sud."
+    },
+    "puente_narrativo": {
+      "hash": "7a9d4c2bddc4a32a",
+      "texto": "Poursuivez maintenant vers le nord, le long du pied de la pyramide. À quelques pas se trouve une petite cour entourée de pièces : le Quadrilatère des Oiseaux."
+    },
+    "guion_corto": {
+      "hash": "8de37f309d255707",
+      "texto": "Vous êtes face à la façade ouest de la pyramide du Devin. On dirait un autre édifice, n’est-ce pas ? En haut, au bout de l’escalier, se dresse une façade couverte de reliefs. Elle forme tout entière le visage d’un être sacré, et la porte en est la bouche ouverte. C’est le style Chenes, qui vient des terres de Campeche, au sud. Entrer par cette porte, c’était pénétrer à l’intérieur de la montagne sacrée. Baissez maintenant le regard presque jusqu’au niveau du sol. Là se trouve le plus ancien temple visible de la pyramide. De sa façade provient une célèbre sculpture : un visage humain qui sort des mâchoires d’un serpent. On l’appelle la Reine d’Uxmal, bien qu’elle représente probablement un jeune homme. Elle se trouve aujourd’hui dans la Salle Maya du Musée national d’anthropologie, à Mexico."
+    },
+    "guion_largo": {
+      "hash": "75d6d4ba64f6725d",
+      "texto": "Vous êtes face à la façade ouest de la pyramide du Devin. Cherchez un endroit d’où vous voyez bien le haut de l’escalier.\n\nSi vous venez de l’autre côté, le changement est énorme. La façade est se montre sobre. Celle-ci, en revanche, monte vers un temple couvert de reliefs de haut en bas.\n\nRegardez la façade de ce temple. Ce n’est pas un mur orné de décors. Elle tout entière est un visage. En haut, les yeux. De chaque côté, les joues et les oreilles. Et au centre, la porte, qui est la bouche ouverte de la créature, entourée de crocs. Pour un Maya, une pyramide était une montagne sacrée, et un temple à son sommet était une grotte. Entrer par cette porte, c’était entrer dans le ventre de la terre.\n\nCette manière de construire n’est pas typique d’Uxmal. Elle vient du sud, d’une région de Campeche appelée Chenes, où les façades en forme de monstre sont la norme. Ici, on l’a adoptée pour l’un des temples les plus importants de la cité. C’est la preuve qu’Uxmal observait et copiait ce qui se faisait dans d’autres régions.\n\nDe part et d’autre de l’escalier, remarquez les visages de Chaac empilés. Ils montent en accompagnant celui qui gravit les marches, comme des gardiens.\n\nSouvenez-vous maintenant de l’astuce que je vous ai racontée de l’autre côté. Quand les bâtisseurs élevaient un temple neuf sur un temple ancien, il leur arrivait de ne pas le recouvrir entièrement. C’est pourquoi vous pouvez voir ici, sur une seule façade, des parties d’époques différentes.\n\nBaissez le regard presque jusqu’au niveau du sol. Là, à la base, se trouve un autre temple, plus ancien. Les archéologues l’appellent Temple Un. Il appartient aux premières étapes visibles de la pyramide.\n\nAu-dessus de la porte centrale de ce temple se trouvait une sculpture aujourd’hui célèbre dans le monde entier. C’est un visage humain qui apparaît dans les mâchoires ouvertes d’un serpent. Son visage porte des scarifications, des cicatrices décoratives que les Mayas se faisaient volontairement.\n\nCette pièce a été baptisée la Reine d’Uxmal. Ce nom est moderne, et probablement erroné. Le Musée national d’anthropologie lui-même explique qu’elle représente un jeune homme, un initié, qui sort de la bouche d’une divinité serpent. Sortir de cette bouche, c’était renaître, passer d’un état à un autre.\n\nSi vous voyagez à Mexico, vous pouvez la voir. Elle se trouve dans la Salle Maya du Musée national d’anthropologie. Et si vous avez le guide de ce musée sur Xolotli, nous vous y racontons aussi son histoire. À Mérida, au Musée régional du Palais Cantón, il existe une autre pièce semblable, moins détaillée.\n\nRegardez encore une fois la bouche de la façade d’en haut et la bouche du serpent d’en bas. C’est la même idée répétée en deux tailles. Entrer par une bouche sacrée et en sortir transformé.\n\nAvant de partir, tournez-vous vers l’ouest, dans votre dos. C’est de ce côté que le soleil se couche. Certaines études proposent que cette façade regarde vers le coucher de soleil du solstice d’été. Si vous venez en juin dans l’après-midi, la lumière tombe de face sur l’escalier.\n\nMaintenant, marchez vers le nord, le long du pied de la pyramide. À quelques pas se trouve une petite cour entourée de pièces. C’est le Quadrilatère des Oiseaux."
+    },
+    "retos_observacion": {
+      "hash": "3a759c566e509b27",
+      "texto": [
+        "Trouvez les yeux et la bouche du grand visage de pierre",
+        "Suivez du regard la file de visages de Chaac le long de l’escalier",
+        "Cherchez en bas le temple le plus ancien, presque au niveau du sol"
+      ]
+    },
+    "especificaciones": {
+      "hash": "67222a001561441d",
+      "texto": {
+        "Côté": "ouest",
+        "Temple haut": "façade en forme de bouche de monstre, style Chenes",
+        "Temple bas": "Temple Un, d’où provient la Reine d’Uxmal",
+        "Reine d’Uxmal": "Classique récent, six cents à neuf cents après Jésus-Christ, aujourd’hui au Musée national d’anthropologie"
+      }
+    },
+    "faq_mito": {
+      "hash": "3dd99a6711cfc94f",
+      "texto": {
+        "pregunta": "La Reine d’Uxmal est-elle une reine ?",
+        "respuesta": "Ce nom est moderne. Le Musée national d’anthropologie la décrit comme un jeune homme initié qui sort d’une divinité serpent."
+      }
+    }
+  }
+}

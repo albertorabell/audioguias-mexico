@@ -1,0 +1,54 @@
+{
+  "id": "uxm_08_monjas_poniente",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "1d49943c60bfc07c",
+      "texto": "Les Nonnes : les serpents du Bâtiment Ouest"
+    },
+    "frase_gancho": {
+      "hash": "58f84563fdcd1fda",
+      "texto": "Deux serpents à plumes parcourent tout un bâtiment, et l’un d’eux a un visage humain entre les mâchoires."
+    },
+    "puente_narrativo": {
+      "hash": "005e3c3cd045e0af",
+      "texto": "Traversez la cour vers le côté est. Le bâtiment d’en face porte une date peinte que nous connaissons presque au jour près."
+    },
+    "guion_corto": {
+      "hash": "9297d0012b8dc66b",
+      "texto": "Vous voici devant le Bâtiment Ouest des Nonnes. Il mesure environ cinquante-quatre mètres de long et compte sept paires de pièces. Levez les yeux vers la frise. Vous allez voir deux grands serpents à plumes qui s’enroulent sur toute la longueur de la façade. Leurs corps se croisent sur un treillis, comme s’ils nageaient. Cherchez l’une des têtes : entre ses mâchoires apparaît un visage humain. Au centre, au-dessus de la porte principale, une figure est assise sous un petit toit. Les serpents à plumes sont associés au ciel et aux gouvernants. En mille huit cent quarante-deux, le dessinateur Frederick Catherwood a copié cette frise avec beaucoup de précision. Ses dessins servent encore à savoir comment elle était avant les restaurations."
+    },
+    "guion_largo": {
+      "hash": "83b1a7e965543afe",
+      "texto": "Vous voici devant le Bâtiment Ouest du Quadrilatère des Nonnes. Placez-vous à une certaine distance, dans la cour, pour voir la façade entière.\n\nC’est le plus long des deux bâtiments latéraux. Il mesure environ cinquante-quatre mètres et compte sept paires de pièces, les unes derrière les autres. Les portes du bas sont simples. Vous connaissez la règle : en bas, le silence.\n\nMaintenant, levez les yeux vers la frise. En haut, tout le vacarme.\n\nCe que vous verrez d’abord, c’est un fond de treillis, comme une étoffe tissée dans la pierre. Sur ce fond courent deux énormes serpents. Leurs corps sont épais et couverts de plumes. Ils s’enroulent et se croisent sur toute la longueur de la façade, d’un bout à l’autre.\n\nSuivez le corps de l’un d’eux jusqu’à sa tête. Il a la gueule ouverte. Et entre ses mâchoires apparaît un visage humain. C’est la même idée que celle que vous avez vue sur la Reine d’Uxmal, à la base du Devin. Un être humain sort de la bouche d’un serpent sacré.\n\nLes serpents à plumes sont liés au ciel, au vent qui apporte la pluie et au pouvoir des gouvernants. Au centre du Mexique, on l’appelait Quetzalcóatl, et à Chichén Itzá, Kukulcán. Ici, nous le voyons dans une version propre à ce lieu, mêlée aux treillis du style Puuc. Si vous avez déjà visité Chichén, comparez : là-bas, les serpents descendent le long des escaliers ; ici, ils courent le long d’un palais.\n\nCherchez maintenant le centre de la façade, au-dessus de la porte principale. Il y a une figure humaine assise, sous une sorte de petit toit. Elle représente probablement un seigneur ou un ancêtre, protégé par un dais.\n\nIl y a d’autres figures sur la frise. Certaines sont nues ou attachées, et les spécialistes les ont interprétées comme des captifs. D’autres sont des visages de Chaac sur des colonnes, comme des tours. Plus vous regardez, plus il en apparaît. Prenez une minute rien que pour regarder.\n\nVoici maintenant une histoire sur la façon dont nous savons ce qu’il y avait ici. En mille huit cent quarante, l’écrivain John Lloyd Stephens et le dessinateur anglais Frederick Catherwood sont arrivés à Uxmal. Ils sont revenus deux ans plus tard pour y rester plus longtemps. Catherwood s’est installé face à ces bâtiments avec une chambre claire, un appareil muni d’un prisme qui l’aidait à tracer ce qu’il voyait. Il a dessiné les façades avec une précision peu commune pour son époque.\n\nEn mille huit cent quarante-quatre, il a publié à Londres un livre de gravures reprenant ces vues. Grâce à elles, les archéologues peuvent savoir quelles parties de cette frise étaient en place et lesquelles sont tombées ensuite. Une partie de ce que vous voyez aujourd’hui a été restaurée à l’aide de ces dessins.\n\nPensez-y. Un homme avec un crayon, il y a près de deux cents ans, assis sous ce même soleil. Son travail sert encore à préserver le bâtiment.\n\nAvant de partir, comptez les tours des serpents. Ce n’est pas facile, car ils se perdent dans le treillis. Cette sensation que tout bouge est exactement ce que cherchaient les sculpteurs.\n\nMaintenant, traversez la cour vers le côté est. Le bâtiment d’en face porte une date que nous connaissons presque au jour près."
+    },
+    "retos_observacion": {
+      "hash": "dd53e708bfd6d8c5",
+      "texto": [
+        "Suivez le corps d’un serpent d’un bout à l’autre de la façade",
+        "Trouvez le visage humain entre les mâchoires",
+        "Cherchez la figure assise au-dessus de la porte centrale"
+      ]
+    },
+    "especificaciones": {
+      "hash": "cb434fe5f5897c5b",
+      "texto": {
+        "Bâtiment Ouest": "environ cinquante-quatre mètres de long",
+        "Pièces": "sept paires",
+        "Frise": "deux serpents à plumes sur un treillis, figure assise sous un dais",
+        "Dessiné par": "Frederick Catherwood, mille huit cent quarante-deux, publié en mille huit cent quarante-quatre"
+      }
+    },
+    "faq_mito": {
+      "hash": "5b5ed6504e27680e",
+      "texto": {
+        "pregunta": "Tout ce que je vois est-il d’origine ?",
+        "respuesta": "En grande partie, oui, mais la frise a été restaurée au vingtième siècle, en partie à l’aide des dessins de Catherwood."
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "uxm_17_plataforma_agua",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "d1e8f444919c7d28",
+      "texto": "La plateforme qui boit la pluie"
+    },
+    "frase_gancho": {
+      "hash": "1153f2910ec1dff8",
+      "texto": "À Uxmal, même une plateforme de pouvoir servait à garder la pluie."
+    },
+    "puente_narrativo": {
+      "hash": "96db7828564d5d3a",
+      "texto": "Cherchez maintenant vers le sud la grande pyramide à corps étagés. Descendez de la plateforme de ce côté-là et dirigez-vous vers sa base."
+    },
+    "guion_corto": {
+      "hash": "13dc6bc720ffd970",
+      "texto": "Vous êtes sur la grande plateforme du Palais du Gouverneur. Regardez le sol. Aujourd’hui il est irrégulier, mais à son époque il était recouvert d’un stuc lisse et en pente. Une surface de ce type, de plus de trente mille mètres carrés, était aussi un immense toit pour capter la pluie. L’eau s’écoulait vers les ouvertures de citernes creusées dans la roche, les chultunes. L’INAH explique qu’entre le septième et le dixième siècle, les habitants du Puuc ont construit des chultunes, des bassins, des citernes, des conduits et des grottes pour conserver l’eau. Voyez si vous apercevez une ouverture ronde dans le sol, bouchée ou surmontée d’une pierre. Dans cette région, on disait que celui qui contrôlait l’eau contrôlait le monde. Ce palais contrôlait tout : le ciel, la pluie et le lieu où on la gardait."
+    },
+    "guion_largo": {
+      "hash": "fc2000436f9d87bd",
+      "texto": "Vous êtes sur la grande plateforme du Palais du Gouverneur. Éloignez-vous un peu du bâtiment et regardez le sol autour de vous.\n\nAujourd’hui il paraît irrégulier, avec des pierres éparses et de l’herbe. Mais imaginez cette surface à son époque. Elle était recouverte d’un sol en stuc, lisse et clair, avec une légère pente. Elle brillait au soleil.\n\nPensez maintenant à sa taille. Cette plateforme mesure plus de trente mille mètres carrés. Quand il pleuvait, toute cette surface recevait l’eau. C’était, en pratique, un immense toit pour capter la pluie.\n\nOù allait cette eau ? Vers les citernes. Je vous ai déjà raconté qu’à Uxmal il n’y a ni rivières ni cenotes. Les habitants ont creusé dans la roche des chultunes, des citernes en forme de bouteille, recouvertes de stuc à l’intérieur. Les places, les cours et les plateformes étaient construites avec des pentes qui conduisaient l’eau vers leurs ouvertures.\n\nL’INAH explique qu’entre le septième et le dixième siècle, les habitants du Puuc ont mis au point un système complet. Des chultunes, des bassins, des citernes, des conduits pour acheminer l’eau et même des grottes pour la stocker. Il y avait aussi les mares, des cuvettes naturelles colmatées avec de l’argile, que l’archéologue José Huchim a étudiées aux alentours d’Uxmal.\n\nCherchez autour de vous une ouverture ronde dans le sol. Parfois elle est bouchée par une pierre plate, parfois par une grille. Si vous en voyez une, ne vous approchez pas trop. Imaginez la chambre qui se trouve en dessous, sombre et fraîche, remplie d’eau de pluie.\n\nPensez à ce que cela signifiait pour le pouvoir. Pendant les mois de sécheresse, l’eau conservée faisait la différence entre la vie et la mort. Celui qui contrôlait les grandes citernes contrôlait quelque chose de plus précieux que l’or.\n\nVoilà pourquoi la phrase employée par l’INAH résume si bien cette cité : dans le Puuc, celui qui contrôlait l’eau contrôlait le monde.\n\nRassemblez maintenant toutes les pièces que vous avez vues sur cette plateforme. Le palais regarde vers Vénus, l’astre qui annonçait les pluies. Sa façade est couverte de visages de Chaac, le dieu de la pluie. Au-dessus de la porte se trouve le roi, qui porte le nom de ce dieu. Et sous ses pieds, la plateforme recueillait la pluie et la gardait.\n\nTout cela en un seul lieu. Le ciel qui annonce, le dieu qui donne, le roi qui intercède et la pierre qui conserve. C’est une conception très complète du pouvoir.\n\nAujourd’hui, les archéologues continuent d’étudier cette plateforme avec des technologies nouvelles. Grâce au programme de l’INAH pour l’amélioration des zones archéologiques, on a utilisé des scanners laser et des drones pour réaliser des modèles en trois dimensions d’Uxmal. Ces modèles aident à comprendre comment l’eau s’écoulait et comment on entretient les bâtiments.\n\nAvant de partir, retournez-vous une dernière fois vers le palais. Imaginez-le sous un orage d’été. L’eau qui descend le long des façades, qui court sur le stuc, qui disparaît dans les ouvertures des citernes. Et le lendemain, de nouveau le soleil. Ainsi, année après année, pendant des siècles.\n\nCherchez maintenant vers le sud la grande pyramide à corps étagés. Descendez de la plateforme de ce côté-là et dirigez-vous vers sa base."
+    },
+    "retos_observacion": {
+      "hash": "77606383dfd1775d",
+      "texto": [
+        "Cherchez une ouverture ronde dans le sol de la plateforme",
+        "Observez dans quelle direction descend la pente du sol",
+        "Imaginez par où descendait l’eau des façades"
+      ]
+    },
+    "especificaciones": {
+      "hash": "d6dadf3e6f2a76cf",
+      "texto": {
+        "Superficie de la grande plateforme": "plus de trente mille mètres carrés",
+        "Système de l’eau": "chultunes, bassins, citernes, conduits, grottes et mares",
+        "Époque": "du septième au dixième siècle après J.-C.",
+        "Étude récente": "scanner laser et drones de l’INAH"
+      }
+    },
+    "faq_mito": {
+      "hash": "1b757893ffb99c84",
+      "texto": {
+        "pregunta": "N’y avait-il vraiment pas d’eau à Uxmal ?",
+        "respuesta": "Il y avait de l’eau de pluie, beaucoup en été. Ce qui manquait, c’était une eau permanente dans des rivières ou des cenotes ; il fallait donc la conserver."
+      }
+    }
+  }
+}

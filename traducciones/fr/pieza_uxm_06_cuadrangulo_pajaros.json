@@ -1,0 +1,54 @@
+{
+  "id": "uxm_06_cuadrangulo_pajaros",
+  "tipo": "pieza",
+  "idioma": "fr",
+  "modelo": "claude-sonnet-5-5",
+  "fecha": "2026-12-13",
+  "avisos": {},
+  "campos": {
+    "titulo": {
+      "hash": "4ca56b27482b459d",
+      "texto": "Le Quadrilatère des Oiseaux"
+    },
+    "frase_gancho": {
+      "hash": "d489eea1d0d450fd",
+      "texto": "Une petite cour que presque tout le monde dépasse sans s’arrêter, et qui a pu être la demeure du grand seigneur d’Uxmal."
+    },
+    "puente_narrativo": {
+      "hash": "e410fc3a098a5d9a",
+      "texto": "Poursuivez vers l’ouest. Derrière ces pièces s’ouvre la grande cour du Quadrilatère des Nonnes."
+    },
+    "guion_corto": {
+      "hash": "902f2b5ca65bbb2b",
+      "texto": "Vous êtes dans le Quadrilatère des Oiseaux, une cour adossée au pied du Devin. Beaucoup de gens passent sans s’arrêter, et c’est dommage. Quatre édifices entourent la cour. Celui du nord possède un portique à trois entrées. Celui du sud a un autel au centre. Cherchez, en haut des murs, la frise aux oiseaux et aux plumes sculptés : c’est de là que vient le nom. Et cherchez au-dessus de l’entrée principale une niche. L’INAH affirme que s’y trouvait la figure du Seigneur Chaak, le gouvernant le plus célèbre d’Uxmal. Selon l’INAH, cet ensemble a pu être sa résidence. Vous avez déjà entendu son nom dans le musée. Vous êtes peut-être, maintenant, chez lui. Aux prochains arrêts, vous verrez ce qu’il a fait construire."
+    },
+    "guion_largo": {
+      "hash": "eea2340a2b39b078",
+      "texto": "Vous êtes dans le Quadrilatère des Oiseaux, une cour adossée au pied de la pyramide du Devin, du côté ouest. Beaucoup de gens la traversent sans s’arrêter, en route vers le Quadrilatère des Nonnes. Restez quelques minutes.\n\nQuatre édifices forment la cour. Du côté est, la pyramide elle-même. Du côté nord, un petit portique à trois entrées. Du côté sud, un autre portique avec un autel au centre. Remarquez comme l’espace se referme. C’est une cour intime, qui n’a rien à voir avec les grandes places que vous verrez ensuite.\n\nMaintenant, levez les yeux vers le haut des murs. Sur la frise, des oiseaux et des plumes sont sculptés dans la pierre. C’est de là que vient le nom de l’ensemble. Les oiseaux étaient des messagers entre le ciel et la terre. Et les plumes fines, surtout les vertes du quetzal, étaient un luxe réservé aux seigneurs.\n\nUn autre détail de construction. Dans l’édifice du nord, les pièces sont disposées en tandem : l’une derrière l’autre, sur deux travées. C’est une façon de construire que vous verrez se répéter dans les palais d’Uxmal.\n\nEt maintenant, le plus important. Cherchez au-dessus de l’entrée principale une niche, un creux dans le mur. Selon l’INAH, il y avait là une sculpture du gouvernant que les archéologues appellent le Seigneur Chaak. L’INAH propose que cet ensemble ait été sa résidence.\n\nJe vous présente ce personnage, car vous l’entendrez nommer tout au long du parcours. C’est le seul gouvernant d’Uxmal que nous connaissions par son nom dans les inscriptions de son époque. Il a gouverné au début du dixième siècle, juste au moment de la plus grande splendeur.\n\nSon nom complet, d’après les glyphes, était K'ahk' Pulaj Chan Chaahk. Cela signifie à peu près : le dieu de la pluie qui brûle le ciel avec du feu. Pendant longtemps, on l’a appelé Chan Chak K'ak'nal Ajaw. Cette dernière partie, K'ahk'nal Ajaw, pourrait être un titre : seigneur de K'ahk'nal. Et K'ahk'nal pourrait être l’ancien nom d’Uxmal.\n\nRemarquez le nom du roi. Il porte en lui le nom de Chaak, le dieu de la pluie. Dans une ville qui vivait de la pluie, porter ce nom était une déclaration de pouvoir.\n\nSous son gouvernement furent élevés, en à peine une génération, le Quadrilatère des Nonnes, le Jeu de balle et le Palais du Gouverneur. Ce sont les trois plus grandes réalisations de la ville, et vous les verrez dans cet ordre.\n\nUne question à méditer en regardant autour de vous. Pourquoi un roi vivrait-il au pied de la pyramide la plus sacrée de la ville ? Probablement pour cette raison même. Vivre auprès de la montagne des dieux le plaçait, aux yeux de tous, près du ciel et de la pluie.\n\nAvant de partir, imaginez cette cour à son époque. Les murs peints. Les pièces avec des rideaux de tissu aux portes. Des serviteurs qui entrent et qui sortent. Et peut-être, dans l’une de ces portes, le seigneur lui-même, regardant vers le Devin.\n\nMaintenant, poursuivez vers l’ouest. Derrière ces pièces s’ouvre une cour bien plus grande. C’est le Quadrilatère des Nonnes, la première grande œuvre du Seigneur Chaak."
+    },
+    "retos_observacion": {
+      "hash": "9ee6da90fcd076a4",
+      "texto": [
+        "Repérez sur la frise un oiseau ou une plume sculptés",
+        "Cherchez la niche au-dessus de l’entrée principale",
+        "Observez l’autel du portique sud"
+      ]
+    },
+    "especificaciones": {
+      "hash": "e51c7ef9c5957a80",
+      "texto": {
+        "Ensemble": "quatre édifices autour d’une cour, au pied ouest du Devin",
+        "Frise": "oiseaux et plumes",
+        "Niche": "figure du Seigneur Chaak au-dessus de l’entrée principale",
+        "Fonction proposée par l’INAH": "résidence du gouvernant"
+      }
+    },
+    "faq_mito": {
+      "hash": "65f48773885a3578",
+      "texto": {
+        "pregunta": "Connaît-on le nom d’un roi d’Uxmal ?",
+        "respuesta": "Oui, d’un seul : celui que les archéologues appellent le Seigneur Chaak. Son nom complet dans les glyphes est K'ahk' Pulaj Chan Chaahk."
+      }
+    }
+  }
+}
