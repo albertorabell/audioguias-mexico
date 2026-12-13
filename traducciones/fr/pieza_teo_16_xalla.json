@@ -3,8 +3,12 @@
   "tipo": "pieza",
   "idioma": "fr",
   "modelo": "claude-sonnet-5-5",
-  "fecha": "2026-10-17",
-  "avisos": {},
+  "fecha": "2026-12-13",
+  "avisos": {
+    "especificaciones": [
+      "el glosario pide \"Teotihuacán\" para \"Teotihuacana / Teotihuacano / Teotihuacanos\" y no aparece"
+    ]
+  },
   "campos": {
     "titulo": {
       "hash": "b4c420b839cf78b9",
@@ -35,14 +39,14 @@
       ]
     },
     "especificaciones": {
-      "hash": "b69fad43f631f1b1",
+      "hash": "d25c15f608ab0675",
       "texto": {
-        "Culture": "Teotihuacán",
+        "Culture": "Teotihuacane",
         "Période": "Classique (siège du pouvoir vers 350-550 apr. J.-C.)",
-        "Superficie": "environ 37 000 m² (213 x 174 m)",
-        "Structure clé": "Place Un avec quatre pyramides en quinconce et ateliers d’État de mica, de jadéite et d’os humain",
+        "Superficie": "environ 55 000 m², avec 29 édifices et 8 places",
+        "Structure clé": "Place Un avec quatre pyramides disposées en quinconce et des ateliers d’État de mica, de jadéite et d’os humain",
         "Recherche": "Linda Manzanilla et Leonardo López Luján (UNAM)",
-        "Accès": "Zone de fouilles à accès restreint"
+        "Accès": "Zone de fouille à accès restreint"
       }
     },
     "faq_mito": {
