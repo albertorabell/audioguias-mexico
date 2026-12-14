@@ -594,7 +594,8 @@ export function armarPagina({ sitio, manifiesto = {}, salas = [], piezas = [], c
 
   const sinPar = String(nombre).replace(/\s*\([^)]*\)\s*/g, ' ').trim();
   const titulo = elegirCompleta([t.titulo(nombre), t.titulo(sinPar), t.tituloCorto(nombre), t.tituloCorto(sinPar)], 60);
-  const nPiezas = contar(lang, piezas.length, aireLibre);
+  // «De camino» es un audio del trayecto, no una parada: el número de paradas coincide con el del recorrido.
+  const nPiezas = contar(lang, piezas.filter((p) => !/_de_camino$/.test(String(p.piece_id || ''))).length, aireLibre);
   const nGratis = gratis.length && !cfg.proximamente ? contar(lang, gratis.length, aireLibre) : '';
   const descripcion = elegirCompleta([t.desc(nombre, nPiezas, rango, nGratis), t.desc(nombre, nPiezas, '', nGratis), t.desc(nombre, nPiezas, rango, ''), t.desc(nombre, nPiezas, '', '')]);
 

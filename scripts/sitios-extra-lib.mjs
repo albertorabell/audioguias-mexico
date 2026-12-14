@@ -130,6 +130,9 @@ export function manifiestoSitio(sitio, rutas, mapaEnVivo, antesDeIr = [], visita
  * Entrada de sites.json. Si ya existía una (con sus traducciones escritas a mano) se conservan sus campos y solo se
  * actualizan los que vienen de CONTROL y del Sheet. `preview` = el sitio aún no está publicado (solo se ve con ?preview).
  */
+/** El audio «De camino» (id terminado en _de_camino) se escucha en el trayecto: es un audio más, pero no es una parada del recorrido. */
+export const esDeCamino = (p) => /_de_camino$/.test(String(p?.piece_id || ''));
+
 export function entradaSitio(sitio, salas, piezas, previa = {}, { preview = false } = {}) {
   // Foto de portada: la pieza que se pone en la columna `portada` de CONTROL; si no, la primera con foto
   const conFoto = piezas.find((p) => p.image_filename && p.piece_id === String(sitio.portada || '').trim()) || piezas.find((p) => p.image_filename);
@@ -154,7 +157,7 @@ export function entradaSitio(sitio, salas, piezas, previa = {}, { preview = fals
         [['description', 'descripcion'], ['badge', 'insignia'], ['location', 'ubicacion']].map(([campo, col]) => [`${campo}_${l}`, sitio[`${col}_${l}`] || previa[`${campo}_${l}`] || ''])
       ).filter(([, v]) => v)
     ),
-    highlights_count: piezas.length,
+    highlights_count: piezas.filter((p) => !esDeCamino(p)).length,
     total_stops: salas.length,
   };
   if (precio > 0) out.pass_price_mxn = precio;
