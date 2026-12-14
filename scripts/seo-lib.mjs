@@ -84,6 +84,21 @@ export const PAGINAS = {
     slugs: { es: 'tacos-de-la-ciudad-de-mexico', en: 'mexico-city-tacos', fr: 'tacos-de-mexico', pl: 'tacos-w-miescie-meksyk', de: 'tacos-in-mexiko-stadt', pt: 'tacos-da-cidade-do-mexico', it: 'tacos-di-citta-del-messico' },
     nombres: { en: 'Tacos of Mexico City', fr: 'Tacos de Mexico', pl: 'Tacos w Mieście Meksyk', de: 'Tacos in Mexiko-Stadt', pt: 'Tacos da Cidade do México', it: 'Tacos di Città del Messico' },
   },
+  TULUM: {
+    articulo: 'la',
+    slugs: { es: 'zona-arqueologica-de-tulum', en: 'tulum-archaeological-zone', fr: 'zone-archeologique-de-tulum', pl: 'strefa-archeologiczna-tulum', de: 'archaeologische-zone-tulum', pt: 'zona-arqueologica-de-tulum', it: 'zona-archeologica-di-tulum' },
+    nombres: { en: 'Tulum Archaeological Zone', fr: 'Zone archéologique de Tulum', pl: 'Strefa archeologiczna Tulum', de: 'Archäologische Zone Tulum', pt: 'Zona Arqueológica de Tulum', it: 'Zona archeologica di Tulum' },
+  },
+  CHACCHOBEN: {
+    articulo: 'la',
+    slugs: { es: 'zona-arqueologica-de-chacchoben', en: 'chacchoben-archaeological-zone', fr: 'zone-archeologique-de-chacchoben', pl: 'strefa-archeologiczna-chacchoben', de: 'archaeologische-zone-chacchoben', pt: 'zona-arqueologica-de-chacchoben', it: 'zona-archeologica-di-chacchoben' },
+    nombres: { en: 'Chacchoben Archaeological Zone', fr: 'Zone archéologique de Chacchoben', pl: 'Strefa archeologiczna Chacchoben', de: 'Archäologische Zone Chacchoben', pt: 'Zona Arqueológica de Chacchoben', it: 'Zona archeologica di Chacchoben' },
+  },
+  UXMAL: {
+    articulo: 'la',
+    slugs: { es: 'zona-arqueologica-de-uxmal', en: 'uxmal-archaeological-zone', fr: 'zone-archeologique-d-uxmal', pl: 'strefa-archeologiczna-uxmal', de: 'archaeologische-zone-uxmal', pt: 'zona-arqueologica-de-uxmal', it: 'zona-archeologica-di-uxmal' },
+    nombres: { en: 'Uxmal Archaeological Zone', fr: 'Zone archéologique d’Uxmal', pl: 'Strefa archeologiczna Uxmal', de: 'Archäologische Zone Uxmal', pt: 'Zona Arqueológica de Uxmal', it: 'Zona archeologica di Uxmal' },
+  },
   BASILICA_GUADALUPE: {
     articulo: 'la',
     slugs: { es: 'basilica-de-guadalupe', en: 'basilica-of-guadalupe', fr: 'basilique-de-guadalupe', pl: 'bazylika-matki-bozej-z-guadalupe', de: 'basilika-von-guadalupe', pt: 'basilica-de-guadalupe', it: 'basilica-di-guadalupe' },

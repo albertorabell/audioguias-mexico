@@ -48,7 +48,7 @@ interface ComboPrecio {
 }
 
 /** Orden de las regiones en la portada; una región que no esté aquí va después, por orden de aparición. */
-const ORDEN_REGIONES = ['cdmx', 'edomex', 'morelos', 'yucatan'];
+const ORDEN_REGIONES = ['cdmx', 'edomex', 'morelos', 'yucatan', 'quintana_roo'];
 
 /**
  * Portada: promesa, muestra de 30 s, datos clave, sitios por región (una tarjeta por fila, con su precio),

@@ -7,7 +7,7 @@ compatibility_date = "2025-01-01"
 # Direcciones desde las que se permite usar el servidor. Para probar pagos desde una dirección de prueba (https://<rama>.audioguias.pages.dev), agrégala aquí por separado.
 ALLOWED_ORIGINS = "https://xolotli.com,https://www.xolotli.com"
 # Respaldo: solo se usa si no se puede leer la tabla de precios (PRECIOS_URL)
-SITE_IDS = "mna,teotihuacan,chapultepec,centro_historico,chichen_itza,templo_mayor_catedral,museo_frida_kahlo,cuernavaca_historica,xochicalco,chalcatzingo,coyoacan,basilica_guadalupe"
+SITE_IDS = "mna,teotihuacan,chapultepec,centro_historico,chichen_itza,templo_mayor_catedral,museo_frida_kahlo,cuernavaca_historica,xochicalco,chalcatzingo,coyoacan,basilica_guadalupe,tulum,chacchoben,uxmal"
 # Tabla de precios y acceso por sitio (la genera la sincronización desde la hoja CONTROL). Si no se puede leer, se usa el precio general de Stripe.
 PRECIOS_URL = "https://xolotli.com/data/precios.json"
 PASS_DAYS = "30"
@@ -64,7 +64,7 @@ name = "audioguias-pagos-pruebas"
 [env.pruebas.vars]
 # Solo la dirección de prueba de la rama feature/pagos-prueba (Cloudflare cambia la diagonal de la rama por un guion).
 ALLOWED_ORIGINS = "https://feature-pagos-prueba.audioguias.pages.dev"
-SITE_IDS = "mna,teotihuacan,chapultepec,centro_historico,chichen_itza,templo_mayor_catedral,museo_frida_kahlo,cuernavaca_historica,xochicalco,chalcatzingo,coyoacan,basilica_guadalupe"
+SITE_IDS = "mna,teotihuacan,chapultepec,centro_historico,chichen_itza,templo_mayor_catedral,museo_frida_kahlo,cuernavaca_historica,xochicalco,chalcatzingo,coyoacan,basilica_guadalupe,tulum,chacchoben,uxmal"
 PRECIOS_URL = "https://xolotli.com/data/precios.json"
 PASS_DAYS = "30"
 MAX_DEVICES = "2"
