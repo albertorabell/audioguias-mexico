@@ -518,7 +518,7 @@ footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--linea);font
 </style>`;
 
 /** Cascarón común de todas las páginas: cabecera, datos para Google, estilos y pie. */
-function plantilla({ lang, titulo, descripcion, url, hreflang, portada, jsonld, selector, cuerpo, pie, muestra = false, terminos = false }) {
+export function plantilla({ lang, titulo, descripcion, url, hreflang, portada, jsonld, selector, cuerpo, pie, muestra = false, terminos = false, guion = '' }) {
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -556,7 +556,7 @@ ${cuerpo}
 </main>
 <footer data-nosnippet><p><a href="/">Xolotli</a>: ${esc(pie)}</p></footer>
 </div>
-${muestra ? '<script src="/guias-muestra.js" defer></script>\n' : ''}${terminos ? '<script src="/guias-terminos.js" defer></script>\n' : ''}</body>
+${muestra ? '<script src="/guias-muestra.js" defer></script>\n' : ''}${terminos ? '<script src="/guias-terminos.js" defer></script>\n' : ''}${guion ? `<script src="${guion}" defer></script>\n` : ''}</body>
 </html>
 `;
 }
