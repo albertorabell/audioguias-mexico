@@ -37,7 +37,8 @@ export type AnalyticsEvent =
   | 'paywall_block'
   | 'free_end'
   | 'route_stop'
-  | 'ally_visit';
+  | 'ally_visit'
+  | 'second_audio';
 
 /**
  * De dónde llegó la persona, en una categoría muy general (nunca la dirección completa ni ningún código).
@@ -131,6 +132,20 @@ export function noteFirstAudio(): void {
   try { localStorage.setItem('xolo_primer_audio', '1'); } catch { /* sin almacenamiento */ }
   const sec = typeof performance !== 'undefined' ? Math.round((performance.now() - OPENED_AT) / 1000) : 0;
   track('first_audio', { k: secondsBucket(sec) });
+}
+
+const audiosDeLaVisita = new Set<string>();
+let secondAudioSent = false;
+/**
+ * Cada vez que empieza el audio de una parada: cuenta UNA vez por visita cuando ya van dos paradas distintas
+ * («escuchó 2 o más paradas», la señal de que le encontró valor). Solo un contador; no guarda cuáles paradas.
+ */
+export function noteAudioPiece(pieceId: string): void {
+  if (secondAudioSent || !pieceId) return;
+  audiosDeLaVisita.add(pieceId);
+  if (audiosDeLaVisita.size < 2) return;
+  secondAudioSent = true;
+  track('second_audio');
 }
 
 /** Origen de esta visita (solo se manda con la apertura de la app). */
