@@ -7,7 +7,7 @@ import { chromium } from '@playwright/test';
 
 const out = path.resolve(process.argv[2] || 'revision-viva');
 const base = (process.argv[3] || 'https://xolotli.com').replace(/\/$/, '');
-const SITIOS = ['MNA', 'TEOTIHUACAN', 'CHAPULTEPEC', 'CENTRO_HISTORICO', 'CHICHEN_ITZA', 'TEMPLO_MAYOR_CATEDRAL', 'MUSEO_FRIDA_KAHLO', 'CUERNAVACA_HISTORICA', 'XOCHICALCO', 'CHALCATZINGO', 'COYOACAN', 'BASILICA_GUADALUPE'];
+const SITIOS = ['MNA', 'TEOTIHUACAN', 'CHAPULTEPEC', 'CENTRO_HISTORICO', 'CHICHEN_ITZA', 'TEMPLO_MAYOR_CATEDRAL', 'MUSEO_FRIDA_KAHLO', 'CUERNAVACA_HISTORICA', 'XOCHICALCO', 'CHALCATZINGO', 'COYOACAN', 'BASILICA_GUADALUPE', 'TULUM', 'CHACCHOBEN', 'UXMAL'];
 const IDIOMAS = (process.env.IDIOMAS || 'es,en,fr,pl,de,pt,it').split(',');
 const SOLO = (process.env.SITIOS_SOLO || '').split(',').filter(Boolean);
 fs.mkdirSync(path.join(out, 'capturas'), { recursive: true });
