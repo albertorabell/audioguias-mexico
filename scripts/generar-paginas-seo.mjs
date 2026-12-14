@@ -9,6 +9,8 @@ import { TERMS, TERMS_UPDATED } from '../src/i18n/terminos.js';
 import { PRIVACY } from '../src/i18n/privacidad.js';
 import { PAGINAS, IDIOMAS, DOMINIO, detalleDeSitio, armarPagina, armarSitemap, direccion, idiomaDisponible, armarPiezaPagina, piezaPublicable, direccionPieza, tituloDePieza, clipDe, armarLlms, armarMapaGuias, ajustes, HUBS, armarHub, direccionHub, leerGuiaDestino, armarGuiaDestino, direccionDestino, recortar, OG_LEMA, armarPortadaEstatica, inyectarPortada, armarPortadaIdioma, hreflangPortadas, direccionPortada } from './seo-lib.mjs';
 
+import { armarCalendario, IDIOMAS_CALENDARIO } from './calendario-lib.mjs';
+
 const DIST = path.resolve(process.argv[2] || 'dist');
 const leer = (rel) => JSON.parse(fs.readFileSync(path.join(DIST, rel), 'utf-8'));
 const existe = (rel) => fs.existsSync(path.join(DIST, rel));
@@ -224,6 +226,24 @@ for (const versiones of Object.values(destinos)) {
     pedirOg(r.url, versiones[lang].meta.h1, OG_LEMA[lang], hechas.find((o) => o.portada && hub?.sitios.includes(o.id))?.portada);
     g.push({ lang, url: r.url });
     console.log(`SEO: ${r.url} (guía de destino)`);
+  }
+  if (g.length) grupos.push(g);
+}
+
+// Calendario de eventos (contenido/calendario/<idioma>.json). Por ahora en español e inglés.
+{
+  const versiones = {};
+  for (const l of IDIOMAS_CALENDARIO) {
+    const archivo = path.resolve(`contenido/calendario/${l}.json`);
+    if (fs.existsSync(archivo)) versiones[l] = JSON.parse(fs.readFileSync(archivo, 'utf-8'));
+  }
+  const g = [];
+  for (const lang of versiones.es ? Object.keys(versiones) : []) {
+    const r = armarCalendario(versiones, lang, enlaceGuiaEn(lang));
+    escribir(r.ruta, r.html);
+    pedirOg(r.url, r.h1, OG_LEMA[lang], hechas.find((o) => o.portada)?.portada);
+    g.push({ lang, url: r.url });
+    console.log(`SEO: ${r.url} (calendario)`);
   }
   if (g.length) grupos.push(g);
 }

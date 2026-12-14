@@ -1,0 +1,732 @@
+{
+ "meta": {
+  "slug": "mexico-events-calendar",
+  "anio": 2027,
+  "titulo": "Mexico Events Calendar 2027: festivals and holidays",
+  "h1": "What’s on in Mexico in 2027?",
+  "descripcion": "Day of the Dead, Holy Week, long weekends and festivals in Mexico City, Morelos and Yucatán in 2027. Search by your travel dates.",
+  "lead": "Festivals, long weekends and dates that change your visit.",
+  "revisado": "Reviewed on 14 December 2026. Check dates and opening hours on the official website.",
+  "fecha": "2026-12-14"
+ },
+ "destacados": [
+  {
+   "titulo": "Day of the Dead",
+   "cuando": "30 Oct to 2 Nov",
+   "inicio": "2027-10-30",
+   "fin": "2027-11-02",
+   "nota": "Not Halloween: the days are 1 and 2 November."
+  },
+  {
+   "titulo": "Holy Week",
+   "cuando": "21 to 28 Mar",
+   "inicio": "2027-03-21",
+   "fin": "2027-03-28"
+  },
+  {
+   "titulo": "Spring equinox",
+   "cuando": "20 and 21 Mar",
+   "inicio": "2027-03-20",
+   "fin": "2027-03-21"
+  },
+  {
+   "titulo": "Independence Day",
+   "cuando": "15 and 16 Sep",
+   "inicio": "2027-09-15",
+   "fin": "2027-09-16",
+   "nota": "It is not Cinco de Mayo."
+  },
+  {
+   "titulo": "Our Lady of Guadalupe",
+   "cuando": "12 Dec",
+   "inicio": "2027-12-10",
+   "fin": "2027-12-12"
+  },
+  {
+   "titulo": "Carnival",
+   "cuando": "30 Jan to 10 Feb",
+   "inicio": "2027-01-30",
+   "fin": "2027-02-10"
+  },
+  {
+   "titulo": "Formula 1",
+   "cuando": "29 to 31 Oct",
+   "inicio": "2027-10-29",
+   "fin": "2027-10-31"
+  }
+ ],
+ "eventos": [
+  {
+   "id": "ano-nuevo",
+   "inicio": "2027-01-01",
+   "fin": "2027-01-01",
+   "region": "todo",
+   "etiquetas": [
+    "ojo"
+   ],
+   "confirmado": true,
+   "titulo": "New Year’s Day",
+   "texto": "Public holiday. Many places close or change their hours."
+  },
+  {
+   "id": "fin-vacaciones-invierno",
+   "inicio": "2027-01-01",
+   "fin": "2027-01-06",
+   "region": "todo",
+   "etiquetas": [
+    "ojo"
+   ],
+   "confirmado": false,
+   "titulo": "End of the winter school break",
+   "texto": "Museums and squares are full of families."
+  },
+  {
+   "id": "merida-fest",
+   "inicio": "2027-01-05",
+   "fin": "2027-01-24",
+   "region": "yucatan",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Mérida Fest",
+   "texto": "A free cultural festival for the city’s anniversary."
+  },
+  {
+   "id": "noche-museos-01",
+   "inicio": "2027-01-27",
+   "fin": "2027-01-27",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Museum Night (Noche de Museos)",
+   "texto": "On the last Wednesday of the month several museums open at night."
+  },
+  {
+   "id": "feria-tamal",
+   "inicio": "2027-01-29",
+   "fin": "2027-02-02",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Tamale Fair in Coyoacán",
+   "texto": "At the Museum of Popular Cultures. The centre of Coyoacán gets crowded.",
+   "sitios": [
+    "COYOACAN"
+   ]
+  },
+  {
+   "id": "puente-constitucion",
+   "inicio": "2027-01-30",
+   "fin": "2027-02-01",
+   "region": "todo",
+   "etiquetas": [
+    "ojo"
+   ],
+   "confirmado": true,
+   "titulo": "Constitution Day long weekend",
+   "texto": "Museums close on Monday. Teotihuacán stays open.",
+   "sitios": [
+    "TEOTIHUACAN"
+   ]
+  },
+  {
+   "id": "carnaval-merida",
+   "inicio": "2027-01-30",
+   "fin": "2027-02-10",
+   "region": "yucatan",
+   "etiquetas": [
+    "ojo",
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Mérida Carnival",
+   "texto": "Parades and closed streets. The biggest days are 5 to 9 February."
+  },
+  {
+   "id": "semana-arte",
+   "inicio": "2027-02-03",
+   "fin": "2027-02-07",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Art Week and Zona Maco",
+   "texto": "A contemporary art fair and exhibitions all over the city."
+  },
+  {
+   "id": "carnaval-tepoztlan",
+   "inicio": "2027-02-06",
+   "fin": "2027-02-09",
+   "region": "morelos",
+   "etiquetas": [
+    "ojo",
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Tepoztlán Carnival",
+   "texto": "Chinelo dancers fill the centre. The Tepozteco site usually closes."
+  },
+  {
+   "id": "noche-museos-02",
+   "inicio": "2027-02-24",
+   "fin": "2027-02-24",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Museum Night (Noche de Museos)",
+   "texto": "On the last Wednesday of the month several museums open at night."
+  },
+  {
+   "id": "vive-latino",
+   "inicio": "2027-03-13",
+   "fin": "2027-03-14",
+   "region": "cdmx",
+   "etiquetas": [
+    "ojo"
+   ],
+   "confirmado": true,
+   "titulo": "Vive Latino",
+   "texto": "A music festival at Estadio GNP. More people and traffic around the stadium."
+  },
+  {
+   "id": "puente-juarez",
+   "inicio": "2027-03-13",
+   "fin": "2027-03-15",
+   "region": "todo",
+   "etiquetas": [
+    "ojo"
+   ],
+   "confirmado": true,
+   "titulo": "Benito Juárez long weekend",
+   "texto": "A three-day weekend. Roads and tourist spots are busy."
+  },
+  {
+   "id": "equinoccio-teotihuacan",
+   "inicio": "2027-03-20",
+   "fin": "2027-03-21",
+   "region": "cdmx",
+   "etiquetas": [
+    "ojo",
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Spring equinox at Teotihuacán",
+   "texto": "Huge crowds. Climbing the pyramids and bringing backpacks are usually not allowed.",
+   "sitios": [
+    "TEOTIHUACAN"
+   ]
+  },
+  {
+   "id": "equinoccio-morelos",
+   "inicio": "2027-03-20",
+   "fin": "2027-03-21",
+   "region": "morelos",
+   "etiquetas": [
+    "ojo"
+   ],
+   "confirmado": false,
+   "titulo": "Spring equinox in Morelos",
+   "texto": "More visitors at Xochicalco, Chalcatzingo and Tepozteco.",
+   "sitios": [
+    "XOCHICALCO",
+    "CHALCATZINGO"
+   ]
+  },
+  {
+   "id": "equinoccio-chichen",
+   "inicio": "2027-03-20",
+   "fin": "2027-03-21",
+   "region": "yucatan",
+   "etiquetas": [
+    "ojo",
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Spring equinox at Chichén Itzá",
+   "texto": "In the afternoon a serpent of light descends El Castillo. It gets extremely crowded.",
+   "sitios": [
+    "CHICHEN_ITZA"
+   ]
+  },
+  {
+   "id": "semana-santa",
+   "inicio": "2027-03-21",
+   "fin": "2027-03-28",
+   "region": "todo",
+   "etiquetas": [
+    "ojo",
+    "vale"
+   ],
+   "confirmado": true,
+   "titulo": "Holy Week (Semana Santa)",
+   "texto": "From Palm Sunday to Easter Sunday. Expect processions and crowds."
+  },
+  {
+   "id": "vacaciones-semana-santa",
+   "inicio": "2027-03-22",
+   "fin": "2027-04-02",
+   "region": "todo",
+   "etiquetas": [
+    "ojo"
+   ],
+   "confirmado": false,
+   "titulo": "Spring school break",
+   "texto": "Two busy weeks. Arrive at opening time."
+  },
+  {
+   "id": "iztapalapa",
+   "inicio": "2027-03-26",
+   "fin": "2027-03-26",
+   "region": "cdmx",
+   "etiquetas": [
+    "ojo",
+    "vale"
+   ],
+   "confirmado": true,
+   "titulo": "Passion Play in Iztapalapa",
+   "texto": "Good Friday. A street re-enactment that draws millions of people."
+  },
+  {
+   "id": "noche-museos-03",
+   "inicio": "2027-03-31",
+   "fin": "2027-03-31",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Museum Night (Noche de Museos)",
+   "texto": "On the last Wednesday of the month several museums open at night."
+  },
+  {
+   "id": "noche-museos-04",
+   "inicio": "2027-04-28",
+   "fin": "2027-04-28",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Museum Night (Noche de Museos)",
+   "texto": "On the last Wednesday of the month several museums open at night."
+  },
+  {
+   "id": "dia-trabajo",
+   "inicio": "2027-05-01",
+   "fin": "2027-05-01",
+   "region": "todo",
+   "etiquetas": [
+    "ojo"
+   ],
+   "confirmado": true,
+   "titulo": "Labour Day",
+   "texto": "Public holiday. Marches head to the Zócalo.",
+   "sitios": [
+    "CENTRO_HISTORICO"
+   ]
+  },
+  {
+   "id": "cenit-xochicalco",
+   "inicio": "2027-05-14",
+   "fin": "2027-05-15",
+   "region": "morelos",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": true,
+   "titulo": "Zenith sun at Xochicalco and Chalcatzingo",
+   "texto": "The sun passes straight overhead. At Xochicalco its light falls vertically into the Observatory.",
+   "sitios": [
+    "XOCHICALCO",
+    "CHALCATZINGO"
+   ]
+  },
+  {
+   "id": "cenit-templo-mayor",
+   "inicio": "2027-05-17",
+   "fin": "2027-05-17",
+   "region": "cdmx",
+   "etiquetas": [],
+   "confirmado": true,
+   "titulo": "Zenith sun at Templo Mayor",
+   "texto": "At solar noon the sun is straight overhead.",
+   "sitios": [
+    "TEMPLO_MAYOR_CATEDRAL"
+   ]
+  },
+  {
+   "id": "cenit-teotihuacan",
+   "inicio": "2027-05-18",
+   "fin": "2027-05-18",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": true,
+   "titulo": "Zenith sun at Teotihuacán",
+   "texto": "A noon with almost no shadows.",
+   "sitios": [
+    "TEOTIHUACAN"
+   ]
+  },
+  {
+   "id": "cenit-yucatan",
+   "inicio": "2027-05-22",
+   "fin": "2027-05-23",
+   "region": "yucatan",
+   "etiquetas": [],
+   "confirmado": true,
+   "titulo": "Zenith sun at Uxmal and Chichén Itzá",
+   "texto": "Uxmal on the 22nd, Chichén Itzá on the 23rd. The sun is very strong.",
+   "sitios": [
+    "CHICHEN_ITZA"
+   ]
+  },
+  {
+   "id": "noche-museos-05",
+   "inicio": "2027-05-26",
+   "fin": "2027-05-26",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Museum Night (Noche de Museos)",
+   "texto": "On the last Wednesday of the month several museums open at night."
+  },
+  {
+   "id": "noche-museos-06",
+   "inicio": "2027-06-30",
+   "fin": "2027-06-30",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Museum Night (Noche de Museos)",
+   "texto": "On the last Wednesday of the month several museums open at night."
+  },
+  {
+   "id": "cenit2-yucatan",
+   "inicio": "2027-07-20",
+   "fin": "2027-07-21",
+   "region": "yucatan",
+   "etiquetas": [],
+   "confirmado": true,
+   "titulo": "Second zenith sun",
+   "texto": "Chichén Itzá on the 20th, Uxmal on the 21st.",
+   "sitios": [
+    "CHICHEN_ITZA"
+   ]
+  },
+  {
+   "id": "cenit2-teotihuacan",
+   "inicio": "2027-07-24",
+   "fin": "2027-07-24",
+   "region": "cdmx",
+   "etiquetas": [],
+   "confirmado": true,
+   "titulo": "Second zenith sun at Teotihuacán",
+   "texto": "It is often cloudy at this time of year.",
+   "sitios": [
+    "TEOTIHUACAN"
+   ]
+  },
+  {
+   "id": "noche-museos-07",
+   "inicio": "2027-07-28",
+   "fin": "2027-07-28",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Museum Night (Noche de Museos)",
+   "texto": "On the last Wednesday of the month several museums open at night."
+  },
+  {
+   "id": "cenit2-morelos",
+   "inicio": "2027-07-28",
+   "fin": "2027-07-29",
+   "region": "morelos",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": true,
+   "titulo": "Second zenith sun in Morelos",
+   "texto": "Xochicalco on the 28th, Chalcatzingo on the 29th.",
+   "sitios": [
+    "XOCHICALCO",
+    "CHALCATZINGO"
+   ]
+  },
+  {
+   "id": "noche-museos-08",
+   "inicio": "2027-08-25",
+   "fin": "2027-08-25",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Museum Night (Noche de Museos)",
+   "texto": "On the last Wednesday of the month several museums open at night."
+  },
+  {
+   "id": "maraton",
+   "inicio": "2027-08-29",
+   "fin": "2027-08-29",
+   "region": "cdmx",
+   "etiquetas": [
+    "ojo"
+   ],
+   "confirmado": false,
+   "titulo": "Mexico City Marathon",
+   "texto": "Streets stay closed until mid-afternoon."
+  },
+  {
+   "id": "tepozteco",
+   "inicio": "2027-09-07",
+   "fin": "2027-09-08",
+   "region": "morelos",
+   "etiquetas": [
+    "ojo",
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Reto al Tepozteco",
+   "texto": "Tepoztlán’s great festival, with theatre in Nahuatl."
+  },
+  {
+   "id": "fiestas-patrias",
+   "inicio": "2027-09-15",
+   "fin": "2027-09-16",
+   "region": "todo",
+   "etiquetas": [
+    "ojo",
+    "vale"
+   ],
+   "confirmado": true,
+   "titulo": "Independence Day (El Grito)",
+   "texto": "The Grito is on the night of the 15th and the parade on the 16th. Streets close in city centres. Mexico’s Independence Day is in September, not on Cinco de Mayo.",
+   "sitios": [
+    "CENTRO_HISTORICO"
+   ]
+  },
+  {
+   "id": "equinoccio-otono",
+   "inicio": "2027-09-21",
+   "fin": "2027-09-23",
+   "region": "yucatan",
+   "etiquetas": [
+    "ojo",
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Autumn equinox at Chichén Itzá",
+   "texto": "The serpent of light appears again. Some areas close early.",
+   "sitios": [
+    "CHICHEN_ITZA"
+   ]
+  },
+  {
+   "id": "noche-museos-09",
+   "inicio": "2027-09-29",
+   "fin": "2027-09-29",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Museum Night (Noche de Museos)",
+   "texto": "On the last Wednesday of the month several museums open at night."
+  },
+  {
+   "id": "noche-museos-10",
+   "inicio": "2027-10-27",
+   "fin": "2027-10-27",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Museum Night (Noche de Museos)",
+   "texto": "On the last Wednesday of the month several museums open at night."
+  },
+  {
+   "id": "formula1",
+   "inicio": "2027-10-29",
+   "fin": "2027-10-31",
+   "region": "cdmx",
+   "etiquetas": [
+    "ojo"
+   ],
+   "confirmado": true,
+   "titulo": "Formula 1 Mexico City Grand Prix",
+   "texto": "Hotels fill up and prices rise across the city. Book early."
+  },
+  {
+   "id": "desfile-muertos",
+   "inicio": "2027-10-30",
+   "fin": "2027-10-30",
+   "region": "cdmx",
+   "etiquetas": [
+    "ojo",
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Day of the Dead Parade",
+   "texto": "From Chapultepec to the Zócalo. Paseo de la Reforma closes."
+  },
+  {
+   "id": "ofrendas",
+   "inicio": "2027-10-30",
+   "fin": "2027-11-02",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Day of the Dead altars in Mexico City",
+   "texto": "A giant altar in the Zócalo and a festival in Chapultepec.",
+   "sitios": [
+    "CENTRO_HISTORICO"
+   ]
+  },
+  {
+   "id": "dia-de-muertos",
+   "inicio": "2027-11-01",
+   "fin": "2027-11-02",
+   "region": "todo",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": true,
+   "titulo": "Day of the Dead (Día de Muertos)",
+   "texto": "Families remember their dead with altars and flowers. It is not the same as Halloween."
+  },
+  {
+   "id": "muertos-morelos",
+   "inicio": "2027-11-01",
+   "fin": "2027-11-02",
+   "region": "morelos",
+   "etiquetas": [
+    "ojo",
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Day of the Dead in Tepoztlán and Cuernavaca",
+   "texto": "Altars and street fairs. Roads get busy.",
+   "sitios": [
+    "CUERNAVACA_HISTORICA"
+   ]
+  },
+  {
+   "id": "puente-revolucion",
+   "inicio": "2027-11-13",
+   "fin": "2027-11-15",
+   "region": "todo",
+   "etiquetas": [
+    "ojo"
+   ],
+   "confirmado": true,
+   "titulo": "Revolution Day long weekend",
+   "texto": "A three-day weekend."
+  },
+  {
+   "id": "noche-museos-11",
+   "inicio": "2027-11-24",
+   "fin": "2027-11-24",
+   "region": "cdmx",
+   "etiquetas": [
+    "vale"
+   ],
+   "confirmado": false,
+   "titulo": "Museum Night (Noche de Museos)",
+   "texto": "On the last Wednesday of the month several museums open at night."
+  },
+  {
+   "id": "guadalupe",
+   "inicio": "2027-12-10",
+   "fin": "2027-12-12",
+   "region": "cdmx",
+   "etiquetas": [
+    "ojo",
+    "vale"
+   ],
+   "confirmado": true,
+   "titulo": "Feast of Our Lady of Guadalupe",
+   "texto": "Millions of pilgrims. The feast day is 12 December. Not a time for a quiet visit to the Basilica.",
+   "sitios": [
+    "BASILICA_GUADALUPE"
+   ]
+  },
+  {
+   "id": "navidad",
+   "inicio": "2027-12-25",
+   "fin": "2027-12-25",
+   "region": "todo",
+   "etiquetas": [
+    "ojo"
+   ],
+   "confirmado": true,
+   "titulo": "Christmas Day",
+   "texto": "Almost everything closes."
+  }
+ ],
+ "temporadas": [
+  {
+   "inicio": "2027-02-01",
+   "fin": "2027-05-15",
+   "region": "morelos",
+   "etiquetas": [],
+   "confirmado": false,
+   "titulo": "Dry season on the Tepozteco",
+   "texto": "The area may close because of wildfires."
+  },
+  {
+   "inicio": "2027-05-15",
+   "fin": "2027-11-30",
+   "region": "cdmx",
+   "etiquetas": [],
+   "confirmado": false,
+   "titulo": "Rainy season in Mexico City and Teotihuacán",
+   "texto": "Walk in the morning. June to September is usually the wettest."
+  },
+  {
+   "inicio": "2027-05-15",
+   "fin": "2027-11-30",
+   "region": "morelos",
+   "etiquetas": [],
+   "confirmado": false,
+   "titulo": "Rainy season in Morelos",
+   "texto": "The Tepozteco trail gets slippery."
+  },
+  {
+   "inicio": "2027-06-01",
+   "fin": "2027-11-30",
+   "region": "yucatan",
+   "etiquetas": [],
+   "confirmado": true,
+   "titulo": "Hurricane season",
+   "texto": "Sites may close as a precaution."
+  },
+  {
+   "inicio": "2027-07-10",
+   "fin": "2027-08-29",
+   "region": "todo",
+   "etiquetas": [],
+   "confirmado": false,
+   "titulo": "Summer school break",
+   "texto": "More people every day."
+  }
+ ]
+}
