@@ -33,3 +33,10 @@ test('resumen de uso: embudo, aliados, primer audio y paradas de ruta', () => {
   assert.match(t, /Errores de audio: 1/);
   assert.match(t, /Escuchar 30 s.*\n- mna \/ mna_s06_piedra_sol: 5/);
 });
+
+test('resumen de uso: fallos de la app por tipo y por pantalla', () => {
+  const t = resumir({ '2026-12-11': { 'app_error|mna|ficha|||carga_codigo': 3, 'app_error||inicio|||propiedad_vacia': 1, 'app_error||||||': 2 } }, 7);
+  assert.match(t, /## Fallos de la app \(tipo\)\n- carga_codigo: 3/);
+  assert.match(t, /\(sin tipo, antes del 10-dic\): 2/);
+  assert.match(t, /## Fallos de la app \(pantalla donde pasó\)\n- ficha: 3\n- inicio: 1/);
+});

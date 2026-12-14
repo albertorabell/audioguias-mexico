@@ -206,10 +206,24 @@
       if (c === 'XX' || c === 'T1') return 'No se sabe';
       try { return (regionNames && regionNames.of(c)) || c; } catch (e) { return c; }
     }, 'Todavía no hay datos de país (empiezan a contarse desde la última actualización).');
-    var srcNames = { app_instalada: 'Abren la app instalada', qr: 'Un QR o enlace con código', buscador: 'Un buscador (Google, Bing…)', redes: 'Redes sociales', otro_sitio: 'Otra página web', directo: 'Escribieron la dirección o la tenían guardada' };
+    var srcNames = { app_instalada: 'Abren la app instalada', qr: 'Un QR o enlace con código', buscador: 'Un buscador (Google, Bing…)', ia: 'Un asistente de IA (ChatGPT, Perplexity…)', redes: 'Redes sociales', otro_sitio: 'Otra página web', directo: 'Escribieron la dirección o la tenían guardada' };
     tally($('sources'), 'app_open', function (k) { return srcNames[k] || k; }, 'Todavía no hay datos de origen.');
     var scrNames = { inicio: 'Inicio', salas: 'Salas o zonas', recorridos: 'Recorridos', mapa: 'Mapa', buscar: 'Buscar', sala: 'Dentro de una sala', ficha: 'Ficha de una obra o parada', asistente: 'Asistente de recorrido', fin_recorrido: 'Final de un recorrido' };
     tally($('screens'), 'screen_view', function (k) { return scrNames[k] || k; }, 'Todavía no hay datos de pantallas.');
+    // Fallos de la app (pantalla de «Ha ocurrido un detalle inesperado»): tipo y pantalla donde pasó
+    var errNames = { carga_codigo: 'No cargó una parte de la app (versión vieja guardada)', red: 'Se cortó el internet', almacenamiento: 'El teléfono no dejó guardar', propiedad_vacia: 'Faltó un dato (hoja o servidor)', no_es_funcion: 'Navegador viejo o sin una función', otro: 'Otro' };
+    tally($('errors'), 'app_error', function (k) { return errNames[k] || k; }, 'Sin fallos con tipo registrado (los anteriores al 10-dic-2026 no lo guardaban).');
+    var em = {}, et = 0;
+    rs.forEach(function (r) { if (r.e === 'app_error' && r.p) { em[r.p] = (em[r.p] || 0) + r.n; et += r.n; } });
+    var eb = $('errorsWhere'); eb.innerHTML = '';
+    Object.keys(em).sort(function (a, b) { return em[b] - em[a]; }).forEach(function (k) {
+      var row = el('div', undefined, 'hbar');
+      row.appendChild(el('span', scrNames[k] || k));
+      var tr = el('div', undefined, 'track'), f = el('div', undefined, 'fill'); f.style.width = (em[k] / et) * 100 + '%'; tr.appendChild(f); row.appendChild(tr);
+      row.appendChild(el('span', fmt(em[k]) + ' · ' + pct(em[k], et), 'n'));
+      eb.appendChild(row);
+    });
+    if (!et) eb.textContent = 'Todavía no hay datos.';
 
     // Recorridos (resumen anónimo de cada visita)
     renderVisits();

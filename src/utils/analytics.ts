@@ -43,7 +43,13 @@ export type AnalyticsEvent =
  * De dónde llegó la persona, en una categoría muy general (nunca la dirección completa ni ningún código).
  * Se calcula al cargar el módulo, antes de que la app quite ?c= de la dirección.
  */
-export type TrafficSource = 'app_instalada' | 'qr' | 'buscador' | 'redes' | 'otro_sitio' | 'directo';
+export type TrafficSource = 'app_instalada' | 'qr' | 'buscador' | 'ia' | 'redes' | 'otro_sitio' | 'directo';
+
+/** Asistentes de IA que recomiendan la app (ChatGPT, Perplexity, Copilot, Gemini, Claude…): por su etiqueta utm_source o su dirección. */
+const IA_RE = /(chatgpt|openai|perplexity|copilot|gemini|claude|meta\.ai|phind|you\.com|deepseek|mistral|grok)/;
+export function esAsistenteIA(texto: string): boolean {
+  return IA_RE.test(String(texto || '').toLowerCase());
+}
 
 export function classifySource(search: string, referrer: string, ownHost: string, standalone: boolean, pathname = ''): TrafficSource {
   if (standalone) return 'app_instalada';
@@ -52,6 +58,7 @@ export function classifySource(search: string, referrer: string, ownHost: string
   // Enlaces con etiqueta (utm_*): se clasifican por su medio o su origen, no como QR
   const utm = `${params.get('utm_medium') || ''} ${params.get('utm_source') || ''}`.toLowerCase();
   if (utm.trim()) {
+    if (esAsistenteIA(utm)) return 'ia';
     if (/(social|instagram|facebook|tiktok|twitter|youtube|whatsapp|linkedin|reddit|pinterest)/.test(utm)) return 'redes';
     if (/(organic|cpc|search|google|bing)/.test(utm)) return 'buscador';
     if (/\bqr\b/.test(utm)) return 'qr';
@@ -65,6 +72,7 @@ export function classifySource(search: string, referrer: string, ownHost: string
     return 'directo';
   }
   if (!host || host === ownHost.toLowerCase().replace(/^www\./, '')) return 'directo';
+  if (esAsistenteIA(host)) return 'ia';
   if (/(^|\.)(google|bing|duckduckgo|yahoo|ecosia|baidu|yandex)\./.test(host) || host === 'search.brave.com') return 'buscador';
   if (/(^|\.)(facebook|instagram|tiktok|twitter|x|t|reddit|linkedin|pinterest|youtube|whatsapp|wa)\.(com|co|me|net)$/.test(host) || host === 't.co' || host === 'l.facebook.com') return 'redes';
   return 'otro_sitio';
@@ -87,7 +95,9 @@ try {
 export function allyTag(search: string, pathname = ''): string {
   try {
     const params = new URLSearchParams(search);
-    const raw = slugDeRuta(pathname) || params.get('aliado') || params.get('utm_source') || '';
+    const utm = params.get('utm_source') || '';
+    // Un asistente de IA (utm_source=chatgpt.com) no es un aliado: se cuenta como origen «ia», no en la lista de hoteles
+    const raw = slugDeRuta(pathname) || params.get('aliado') || (esAsistenteIA(utm) ? '' : utm);
     return raw.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 20);
   } catch {
     return '';
@@ -190,6 +200,11 @@ export function noteScreen(name: string): void {
   visit.screens += 1;
   if (currentSite) visit.sites.add(currentSite);
   if (visit.path[visit.path.length - 1] !== name && visit.path.length < MAX_STEPS) visit.path.push(name);
+}
+
+/** Última pantalla vista en esta visita (inicio, sala, ficha…), para saber dónde pasó un fallo. */
+export function lastScreen(): string {
+  return visit.path[visit.path.length - 1] || '';
 }
 
 /** Un audio que se dejó de oír: qué fracción (0 a 1) alcanzó a sonar. */
