@@ -196,21 +196,6 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectPiece, 
           </nav>
         )}
 
-        {/* Calendario de eventos: guía de todo México; solo existe en español e inglés, los demás idiomas abren la inglesa */}
-        <a
-          id="enlace-calendario"
-          href={currentLanguage === 'es' ? '/guias/calendario-de-eventos-en-mexico/' : '/en/guides/mexico-events-calendar/'}
-          className="guia-papel relative mt-8 flex items-center justify-between gap-3 rounded-[4px_16px_4px_4px] border pl-[1.125rem] pr-3 py-3.5 text-ink shadow-[0_8px_18px_-12px_rgba(80,50,10,0.45)] active:scale-[0.99] transition-transform"
-        >
-          <span className="absolute left-0 inset-y-0 w-1.5 rounded-l-[4px]" style={{ background: '#2f7d6d' }} aria-hidden="true" />
-          <span className="flex min-w-0 flex-col gap-1">
-            <span className="text-[0.625rem] font-bold uppercase tracking-[0.12em] guia-tinta">{t.guiaEtiqueta}</span>
-            <span className="font-serif text-[1.125rem] leading-[1.12] font-medium text-balance">{t.calendarioTitulo}</span>
-            <span className="text-[0.75rem] text-ink-2">{t.calendarioTexto}</span>
-          </span>
-          <span className="shrink-0 font-bold text-jade-ink text-[0.6875rem]">{t.leer} →</span>
-        </a>
-
         <section id="sites-grid-section" aria-label={t.sitiosTitulo} className="mt-8">
           {isLoading && <div className="h-80 rounded-[20px] bg-surface animate-pulse" />}
           {gratis && datos.desde && (
@@ -328,6 +313,21 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectPiece, 
             );
           })}
         </section>
+
+        {/* Calendario de eventos: guía de todo México; solo existe en español e inglés, los demás idiomas abren la inglesa */}
+        <a
+          id="enlace-calendario"
+          href={currentLanguage === 'es' ? '/guias/calendario-de-eventos-en-mexico/' : '/en/guides/mexico-events-calendar/'}
+          className="guia-papel relative mb-8 flex items-center justify-between gap-3 rounded-[4px_16px_4px_4px] border pl-[1.125rem] pr-3 py-3.5 text-ink shadow-[0_8px_18px_-12px_rgba(80,50,10,0.45)] active:scale-[0.99] transition-transform"
+        >
+          <span className="absolute left-0 inset-y-0 w-1.5 rounded-l-[4px]" style={{ background: '#2f7d6d' }} aria-hidden="true" />
+          <span className="flex min-w-0 flex-col gap-1">
+            <span className="text-[0.625rem] font-bold uppercase tracking-[0.12em] guia-tinta">{t.guiaEtiqueta}</span>
+            <span className="font-serif text-[1.125rem] leading-[1.12] font-medium text-balance">{t.calendarioTitulo}</span>
+            <span className="text-[0.75rem] text-ink-2">{t.calendarioTexto}</span>
+          </span>
+          <span className="shrink-0 font-bold text-jade-ink text-[0.6875rem]">{t.leer} →</span>
+        </a>
 
         {combos.length > 0 && (
           <section aria-labelledby="combos-title" className="mt-2">
