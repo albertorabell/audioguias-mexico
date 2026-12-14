@@ -42,6 +42,7 @@ import { PrepareVisit } from './PrepareVisit';
 import { RouteListRow, routeCovers } from './RouteListRow';
 import { esCaminata } from '../utils/caminata';
 import { PrimeraParada, elegirPrimeraParada } from './PrimeraParada';
+import { TodasLasParadas } from './TodasLasParadas';
 
 export interface ContinueInfo {
   eyebrow: string;
@@ -404,6 +405,7 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
                   onStart={onStartRoute}
                 />
               ))}
+              {onOpenPiece && <TodasLasParadas pieces={pieces} showLabel={pt.todasParadas(pieces.filter((p) => !esCaminata(p)).length)} hideLabel={pt.ocultarTodasParadas} onOpenPiece={onOpenPiece} />}
               {onOpenWizard && (
                 <li>
                   <button

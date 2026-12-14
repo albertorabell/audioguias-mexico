@@ -44,6 +44,9 @@ export interface PortadaTexts {
   /** Lista de recorridos: abrir y cerrar las paradas de cada uno */
   verParadas: string;
   ocultarParadas: string;
+  /** Portada del sitio: desplegable con todas las paradas del sitio */
+  todasParadas: (n: number) => string;
+  ocultarTodasParadas: string;
   region: Record<string, string>;
   /** Portada nueva: lema sobre la foto, «¿A dónde vas?», secciones de guías y audioguías, y el audio de camino */
   lema: string;
@@ -86,6 +89,8 @@ const es: PortadaTexts = {
   gustoBoton: "Ver el pase de 30 días",
   verParadas: "Ver paradas",
   ocultarParadas: "Ocultar paradas",
+  todasParadas: (n: number) => `Mostrar todas las paradas (${n})`,
+  ocultarTodasParadas: "Ocultar todas las paradas",
   region: { cdmx: 'Ciudad de México', edomex: 'Estado de México', morelos: 'Morelos', yucatan: 'Yucatán' , quintana_roo: 'Quintana Roo' },
   lema: "Tu compañero de viaje por México",
   aDondeVas: "¿A dónde vas?",
@@ -127,6 +132,8 @@ const en: PortadaTexts = {
   gustoBoton: "See the 30-day pass",
   verParadas: "See stops",
   ocultarParadas: "Hide stops",
+  todasParadas: (n: number) => `Show all stops (${n})`,
+  ocultarTodasParadas: "Hide all stops",
   region: { cdmx: 'Mexico City', edomex: 'State of Mexico', morelos: 'Morelos', yucatan: 'Yucatán' , quintana_roo: 'Quintana Roo' },
   lema: "Your travel companion in Mexico",
   aDondeVas: "Where are you going?",
@@ -168,6 +175,8 @@ const fr: PortadaTexts = {
   gustoBoton: "Voir le pass de 30 jours",
   verParadas: "Voir les étapes",
   ocultarParadas: "Masquer les étapes",
+  todasParadas: (n: number) => `Afficher toutes les étapes (${n})`,
+  ocultarTodasParadas: "Masquer toutes les étapes",
   region: { cdmx: 'Mexico', edomex: 'État de Mexico', morelos: 'Morelos', yucatan: 'Yucatán' , quintana_roo: 'Quintana Roo' },
   lema: "Votre compagnon de voyage au Mexique",
   aDondeVas: "Où allez-vous ?",
@@ -209,6 +218,8 @@ const pl: PortadaTexts = {
   gustoBoton: "Zobacz karnet na 30 dni",
   verParadas: "Zobacz przystanki",
   ocultarParadas: "Ukryj przystanki",
+  todasParadas: (n: number) => `Pokaż wszystkie przystanki (${n})`,
+  ocultarTodasParadas: "Ukryj wszystkie przystanki",
   region: { cdmx: 'Miasto Meksyk', edomex: 'Stan Meksyk', morelos: 'Morelos', yucatan: 'Jukatan' , quintana_roo: 'Quintana Roo' },
   lema: "Twój towarzysz podróży po Meksyku",
   aDondeVas: "Dokąd jedziesz?",
@@ -250,6 +261,8 @@ const de: PortadaTexts = {
   gustoBoton: "30-Tage-Pass ansehen",
   verParadas: "Stationen ansehen",
   ocultarParadas: "Stationen ausblenden",
+  todasParadas: (n: number) => `Alle Stationen anzeigen (${n})`,
+  ocultarTodasParadas: "Alle Stationen ausblenden",
   region: { cdmx: 'Mexiko-Stadt', edomex: 'Bundesstaat México', morelos: 'Morelos', yucatan: 'Yucatán' , quintana_roo: 'Quintana Roo' },
   lema: "Dein Reisebegleiter durch Mexiko",
   aDondeVas: "Wohin geht die Reise?",
@@ -291,6 +304,8 @@ const pt: PortadaTexts = {
   gustoBoton: "Ver o passe de 30 dias",
   verParadas: "Ver paradas",
   ocultarParadas: "Ocultar paradas",
+  todasParadas: (n: number) => `Mostrar todas as paradas (${n})`,
+  ocultarTodasParadas: "Ocultar todas as paradas",
   region: { cdmx: 'Cidade do México', edomex: 'Estado do México', morelos: 'Morelos', yucatan: 'Iucatã' , quintana_roo: 'Quintana Roo' },
   lema: "Seu companheiro de viagem pelo México",
   aDondeVas: "Para onde você vai?",
@@ -332,6 +347,8 @@ const it: PortadaTexts = {
   gustoBoton: "Vedi il pass da 30 giorni",
   verParadas: "Vedi le tappe",
   ocultarParadas: "Nascondi le tappe",
+  todasParadas: (n: number) => `Mostra tutte le tappe (${n})`,
+  ocultarTodasParadas: "Nascondi tutte le tappe",
   region: { cdmx: 'Città del Messico', edomex: 'Stato del Messico', morelos: 'Morelos', yucatan: 'Yucatán' , quintana_roo: 'Quintana Roo' },
   lema: "Il tuo compagno di viaggio in Messico",
   aDondeVas: "Dove vai?",
