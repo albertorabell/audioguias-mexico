@@ -50,6 +50,7 @@ test('sitios genéricos: manifiesto y entrada de sites.json', () => {
   assert.equal(e.path, 'data/centro_historico/centro_historico.json');
   assert.equal(e.total_stops, 2);
   assert.equal(e.highlights_count, 3);
+  assert.equal(entradaSitio(sitio, salas, [...piezas, { piece_id: 'x_de_camino', image_filename: '' }], {}).highlights_count, 3, 'El audio «De camino» no cuenta como parada');
   assert.equal(e.cover_image, 'x_b.webp');
   const conPortada = entradaSitio({ ...sitio, portada: 'x_c' }, salas, piezas, {});
   assert.equal(conPortada.cover_piece_id, 'x_c');
