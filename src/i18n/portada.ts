@@ -53,6 +53,9 @@ export interface PortadaTexts {
   guiaEtiqueta: string;
   audioguia: string;
   leer: string;
+  /** Tarjeta de la portada que lleva al calendario de eventos */
+  calendarioTitulo: string;
+  calendarioTexto: string;
   caminoEtiqueta: string;
   caminoTitulo: string;
   caminoTexto: string;
@@ -94,6 +97,8 @@ const es: PortadaTexts = {
   guiaEtiqueta: "Guía · Lectura",
   audioguia: "Audioguía",
   leer: "Leer",
+  calendarioTitulo: "Calendario de eventos en México",
+  calendarioTexto: "Fiestas, desfiles y fechas clave para planear tu viaje",
   caminoEtiqueta: "Regalo · Audio para el camino",
   caminoTitulo: "De camino a Teotihuacán",
   caminoTexto: "Escúchalo en el autobús o en el Uber: llegas sabiendo qué vas a ver.",
@@ -135,6 +140,8 @@ const en: PortadaTexts = {
   guiaEtiqueta: "Guide · Read",
   audioguia: "Audio guide",
   leer: "Read",
+  calendarioTitulo: "Mexico events calendar",
+  calendarioTexto: "Festivals, parades and key dates to plan your trip",
   caminoEtiqueta: "Free · Audio for the ride",
   caminoTitulo: "On the way to Teotihuacán",
   caminoTexto: "Listen on the bus or in your Uber and arrive knowing what you are about to see.",
@@ -176,6 +183,8 @@ const fr: PortadaTexts = {
   guiaEtiqueta: "Guide · Lecture",
   audioguia: "Audioguide",
   leer: "Lire",
+  calendarioTitulo: "Calendrier des événements au Mexique",
+  calendarioTexto: "Fêtes, défilés et dates clés pour préparer votre voyage",
   caminoEtiqueta: "Offert · Audio pour la route",
   caminoTitulo: "En route vers Teotihuacán",
   caminoTexto: "Écoutez-le dans le bus ou en Uber : vous arrivez en sachant ce que vous allez voir.",
@@ -217,6 +226,8 @@ const pl: PortadaTexts = {
   guiaEtiqueta: "Przewodnik · Lektura",
   audioguia: "Audioprzewodnik",
   leer: "Czytaj",
+  calendarioTitulo: "Kalendarz wydarzeń w Meksyku",
+  calendarioTexto: "Święta, parady i ważne daty do zaplanowania podróży",
   caminoEtiqueta: "Gratis · Audio na drogę",
   caminoTitulo: "W drodze do Teotihuacán",
   caminoTexto: "Posłuchaj w autobusie albo w Uberze, a dotrzesz na miejsce, wiedząc, co zobaczysz.",
@@ -258,6 +269,8 @@ const de: PortadaTexts = {
   guiaEtiqueta: "Guide · Lesen",
   audioguia: "Audioguide",
   leer: "Lesen",
+  calendarioTitulo: "Veranstaltungskalender Mexiko",
+  calendarioTexto: "Feste, Umzüge und wichtige Termine für deine Reiseplanung",
   caminoEtiqueta: "Geschenk · Audio für die Fahrt",
   caminoTitulo: "Unterwegs nach Teotihuacán",
   caminoTexto: "Hör es im Bus oder im Uber: So weißt du schon bei der Ankunft, was dich erwartet.",
@@ -299,6 +312,8 @@ const pt: PortadaTexts = {
   guiaEtiqueta: "Guia · Leitura",
   audioguia: "Audioguia",
   leer: "Ler",
+  calendarioTitulo: "Calendário de eventos no México",
+  calendarioTexto: "Festas, desfiles e datas importantes para planejar sua viagem",
   caminoEtiqueta: "Presente · Áudio para o caminho",
   caminoTitulo: "A caminho de Teotihuacán",
   caminoTexto: "Ouça no ônibus ou no Uber e chegue sabendo o que vai ver.",
@@ -340,6 +355,8 @@ const it: PortadaTexts = {
   guiaEtiqueta: "Guida · Lettura",
   audioguia: "Audioguida",
   leer: "Leggi",
+  calendarioTitulo: "Calendario degli eventi in Messico",
+  calendarioTexto: "Feste, sfilate e date importanti per organizzare il viaggio",
   caminoEtiqueta: "In regalo · Audio per il viaggio",
   caminoTitulo: "In viaggio verso Teotihuacán",
   caminoTexto: "Ascoltalo in autobus o in Uber: arrivi sapendo cosa vedrai.",
