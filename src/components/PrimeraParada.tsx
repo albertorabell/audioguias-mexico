@@ -4,7 +4,7 @@ import { PieceData } from '../types';
 import type { SupportedLanguage } from '../i18n/languages';
 import { useLanguage } from '../utils/LanguageContext';
 import { resolvePieceAudio } from '../utils/audioSource';
-import { noteAudio, noteFirstAudio, track } from '../utils/analytics';
+import { noteAudio, noteAudioPiece, noteFirstAudio, track } from '../utils/analytics';
 import { primeraParadaTexts, duracionCorta } from '../i18n/primeraParada';
 
 /** La primera de las candidatas que tiene audio corto disponible (gratis, o de pago con pase o mientras todo es gratis). */
@@ -73,6 +73,7 @@ export const PrimeraParada: React.FC<Props> = ({ candidatas, siteId, onOpenPiece
         if (sono) return;
         sono = true;
         noteFirstAudio();
+        noteAudioPiece(pieceId);
         track('audio_play', { p: pieceId, l: lang, m: 'corto', k: 'mp3' });
         track('guide_sample', { p: pieceId, l: lang, k: 'primera_parada' });
       });

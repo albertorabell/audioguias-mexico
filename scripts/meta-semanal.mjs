@@ -39,6 +39,26 @@ export function semanasSeguidas(conteos, lunesReciente, maxSemanas = 8) {
   return seguidas;
 }
 
+/** Líneas del reporte: qué tanto interés comercial hay entre quienes sí escuchan. Solo contadores anónimos. */
+export function intencion(conteos, lunes, con) {
+  const por100 = (n) => (con > 0 ? `${((n / con) * 100).toFixed(1)}` : '—');
+  const fila = (texto, evento) => {
+    const n = sumaSemana(conteos, lunes, evento);
+    return `- ${texto}: ${por100(n)} (${n})`;
+  };
+  return [
+    fila('Escucharon 2 o más paradas', 'second_audio'),
+    fila('Tocaron una parada de pago', 'paywall_block'),
+    fila('Vieron la pantalla de precios', 'paywall_open'),
+    fila('Abrieron el pago', 'checkout_start'),
+    fila('Descargaron para usar sin conexión', 'offline_download'),
+    fila('Instalaron la app', 'install'),
+    fila('Compras confirmadas', 'purchase'),
+    fila('Canjearon un código', 'code_redeem'),
+    con > 0 ? '(Con pocas visitas estos porcentajes saltan mucho: léelos como tendencia, no como dato firme.)' : '(Sin visitas con audio esta semana, no hay porcentajes.)',
+  ];
+}
+
 export function armarReporte(conteos, hoy = new Date()) {
   const lunes = lunesSemanaPasada(hoy);
   const previo = new Date(lunes.getTime() - 7 * 86400_000);
@@ -63,6 +83,9 @@ export function armarReporte(conteos, hoy = new Date()) {
     `Semanas seguidas en la meta: ${seguidas} de ${SEMANAS_SEGUIDAS} necesarias`,
     '',
     `Para contexto: la app se abrió ${aperturas} veces y ${precio} personas vieron la pantalla de precios.`,
+    '',
+    'Intención de compra (por cada 100 visitas que escucharon audio; entre paréntesis, el total de la semana):',
+    ...intencion(conteos, lunes, con),
   ];
   if (listo) {
     lineas.push(

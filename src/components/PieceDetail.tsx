@@ -23,7 +23,7 @@ import { getAnalyticsSite } from '../utils/analytics';
 import { PieceFeedback } from './PieceFeedback';
 import { aDigitos } from '../utils/numerosPantalla.js';
 import { portadaTexts } from '../i18n/portada';
-import { track, noteAudio, setAudioProbe, noteFirstAudio } from '../utils/analytics';
+import { track, noteAudio, setAudioProbe, noteFirstAudio, noteAudioPiece } from '../utils/analytics';
 
 setAudioProbe(() => ttsPlayer.getState().isPlaying);
 
@@ -332,6 +332,7 @@ export const PieceDetail: React.FC<PieceDetailProps> = ({
     };
     heard.current.started = true;
     noteFirstAudio();
+    noteAudioPiece(pieceId);
     track('audio_play', { p: pieceId, l: currentLanguage, m: mode === 'expres' ? 'corto' : 'largo', k: audio[mode]?.url ? 'mp3' : 'voz' });
     ttsPlayer.play(mode === 'expres' ? guionCorto : guionLargo, titulo, onEnd, {
       roomName: contextTitle,
