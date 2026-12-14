@@ -17,6 +17,12 @@
 //   --proveedor azure|google|openai|prueba   (por defecto azure)
 //   --sitio <id de CONTROL>|todos   solo las piezas de ese sitio (por defecto todos)
 //   --reubicar              solo mueve archivos de lugar si una pieza pasó de gratis a pago (o al revés); no genera
+//   --sin-tiempos           lee el guion en trozos grandes, como antes, sin guardar dónde empieza cada oración
+//
+// Tiempos por oración (por defecto): cada oración se lee por separado y los pedazos se unen en un solo MP3. Así se sabe
+// el segundo exacto en que empieza cada oración (para resaltar el texto mientras se escucha). Se guarda en el manifiesto
+// como `frases: [[segundo, carácter], …]`: «carácter» es la posición donde empieza la oración en el guion que se leyó
+// (el texto visible, sin marcas de enlace, con los espacios juntados). El costo de voz es el mismo; solo hay más peticiones.
 //
 // Dónde quedan los archivos:
 //   TODOS los MP3 se generan en audio-generado/<idioma>/<pieza>_<modo>.mp3 (carpeta que NO se guarda en git ni se publica)
@@ -27,7 +33,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { fixVoiceName, MODES, AUDIO_LANGS, planAudio, splitText, mp3Duration, silentMp3, REFERENCE_PRICE_USD_PER_MILLION_CHARS } from './audio-lib.mjs';
+import { fixVoiceName, MODES, AUDIO_LANGS, planAudio, splitText, splitSentences, mp3Duration, silentMp3, REFERENCE_PRICE_USD_PER_MILLION_CHARS } from './audio-lib.mjs';
 import { GENERATED_DIR, relocateInR2, wranglerR2, r2Key } from './r2-lib.mjs';
 import { loadPronunciations, toSsmlInner, withBuiltins, PRONUNCIATION_FILE } from './pronunciacion-lib.mjs';
 import { loadGoogleIpa, toGoogleSsml } from './google-ipa-lib.mjs';
@@ -42,7 +48,7 @@ const MANIFEST_FILE = path.join(PUBLIC_AUDIO, 'manifest.json');
 // Argumentos
 // ---------------------------------------------------------------------------
 export function parseArgs(argv) {
-  const out = { lang: ['es'], modo: [...MODES], solo: 'todas', piezas: null, limite: null, forzar: false, generar: false, reubicar: false, proveedor: 'azure', sitio: 'todos' };
+  const out = { lang: ['es'], modo: [...MODES], solo: 'todas', piezas: null, limite: null, forzar: false, generar: false, reubicar: false, proveedor: 'azure', sitio: 'todos', tiempos: true };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     const next = () => argv[++i];
@@ -56,6 +62,7 @@ export function parseArgs(argv) {
     else if (a === '--forzar') out.forzar = true;
     else if (a === '--generar') out.generar = true;
     else if (a === '--reubicar') out.reubicar = true;
+    else if (a === '--sin-tiempos') out.tiempos = false;
     else throw new Error(`Opción desconocida: ${a}`);
   }
   for (const l of out.lang) if (!AUDIO_LANGS.includes(l)) throw new Error(`Idioma no válido: ${l}. Usa: ${AUDIO_LANGS.join(', ')}`);
@@ -236,6 +243,49 @@ export const PROVIDERS = {
   },
 };
 
+/**
+ * Lee el guion oración por oración y une los pedazos en un solo MP3.
+ * Devuelve { mp3, frases }: frases = [[segundo en que empieza, posición en el texto], …] en orden.
+ * Las peticiones van de `concurrency` en `concurrency` para no tardar tanto, pero el orden del audio se respeta.
+ */
+export async function synthesizeTimed(provider, text, ctx, { concurrency = 4 } = {}) {
+  const sentences = splitSentences(text);
+  const pieces = []; // { start: posición en el texto, parts: [texto…] }
+  let pos = 0;
+  for (const raw of sentences) {
+    const at = text.indexOf(raw, pos);
+    const start = at >= 0 ? at : pos;
+    pos = start + raw.length;
+    const s = raw.trim();
+    if (!s) continue;
+    // Una oración más larga que el máximo del proveedor se lee en varios pedazos, pero cuenta como una sola oración
+    const parts = s.length > provider.maxChars ? splitText(s, provider.maxChars) : [s];
+    pieces.push({ start: start + (raw.length - raw.trimStart().length), parts });
+  }
+  const jobs = pieces.flatMap((p, i) => p.parts.map((part) => ({ i, part })));
+  const out = new Array(jobs.length);
+  let next = 0;
+  async function worker() {
+    while (next < jobs.length) {
+      const k = next++;
+      const { part } = jobs[k];
+      out[k] = await withRetry(() => provider.synth(part, ctx), `oración ${jobs[k].i + 1}/${pieces.length}`);
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(concurrency, jobs.length) }, worker));
+  const frases = [];
+  let t = 0;
+  let last = -1;
+  for (const [k, buf] of out.entries()) {
+    const { i } = jobs[k];
+    if (i !== last) { frases.push([Math.round(t * 100) / 100, pieces[i].start]); last = i; }
+    const d = mp3Duration(buf);
+    if (!d) throw new Error('el proveedor devolvió algo que no es un MP3');
+    t += d;
+  }
+  return { mp3: Buffer.concat(out), frases };
+}
+
 /** Convierte un guion completo en un MP3 (parte el texto si es largo y une los pedazos). */
 export async function synthesize(provider, text, ctx) {
   const parts = splitText(text, provider.maxChars);
@@ -341,7 +391,9 @@ async function main() {
     const rel = relName(item.lang, item.pieceId, item.mode);
     process.stdout.write(`  [${done + failed + 1}/${plan.todo.length}] ${rel} (${item.script.length} car.) … `);
     try {
-      const mp3 = await synthesize(provider, item.script, { lang: item.lang });
+      const { mp3, frases } = args.tiempos
+        ? await synthesizeTimed(provider, item.script, { lang: item.lang })
+        : { mp3: await synthesize(provider, item.script, { lang: item.lang }), frases: null };
       const seconds = mp3Duration(mp3);
       if (!seconds) throw new Error('el proveedor devolvió algo que no es un MP3');
       const dest = path.join(GENERATED_AUDIO, rel);
@@ -363,6 +415,7 @@ async function main() {
         seconds: Math.round(seconds),
         bytes: mp3.length,
         provider: args.proveedor,
+        ...(frases ? { frases } : {}),
       };
       writeManifest(manifest);
       done++;

@@ -31,6 +31,10 @@ on:
         description: 'Marca la casilla para generar de verdad (gasta dinero con azure/openai)'
         type: boolean
         default: false
+      tiempos:
+        description: 'Leer oración por oración y guardar dónde empieza cada una (para resaltar el texto mientras suena). Mismo costo de voz'
+        type: boolean
+        default: true
       forzar:
         description: 'Regenerar aunque el texto no haya cambiado'
         type: boolean
@@ -96,6 +100,9 @@ jobs:
           fi
 
       - name: Traer los textos más recientes del Google Sheets
+        env:
+          # También entran los sitios aún no publicados, para poder darles voz antes de publicarlos
+          SYNC_PREVIEW: '1'
         run: node scripts/sync-sheets.js
 
       - name: Plan (o generación)
@@ -109,6 +116,7 @@ jobs:
           GENERAR: ${{ inputs.generar }}
           FORZAR: ${{ inputs.forzar }}
           REUBICAR: ${{ inputs.reubicar }}
+          TIEMPOS: ${{ inputs.tiempos }}
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}

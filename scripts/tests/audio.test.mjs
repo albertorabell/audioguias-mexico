@@ -6,8 +6,8 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { planAudio, mp3Duration, silentMp3, splitText, textHash, scriptFor } from '../audio-lib.mjs';
-import { parseArgs } from '../generar-audio.mjs';
+import { planAudio, mp3Duration, silentMp3, splitText, splitSentences, textHash, scriptFor } from '../audio-lib.mjs';
+import { parseArgs, synthesizeTimed, PROVIDERS } from '../generar-audio.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const GEN = path.resolve(HERE, '../generar-audio.mjs');
@@ -328,4 +328,47 @@ test('borrar audios: si la comprobación inicial falla no se borra nada; si el p
   const mentiroso = { existe: async () => true, del: async () => {} };
   await assert.rejects(main({ root: dir, r2: mentiroso, log() {} }), /No se pudieron borrar 1/);
   assert.equal(keysFromManifest(readManifest(dir)).length, 1);
+});
+
+test('splitSentences separa oraciones sin perder texto', () => {
+  const t = 'Primera oración. ¿Segunda? «Tercera»! Cuarta sin punto';
+  const s = splitSentences(t);
+  assert.equal(s.join(''), t);
+  assert.equal(s.length, 4);
+});
+
+test('synthesizeTimed guarda dónde empieza cada oración (segundo y posición en el texto)', async () => {
+  const text = 'Hola mundo. Esta es una oración más larga que la primera. Fin.';
+  const { mp3, frases } = await synthesizeTimed(PROVIDERS.prueba, text, { lang: 'es' });
+  assert.equal(frases.length, 3);
+  assert.deepEqual(frases.map((f) => f[1]), [0, text.indexOf('Esta'), text.indexOf('Fin')]);
+  assert.equal(frases[0][0], 0);
+  for (let i = 1; i < frases.length; i++) assert.ok(frases[i][0] > frases[i - 1][0], 'los tiempos van en aumento');
+  // La duración total es la suma de las oraciones; la última empieza antes del final
+  const total = mp3Duration(mp3);
+  assert.ok(frases[2][0] < total);
+  assert.ok(Math.abs(frases[1][0] - mp3Duration(silentMp3(Math.max(1, 'Hola mundo.'.length / 14)))) < 0.05);
+});
+
+test('synthesizeTimed cuenta como una sola oración la que se parte por ser muy larga', async () => {
+  const largo = Array.from({ length: 40 }, () => 'palabra').join(' ') + '.';
+  const proveedor = { ...PROVIDERS.prueba, maxChars: 60 };
+  const { frases } = await synthesizeTimed(proveedor, `${largo} Corta.`, { lang: 'es' }, { concurrency: 3 });
+  assert.equal(frases.length, 2);
+  assert.equal(frases[1][1], largo.length + 1);
+});
+
+test('parseArgs: los tiempos por oración van por defecto y --sin-tiempos los apaga', () => {
+  assert.equal(parseArgs([]).tiempos, true);
+  assert.equal(parseArgs(['--sin-tiempos']).tiempos, false);
+});
+
+test('al generar con la voz de prueba, el manifiesto guarda las frases', () => {
+  const dir = tmpProject();
+  run(dir, '--proveedor', 'prueba', '--generar', '--piezas', 'a_gratis', '--modo', 'largo');
+  const e = readManifest(dir).items.es.a_gratis.largo;
+  assert.ok(Array.isArray(e.frases) && e.frases.length === 3, JSON.stringify(e));
+  const dir2 = tmpProject();
+  run(dir2, '--proveedor', 'prueba', '--generar', '--piezas', 'a_gratis', '--modo', 'largo', '--sin-tiempos');
+  assert.equal(readManifest(dir2).items.es.a_gratis.largo.frases, undefined);
 });
