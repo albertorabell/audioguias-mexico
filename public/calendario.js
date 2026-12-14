@@ -5,7 +5,7 @@
   var controles = $('controles');
   if (!controles) return;
   var anio = Number(controles.dataset.anio);
-  var MESES = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split(' ');
+  var MESES = controles.dataset.meses.split(' ');
   var todos = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
   var eventos = todos('#eventos .ev');
   var temporadas = todos('#temporadas .ev');
@@ -34,12 +34,12 @@
     temporadas.forEach(function (el) { el.hidden = !(deRegion(el) && toca(el, a, b)); });
     $('temporadas').hidden = !document.querySelector('#temporadas .ev:not([hidden])');
     $('vacio').hidden = vistos > 0;
-    $('que-mostramos').textContent = seleccion ? seleccion.titulo : 'En ' + MESES[mes];
+    $('que-mostramos').textContent = seleccion ? seleccion.titulo : controles.dataset.en + ' ' + MESES[mes];
     $('nombre-mes').textContent = MESES[mes].charAt(0).toUpperCase() + MESES[mes].slice(1) + ' ' + anio;
 
     var primero = (new Date(Date.UTC(anio, mes, 1)).getUTCDay() + 6) % 7;
     var dias = new Date(Date.UTC(anio, mes + 1, 0)).getUTCDate();
-    var html = 'LMMJVSD'.split('').map(function (d) { return '<span>' + d + '</span>'; }).join('');
+    var html = controles.dataset.dias.split('').map(function (d) { return '<span>' + d + '</span>'; }).join('');
     for (var v = 0; v < primero; v++) html += '<span></span>';
     for (var i = 1; i <= dias; i++) {
       var f = anio + '-' + dos(mes + 1) + '-' + dos(i);
@@ -61,7 +61,7 @@
     var y = $('mevoy').value || $('llego').value;
     if (!x) { seleccion = null; return pintar(); }
     if (y < x) { var t = x; x = y; y = t; }
-    seleccion = { a: x, b: y, titulo: 'Durante tu viaje: ' + corta(x) + ' – ' + corta(y) };
+    seleccion = { a: x, b: y, titulo: controles.dataset.viaje + ': ' + corta(x) + ' – ' + corta(y) };
     mes = Number(x.slice(5, 7)) - 1;
     pintar();
   }

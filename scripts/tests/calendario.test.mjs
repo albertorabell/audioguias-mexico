@@ -20,12 +20,25 @@ test('calendario: cada fecha destacada muestra al menos un evento', () => {
   for (const d of datos.destacados) assert.ok(datos.eventos.some((e) => e.inicio <= d.fin && e.fin >= d.inicio), d.titulo);
 });
 
-test('calendario: la página trae todas las fechas escritas y carga su archivo', () => {
-  const { html, url } = armarCalendario(datos, (id) => (id === 'TEOTIHUACAN' ? { nombre: 'Teotihuacán', url: '/guias/x/' } : null));
-  assert.equal(url, 'https://xolotli.com/guias/calendario-de-eventos-en-mexico/');
-  assert.equal((html.match(/<article class="ev"/g) || []).length, datos.eventos.length + datos.temporadas.length);
-  assert.ok(html.includes('<script src="/calendario.js" defer></script>'));
-  assert.ok(html.includes('No es Halloween'));
-  assert.ok(html.includes('href="/guias/x/"'));
-  assert.ok(!html.includes('[V]'));
+const en = JSON.parse(fs.readFileSync(new URL('../../contenido/calendario/en.json', import.meta.url), 'utf-8'));
+const versiones = { es: datos, en };
+
+test('calendario: el inglés tiene las mismas fechas que el español', () => {
+  for (const lista of ['eventos', 'temporadas', 'destacados']) {
+    const fechas = (v) => v[lista].map((e) => [e.id, e.inicio, e.fin, e.region, e.confirmado, e.etiquetas]);
+    assert.deepEqual(fechas(en), fechas(datos));
+  }
+});
+
+test('calendario: cada página trae todas las fechas escritas, carga su archivo y enlaza el otro idioma', () => {
+  for (const [lang, ruta, nota] of [['es', '/guias/calendario-de-eventos-en-mexico/', 'No es Halloween'], ['en', '/en/guides/mexico-events-calendar/', 'Not Halloween']]) {
+    const { html, url } = armarCalendario(versiones, lang, (id) => (id === 'TEOTIHUACAN' ? { nombre: 'Teotihuacán', url: '/guias/x/' } : null));
+    assert.equal(url, `https://xolotli.com${ruta}`);
+    assert.equal((html.match(/<article class="ev"/g) || []).length, datos.eventos.length + datos.temporadas.length);
+    assert.ok(html.includes('<script src="/calendario.js" defer></script>'));
+    assert.ok(html.includes(nota));
+    assert.ok(html.includes('href="/guias/x/"'));
+    assert.ok(html.includes(`hreflang="${lang === 'es' ? 'en' : 'es'}"`));
+    assert.ok(!html.includes('[V]'));
+  }
 });
