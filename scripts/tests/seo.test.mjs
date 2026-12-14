@@ -438,3 +438,21 @@ test('guía: dirección postal estructurada, bloque «Cerca de aquí» y srcset 
   const pieza = armarPiezaPagina({ sitio, manifiesto, cfg, pieza: libre, lang: 'es', idiomas: ['es'], portada: '/images/pieces/a.webp', portadaSrcset: '/images/pieces/w640/a.webp 640w, /images/pieces/a.webp 1280w' }).html;
   assert.ok(pieza.includes('srcset="/images/pieces/w640/a.webp 640w'));
 });
+
+test('hubs: «zonas mayas» reúne Chichén Itzá, Uxmal, Tulum y Chacchoben, y «zonas» suma los tres sitios nuevos; títulos de 60 o menos y descripciones de 160 o menos', () => {
+  assert.deepEqual(HUBS.maya.sitios, ['CHICHEN_ITZA', 'UXMAL', 'TULUM', 'CHACCHOBEN']);
+  for (const id of ['UXMAL', 'TULUM', 'CHACCHOBEN']) assert.ok(HUBS.zonas.sitios.includes(id), id);
+  const vistos = new Set();
+  for (const hub of Object.values(HUBS)) {
+    for (const l of Object.keys(hub.titulo)) {
+      assert.ok(hub.titulo[l].length <= 60, `${hub.slugs[l]} ${l}: título ${hub.titulo[l].length}`);
+      assert.ok(hub.lead[l].length <= 160, `${hub.slugs[l]} ${l}: descripción ${hub.lead[l].length}`);
+      const d = direccionHub(hub, l);
+      assert.ok(!vistos.has(d), `dirección repetida ${d}`);
+      vistos.add(d);
+    }
+  }
+  const entradas = HUBS.maya.sitios.map((id) => ({ nombre: id, url: `/guias/${id.toLowerCase()}/`, lead: '' }));
+  const r = armarHub({ hub: HUBS.maya, lang: 'de', idiomas: ['es', 'de'], entradas });
+  assert.ok(r.html.includes('/de/fuehrer/maya-staetten-auf-der-halbinsel-yucatan/') && r.html.includes('hreflang="es"'));
+});
