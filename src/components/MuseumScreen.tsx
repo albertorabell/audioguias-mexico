@@ -405,7 +405,7 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
                   onStart={onStartRoute}
                 />
               ))}
-              {onOpenPiece && <TodasLasParadas pieces={pieces} showLabel={pt.todasParadas(pieces.filter((p) => !esCaminata(p)).length)} hideLabel={pt.ocultarTodasParadas} onOpenPiece={onOpenPiece} />}
+              {onOpenPiece && <TodasLasParadas pieces={pieces} showLabel={pt.todasParadas(pieces.filter((p) => !esCaminata(p)).length)} hideLabel={pt.ocultarTodasParadas} visitedLabel={pt.paradaVisitada} onOpenPiece={onOpenPiece} />}
               {onOpenWizard && (
                 <li>
                   <button

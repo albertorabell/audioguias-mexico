@@ -47,6 +47,7 @@ export interface PortadaTexts {
   /** Portada del sitio: desplegable con todas las paradas del sitio */
   todasParadas: (n: number) => string;
   ocultarTodasParadas: string;
+  paradaVisitada: string;
   region: Record<string, string>;
   /** Portada nueva: lema sobre la foto, «¿A dónde vas?», secciones de guías y audioguías, y el audio de camino */
   lema: string;
@@ -94,6 +95,7 @@ const es: PortadaTexts = {
   ocultarParadas: "Ocultar paradas",
   todasParadas: (n: number) => `Mostrar todas las paradas (${n})`,
   ocultarTodasParadas: "Ocultar todas las paradas",
+  paradaVisitada: "Ya escuchada",
   region: { cdmx: 'Ciudad de México', edomex: 'Estado de México', morelos: 'Morelos', yucatan: 'Yucatán' , quintana_roo: 'Quintana Roo' },
   lema: "Tu compañero de viaje por México",
   aDondeVas: "¿A dónde vas?",
@@ -139,6 +141,7 @@ const en: PortadaTexts = {
   ocultarParadas: "Hide stops",
   todasParadas: (n: number) => `Show all stops (${n})`,
   ocultarTodasParadas: "Hide all stops",
+  paradaVisitada: "Already listened",
   region: { cdmx: 'Mexico City', edomex: 'State of Mexico', morelos: 'Morelos', yucatan: 'Yucatán' , quintana_roo: 'Quintana Roo' },
   lema: "Your travel companion in Mexico",
   aDondeVas: "Where are you going?",
@@ -184,6 +187,7 @@ const fr: PortadaTexts = {
   ocultarParadas: "Masquer les étapes",
   todasParadas: (n: number) => `Afficher toutes les étapes (${n})`,
   ocultarTodasParadas: "Masquer toutes les étapes",
+  paradaVisitada: "Déjà écoutée",
   region: { cdmx: 'Mexico', edomex: 'État de Mexico', morelos: 'Morelos', yucatan: 'Yucatán' , quintana_roo: 'Quintana Roo' },
   lema: "Votre compagnon de voyage au Mexique",
   aDondeVas: "Où allez-vous ?",
@@ -229,6 +233,7 @@ const pl: PortadaTexts = {
   ocultarParadas: "Ukryj przystanki",
   todasParadas: (n: number) => `Pokaż wszystkie przystanki (${n})`,
   ocultarTodasParadas: "Ukryj wszystkie przystanki",
+  paradaVisitada: "Już wysłuchane",
   region: { cdmx: 'Miasto Meksyk', edomex: 'Stan Meksyk', morelos: 'Morelos', yucatan: 'Jukatan' , quintana_roo: 'Quintana Roo' },
   lema: "Twój towarzysz podróży po Meksyku",
   aDondeVas: "Dokąd jedziesz?",
@@ -274,6 +279,7 @@ const de: PortadaTexts = {
   ocultarParadas: "Stationen ausblenden",
   todasParadas: (n: number) => `Alle Stationen anzeigen (${n})`,
   ocultarTodasParadas: "Alle Stationen ausblenden",
+  paradaVisitada: "Schon gehört",
   region: { cdmx: 'Mexiko-Stadt', edomex: 'Bundesstaat México', morelos: 'Morelos', yucatan: 'Yucatán' , quintana_roo: 'Quintana Roo' },
   lema: "Dein Reisebegleiter durch Mexiko",
   aDondeVas: "Wohin geht die Reise?",
@@ -319,6 +325,7 @@ const pt: PortadaTexts = {
   ocultarParadas: "Ocultar paradas",
   todasParadas: (n: number) => `Mostrar todas as paradas (${n})`,
   ocultarTodasParadas: "Ocultar todas as paradas",
+  paradaVisitada: "Já ouvida",
   region: { cdmx: 'Cidade do México', edomex: 'Estado do México', morelos: 'Morelos', yucatan: 'Iucatã' , quintana_roo: 'Quintana Roo' },
   lema: "Seu companheiro de viagem pelo México",
   aDondeVas: "Para onde você vai?",
@@ -364,6 +371,7 @@ const it: PortadaTexts = {
   ocultarParadas: "Nascondi le tappe",
   todasParadas: (n: number) => `Mostra tutte le tappe (${n})`,
   ocultarTodasParadas: "Nascondi tutte le tappe",
+  paradaVisitada: "Già ascoltata",
   region: { cdmx: 'Città del Messico', edomex: 'Stato del Messico', morelos: 'Morelos', yucatan: 'Yucatán' , quintana_roo: 'Quintana Roo' },
   lema: "Il tuo compagno di viaggio in Messico",
   aDondeVas: "Dove vai?",
