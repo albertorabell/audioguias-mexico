@@ -21,6 +21,7 @@ import { PaywallModal } from './components/PaywallModal';
 import { TourCompletionView } from './components/TourCompletionView';
 import { OfflineIndicator } from './components/OfflineIndicator';
 import { ErrorBoundary } from './components/ErrorBoundary';
+import { MiniReproductor } from './components/MiniReproductor';
 import { TabBar, DockTab } from './components/ui/TabBar';
 import { calculateRouteTimeMinutes } from './utils/routeOptimizer';
 import { getAssetUrl, normalizePiece, findPiece } from './utils/urlHelper';
@@ -1013,6 +1014,7 @@ export default function App() {
           onOpenPaywall={openPaywall}
           onBack={goBack}
           onOpenSearch={() => goTab('teclado')}
+          onOpenMap={hasMap ? () => goTab('mapa') : undefined}
           contextTitle={inTour && tourRoute ? tourRoute.name : currentRoom ? roomTitle(currentRoom) : site.name}
           positionLabel={inTour ? u.piece.stopPosition(nav.index + 1, nav.ids.length) : u.piece.position(nav.index + 1, nav.ids.length)}
           onContextClick={() => {
@@ -1083,6 +1085,7 @@ export default function App() {
 
           {content}
 
+          {showTabBar && <MiniReproductor onOpenPiece={openPieceInRoom} />}
           {showTabBar && <TabBar activeTab={activeTab} onSelectTab={goTab} tourActive={!!tour} showMap={hasMap} />}
 
           {selectedSite && manifest && (
