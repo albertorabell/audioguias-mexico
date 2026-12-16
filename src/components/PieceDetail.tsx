@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { AlertCircle, Check, ChevronDown, ChevronRight, CircleHelp, Lock, Maximize2, Search, X, AudioLines, Smartphone, Flag, Footprints } from 'lucide-react';
+import { AlertCircle, Check, ChevronDown, ChevronRight, CircleHelp, Lock, Maximize2, Search, X, AudioLines, Smartphone, Flag, Footprints, Map as MapIcon } from 'lucide-react';
 import { Piece, PieceData, SpecItem, PieceSpecsObject } from '../types';
 import { PieceImage } from './PieceImage';
 import { ImageZoomModal } from './ImageZoomModal';
@@ -23,6 +23,7 @@ import { getAnalyticsSite } from '../utils/analytics';
 import { PieceFeedback } from './PieceFeedback';
 import { aDigitos } from '../utils/numerosPantalla.js';
 import { portadaTexts } from '../i18n/portada';
+import { consumeKeepAudio, keepAudioOnLeave } from '../utils/audioKeep';
 import { marcarVisitada } from '../utils/visitadas';
 import { track, noteAudio, setAudioProbe, noteFirstAudio, noteAudioPiece } from '../utils/analytics';
 
@@ -71,6 +72,8 @@ interface PieceDetailProps {
   onOpenPaywall: () => void;
   onBack: () => void;
   onOpenSearch: () => void;
+  /** Si el sitio tiene mapa: abre el mapa SIN detener el audio. */
+  onOpenMap?: () => void;
   /** Dónde está la persona: "Sala 06 · Mexica" o el nombre del recorrido. */
   contextTitle: string;
   /** "3 de 11" o "Parada 3 de 8". */
@@ -132,6 +135,7 @@ export const PieceDetail: React.FC<PieceDetailProps> = ({
   onOpenPaywall,
   onBack,
   onOpenSearch,
+  onOpenMap,
   contextTitle,
   positionLabel,
   onContextClick,
@@ -225,7 +229,8 @@ export const PieceDetail: React.FC<PieceDetailProps> = ({
     setPeekId(null);
     track('piece_view', { p: pieceId, l: currentLanguage });
     return () => {
-      ttsPlayer.stop();
+      // Al ir al mapa el audio sigue sonando (con el mini reproductor); en cualquier otro caso se detiene
+      if (!consumeKeepAudio()) ttsPlayer.stop();
       // Cuánto alcanzó a sonar el audio de esta ficha (por tramos de 25 %), sin guardar nada del teléfono
       const h = heard.current;
       if (h.started) {
@@ -415,6 +420,11 @@ export const PieceDetail: React.FC<PieceDetailProps> = ({
             <button type="button" id="btn-piece-help" onClick={() => setTourOpen(true)} aria-label={strings.intro.pieceOpenLabel} className="btn-icon text-ink-2 max-[399px]:hidden">
               <CircleHelp className="w-5 h-5" strokeWidth={1.9} />
             </button>
+            {onOpenMap && (
+              <button type="button" id="btn-piece-map" onClick={() => { keepAudioOnLeave(); onOpenMap(); }} aria-label={strings.ui.tabs.map} className="btn-icon text-ink-2">
+                <MapIcon className="w-5 h-5" strokeWidth={1.9} />
+              </button>
+            )}
             <button type="button" id="btn-nav-quick-search" onClick={onOpenSearch} aria-label={strings.chrome.nav.searchAria} className="btn-icon text-ink-2">
               <Search className="w-5 h-5" strokeWidth={1.9} />
             </button>
