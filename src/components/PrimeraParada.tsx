@@ -4,6 +4,7 @@ import { PieceData } from '../types';
 import type { SupportedLanguage } from '../i18n/languages';
 import { useLanguage } from '../utils/LanguageContext';
 import { resolvePieceAudio } from '../utils/audioSource';
+import { marcarVisitada } from '../utils/visitadas';
 import { noteAudio, noteAudioPiece, noteFirstAudio, track } from '../utils/analytics';
 import { primeraParadaTexts, duracionCorta } from '../i18n/primeraParada';
 
@@ -74,6 +75,7 @@ export const PrimeraParada: React.FC<Props> = ({ candidatas, siteId, onOpenPiece
         sono = true;
         noteFirstAudio();
         noteAudioPiece(pieceId);
+        marcarVisitada(pieceId);
         track('audio_play', { p: pieceId, l: lang, m: 'corto', k: 'mp3' });
         track('guide_sample', { p: pieceId, l: lang, k: 'primera_parada' });
       });

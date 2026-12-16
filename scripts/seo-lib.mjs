@@ -1251,7 +1251,7 @@ export const PROMO_GRATIS = true;
 const PORTADA = {
   es: {
     titulo: 'Xolotli: audioguías de museos y zonas arqueológicas de México',
-    desc: 'Audioguías en 7 idiomas para el Museo de Antropología, Teotihuacán, Chichén Itzá y más. Elige tu recorrido y escucha las historias, incluso sin internet.',
+    desc: 'Descubre la historia y la cultura de México en tu idioma y a tu ritmo: audioguías de museos y zonas arqueológicas, incluso sin internet.',
     lead: "Descubre museos, ciudades y zonas arqueológicas con audioguías que te cuentan lo que estás viendo, a tu ritmo y sin depender de un grupo.",
     ben: [["Más de 400 paradas cuidadosamente documentadas", "Desde la Piedra del Sol hasta las pirámides de Teotihuacán y Chichén Itzá."], ["Tú decides el recorrido", "Elige una sala o una zona, o sigue una ruta ya armada. Pausa, salta o repite cuando quieras."], ["Funciona sin internet", "Descarga la guía antes de entrar y escúchala aunque no haya señal."], ["En 7 idiomas", "Español, inglés, francés, alemán, italiano, portugués y polaco."]],
     gratis: 'Por tiempo limitado, todos los recorridos son gratis.',
@@ -1262,7 +1262,7 @@ const PORTADA = {
   },
   en: {
     titulo: 'Xolotli: audio guides for museums and ruins in Mexico',
-    desc: 'Audio guides in 7 languages for the Anthropology Museum, Teotihuacan, Chichen Itza and more. Pick your route and hear the stories, even offline.',
+    desc: 'Discover Mexico’s history and culture in your language and at your own pace: audio guides for museums and archaeological sites, even offline.',
     lead: "Discover museums, cities and archaeological sites with audio guides that tell you about what you are looking at, at your own pace and without depending on a group.",
     ben: [["More than 400 carefully researched stops", "From the Sun Stone to the pyramids of Teotihuacan and Chichen Itza."], ["You choose the route", "Pick a room or a zone, or follow a ready-made tour. Pause, skip or replay whenever you like."], ["Works without internet", "Download the guide before you go in and listen even with no signal."], ["In 7 languages", "Spanish, English, French, German, Italian, Portuguese and Polish."]],
     gratis: 'For a limited time, all tours are free.',
@@ -1273,7 +1273,7 @@ const PORTADA = {
   },
   fr: {
     titulo: 'Xolotli : audioguides pour musées et sites du Mexique',
-    desc: 'Audioguides en 7 langues pour le Musée d’anthropologie, Teotihuacan, Chichén Itzá et plus. Choisissez votre parcours et écoutez les histoires, même hors ligne.',
+    desc: 'Découvrez l’histoire et la culture du Mexique dans votre langue et à votre rythme : audioguides de musées et sites archéologiques, même hors ligne.',
     lead: "Découvrez musées, villes et sites archéologiques avec des audioguides qui vous racontent ce que vous voyez, à votre rythme, sans dépendre d’un groupe.",
     ben: [["Plus de 400 étapes soigneusement documentées", "De la Pierre du Soleil aux pyramides de Teotihuacan et de Chichén Itzá."], ["Vous choisissez le parcours", "Choisissez une salle ou une zone, ou suivez un parcours tout prêt. Pause, saut ou répétition à volonté."], ["Fonctionne sans internet", "Téléchargez le guide avant d’entrer et écoutez-le même sans réseau."], ["En 7 langues", "Espagnol, anglais, français, allemand, italien, portugais et polonais."]],
     gratis: 'Pour une durée limitée, tous les parcours sont gratuits.',
@@ -1284,7 +1284,7 @@ const PORTADA = {
   },
   pl: {
     titulo: 'Xolotli: audioprzewodniki po muzeach i stanowiskach Meksyku',
-    desc: 'Audioprzewodniki w 7 językach: Muzeum Antropologii, Teotihuacan, Chichén Itzá i więcej. Wybierz trasę i słuchaj historii, także offline.',
+    desc: 'Odkryj historię i kulturę Meksyku w swoim języku i we własnym tempie: audioprzewodniki po muzeach i strefach archeologicznych, także offline.',
     lead: "Odkrywaj muzea, miasta i stanowiska archeologiczne z audioprzewodnikami, które opowiadają o tym, co widzisz – w twoim tempie i bez grupy.",
     ben: [["Ponad 400 starannie opracowanych przystanków", "Od Kamienia Słońca po piramidy Teotihuacan i Chichén Itzá."], ["Ty wybierasz trasę", "Wybierz salę lub strefę albo gotową trasę. Zatrzymaj, pomiń lub powtórz, kiedy chcesz."], ["Działa bez internetu", "Pobierz przewodnik przed wejściem i słuchaj nawet bez zasięgu."], ["W 7 językach", "Hiszpański, angielski, francuski, niemiecki, włoski, portugalski i polski."]],
     gratis: 'Przez ograniczony czas wszystkie trasy są bezpłatne.',
@@ -1295,7 +1295,7 @@ const PORTADA = {
   },
   de: {
     titulo: 'Xolotli: Audioguides für Museen und Ruinen in Mexiko',
-    desc: 'Audioguides in 7 Sprachen für das Anthropologiemuseum, Teotihuacan, Chichén Itzá und mehr. Route wählen und Geschichten hören, auch offline.',
+    desc: 'Entdecken Sie Mexikos Geschichte und Kultur in Ihrer Sprache und Ihrem Tempo: Audioguides für Museen und Ausgrabungsstätten, auch offline.',
     lead: "Entdecke Museen, Städte und archäologische Stätten mit Audioguides, die dir erzählen, was du gerade siehst – in deinem Tempo und ohne Gruppe.",
     ben: [["Mehr als 400 sorgfältig recherchierte Stationen", "Vom Sonnenstein bis zu den Pyramiden von Teotihuacan und Chichén Itzá."], ["Du bestimmst die Route", "Wähle einen Raum oder Bereich oder folge einer fertigen Tour. Pausieren, überspringen oder wiederholen, wann du willst."], ["Funktioniert ohne Internet", "Lade den Guide vor dem Eintritt herunter und hör ihn auch ohne Empfang."], ["In 7 Sprachen", "Spanisch, Englisch, Französisch, Deutsch, Italienisch, Portugiesisch und Polnisch."]],
     gratis: 'Für begrenzte Zeit sind alle Touren kostenlos.',
@@ -1306,7 +1306,7 @@ const PORTADA = {
   },
   pt: {
     titulo: 'Xolotli: audioguias de museus e sítios do México',
-    desc: 'Audioguias em 7 idiomas para o Museu de Antropologia, Teotihuacán, Chichén Itzá e mais. Escolha seu roteiro e ouça as histórias, mesmo sem internet.',
+    desc: 'Descubra a história e a cultura do México no seu idioma e no seu ritmo: audioguias de museus e zonas arqueológicas, mesmo sem internet.',
     lead: "Descubra museus, cidades e sítios arqueológicos com audioguias que contam o que você está vendo, no seu ritmo e sem depender de um grupo.",
     ben: [["Mais de 400 paradas cuidadosamente documentadas", "Da Pedra do Sol às pirâmides de Teotihuacán e Chichén Itzá."], ["Você escolhe o roteiro", "Escolha uma sala ou uma zona, ou siga um roteiro pronto. Pause, pule ou repita quando quiser."], ["Funciona sem internet", "Baixe o guia antes de entrar e ouça mesmo sem sinal."], ["Em 7 idiomas", "Espanhol, inglês, francês, alemão, italiano, português e polonês."]],
     gratis: 'Por tempo limitado, todos os roteiros são gratuitos.',
@@ -1317,7 +1317,7 @@ const PORTADA = {
   },
   it: {
     titulo: 'Xolotli: audioguide per musei e siti archeologici del Messico',
-    desc: 'Audioguide in 7 lingue per il Museo di Antropologia, Teotihuacan, Chichén Itzá e altro. Scegli il percorso e ascolta le storie, anche offline.',
+    desc: 'Scopri la storia e la cultura del Messico nella tua lingua e al tuo ritmo: audioguide di musei e siti archeologici, anche offline.',
     lead: "Scopri musei, città e siti archeologici con audioguide che ti raccontano ciò che stai guardando, con i tuoi tempi e senza dipendere da un gruppo.",
     ben: [["Oltre 400 tappe accuratamente documentate", "Dalla Pietra del Sole alle piramidi di Teotihuacan e Chichén Itzá."], ["Scegli tu il percorso", "Scegli una sala o una zona, o segui un percorso già pronto. Pausa, salta o ripeti quando vuoi."], ["Funziona senza internet", "Scarica la guida prima di entrare e ascoltala anche senza rete."], ["In 7 lingue", "Spagnolo, inglese, francese, tedesco, italiano, portoghese e polacco."]],
     gratis: 'Per un periodo limitato, tutti i percorsi sono gratuiti.',
