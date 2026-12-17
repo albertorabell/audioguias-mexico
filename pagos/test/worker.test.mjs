@@ -999,7 +999,7 @@ test('/analitica: pide la clave, avisa si no está configurada y resume lo que d
     const b = JSON.parse(init.body);
     consultas.push({ auth: init.headers.Authorization, q: b.query, v: b.variables });
     const ok = (acc) => new Response(JSON.stringify({ data: { viewer: { accounts: [acc] } }, errors: null }), { status: 200 });
-    if (b.query.includes('rumWebVitalsEventsAdaptiveGroups')) return ok({ rumWebVitalsEventsAdaptiveGroups: [{ count: 40, quantiles: { largestContentfulPaintP75: 1800, interactionToNextPaintP75: 120, cumulativeLayoutShiftP75: 0.01 } }] });
+    if (b.query.includes('rumWebVitalsEventsAdaptiveGroups')) return ok({ rumWebVitalsEventsAdaptiveGroups: [{ count: 40, quantiles: { largestContentfulPaintP75: 1800000, interactionToNextPaintP75: 120000, cumulativeLayoutShiftP75: 0.01 } }] });
     if (b.query.includes('userAgentBrowser')) return new Response(JSON.stringify({ data: null, errors: [{ message: 'unknown field' }] }), { status: 200 });
     if (b.query.includes('requestPath')) return ok({ rumPageloadEventsAdaptiveGroups: [{ count: 30, sum: { visits: 20 }, dimensions: { requestPath: '/guias/museo-frida-kahlo-casa-azul/' } }, { count: 5, sum: { visits: 4 }, dimensions: { requestPath: '/' } }] });
     if (b.query.includes('refererHost')) return ok({ rumPageloadEventsAdaptiveGroups: [{ count: 12, sum: { visits: 9 }, dimensions: { refererHost: 'www.google.com' } }, { count: 3, sum: { visits: 3 }, dimensions: { refererHost: '' } }] });
