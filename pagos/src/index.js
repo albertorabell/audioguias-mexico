@@ -554,8 +554,11 @@ async function vitalesDeCloudflare(env, filtro) {
   const g = (cuenta.rumWebVitalsEventsAdaptiveGroups || [])[0];
   if (!g) return null;
   const qn = g.quantiles || {};
-  const num = (v) => (v == null ? null : Number(v));
-  return { muestras: Number(g.count) || 0, lcp_ms: num(qn.largestContentfulPaintP75), inp_ms: num(qn.interactionToNextPaintP75), cls: num(qn.cumulativeLayoutShiftP75) };
+  // Cloudflare entrega los tiempos en microsegundos (un valor negativo significa «sin dato»); el panel espera milisegundos.
+  // El CLS no tiene unidad.
+  const num = (v) => (v == null || !Number.isFinite(Number(v)) || Number(v) < 0 ? null : Number(v));
+  const ms = (v) => { const n = num(v); return n === null ? null : Math.round(n / 100) / 10; };
+  return { muestras: Number(g.count) || 0, lcp_ms: ms(qn.largestContentfulPaintP75), inp_ms: ms(qn.interactionToNextPaintP75), cls: num(qn.cumulativeLayoutShiftP75) };
 }
 
 async function handleAnalytics(request, env, url, cors) {
