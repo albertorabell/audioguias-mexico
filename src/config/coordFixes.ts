@@ -54,7 +54,7 @@ export const COORD_FIXES: Record<string, [number, number]> = {
   // Museo Frida Kahlo
   fri_00_fachada_azul: [19.355333, -99.162386],
   // Centro Histórico
-  cdmx_39_culturas_mundo: [19.432947, -99.130618],
+  cdmx_39_culturas_mundo: [19.433269, -99.130464],
   // Chichén Itzá
   chi_39_final_memoria: [20.68271, -88.57147],
 };
