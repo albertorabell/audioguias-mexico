@@ -70,7 +70,7 @@
   // Primer día del periodo actual y del anterior (en UTC, como las cuentas del servidor)
   function periodStart() { return shiftDay(isoDay(new Date()), -(Number($('days').value) - 1)); }
 
-  // Cada clave: evento|sitio|obra|idioma|modo|tipo
+  // Cada clave: evento|sitio|obra|idioma|modo|tipo|dispositivo (el último solo en algunos eventos)
   function rows(prev) {
     var out = [];
     var start = periodStart(), prevStart = shiftDay(start, -Number($('days').value));
@@ -79,7 +79,7 @@
       Object.keys(data[day]).forEach(function (k) {
         if (k === '_descartados') return;
         var p = k.split('|');
-        out.push({ day: day, e: p[0], s: p[1] || '', p: p[2] || '', l: p[3] || '', m: p[4] || '', k: p[5] || '', n: data[day][k] });
+        out.push({ day: day, e: p[0], s: p[1] || '', p: p[2] || '', l: p[3] || '', m: p[4] || '', k: p[5] || '', d: p[6] || '', n: data[day][k] });
       });
     });
     return out;
@@ -227,6 +227,7 @@
 
     // Recorridos (resumen anónimo de cada visita)
     renderVisits();
+    renderDevices(rs);
     renderMessages();
   }
 
@@ -375,6 +376,65 @@
     if (!hs) hbox.textContent = 'Todavía no hay datos de audios.';
     bars($('vmins'), mins, function (k) { return k === '1' ? 'Hasta 1' : k.indexOf('+') > -1 ? 'Más de ' + k.replace('+', '') : 'Hasta ' + k; }, ['1', '3', '5', '10', '20', '40', '40+']);
     bars($('vsites'), group('sitio'), function (k) { return k; }, null, 10);
+  }
+
+
+  // ───────────── Por dispositivo ─────────────
+  var OS_NAMES = { ios: 'iPhone / iPad', android: 'Android', escritorio: 'Computadora', otro: 'Otro' };
+  var NAV_NAMES = { safari: 'Safari', chrome: 'Chrome', firefox: 'Firefox', edge: 'Edge', samsung: 'Samsung Internet', webview: 'Navegador dentro de otra app (Instagram, WhatsApp…)', otro: 'Otro' };
+  function renderDevices(rs) {
+    var v = visits || {};
+    function g(k) { return v[k] || 0; }
+    function table(box, head, body) {
+      box.innerHTML = '';
+      var t = el('table'); var tr = el('tr');
+      head.forEach(function (h) { tr.appendChild(el('th', h)); }); t.appendChild(tr);
+      body.forEach(function (row) { var r = el('tr'); row.forEach(function (c) { r.appendChild(el('td', c)); }); t.appendChild(r); });
+      box.appendChild(t);
+    }
+    function barsOf(box, m, labelOf, empty) {
+      box.innerHTML = '';
+      var keys = Object.keys(m).filter(function (k) { return m[k]; }).sort(function (a, b) { return m[b] - m[a]; }).slice(0, 12), tot = 0;
+      Object.keys(m).forEach(function (k) { tot += m[k]; });
+      keys.forEach(function (k) {
+        var row = el('div', undefined, 'hbar'); row.appendChild(el('span', labelOf(k)));
+        var tr = el('div', undefined, 'track'), f = el('div', undefined, 'fill'); f.style.width = (m[k] / tot) * 100 + '%'; tr.appendChild(f); row.appendChild(tr);
+        row.appendChild(el('span', fmt(m[k]) + ' · ' + pct(m[k], tot), 'n')); box.appendChild(row);
+      });
+      if (!keys.length) box.textContent = empty;
+    }
+    var oses = ['ios', 'android', 'escritorio', 'otro'], body = [], any = 0;
+    oses.forEach(function (o) {
+      var n = g('so|' + o); any += n;
+      if (!n) return;
+      var sin = g('so_audios|' + o + '|0');
+      var menos1 = g('so_minutos|' + o + '|1');
+      var cinco = g('so_minutos|' + o + '|10') + g('so_minutos|' + o + '|20') + g('so_minutos|' + o + '|40') + g('so_minutos|' + o + '|40+');
+      var oyen = g('so_escucha|' + o + '|50') + g('so_escucha|' + o + '|75') + g('so_escucha|' + o + '|100') + g('so_escucha|' + o + '|25');
+      var casi = g('so_escucha|' + o + '|75') + g('so_escucha|' + o + '|100');
+      body.push([OS_NAMES[o], fmt(n) + ' (' + pct(n, v.visitas || any) + ')', pct(n - sin, n), pct(g('so_pase|' + o), n), pct(menos1, n), pct(cinco, n), oyen ? pct(casi, oyen) : '–', pct(g('so_instalada|' + o), n)]);
+    });
+    table($('devTable'), ['Dispositivo', 'Visitas', 'Oyen algún audio', 'Ven el pase', 'Menos de 1 min', 'Más de 5 min', 'Oyen más de la mitad del audio', 'App instalada'], body);
+    if (!body.length) $('devTable').textContent = 'Todavía no hay datos por dispositivo (empiezan a contarse con la actualización).';
+
+    // Aperturas y fallos por sistema (eventos, sí se filtran por sitio)
+    function byOs(ev) { var m = {}; rs.forEach(function (r) { if (r.e === ev && r.d) { var o = r.d.split('-')[0]; m[o] = (m[o] || 0) + r.n; } }); return m; }
+    var op = byOs('app_open'), er = byOs('app_error'), ae = byOs('audio_error'), fa = byOs('first_audio'), pw = byOs('paywall_open');
+    var eb = [];
+    oses.forEach(function (o) {
+      if (!op[o] && !er[o]) return;
+      eb.push([OS_NAMES[o], fmt(op[o] || 0), fmt(er[o] || 0), op[o] ? (Math.round(((er[o] || 0) / op[o]) * 1000) / 10) + ' por cada 100' : '–', fmt(ae[o] || 0), op[o] ? pct(fa[o] || 0, op[o]) : '–', fmt(pw[o] || 0)]);
+    });
+    table($('devErrors'), ['Dispositivo', 'Aperturas', 'Fallos de la app', 'Fallos por aperturas', 'Fallos de audio', 'Llegan al primer audio', 'Ven el pase'], eb);
+    if (!eb.length) $('devErrors').textContent = 'Todavía no hay datos por dispositivo.';
+
+    var combos = {}; Object.keys(v).forEach(function (k) { if (k.indexOf('dispositivo|') === 0) combos[k.slice(12)] = v[k]; });
+    barsOf($('devCombos'), combos, function (k) { var p = k.split('-'); return (OS_NAMES[p[0]] || p[0]) + ' · ' + (NAV_NAMES[p[1]] || p[1]); }, 'Todavía no hay datos.');
+    var modo = {}; Object.keys(v).forEach(function (k) { if (k.indexOf('modo|') === 0) modo[k.slice(5)] = v[k]; });
+    barsOf($('devMode'), modo, function (k) { return k === 'instalada' ? 'App instalada en la pantalla de inicio' : 'Desde el navegador'; }, 'Todavía no hay datos.');
+    var lang = {}; Object.keys(v).forEach(function (k) { if (k.indexOf('idioma_tel|') === 0) lang[k.slice(11)] = v[k]; });
+    var langNames = null; try { langNames = new Intl.DisplayNames(['es'], { type: 'language' }); } catch (e) {}
+    barsOf($('devLang'), lang, function (k) { try { return (langNames && langNames.of(k)) || k; } catch (e) { return k; } }, 'Todavía no hay datos.');
   }
 
   $('loginForm').addEventListener('submit', function (e) { e.preventDefault(); load(); });

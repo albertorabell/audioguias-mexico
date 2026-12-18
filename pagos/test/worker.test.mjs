@@ -1027,3 +1027,45 @@ test('/analitica: pide la clave, avisa si no está configurada y resume lo que d
     globalThis.fetch = previo;
   }
 });
+
+test('dispositivo anónimo: solo listas cerradas, solo en los eventos permitidos y desglose de la visita', async () => {
+  env.STATS_KEY = 'k';
+  const ev = (body) => call('/evento', { body, origin: ORIGIN });
+  assert.equal((await ev({ e: 'app_open', l: 'es', k: 'directo', d: 'ios-safari' })).status, 204);
+  assert.equal((await ev({ e: 'app_open', l: 'es', k: 'directo', d: 'ios-safari' })).status, 204);
+  assert.equal((await ev({ e: 'app_open', l: 'es', k: 'directo', d: 'Mozilla/5.0 (iPhone)' })).status, 204); // texto libre: se ignora
+  assert.equal((await ev({ e: 'app_error', k: 'red', d: 'android-chrome' })).status, 204);
+  assert.equal((await ev({ e: 'piece_view', p: 'mna_s06_piedra_sol', l: 'es', d: 'ios-safari' })).status, 204); // este evento no lleva dispositivo
+  const rc = (body) => call('/recorrido', { body, origin: ORIGIN });
+  assert.equal((await rc({ p: ['inicio', 'ficha'], n: 2, a: 1, c: 80, d: 400, w: true, o: 'ios-safari', x: false, i: 'en' })).status, 204);
+  assert.equal((await rc({ p: ['inicio'], n: 1, a: 0, d: 20, o: 'android-chrome', x: true, i: 'es' })).status, 204);
+  assert.equal((await rc({ p: ['inicio'], n: 1, a: 0, d: 20, o: 'raro-raro', i: 'xx1' })).status, 204); // sin dispositivo válido: cuenta la visita, no el desglose
+
+  const est = await (await call('/estadisticas?dias=7', { method: 'GET', origin: null, headers: { Authorization: 'Bearer k' } })).json();
+  const hoy = Object.values(est.conteos)[0];
+  assert.equal(hoy['app_open|||es||directo|ios-safari'], 2);
+  assert.equal(hoy['app_open|||es||directo'], 1);
+  assert.equal(hoy['app_error|||||red|android-chrome'], 1);
+  assert.equal(hoy['piece_view||mna_s06_piedra_sol|es||'], 1);
+  assert.equal(Object.keys(hoy).some((k) => k.startsWith('piece_view') && k.includes('ios')), false);
+
+  const { conteos: c } = await (await call('/recorridos', { method: 'GET', origin: null, headers: { Authorization: 'Bearer k' } })).json();
+  assert.equal(c.visitas, 3);
+  assert.equal(c['so|ios'], 1);
+  assert.equal(c['so|android'], 1);
+  assert.equal(c['nav|safari'], 1);
+  assert.equal(c['dispositivo|ios-safari'], 1);
+  assert.equal(c['modo|instalada'], 1);
+  assert.equal(c['modo|navegador'], 1);
+  assert.equal(c['so_audios|ios|1'], 1);
+  assert.equal(c['so_audios|android|0'], 1);
+  assert.equal(c['so_minutos|ios|10'], 1);
+  assert.equal(c['so_escucha|ios|100'], 1);
+  assert.equal(c['so_pase|ios'], 1);
+  assert.equal(c['so_instalada|android'], 1);
+  assert.equal(c['so_salida|ios|ficha'], 1);
+  assert.equal(c['idioma_tel|en'], 1);
+  assert.equal(c['idioma_tel|es'], 1);
+  assert.equal(Object.keys(c).some((k) => k.includes('raro') || k.includes('xx1')), false);
+  assert.equal(c['audios|0'], 2); // los desgloses de siempre no cambian
+});
