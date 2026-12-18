@@ -7,7 +7,7 @@
 //   POST /status     revisa si una clave sigue vigente
 //   POST /stripe-webhook  Stripe avisa de reembolsos y disputas: el pase se cancela solo
 //   POST /evento      la app cuenta (sin datos personales) qué se usa: obra vista, audio, pantalla del pase...
-//   POST /recorrido    al cerrar la app, el resumen anónimo de la visita (pantallas, audios, duración); sin identificador
+//   POST /recorrido    al cerrar la app, el resumen anónimo de la visita (pantallas, audios, duración, tipo de dispositivo); sin identificador
 //   GET  /recorridos   resumen de esas visitas (solo con la clave STATS_KEY); se borran a los 60 días
 //   GET  /analitica   visitas a las páginas públicas, de dónde llegan y Core Web Vitals, de Cloudflare Web Analytics (solo con STATS_KEY; pide los secretos CF_ANALYTICS_TOKEN y CF_ACCOUNT_ID)
 //   POST /contacto     mensaje o reporte de error del formulario de la app; se guarda 90 días y avisa por correo
@@ -344,6 +344,16 @@ const EVENTS = new Set([
   'first_audio', 'audio_error', 'paywall_block', 'free_end', 'route_stop', 'ally_visit', 'second_audio', 'pass_start', 'pass_recover', 'guide_sample', 'sample_tap', 'sample_half', 'review',
 ]);
 const PIECE_RE = /^[a-z0-9_]{3,60}$/;
+// Dispositivo anónimo: «sistema-navegador» con listas cerradas (nada del texto del navegador ni del modelo).
+const OS_LIST = new Set(['ios', 'android', 'escritorio', 'otro']);
+const BROWSER_LIST = new Set(['safari', 'chrome', 'firefox', 'edge', 'samsung', 'webview', 'otro']);
+/** «ios-safari» → «ios-safari»; cualquier otra cosa → ''. */
+function cleanDevice(v) {
+  const m = typeof v === 'string' ? /^([a-z]{3,10})-([a-z]{3,10})$/.exec(v) : null;
+  return m && OS_LIST.has(m[1]) && BROWSER_LIST.has(m[2]) ? v : '';
+}
+// Solo estos eventos llevan el dispositivo en su clave (los demás se multiplicarían por obra e idioma y llenarían el día).
+const DEVICE_EVENTS = new Set(['app_open', 'app_error', 'audio_error', 'first_audio', 'second_audio', 'paywall_open', 'checkout_start', 'install', 'sample_tap', 'guide_sample', 'sample_half']);
 const DAILY_KEY_LIMIT = 3000;
 
 
@@ -355,7 +365,10 @@ const DAILY_KEY_LIMIT = 3000;
 async function countEvent(env, name, f = {}) {
   if (!EVENTS.has(name)) return;
   const field = (v, re) => (typeof v === 'string' && re.test(v) ? v : '');
-  const key = [name, field(f.s, /^[a-z0-9_-]{1,40}$/i).toLowerCase(), field(f.p, PIECE_RE), field(f.l, /^[a-z]{2}$/), field(f.m, /^(corto|largo)$/), field(f.k, /^[a-z0-9_-]{1,20}$/i)].join('|');
+  const parts = [name, field(f.s, /^[a-z0-9_-]{1,40}$/i).toLowerCase(), field(f.p, PIECE_RE), field(f.l, /^[a-z]{2}$/), field(f.m, /^(corto|largo)$/), field(f.k, /^[a-z0-9_-]{1,20}$/i)];
+  const dev = DEVICE_EVENTS.has(name) ? cleanDevice(f.d) : '';
+  if (dev) parts.push(dev); // séptimo campo; sin dispositivo la clave queda igual que siempre
+  const key = parts.join('|');
   const day = new Date().toISOString().slice(0, 10);
   if (env.CONTADOR) {
     try {
@@ -424,7 +437,7 @@ async function handleEvent(request, env, cfg, cors) {
   // Sin sitio (por ejemplo, la pantalla de inicio) el evento se cuenta sin sitio, no en el primero de la lista
   const site = siteKey(body.s);
   if (site && !book.ids.has(site)) return json({ error: 'bad_request' }, 400, cors);
-  await countEvent(env, body.e, { s: site, p: body.p, l: body.l, m: body.m, k: body.k });
+  await countEvent(env, body.e, { s: site, p: body.p, l: body.l, m: body.m, k: body.k, d: body.d });
   // País de la visita: lo da Cloudflare en la petición (dos letras). No se guarda la IP ni nada más, solo el contador del país.
   if (body.e === 'app_open') {
     const country = String(request.cf?.country || request.headers.get('CF-IPCountry') || '').toUpperCase();
@@ -450,16 +463,37 @@ async function handleVisit(request, env, cfg, cors) {
   const num = (v, max) => (Number.isInteger(v) && v >= 0 ? Math.min(v, max) : 0);
   const book = await loadBook(env, cfg);
   const sites = [...new Set((Array.isArray(b.s) ? b.s : []).map(siteKey).filter((x) => x && book.ids.has(x)))].slice(0, 4);
+  // Dispositivo de la visita («sistema-navegador»); sin él (versión vieja de la app) no se cuenta en estos desgloses
+  const dev = cleanDevice(b.o);
+  const [so, nav] = dev ? dev.split('-') : ['', ''];
+  const nAud = num(b.a, 99);
+  const bAud = bucket(nAud, [0, 1, 2, 3, 5, 10]);
+  const bMin = bucket(Math.round(num(b.d, 100000) / 60), [1, 3, 5, 10, 20, 40]);
   const keys = [
     `ruta|${b.p.join('>')}`,
     `entrada|${b.p[0]}`,
     `salida|${b.p[b.p.length - 1]}`,
     `pantallas|${bucket(num(b.n, 99), [1, 2, 3, 5, 8, 12, 20])}`,
-    `audios|${bucket(num(b.a, 99), [0, 1, 2, 3, 5, 10])}`,
-    `minutos|${bucket(Math.round(num(b.d, 100000) / 60), [1, 3, 5, 10, 20, 40])}`,
+    `audios|${bAud}`,
+    `minutos|${bMin}`,
     ...sites.map((x) => `sitio|${x}`),
-    ...(num(b.a, 99) > 0 ? [`escucha|${bucket(num(b.c, 100), [25, 50, 75, 100])}`] : []),
+    ...(nAud > 0 ? [`escucha|${bucket(num(b.c, 100), [25, 50, 75, 100])}`] : []),
     ...(b.w === true ? ['vio_pase'] : []),
+    // Por dispositivo: cuántas visitas, cuánto se quedan, cuántos audios y hasta dónde oyen
+    ...(dev
+      ? [
+          `so|${so}`, `nav|${nav}`, `dispositivo|${dev}`,
+          `modo|${b.x === true ? 'instalada' : 'navegador'}`,
+          `so_audios|${so}|${bAud}`, `so_minutos|${so}|${bMin}`,
+          `so_pantallas|${so}|${bucket(num(b.n, 99), [1, 2, 3, 5, 8, 12, 20])}`,
+          `so_entrada|${so}|${b.p[0]}`, `so_salida|${so}|${b.p[b.p.length - 1]}`,
+          `nav_audios|${nav}|${bAud}`, `nav_minutos|${nav}|${bMin}`,
+          ...(nAud > 0 ? [`so_escucha|${so}|${bucket(num(b.c, 100), [25, 50, 75, 100])}`] : []),
+          ...(b.w === true ? [`so_pase|${so}`] : []),
+          ...(b.x === true ? [`so_instalada|${so}`] : []),
+        ]
+      : []),
+    ...(/^[a-z]{2}$/.test(String(b.i || '')) ? [`idioma_tel|${b.i}`] : []),
   ];
   try {
     const dk = visitDayKey();

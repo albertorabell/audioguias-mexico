@@ -1,8 +1,10 @@
 import { slugDeRuta } from './aliado';
 import { PAYMENTS_API_URL } from '../config/payments';
+import { clasificarDispositivo } from './dispositivo';
 
 /**
- * Conteo anónimo de uso. Solo se manda el nombre del evento y, si aplica, la obra, el idioma y el tipo de audio.
+ * Conteo anónimo de uso. Solo se manda el nombre del evento y, si aplica, la obra, el idioma, el tipo de audio y el tipo de dispositivo
+ * (iPhone, Android o computadora, y la familia del navegador; nunca el modelo ni el texto completo del navegador).
  * NO se manda ningún identificador de dispositivo ni de persona, y no se guardan cookies ni nada en el teléfono.
  * Además, al cerrar la app se manda UN resumen de la visita (pantallas por las que pasó, cuántos audios, cuánto tiempo);
  * ese resumen vive solo en memoria y tampoco lleva identificador. Ver el aviso de privacidad (src/i18n/aviso.ts).
@@ -153,6 +155,42 @@ export function trafficSource(): TrafficSource {
   return SOURCE;
 }
 
+/**
+ * Tipo de dispositivo y navegador, en categorías muy generales (nunca el texto completo del navegador ni un modelo):
+ * sistema = ios | android | escritorio | otro; navegador = safari | chrome | firefox | edge | samsung | webview | otro.
+ * «webview» es el navegador interno de otra app (Instagram, Facebook, WhatsApp…). Se calcula al cargar, solo en el teléfono.
+ */
+export type DeviceOS = 'ios' | 'android' | 'escritorio' | 'otro';
+export type DeviceBrowser = 'safari' | 'chrome' | 'firefox' | 'edge' | 'samsung' | 'webview' | 'otro';
+
+export const classifyDevice = (ua: string, platform = '', touchPoints = 0) => clasificarDispositivo(ua, platform, touchPoints) as { so: DeviceOS; nav: DeviceBrowser };
+
+let DEVICE = 'otro-otro';
+let INSTALLED = false;
+let PHONE_LANG = '';
+try {
+  if (typeof navigator !== 'undefined') {
+    const d = classifyDevice(navigator.userAgent, (navigator as any).platform || '', navigator.maxTouchPoints || 0);
+    DEVICE = `${d.so}-${d.nav}`;
+    INSTALLED = !!(window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || (navigator as any).standalone === true;
+    const l = String(navigator.language || '').slice(0, 2).toLowerCase();
+    PHONE_LANG = /^[a-z]{2}$/.test(l) ? l : '';
+  }
+} catch {
+  /* sin acceso al navegador: se queda en «otro-otro» */
+}
+
+/** Dispositivo de esta visita, «sistema-navegador» (por ejemplo «ios-safari»). */
+export function deviceTag(): string {
+  return DEVICE;
+}
+
+/** Eventos que llevan el dispositivo (los que no se multiplican por obra, para no llenar los contadores del día). */
+const DEVICE_EVENTS = new Set<AnalyticsEvent>([
+  'app_open', 'app_error', 'audio_error', 'first_audio', 'second_audio', 'paywall_open', 'checkout_start', 'install',
+  'sample_tap', 'guide_sample', 'sample_half',
+]);
+
 let currentSite = '';
 
 /** Sitio que se está viendo. Se agrega solo a cada evento para saber qué sitios se usan; no identifica a nadie. */
@@ -186,7 +224,7 @@ export function track(e: AnalyticsEvent, fields: AnalyticsFields = {}): void {
       method: 'POST',
       keepalive: true,
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ e, ...(currentSite ? { s: currentSite } : {}), ...fields }),
+      body: JSON.stringify({ e, ...(currentSite ? { s: currentSite } : {}), ...(DEVICE_EVENTS.has(e) ? { d: DEVICE } : {}), ...fields }),
     }).catch(() => undefined);
   } catch {
     /* sin red o sin fetch: no pasa nada */
@@ -261,6 +299,9 @@ export function flushVisit(): void {
         d: Math.round((Date.now() - v.start) / 1000),
         s: [...v.sites],
         w: v.paywall,
+        o: DEVICE,
+        x: INSTALLED,
+        i: PHONE_LANG,
       }),
     }).catch(() => undefined);
   } catch {
