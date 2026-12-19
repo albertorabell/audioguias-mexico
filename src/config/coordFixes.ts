@@ -37,7 +37,7 @@ export const COORD_FIXES: Record<string, [number, number]> = {
   chap_26_terraza_oriente_reforma: [19.420774, -99.180952],
   // Xochicalco: plano del INAH georreferenciado
   xoc_03_camino_entrada: [18.803829, -99.293951],
-  xoc_08_juego_pelota_sur: [18.802374, -99.297659],
+  xoc_08_juego_pelota_sur: [18.8025, -99.2970],
   xoc_12_plaza_principal_accesos: [18.80453, -99.296755],
   xoc_18_observatorio: [18.805354, -99.297458],
   xoc_25_rampa_animales: [18.803635, -99.295596],
