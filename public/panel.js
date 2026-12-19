@@ -206,7 +206,7 @@
       if (c === 'XX' || c === 'T1') return 'No se sabe';
       try { return (regionNames && regionNames.of(c)) || c; } catch (e) { return c; }
     }, 'Todavía no hay datos de país (empiezan a contarse desde la última actualización).');
-    var srcNames = { app_instalada: 'Abren la app instalada', qr: 'Un QR o enlace con código', buscador: 'Un buscador (Google, Bing…)', ia: 'Un asistente de IA (ChatGPT, Perplexity…)', redes: 'Redes sociales', otro_sitio: 'Otra página web', directo: 'Escribieron la dirección o la tenían guardada' };
+    var srcNames = { app_instalada: 'Abren la app instalada', qr: 'Un QR o enlace con código', buscador: 'Un buscador (Google, Bing…)', ia: 'Un asistente de IA (ChatGPT, Perplexity…)', redes: 'Redes sociales', otro_sitio: 'Otra página web', desde_guia: 'Una guía o página de xolotli.com', directo: 'Escribieron la dirección o la tenían guardada' };
     tally($('sources'), 'app_open', function (k) { return srcNames[k] || k; }, 'Todavía no hay datos de origen.');
     var scrNames = { inicio: 'Inicio', salas: 'Salas o zonas', recorridos: 'Recorridos', mapa: 'Mapa', buscar: 'Buscar', sala: 'Dentro de una sala', ficha: 'Ficha de una obra o parada', asistente: 'Asistente de recorrido', fin_recorrido: 'Final de un recorrido' };
     tally($('screens'), 'screen_view', function (k) { return scrNames[k] || k; }, 'Todavía no hay datos de pantallas.');

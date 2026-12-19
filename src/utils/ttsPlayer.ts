@@ -9,6 +9,7 @@
  */
 
 import { getAssetUrl } from './urlHelper';
+import { track } from './analytics';
 import { stripLinks } from './pieceLinks';
 import { getCurrentLanguage } from '../i18n/runtime';
 import { getStrings } from '../i18n';
@@ -514,6 +515,8 @@ class TTSPlayer {
             return;
           }
           console.warn('HTML5 Audio falló al cargar MP3, activando síntesis de voz');
+          // Se anota para que no parezca que sonó el MP3: el MP3 falló y se lee con la voz del teléfono
+          track('audio_error', { p: meta?.pieceId, l: meta?.lang, k: 'mp3_a_voz' });
           this.cleanupHtmlAudio();
           this.playSpeechSynthesis(text, title, onEnd, meta);
         };

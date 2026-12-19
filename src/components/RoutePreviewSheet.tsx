@@ -10,6 +10,9 @@ interface RoutePreviewSheetProps {
   closingTime?: string;
   onStart: (route: SiteRoute) => void;
   onSeeStops?: () => void;
+  /** «Descargar esta ruta»: baja solo las paradas de esta ruta para usarlas sin internet. Sin él no se muestra el botón. */
+  onDownload?: (route: SiteRoute) => void;
+  downloadLabel?: string;
   onClose: () => void;
 }
 
@@ -25,7 +28,7 @@ export const minutesUntil = (closing: string | undefined, now: Date = new Date()
 };
 
 /** La hoja que se abre al primer toque en una ruta: qué verás y cuánto dura. Solo «Empezar ruta» arranca. */
-export const RoutePreviewSheet: React.FC<RoutePreviewSheetProps> = ({ route, closingTime, onStart, onSeeStops, onClose }) => {
+export const RoutePreviewSheet: React.FC<RoutePreviewSheetProps> = ({ route, closingTime, onStart, onSeeStops, onDownload, downloadLabel, onClose }) => {
   const { strings } = useLanguage();
   const u = strings.ui;
   const m = u.museum;
@@ -76,6 +79,11 @@ export const RoutePreviewSheet: React.FC<RoutePreviewSheetProps> = ({ route, clo
         <button type="button" id="btn-preview-start" onClick={() => onStart(route)} className="btn-primary w-full mt-5">
           {m.previewStart}
         </button>
+        {onDownload && downloadLabel && (
+          <button type="button" id="btn-preview-download" onClick={() => onDownload(route)} className="mt-1 w-full min-h-11 inline-flex items-center justify-center text-ui font-semibold text-jade-ink cursor-pointer rounded-full active:bg-raised">
+            {downloadLabel}
+          </button>
+        )}
         {onSeeStops && (
           <button type="button" id="btn-preview-stops" onClick={onSeeStops} className="mt-1 w-full min-h-11 inline-flex items-center justify-center text-ui font-semibold text-jade-ink cursor-pointer rounded-full active:bg-raised">
             {m.previewStops}

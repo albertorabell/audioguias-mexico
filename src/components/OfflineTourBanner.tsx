@@ -96,12 +96,12 @@ export const OfflineTourBanner: React.FC<OfflineTourBannerProps> = ({
   }, [signature]);
 
   const handleStartDownload = async () => {
-    track('offline_download');
     const success = await downloadTourOffline(urls, (p) => {
       setProgress(p);
     }, signature, isCached);
 
     if (success) {
+      track('offline_download'); // solo cuenta la descarga que terminó bien
       setIsCached(true);
     }
   };

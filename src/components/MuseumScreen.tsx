@@ -208,9 +208,12 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
 
   // Descarga sin internet: por defecto solo la ruta recomendada (menos datos); un botón permite bajar todo el sitio
   const [descargaTodo, setDescargaTodo] = useState(false);
+  // Ruta elegida en su hoja con «Descargar esta ruta»; si no hay, la recomendada
+  const [rutaBajar, setRutaBajar] = useState<SiteRoute | null>(null);
   const pt = portadaTexts(currentLanguage);
   const abierto = site.site_type === 'zona_arqueologica' || site.site_type === 'recorrido_urbano' || site.site_type === 'santuario';
-  const idsRuta = useMemo(() => new Set((mainRoute?.stops || []).map((st) => String(st.piece_id || st.id || st.poi_id || ''))), [mainRoute]);
+  const rutaDescarga = rutaBajar || mainRoute;
+  const idsRuta = useMemo(() => new Set((rutaDescarga?.stops || []).map((st) => String(st.piece_id || st.id || st.poi_id || ''))), [rutaDescarga]);
   const piezasRuta = useMemo(() => pieces.filter((p) => idsRuta.has(p.piece_id)), [pieces, idsRuta]);
   const bajaTodo = descargaTodo || piezasRuta.length === 0;
 
@@ -532,6 +535,14 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
               onStartRoute(r);
             }}
             onSeeStops={onOpenRoutes ? () => { setPreviewRoute(null); onOpenRoutes(); } : undefined}
+            downloadLabel={pt.descargaEstaRuta}
+            onDownload={(r) => {
+              setRutaBajar(r);
+              setDescargaTodo(false);
+              setPreviewRoute(null);
+              // Se lleva a la persona al botón de descarga, ya con esa ruta elegida
+              window.setTimeout(() => document.getElementById('offline-tour-banner')?.scrollIntoView({ block: 'center', behavior: 'smooth' }), 50);
+            }}
             onClose={() => setPreviewRoute(null)}
           />
         )}
@@ -661,12 +672,12 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
 
         <section className="px-5 mt-12">
           <OfflineTourBanner
-            key={bajaTodo ? 'todo' : 'ruta'}
+            key={bajaTodo ? 'todo' : `ruta-${rutaDescarga?.id ?? ''}`}
             siteId={site.id}
             dataUrls={[site.path, manifest?.rooms_path, manifest?.pieces_path].filter((u): u is string => !!u)}
             pieces={bajaTodo ? pieces : piezasRuta}
             audioPieces={bajaTodo ? audioPieces : audioPieces.filter((p) => idsRuta.has(p.piece_id))}
-            routeTitle={bajaTodo ? undefined : mainRoute?.name}
+            routeTitle={bajaTodo ? undefined : rutaDescarga?.name}
             notCachedText={abierto ? pt.descargaAbierto : undefined}
           />
           {mainRoute && piezasRuta.length > 0 && piezasRuta.length < pieces.length && (
