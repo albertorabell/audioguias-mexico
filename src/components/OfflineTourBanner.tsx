@@ -22,6 +22,8 @@ interface OfflineTourBannerProps {
   notCachedText?: string;
   /** Archivos de datos del sitio (su manifiesto, salas y piezas). Si falta, se usan los del MNA. */
   dataUrls?: string[];
+  /** Sitio de las piezas: con qué pase se piden los MP3 de pago. Si falta se asume el MNA. */
+  siteId?: string;
 }
 
 export const OfflineTourBanner: React.FC<OfflineTourBannerProps> = ({
@@ -30,6 +32,7 @@ export const OfflineTourBanner: React.FC<OfflineTourBannerProps> = ({
   routeTitle,
   notCachedText,
   dataUrls,
+  siteId,
 }) => {
   const { strings, currentLanguage } = useLanguage();
   const t = strings.offline;
@@ -39,7 +42,7 @@ export const OfflineTourBanner: React.FC<OfflineTourBannerProps> = ({
     const seen: Record<string, number> = {};
     for (const p of audioPieces) {
       for (const mode of ['expres', 'inmersion'] as const) {
-        const a = resolvePieceAudio(p, currentLanguage, mode);
+        const a = resolvePieceAudio(p, currentLanguage, mode, siteId);
         if (a) seen[a.url] = a.seconds || 0;
       }
     }
@@ -47,7 +50,7 @@ export const OfflineTourBanner: React.FC<OfflineTourBannerProps> = ({
     // 48 kbps = 6 000 bytes por segundo
     const bytes = urls.reduce((n: number, u: string) => n + seen[u] * 6000, 0);
     return { audioUrls: urls, audioMb: Math.round(bytes / 1_000_000) };
-  }, [audioPieces, currentLanguage]);
+  }, [audioPieces, currentLanguage, siteId]);
   const [isCached, setIsCached] = useState(false);
   const [progress, setProgress] = useState<OfflineProgress>({
     status: 'idle',
