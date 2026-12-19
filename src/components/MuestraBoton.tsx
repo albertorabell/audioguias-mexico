@@ -13,12 +13,14 @@ const IDIOMAS_MUESTRA = ['es', 'en', 'fr', 'pl', 'de', 'pt', 'it'];
  * Nunca suena solo: empieza al tocar el botón. Se mide con los mismos eventos que las guías (sitio mna, origen k=portada).
  */
 /** `claro`: texto blanco, para ponerlo sobre una foto. */
-export const MuestraBoton: React.FC<{ claro?: boolean }> = ({ claro = false }) => {
+export const MuestraBoton: React.FC<{ claro?: boolean; onContinuar?: () => void; onExplorar?: () => void }> = ({ claro = false, onContinuar, onExplorar }) => {
   const { currentLanguage } = useLanguage();
   const t = portadaTexts(currentLanguage);
   const lang = IDIOMAS_MUESTRA.includes(currentLanguage) ? currentLanguage : 'es';
   const audio = useRef<HTMLAudioElement | null>(null);
   const [sonando, setSonando] = useState(false);
+  // Al terminar los 30 s se ofrece el siguiente paso, en vez de volver a poner el mismo botón
+  const [termino, setTermino] = useState(false);
 
   useEffect(() => {
     // Al cambiar de idioma o salir de la pantalla se detiene
@@ -26,15 +28,22 @@ export const MuestraBoton: React.FC<{ claro?: boolean }> = ({ claro = false }) =
       audio.current?.pause();
       audio.current = null;
       setSonando(false);
+      setTermino(false);
     };
   }, [lang]);
 
   const alternar = () => {
     if (!audio.current) {
       const a = new Audio(getAssetUrl(`audio/muestras/piedra_sol_${lang}.mp3`));
-      a.addEventListener('ended', () => setSonando(false));
+      a.addEventListener('ended', () => {
+        setSonando(false);
+        setTermino(true);
+      });
       a.addEventListener('pause', () => setSonando(false));
-      a.addEventListener('play', () => setSonando(true));
+      a.addEventListener('play', () => {
+        setSonando(true);
+        setTermino(false);
+      });
       // Se cuenta cuando de verdad empieza a sonar (no solo el toque) y cuando llega a la mitad
       let sono = false;
       let mitad = false;
@@ -59,6 +68,27 @@ export const MuestraBoton: React.FC<{ claro?: boolean }> = ({ claro = false }) =
       a.pause();
     }
   };
+
+  if (termino && (onContinuar || onExplorar)) {
+    return (
+      <div data-testid="muestra-siguiente">
+        <div className="flex flex-wrap gap-2.5">
+          {onContinuar && (
+            <button type="button" id="btn-muestra-continuar" onClick={onContinuar} className="btn-primary !min-h-12 gap-2 px-5">
+              <Play className="w-5 h-5" strokeWidth={2.25} />
+              <span>{t.muestraContinuar}</span>
+            </button>
+          )}
+          {onExplorar && (
+            <button type="button" id="btn-muestra-explorar" onClick={onExplorar} className="btn-secondary !min-h-12 px-5 !text-white !border-white/60">
+              <span>{t.muestraExplorar}</span>
+            </button>
+          )}
+        </div>
+        <p className={`mt-2 text-cap ${claro ? 'text-white/80' : 'text-ink-3'}`}>{t.muestraDe}</p>
+      </div>
+    );
+  }
 
   return (
     <div>

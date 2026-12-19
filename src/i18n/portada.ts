@@ -22,6 +22,11 @@ export interface PortadaTexts {
   gratisAhora: string;
   /** Etiqueta corta junto al precio tachado mientras el acceso es gratis */
   gratisHoy: string;
+  /** Insignia de un sitio que siempre es gratis */
+  gratisSolo: string;
+  /** Al terminar los 30 s de muestra */
+  muestraContinuar: string;
+  muestraExplorar: string;
   /** Al tocar un paquete: indica que abre sus sitios */
   paqueteVer: string;
   telefonos: (n: number) => string;
@@ -84,6 +89,9 @@ const es: PortadaTexts = {
   desde: (p) => `Desde ${p}`,
   gratisAhora: 'Por tiempo limitado, todos los recorridos son gratis.',
   gratisHoy: 'Gratis hoy',
+  gratisSolo: 'Gratis',
+  muestraContinuar: 'Continuar con la Piedra del Sol',
+  muestraExplorar: 'Explorar el museo',
   paqueteVer: 'Ver sitios incluidos',
   telefonos: (n) => `${n} teléfonos`,
   sitiosTitulo: 'Elige tu sitio',
@@ -133,6 +141,9 @@ const en: PortadaTexts = {
   desde: (p) => `From ${p}`,
   gratisAhora: 'For a limited time, all tours are free.',
   gratisHoy: 'Free today',
+  gratisSolo: 'Free',
+  muestraContinuar: 'Continue with the Sun Stone',
+  muestraExplorar: 'Explore the museum',
   paqueteVer: 'See included sites',
   telefonos: (n) => `${n} phones`,
   sitiosTitulo: 'Choose your site',
@@ -182,6 +193,9 @@ const fr: PortadaTexts = {
   desde: (p) => `Dès ${p}`,
   gratisAhora: 'Pour une durée limitée, tous les parcours sont gratuits.',
   gratisHoy: 'Gratuit aujourd’hui',
+  gratisSolo: 'Gratuit',
+  muestraContinuar: 'Continuer avec la Pierre du Soleil',
+  muestraExplorar: 'Explorer le musée',
   paqueteVer: 'Voir les sites inclus',
   telefonos: (n) => `${n} téléphones`,
   sitiosTitulo: 'Choisissez votre site',
@@ -231,6 +245,9 @@ const pl: PortadaTexts = {
   desde: (p) => `Od ${p}`,
   gratisAhora: 'Przez ograniczony czas wszystkie trasy są bezpłatne.',
   gratisHoy: 'Dziś za darmo',
+  gratisSolo: 'Bezpłatne',
+  muestraContinuar: 'Dalej: Kamień Słońca',
+  muestraExplorar: 'Zwiedzaj muzeum',
   paqueteVer: 'Zobacz zawarte miejsca',
   telefonos: (n) => `${n} telefony`,
   sitiosTitulo: 'Wybierz miejsce',
@@ -280,6 +297,9 @@ const de: PortadaTexts = {
   desde: (p) => `Ab ${p}`,
   gratisAhora: 'Für kurze Zeit sind alle Rundgänge kostenlos.',
   gratisHoy: 'Heute kostenlos',
+  gratisSolo: 'Kostenlos',
+  muestraContinuar: 'Weiter mit dem Sonnenstein',
+  muestraExplorar: 'Das Museum erkunden',
   paqueteVer: 'Enthaltene Orte ansehen',
   telefonos: (n) => `${n} Handys`,
   sitiosTitulo: 'Wähle deinen Ort',
@@ -329,6 +349,9 @@ const pt: PortadaTexts = {
   desde: (p) => `A partir de ${p}`,
   gratisAhora: 'Por tempo limitado, todos os roteiros são grátis.',
   gratisHoy: 'Grátis hoje',
+  gratisSolo: 'Grátis',
+  muestraContinuar: 'Continuar com a Pedra do Sol',
+  muestraExplorar: 'Explorar o museu',
   paqueteVer: 'Ver locais incluídos',
   telefonos: (n) => `${n} celulares`,
   sitiosTitulo: 'Escolha seu local',
@@ -378,6 +401,9 @@ const it: PortadaTexts = {
   desde: (p) => `Da ${p}`,
   gratisAhora: 'Per un periodo limitato, tutti i percorsi sono gratuiti.',
   gratisHoy: 'Gratis oggi',
+  gratisSolo: 'Gratis',
+  muestraContinuar: 'Continua con la Pietra del Sole',
+  muestraExplorar: 'Esplora il museo',
   paqueteVer: 'Vedi i siti inclusi',
   telefonos: (n) => `${n} telefoni`,
   sitiosTitulo: 'Scegli il tuo sito',
