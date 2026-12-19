@@ -8,6 +8,7 @@ import { getAssetUrl } from '../utils/urlHelper';
 import { useLanguage } from '../utils/LanguageContext';
 import { scriptLanguage } from '../i18n/content';
 import { resolvePieceAudio } from '../utils/audioSource';
+import { startPassOnRead } from '../utils/payments';
 import { useBackClose } from '../utils/useBackClose';
 import { TopBar } from './ui/TopBar';
 import { PassButton } from './ui/HeaderControls';
@@ -67,6 +68,8 @@ interface PieceDetailProps {
   piece: Piece;
   /** Sitio de la pieza: decide con qué pase se pide el MP3 de pago. Si falta se asume el MNA. */
   siteId?: string;
+  /** El pase acababa de empezar al abrir a leer una parada de pago: hay que releerlo. */
+  onPassStarted?: () => void;
   hasPass: boolean;
   /** Estado de los textos de pago: cargando, listos o con error (sin pase no se piden). */
   textState?: 'none' | 'loading' | 'ok' | 'error';
@@ -132,6 +135,7 @@ const fmtClock = (sec: number) => {
 export const PieceDetail: React.FC<PieceDetailProps> = ({
   piece,
   siteId,
+  onPassStarted,
   hasPass,
   textState = 'none',
   onRetryText,
@@ -182,6 +186,18 @@ export const PieceDetail: React.FC<PieceDetailProps> = ({
   const imageFilename = piece.image_filename || piece.identification?.hero_image || '';
   const isFree = piece.is_free !== undefined ? piece.is_free : !piece.is_premium;
   const locked = !isFree && !hasPass;
+  // Abrir a leer una parada de pago también cuenta como empezar el pase, igual que escucharla (lo dicen la compra y los términos)
+  useEffect(() => {
+    if (isFree || !hasPass || textMissing || !siteId) return;
+    let vivo = true;
+    startPassOnRead(siteId).then((changed) => {
+      if (vivo && changed) onPassStarted?.();
+    });
+    return () => {
+      vivo = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pieceId, isFree, hasPass, textMissing, siteId]);
   const readLang = scriptLanguage(piece, currentLanguage);
   // Números en cifras SOLO para mostrar (el texto de voz y los MP3 siguen con los números en letras)
   const pant = (t: string): string => (readLang === 'es' ? aDigitos(t) : t);

@@ -20,6 +20,10 @@ export interface PortadaTexts {
   desde: (precio: string) => string;
   /** Mientras el acceso es gratis: aviso de que pronto se cobrará */
   gratisAhora: string;
+  /** Etiqueta corta junto al precio tachado mientras el acceso es gratis */
+  gratisHoy: string;
+  /** Al tocar un paquete: indica que abre sus sitios */
+  paqueteVer: string;
   telefonos: (n: number) => string;
   /** Tarjetas */
   sitiosTitulo: string;
@@ -79,6 +83,8 @@ const es: PortadaTexts = {
   sinSenal: 'Sin señal',
   desde: (p) => `Desde ${p}`,
   gratisAhora: 'Por tiempo limitado, todos los recorridos son gratis.',
+  gratisHoy: 'Gratis hoy',
+  paqueteVer: 'Ver sitios incluidos',
   telefonos: (n) => `${n} teléfonos`,
   sitiosTitulo: 'Elige tu sitio',
   pase: (p) => `Pase ${p}`,
@@ -126,6 +132,8 @@ const en: PortadaTexts = {
   sinSenal: 'Works offline',
   desde: (p) => `From ${p}`,
   gratisAhora: 'For a limited time, all tours are free.',
+  gratisHoy: 'Free today',
+  paqueteVer: 'See included sites',
   telefonos: (n) => `${n} phones`,
   sitiosTitulo: 'Choose your site',
   pase: (p) => `Pass ${p}`,
@@ -173,6 +181,8 @@ const fr: PortadaTexts = {
   sinSenal: 'Sans réseau',
   desde: (p) => `Dès ${p}`,
   gratisAhora: 'Pour une durée limitée, tous les parcours sont gratuits.',
+  gratisHoy: 'Gratuit aujourd’hui',
+  paqueteVer: 'Voir les sites inclus',
   telefonos: (n) => `${n} téléphones`,
   sitiosTitulo: 'Choisissez votre site',
   pase: (p) => `Pass ${p}`,
@@ -220,6 +230,8 @@ const pl: PortadaTexts = {
   sinSenal: 'Bez zasięgu',
   desde: (p) => `Od ${p}`,
   gratisAhora: 'Przez ograniczony czas wszystkie trasy są bezpłatne.',
+  gratisHoy: 'Dziś za darmo',
+  paqueteVer: 'Zobacz zawarte miejsca',
   telefonos: (n) => `${n} telefony`,
   sitiosTitulo: 'Wybierz miejsce',
   pase: (p) => `Karnet ${p}`,
@@ -267,6 +279,8 @@ const de: PortadaTexts = {
   sinSenal: 'Ohne Empfang',
   desde: (p) => `Ab ${p}`,
   gratisAhora: 'Für kurze Zeit sind alle Rundgänge kostenlos.',
+  gratisHoy: 'Heute kostenlos',
+  paqueteVer: 'Enthaltene Orte ansehen',
   telefonos: (n) => `${n} Handys`,
   sitiosTitulo: 'Wähle deinen Ort',
   pase: (p) => `Pass ${p}`,
@@ -314,6 +328,8 @@ const pt: PortadaTexts = {
   sinSenal: 'Sem sinal',
   desde: (p) => `A partir de ${p}`,
   gratisAhora: 'Por tempo limitado, todos os roteiros são grátis.',
+  gratisHoy: 'Grátis hoje',
+  paqueteVer: 'Ver locais incluídos',
   telefonos: (n) => `${n} celulares`,
   sitiosTitulo: 'Escolha seu local',
   pase: (p) => `Passe ${p}`,
@@ -361,6 +377,8 @@ const it: PortadaTexts = {
   sinSenal: 'Senza campo',
   desde: (p) => `Da ${p}`,
   gratisAhora: 'Per un periodo limitato, tutti i percorsi sono gratuiti.',
+  gratisHoy: 'Gratis oggi',
+  paqueteVer: 'Vedi i siti inclusi',
   telefonos: (n) => `${n} telefoni`,
   sitiosTitulo: 'Scegli il tuo sito',
   pase: (p) => `Pass ${p}`,

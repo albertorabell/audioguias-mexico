@@ -1,7 +1,8 @@
 import { PAYMENTS_API_URL, PAYMENTS_ENABLED } from '../config/payments';
 import { SupportedLanguage } from '../i18n/languages';
 import { PASS_HOURS } from '../config/pass';
-import { activatePass, getOrCreateDeviceId, pendingLicenses } from './license';
+import { activatePass, getOrCreateDeviceId, getSiteLicense, pendingLicenses } from './license';
+import { getAssetUrl } from './urlHelper';
 import type { SiteLicense } from '../types';
 
 /** Códigos de error que puede devolver el servidor de pagos (o la conexión). */
@@ -100,13 +101,14 @@ function storeGrant(fallbackSite: string, d: any): SiteLicense {
 }
 
 /**
- * Un pase comprado empieza con el primer audio de pago (en este teléfono o en otro). Aquí se le pregunta al servidor
- * si ya empezó; si sí, se guarda la clave nueva con su vencimiento real. Devuelve true si algo cambió.
+ * Un pase comprado empieza con el primer audio o la primera lectura de pago (en este teléfono o en otro). Aquí se le pregunta
+ * al servidor si ya empezó; si sí, se guarda la clave nueva con su vencimiento real. Devuelve true si algo cambió.
+ * Con `start`, la pregunta además le dice al servidor que lo empiece ahora (es lo que pasa al abrir a leer una parada de pago).
  */
-export async function refreshPendingPasses(): Promise<boolean> {
+async function refreshLicenses(list: SiteLicense[], start: boolean): Promise<boolean> {
   let changed = false;
-  for (const lic of pendingLicenses()) {
-    const r = await post('/status', { token: lic.token });
+  for (const lic of list) {
+    const r = await post('/status', { token: lic.token, ...(start ? { start: true } : {}) });
     if (!r.ok) continue;
     if (r.data?.valid === false) {
       // El plazo para empezarlo pasó (o lo cancelaron): ya no sirve
@@ -118,6 +120,38 @@ export async function refreshPendingPasses(): Promise<boolean> {
     }
   }
   return changed;
+}
+
+export const refreshPendingPasses = (): Promise<boolean> => refreshLicenses(pendingLicenses(), false);
+
+/**
+ * La persona abrió a leer una parada de pago: si su pase (el del sitio o uno combinado que lo incluya) aún no había empezado,
+ * empieza ahora, igual que con el primer audio. Sin pase pendiente no hace nada ni llama al servidor.
+ */
+export async function startPassOnRead(siteId: string): Promise<boolean> {
+  const lic = getSiteLicense(siteId);
+  if (!lic || !lic.token || lic.activated !== false) return false;
+  return refreshLicenses([lic], true);
+}
+
+/** Tabla pública de precios (la misma que lee el servidor de cobro). Sirve de respaldo cuando el servidor no contesta. */
+export interface PriceTable {
+  sites: Record<string, { nombre?: string; acceso?: string; mxn?: number | null; usd?: number | null }>;
+  combos: Record<string, { nombre?: Record<string, string | undefined>; sitios: string[] | 'todos'; mxn?: number | null; usd?: number | null }>;
+}
+let priceTablePromise: Promise<PriceTable | null> | null = null;
+export function fetchPriceTable(): Promise<PriceTable | null> {
+  if (!priceTablePromise) {
+    priceTablePromise = fetch(getAssetUrl('data/precios.json'))
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => (d && typeof d === 'object' && d.sites && d.combos ? (d as PriceTable) : null))
+      .catch(() => null);
+    // Si falló, la próxima vez se intenta de nuevo
+    priceTablePromise.then((v) => {
+      if (!v) priceTablePromise = null;
+    });
+  }
+  return priceTablePromise;
 }
 
 /** El visitante regresó de Stripe: se confirma el pago y el pase queda guardado en este dispositivo. */

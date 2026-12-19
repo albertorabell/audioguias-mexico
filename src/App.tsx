@@ -3,7 +3,7 @@ import { computePlan } from './config/mnaGeo';
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { X } from 'lucide-react';
 import { SiteSummary, SiteManifest, SiteRoute, PieceData, SiteLicense, Room } from './types';
-import { getSiteLicense, activatePass, revokePass, hasActivePass, isFreeAccess, setFreeAccess, setFreeSites, setCurrentSite } from './utils/license';
+import { getSiteLicense, activatePass, revokePass, hasActivePass, isFreeAccess, isFreeSite, setFreeAccess, setFreeSites, setCurrentSite } from './utils/license';
 import { fetchAccessMode, readPaymentReturn, redeemPendingSession, refreshPendingPasses, RETRYABLE_ERRORS, capturePromoFromUrl, capturePassFromUrl, redeemCode, fetchAliado } from './utils/payments';
 import { PASS_HOURS, PASS_DAYS } from './config/pass';
 import { Home } from './components/Home';
@@ -234,7 +234,12 @@ export default function App() {
     notePaywall();
     setPaywallOpen(true);
   }, []);
-  const closePaywall = useCallback(() => setPaywallOpen(false), []);
+  // Pase combinado elegido en la portada: la ventana de compra lo muestra primero
+  const [paywallCombo, setPaywallCombo] = useState<string | null>(null);
+  const closePaywall = useCallback(() => {
+    setPaywallOpen(false);
+    setPaywallCombo(null);
+  }, []);
   // La ventana de pago se cierra también con el botón "atrás" del teléfono
   useBackClose(paywallOpen, closePaywall);
 
@@ -485,6 +490,19 @@ export default function App() {
   );
 
   // ---------- Acciones ----------
+  /** Se tocó un paquete en la portada: se abre el primer sitio que incluye y, si hay cobro, su compra con ese paquete al frente. */
+  const handleSelectCombo = async (comboId: string, sitios: string[] | 'todos') => {
+    const activos = rawSites.filter((s) => s.status !== 'coming_soon' && (s.status === 'active' || !s.status));
+    const elegido = sitios === 'todos' ? activos[0] : activos.find((s) => sitios.includes(s.id.toLowerCase()));
+    if (!elegido) return;
+    await handleSelectSite(elegido);
+    // Con acceso gratis no hay nada que comprar: se llega a los sitios y listo
+    if (!isFreeAccess() && !isFreeSite(elegido.id) && !hasActivePass(elegido.id)) {
+      setPaywallCombo(comboId);
+      openPaywall();
+    }
+  };
+
   const handleSelectSite = async (s: SiteSummary) => {
     if (s.status === 'coming_soon' || selectingRef.current) return;
     selectingRef.current = true;
@@ -874,6 +892,7 @@ export default function App() {
       <Home
         sites={sites}
         onSelectSite={handleSelectSite}
+        onSelectCombo={handleSelectCombo}
         onSelectPiece={(s, pieceId) => {
           paradaPedida.current = pieceId;
           void handleSelectSite(s);
@@ -1009,6 +1028,10 @@ export default function App() {
           key="piece"
           piece={currentPiece}
           siteId={selectedSite?.id}
+          onPassStarted={() => {
+            if (selectedSite) setCurrentLicense(getSiteLicense(selectedSite.id));
+            setLicenseVersion((v) => v + 1);
+          }}
           hasPass={hasPass}
           textState={textState}
           onRetryText={() => setTextReload((v) => v + 1)}
@@ -1110,6 +1133,7 @@ export default function App() {
               onSimulatePurchase={handleSimulatePurchase}
               onRevokePass={handleRevokePass}
               sample={paywallSample}
+              featuredCombo={paywallCombo}
             />
           )}
         </div>

@@ -852,6 +852,27 @@ test('pase nuevo: comprar y bajar el texto NO lo empieza; el primer audio de pag
   assert.equal(fresh.exp, pass.activatedAt + 30 * 86400_000);
 });
 
+test('pase nuevo: abrir a leer una parada de pago (/status con start) lo empieza; preguntar el estado sin start no', async () => {
+  const d = await (await call('/redeem', { body: { sessionId: 'cs_test_PAGADA123456', deviceId: DEV1 } })).json();
+  const key = 's:cs_test_PAGADA123456';
+  // Preguntar cómo va el pase, o bajar el texto, no cuenta como uso
+  const sin = await (await call('/status', { body: { token: d.token } })).json();
+  assert.equal(sin.activated, false);
+  assert.notEqual((await call(`/texto/es.json?t=${encodeURIComponent(d.token)}`, { method: 'GET', origin: null })).status, 401); // se entrega (o no existe en la prueba), pero no se niega ni empieza el pase
+  assert.equal(JSON.parse(await env.PASES.get(key)).activatedAt, 0);
+  // Abrir a leer sí: empieza y la respuesta ya trae la clave con el vencimiento real
+  const before = Date.now();
+  const con = await (await call('/status', { body: { token: d.token, start: true } })).json();
+  const pass = JSON.parse(await env.PASES.get(key));
+  assert.ok(pass.activatedAt >= before && pass.activatedAt <= Date.now());
+  assert.equal(con.activated, true);
+  assert.ok(Math.abs(con.expiresAt - (pass.activatedAt + 30 * 86400_000)) < 1000);
+  assert.equal((await verifyToken(con.token, SECRET)).act, pass.activatedAt);
+  // Repetirlo no mueve la fecha de inicio
+  await call('/status', { body: { token: d.token, start: true } });
+  assert.equal(JSON.parse(await env.PASES.get(key)).activatedAt, pass.activatedAt);
+});
+
 test('pase empezado: pasados sus 30 días el audio y el texto se niegan aunque la clave vieja siga firmada', async () => {
   const d = await (await call('/redeem', { body: { sessionId: 'cs_test_PAGADA123456', deviceId: DEV1 } })).json();
   assert.equal((await audioGet(d.token)).status, 200);
