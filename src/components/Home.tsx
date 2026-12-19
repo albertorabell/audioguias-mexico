@@ -98,6 +98,10 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectCombo, 
     return s.pass_price_mxn ? formatPrice(s.pass_price_mxn, 'MXN', locale) : '';
   };
 
+  // El audio de regalo para el camino a Teotihuacán va arriba de la lista de sitios, donde se ve primero
+  const mnaSite = active.find((x) => x.id === 'MNA');
+  const teo = active.find((x) => x.id === 'TEOTIHUACAN');
+
   const datos = useMemo(() => {
     const paradas = active.reduce((n, s) => n + (s.id === 'MNA' ? stats?.works || s.highlights_count || 0 : s.highlights_count || 0), 0);
     const precios = active
@@ -167,7 +171,7 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectCombo, 
             <p className="text-[0.75rem] font-semibold uppercase tracking-[0.12em] text-white/85">{t.lema}</p>
             <h1 className="mt-2 font-serif text-[2.25rem] leading-[1.05] font-medium tracking-[-0.02em] text-balance">{t.promesa}</h1>
             <p className="mt-2.5 mb-4 text-[0.9375rem] leading-relaxed text-white/90 max-w-[40ch]">{t.promesaSub}</p>
-            <MuestraBoton claro />
+            <MuestraBoton claro onContinuar={mnaSite && onSelectPiece ? () => onSelectPiece(mnaSite, 'mna_s06_piedra_sol') : undefined} onExplorar={mnaSite ? () => onSelectSite(mnaSite) : undefined} />
           </div>
         </section>
 
@@ -202,9 +206,25 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectCombo, 
           {gratis && datos.desde && (
             <p className="mb-6 rounded-xl border border-jade/30 bg-jade/10 px-3.5 py-2.5 text-ui font-semibold text-jade-ink">{t.gratisAhora}</p>
           )}
+      {teo && (
+        <button
+          type="button"
+          onClick={() => (onSelectPiece ? onSelectPiece(teo, 'teo_de_camino') : onSelectSite(teo))}
+          className="relative mb-6 block w-full h-[13rem] overflow-hidden rounded-[20px] text-left text-white active:scale-[0.99] transition-transform"
+        >
+          {teo.cover_image && (
+            <img src={getAssetUrl(`images/pieces/${teo.cover_image}`)} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover" draggable={false} />
+          )}
+          <span className="absolute inset-0 bg-gradient-to-b from-black/0 to-black/80" aria-hidden="true" />
+          <span className="relative flex flex-col justify-end h-full p-4">
+            <span className="text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-white/85">{t.caminoEtiqueta}</span>
+            <span className="mt-1 font-serif text-[1.5rem] leading-tight font-medium">{t.caminoTitulo}</span>
+            <span className="mt-1 text-ui text-white/90">{t.caminoTexto}</span>
+          </span>
+        </button>
+      )}
           {grupos.map((g) => {
             const guias = guiasDe(g.region);
-            const teo = g.items.find((s) => s.id === 'TEOTIHUACAN');
             return (
             <div key={g.region || 'otros'} id={g.region ? `region-${g.region}` : undefined} className="mb-10 scroll-mt-4">
               {g.region && <h2 className="mb-3 font-serif text-[1.75rem] leading-tight font-medium tracking-[-0.01em]">{t.region[g.region] || g.region}</h2>}
@@ -242,23 +262,6 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectCombo, 
                 </>
               )}
 
-              {teo && (
-                <button
-                  type="button"
-                  onClick={() => (onSelectPiece ? onSelectPiece(teo, 'teo_de_camino') : onSelectSite(teo))}
-                  className="relative mb-3 block w-full h-[13rem] overflow-hidden rounded-[20px] text-left text-white active:scale-[0.99] transition-transform"
-                >
-                  {teo.cover_image && (
-                    <img src={getAssetUrl(`images/pieces/${teo.cover_image}`)} alt="" loading="lazy" className="absolute inset-0 w-full h-full object-cover" draggable={false} />
-                  )}
-                  <span className="absolute inset-0 bg-gradient-to-b from-black/0 to-black/80" aria-hidden="true" />
-                  <span className="relative flex flex-col justify-end h-full p-4">
-                    <span className="text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-white/85">{t.caminoEtiqueta}</span>
-                    <span className="mt-1 font-serif text-[1.5rem] leading-tight font-medium">{t.caminoTitulo}</span>
-                    <span className="mt-1 text-ui text-white/90">{t.caminoTexto}</span>
-                  </span>
-                </button>
-              )}
 
               <div className="grid gap-3">
                 {g.items.map((rawSite) => {
@@ -303,6 +306,7 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectCombo, 
                         </p>
                           <div className="mt-auto pt-2 flex items-end justify-between gap-2">
                             <span className="text-cap text-ink-2 leading-tight">{statsText}</span>
+                            {rawSite.access === 'free' && <span data-testid="badge-gratis" className="shrink-0 rounded-full bg-jade/15 border border-jade/30 px-2 py-0.5 text-cap font-bold text-jade-ink">{t.gratisSolo}</span>}
                             {precio && <span className="shrink-0 rounded-full border border-line bg-raised px-2 py-0.5 text-cap font-semibold text-ink">{gratis ? <><s className="font-normal text-ink-3">{precio}</s> <span className="text-jade-ink">{t.gratisHoy}</span></> : precio}</span>}
                           </div>
                       </div>
