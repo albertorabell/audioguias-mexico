@@ -1008,6 +1008,7 @@ export default function App() {
         <PieceDetail
           key="piece"
           piece={currentPiece}
+          siteId={selectedSite?.id}
           hasPass={hasPass}
           textState={textState}
           onRetryText={() => setTextReload((v) => v + 1)}

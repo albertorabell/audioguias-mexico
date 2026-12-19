@@ -65,6 +65,8 @@ function HowToGet({ title, text, mapsUrl, id }: { title: string; text?: string; 
 
 interface PieceDetailProps {
   piece: Piece;
+  /** Sitio de la pieza: decide con qué pase se pide el MP3 de pago. Si falta se asume el MNA. */
+  siteId?: string;
   hasPass: boolean;
   /** Estado de los textos de pago: cargando, listos o con error (sin pase no se piden). */
   textState?: 'none' | 'loading' | 'ok' | 'error';
@@ -129,6 +131,7 @@ const fmtClock = (sec: number) => {
  */
 export const PieceDetail: React.FC<PieceDetailProps> = ({
   piece,
+  siteId,
   hasPass,
   textState = 'none',
   onRetryText,
@@ -186,10 +189,10 @@ export const PieceDetail: React.FC<PieceDetailProps> = ({
 
   const audio = useMemo(
     () => ({
-      expres: resolvePieceAudio(piece, currentLanguage, 'expres'),
-      inmersion: resolvePieceAudio(piece, currentLanguage, 'inmersion'),
+      expres: resolvePieceAudio(piece, currentLanguage, 'expres', siteId),
+      inmersion: resolvePieceAudio(piece, currentLanguage, 'inmersion', siteId),
     }),
-    [piece, currentLanguage, hasPass]
+    [piece, currentLanguage, hasPass, siteId]
   );
   const seconds = {
     expres: audio.expres?.seconds || ttsPlayer.calculateDuration(guionCorto),
@@ -337,10 +340,26 @@ export const PieceDetail: React.FC<PieceDetailProps> = ({
       }
     };
     heard.current.started = true;
-    noteFirstAudio();
-    noteAudioPiece(pieceId);
-    marcarVisitada(pieceId);
-    track('audio_play', { p: pieceId, l: currentLanguage, m: mode === 'expres' ? 'corto' : 'largo', k: audio[mode]?.url ? 'mp3' : 'voz' });
+    // Solo cuenta como escuchada cuando el audio de verdad empieza a sonar (tocar el botón no basta: la red o la voz pueden fallar)
+    const kind = audio[mode]?.url ? 'mp3' : 'voz';
+    let contado = false;
+    let off: (() => void) | null = null;
+    const stop = () => {
+      if (off) off();
+      else contado = true;
+    };
+    off = ttsPlayer.subscribe((playing, st) => {
+      if (contado || !playing || st.pieceId !== pieceId || st.errorMessage) return;
+      contado = true;
+      stop();
+      noteFirstAudio();
+      noteAudioPiece(pieceId);
+      marcarVisitada(pieceId);
+      track('audio_play', { p: pieceId, l: currentLanguage, m: mode === 'expres' ? 'corto' : 'largo', k: kind });
+    });
+    if (contado) off();
+    // Si no llegó a sonar en 20 s se deja de esperar (queda como intento sin contar)
+    window.setTimeout(() => stop(), 20000);
     ttsPlayer.play(mode === 'expres' ? guionCorto : guionLargo, titulo, onEnd, {
       roomName: contextTitle,
       artworkUrl: imageFilename ? getAssetUrl(`images/pieces/${imageFilename}`) : undefined,
