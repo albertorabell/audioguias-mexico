@@ -40,6 +40,8 @@ export interface PortadaTexts {
   /** Descargar más de la ruta recomendada */
   descargaTodo: string;
   descargaRuta: string;
+  /** Botón en la hoja de una ruta: bajar solo esa ruta */
+  descargaEstaRuta: string;
   gustoBoton: string;
   /** Lista de recorridos: abrir y cerrar las paradas de cada uno */
   verParadas: string;
@@ -90,6 +92,7 @@ const es: PortadaTexts = {
   descargaAbierto: "En la zona y en las calles la señal suele ser débil. Descarga fotos y audios antes de salir.",
   descargaTodo: "Descargar todo el sitio",
   descargaRuta: "Descargar solo la ruta recomendada",
+  descargaEstaRuta: "Descargar esta ruta",
   gustoBoton: "Ver el pase de 30 días",
   verParadas: "Ver paradas",
   ocultarParadas: "Ocultar paradas",
@@ -136,6 +139,7 @@ const en: PortadaTexts = {
   descargaAbierto: "Signal is often weak on site and in the streets. Download photos and audio before you leave.",
   descargaTodo: "Download the whole site",
   descargaRuta: "Download only the recommended route",
+  descargaEstaRuta: "Download this route",
   gustoBoton: "See the 30-day pass",
   verParadas: "See stops",
   ocultarParadas: "Hide stops",
@@ -182,6 +186,7 @@ const fr: PortadaTexts = {
   descargaAbierto: "Le réseau est souvent faible sur place et dans les rues. Téléchargez photos et audios avant de partir.",
   descargaTodo: "Télécharger tout le site",
   descargaRuta: "Télécharger seulement le parcours recommandé",
+  descargaEstaRuta: "Télécharger ce parcours",
   gustoBoton: "Voir le pass de 30 jours",
   verParadas: "Voir les étapes",
   ocultarParadas: "Masquer les étapes",
@@ -228,6 +233,7 @@ const pl: PortadaTexts = {
   descargaAbierto: "Na miejscu i na ulicach zasięg bywa słaby. Pobierz zdjęcia i nagrania przed wyjściem.",
   descargaTodo: "Pobierz całe miejsce",
   descargaRuta: "Pobierz tylko polecaną trasę",
+  descargaEstaRuta: "Pobierz tę trasę",
   gustoBoton: "Zobacz karnet na 30 dni",
   verParadas: "Zobacz przystanki",
   ocultarParadas: "Ukryj przystanki",
@@ -274,6 +280,7 @@ const de: PortadaTexts = {
   descargaAbierto: "Vor Ort und in den Straßen ist der Empfang oft schwach. Lade Fotos und Audios vor dem Losgehen herunter.",
   descargaTodo: "Den ganzen Ort herunterladen",
   descargaRuta: "Nur die empfohlene Route herunterladen",
+  descargaEstaRuta: "Diese Route herunterladen",
   gustoBoton: "30-Tage-Pass ansehen",
   verParadas: "Stationen ansehen",
   ocultarParadas: "Stationen ausblenden",
@@ -320,6 +327,7 @@ const pt: PortadaTexts = {
   descargaAbierto: "No local e nas ruas o sinal costuma ser fraco. Baixe fotos e áudios antes de sair.",
   descargaTodo: "Baixar o local inteiro",
   descargaRuta: "Baixar só o roteiro recomendado",
+  descargaEstaRuta: "Baixar este roteiro",
   gustoBoton: "Ver o passe de 30 dias",
   verParadas: "Ver paradas",
   ocultarParadas: "Ocultar paradas",
@@ -366,6 +374,7 @@ const it: PortadaTexts = {
   descargaAbierto: "Sul posto e per strada il campo è spesso debole. Scarica foto e audio prima di uscire.",
   descargaTodo: "Scarica tutto il sito",
   descargaRuta: "Scarica solo il percorso consigliato",
+  descargaEstaRuta: "Scarica questo percorso",
   gustoBoton: "Vedi il pass da 30 giorni",
   verParadas: "Vedi le tappe",
   ocultarParadas: "Nascondi le tappe",

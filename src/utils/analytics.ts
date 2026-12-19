@@ -46,7 +46,7 @@ export type AnalyticsEvent =
  * De dónde llegó la persona, en una categoría muy general (nunca la dirección completa ni ningún código).
  * Se calcula al cargar el módulo, antes de que la app quite ?c= de la dirección.
  */
-export type TrafficSource = 'app_instalada' | 'qr' | 'buscador' | 'ia' | 'redes' | 'otro_sitio' | 'directo';
+export type TrafficSource = 'app_instalada' | 'qr' | 'buscador' | 'ia' | 'redes' | 'otro_sitio' | 'desde_guia' | 'directo';
 
 /** Asistentes de IA que recomiendan la app (ChatGPT, Perplexity, Copilot, Gemini, Claude…): por su etiqueta utm_source o su dirección. */
 const IA_RE = /(chatgpt|openai|perplexity|copilot|gemini|claude|meta\.ai|phind|you\.com|deepseek|mistral|grok)/;
@@ -74,7 +74,9 @@ export function classifySource(search: string, referrer: string, ownHost: string
   } catch {
     return 'directo';
   }
-  if (!host || host === ownHost.toLowerCase().replace(/^www\./, '')) return 'directo';
+  // Vienen de una página del propio sitio (por ejemplo una guía pública que enlaza a la app): no es «directo»
+  if (host && host === ownHost.toLowerCase().replace(/^www\./, '')) return 'desde_guia';
+  if (!host) return 'directo';
   if (esAsistenteIA(host)) return 'ia';
   if (/(^|\.)(google|bing|duckduckgo|yahoo|ecosia|baidu|yandex)\./.test(host) || host === 'search.brave.com') return 'buscador';
   if (/(^|\.)(facebook|instagram|tiktok|twitter|x|t|reddit|linkedin|pinterest|youtube|whatsapp|wa)\.(com|co|me|net)$/.test(host) || host === 't.co' || host === 'l.facebook.com') return 'redes';

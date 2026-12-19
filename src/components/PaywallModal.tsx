@@ -260,9 +260,10 @@ export const PaywallModal: React.FC<PaywallModalProps> = ({
     const isCombo = target.toLowerCase() !== siteId.toLowerCase();
     setError(null);
     setBusy(isCombo ? `combo:${target}` : 'checkout');
-    track('checkout_start', { l: currentLanguage, s: target });
     const r = await startCheckout(target, currentLanguage, isCombo ? undefined : manualPromo?.code, bothCurrencies || isCombo ? (usingUsd ? 'usd' : 'mxn') : undefined, ally?.slug);
     if (r.ok) {
+      // Solo cuenta cuando Stripe ya preparó la página de pago (no al tocar el botón: un fallo previo no es un intento)
+      track('checkout_start', { l: currentLanguage, s: target });
       // Se sale a la página segura de Stripe; al pagar, Stripe regresa a esta app
       window.location.assign(r.data.url);
       return;
