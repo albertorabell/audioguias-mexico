@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { useDialogA11y } from '../utils/useDialogA11y';
 import { X, Sparkles, CheckCircle, Shield, WifiOff, Clock, ExternalLink, RefreshCw, LogOut, KeyRound, Copy, Lock, Tag, Share2, Play, Square, Smartphone } from 'lucide-react';
 import { formatRemainingHours } from '../utils/license';
 import { formatPrice } from '../utils/price';
@@ -84,6 +85,9 @@ export const PaywallModal: React.FC<PaywallModalProps> = ({
   const [copied, setCopied] = useState(false);
   const [samplePlaying, setSamplePlaying] = useState(false);
   const sampleRef = useRef<HTMLAudioElement | null>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
+  // Teclado: el foco se queda dentro de la ventana de compra y Escape la cierra
+  useDialogA11y(dialogRef, isOpen, onClose);
   const [notice, setNotice] = useState<string | null>(null);
   // Código de descuento: lo que se escribe, el que ya se revisó y se aplicó, y si se está revisando
   const [showPromo, setShowPromo] = useState(false);
@@ -371,6 +375,7 @@ export const PaywallModal: React.FC<PaywallModalProps> = ({
   return (
     <div id="modal-paywall" className="fixed inset-0 z-50 bg-scrim backdrop-blur-sm flex items-end sm:items-center justify-center" onClick={onClose}>
       <div
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-labelledby="paywall-title"

@@ -81,7 +81,7 @@ export const OfflineTourBanner: React.FC<OfflineTourBannerProps> = ({
 
   useEffect(() => {
     let alive = true;
-    checkIsTourCached(signature, urls).then((cached) => {
+    checkIsTourCached(signature, urls, siteId).then((cached) => {
       if (!alive) return;
       setIsCached(cached);
       setProgress(
@@ -98,7 +98,7 @@ export const OfflineTourBanner: React.FC<OfflineTourBannerProps> = ({
   const handleStartDownload = async () => {
     const success = await downloadTourOffline(urls, (p) => {
       setProgress(p);
-    }, signature, isCached);
+    }, signature, isCached, siteId);
 
     if (success) {
       track('offline_download'); // solo cuenta la descarga que terminó bien
@@ -107,7 +107,7 @@ export const OfflineTourBanner: React.FC<OfflineTourBannerProps> = ({
   };
 
   const handleClear = async () => {
-    await clearOfflineTourCache();
+    await clearOfflineTourCache(siteId, urls, signature);
     setIsCached(false);
     setProgress({
       status: 'idle',

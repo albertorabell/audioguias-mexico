@@ -17,7 +17,33 @@ export interface OfflineProgress {
 
 // OJO: el mismo nombre se usa en vite.config.ts (ruta de los MP3). Si lo cambias aquí, cámbialo allá.
 export const CACHE_NAME = 'mna-offline-tour-v1';
+// Las descargas de todos los sitios comparten un mismo caché (de ahí lo lee el modo sin conexión de los MP3), pero cada sitio lleva su
+// propia marca de «listo»: bajar Teotihuacán no desmarca al Museo de Antropología, ni borrar uno borra los audios de otro.
 const LOCAL_STORAGE_OFFLINE_KEY = 'mna_tour_offline_ready';
+const claveSitio = (siteId: string) => `${LOCAL_STORAGE_OFFLINE_KEY}:${String(siteId || 'mna').toLowerCase()}`;
+
+/** Huellas ya descargadas de un sitio. La marca de antes (una sola, sin sitio) se lee como del Museo de Antropología. */
+export function leerMarcas(siteId: string): string[] {
+  try {
+    const sitio = String(siteId || 'mna').toLowerCase();
+    const raw = localStorage.getItem(claveSitio(sitio));
+    const lista: string[] = raw ? JSON.parse(raw) : [];
+    const vieja = sitio === 'mna' ? localStorage.getItem(LOCAL_STORAGE_OFFLINE_KEY) : null;
+    return vieja && !lista.includes(vieja) ? [...lista, vieja] : lista;
+  } catch {
+    return [];
+  }
+}
+function guardarMarcas(siteId: string, marcas: string[]) {
+  try {
+    const sitio = String(siteId || 'mna').toLowerCase();
+    if (sitio === 'mna') localStorage.removeItem(LOCAL_STORAGE_OFFLINE_KEY);
+    if (marcas.length) localStorage.setItem(claveSitio(sitio), JSON.stringify(marcas.slice(-6)));
+    else localStorage.removeItem(claveSitio(sitio));
+  } catch {
+    /* sin almacenamiento local: no se puede marcar, se vuelve a comprobar archivo por archivo */
+  }
+}
 
 /** Huella corta de una lista de direcciones (para saber si lo guardado sigue completo). */
 export function offlineSignature(urls: string[]): string {
@@ -31,18 +57,18 @@ export function offlineSignature(urls: string[]): string {
  * Con `urls` además se revisa archivo por archivo: el navegador puede borrar parte de lo guardado cuando falta espacio,
  * y entonces no se debe decir «listo para usar sin internet» (al volver a descargar solo se baja lo que falta).
  */
-export async function checkIsTourCached(signature?: string, urls?: string[]): Promise<boolean> {
+export async function checkIsTourCached(signature?: string, urls?: string[], siteId = 'mna'): Promise<boolean> {
   try {
-    const flag = localStorage.getItem(LOCAL_STORAGE_OFFLINE_KEY);
-    if (!flag) return false;
-    if (signature && flag !== signature) return false;
+    const marcas = leerMarcas(siteId);
+    if (!marcas.length) return false;
+    if (signature && !marcas.includes(signature)) return false;
     if (!('caches' in window)) return false;
     if (!(await caches.has(CACHE_NAME))) return false;
     if (!urls?.length) return true;
     const cache = await caches.open(CACHE_NAME);
     for (const u of new Set(urls.filter(Boolean))) {
       if (!(await cache.match(u))) {
-        localStorage.removeItem(LOCAL_STORAGE_OFFLINE_KEY);
+        if (signature) guardarMarcas(siteId, marcas.filter((m) => m !== signature));
         return false;
       }
     }
@@ -52,12 +78,21 @@ export async function checkIsTourCached(signature?: string, urls?: string[]): Pr
   }
 }
 
-export async function clearOfflineTourCache(): Promise<void> {
+/**
+ * Borra lo descargado de UN sitio: sus archivos (`urls`) y su marca. Los de otros sitios se quedan.
+ * Sin `urls` (uso antiguo) se vacía todo el caché.
+ */
+export async function clearOfflineTourCache(siteId = 'mna', urls?: string[], signature?: string): Promise<void> {
   try {
     if ('caches' in window) {
-      await caches.delete(CACHE_NAME);
+      if (urls?.length) {
+        const cache = await caches.open(CACHE_NAME);
+        for (const u of new Set(urls.filter(Boolean))) await cache.delete(u, { ignoreSearch: true });
+      } else {
+        await caches.delete(CACHE_NAME);
+      }
     }
-    localStorage.removeItem(LOCAL_STORAGE_OFFLINE_KEY);
+    guardarMarcas(siteId, urls?.length && signature ? leerMarcas(siteId).filter((m) => m !== signature) : []);
   } catch (err) {
     console.warn('[OfflineTour] Error clearing cache:', err);
   }
@@ -67,7 +102,8 @@ export async function downloadTourOffline(
   urlsToCache: string[],
   onProgress?: (p: OfflineProgress) => void,
   signature = 'true',
-  refrescarTodo = false
+  refrescarTodo = false,
+  siteId = 'mna'
 ): Promise<boolean> {
   const t = getStrings(getCurrentLanguage()).offline;
   if (!('caches' in window)) {
@@ -146,7 +182,7 @@ export async function downloadTourOffline(
       return false;
     }
 
-    localStorage.setItem(LOCAL_STORAGE_OFFLINE_KEY, signature);
+    guardarMarcas(siteId, [...leerMarcas(siteId).filter((m) => m !== signature), signature]);
 
     onProgress?.({
       status: 'completed',
