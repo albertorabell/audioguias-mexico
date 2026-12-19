@@ -1,11 +1,11 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { X, Sparkles, CheckCircle, Shield, WifiOff, Clock, ExternalLink, RefreshCw, LogOut, KeyRound, Copy, Lock, Tag, Share2, Play, Square } from 'lucide-react';
+import { X, Sparkles, CheckCircle, Shield, WifiOff, Clock, ExternalLink, RefreshCw, LogOut, KeyRound, Copy, Lock, Tag, Share2, Play, Square, Smartphone } from 'lucide-react';
 import { formatRemainingHours } from '../utils/license';
 import { formatPrice } from '../utils/price';
 import { useLanguage } from '../utils/LanguageContext';
 import { PASS_DAYS, PASS_MAX_DEVICES } from '../config/pass';
 import { PAYMENTS_ENABLED } from '../config/payments';
-import { fetchPricing, PricingInfo, redeemCode, requestRecovery, startCheckout, PaymentErrorCode, previewPromo, getSavedPromo, savePromo, clearSavedPromo, passShareUrl } from '../utils/payments';
+import { fetchPricing, fetchPriceTable, PriceTable, PricingInfo, redeemCode, requestRecovery, startCheckout, PaymentErrorCode, previewPromo, getSavedPromo, savePromo, clearSavedPromo, passShareUrl } from '../utils/payments';
 import { aliadoGuardado, olvidarAliado } from '../utils/aliado';
 import { SPEECH_LOCALE } from '../i18n/languages';
 import { track } from '../utils/analytics';
@@ -27,7 +27,7 @@ interface PaywallModalProps {
   /** Nombre de cada sitio por id, para decir qué incluye un pase combinado. */
   siteNames?: Record<string, string>;
   passExpiresAt?: number;
-  /** El pase está comprado pero aún no empieza (empieza con el primer audio de pago). */
+  /** El pase está comprado pero aún no empieza (empieza con el primer audio o la primera lectura de pago). */
   passPending?: boolean;
   passDays?: number;
   /** Código del pase activo (para el segundo dispositivo). */
@@ -39,6 +39,8 @@ interface PaywallModalProps {
   onRevokePass: () => void;
   /** Un audio gratis del sitio para escuchar antes de comprar (si el sitio tiene alguno). */
   sample?: { url: string; title: string } | null;
+  /** Pase combinado que la persona eligió en la portada: se muestra primero y resaltado. */
+  featuredCombo?: string | null;
 }
 
 const money = formatPrice;
@@ -62,11 +64,14 @@ export const PaywallModal: React.FC<PaywallModalProps> = ({
   onSimulatePurchase,
   onRevokePass,
   sample,
+  featuredCombo,
 }) => {
   const { strings, currentLanguage } = useLanguage();
   const t = strings.paywall;
 
   const [pricing, setPricing] = useState<PricingInfo | null>(null);
+  // Tabla pública de precios: respaldo cuando el servidor de pagos no contesta (o está en modo gratis)
+  const [table, setTable] = useState<PriceTable | null>(null);
   // Moneda elegida por la persona (null = la que corresponde al idioma). Es independiente del idioma de la app.
   const [currencyChoice, setCurrencyChoice] = useState<'mxn' | 'usd' | null>(null);
   const [busy, setBusy] = useState<string | null>(null); // 'checkout', 'code' o 'combo:<id>'
@@ -122,6 +127,17 @@ export const PaywallModal: React.FC<PaywallModalProps> = ({
       cancelled = true;
     };
   }, [isOpen, pricing, siteId]);
+
+  useEffect(() => {
+    if (!isOpen || !PAYMENTS_ENABLED || pricing || table) return;
+    let cancelled = false;
+    fetchPriceTable().then((tb) => {
+      if (!cancelled && tb) setTable(tb);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [isOpen, pricing, table]);
 
   const applyPromo = async (raw: string) => {
     const code = raw.trim();
@@ -216,18 +232,23 @@ export const PaywallModal: React.FC<PaywallModalProps> = ({
   const hours = pricing?.passDays ?? PASS_DAYS; // (el nombre es histórico: ahora son días)
   const maxDevices = pricing?.maxDevices ?? PASS_MAX_DEVICES;
 
-  // Moneda: español → pesos; otros idiomas → dólares si el sitio tiene precio en dólares
-  const mxn = pricing?.prices.mxn ? money(pricing.prices.mxn.amount, pricing.prices.mxn.currency, locale) : passPriceMxn ? money(passPriceMxn, 'MXN', locale) : '';
-  const usdValue = pricing?.prices.usd ? money(pricing.prices.usd.amount, pricing.prices.usd.currency, locale) : passPriceUsd ? money(passPriceUsd, 'USD', locale) : '';
-  const bothCurrencies = !!pricing?.prices.usd && !!pricing?.prices.mxn;
+  // Precios: manda el servidor de pagos; si no contesta, la tabla pública y, al final, la ficha del sitio.
+  // Lo que se muestra y la moneda que se manda a cobrar salen siempre de esta misma decisión.
+  const entry = table?.sites[siteId.toLowerCase()];
+  const mxnAmount = pricing ? pricing.prices.mxn?.amount || 0 : entry?.mxn || passPriceMxn || 0;
+  const usdAmount = pricing ? pricing.prices.usd?.amount || 0 : entry?.usd || passPriceUsd || 0;
+  const mxn = mxnAmount ? money(mxnAmount, 'MXN', locale) : '';
+  const usdValue = usdAmount ? money(usdAmount, 'USD', locale) : '';
+  const bothCurrencies = !!mxnAmount && !!usdAmount;
+  // Moneda: español → pesos; otros idiomas → dólares si el sitio tiene precio en dólares; la persona puede cambiarla
   const wantsUsd = currencyChoice ? currencyChoice === 'usd' : currentLanguage !== 'es';
-  const primaryPrice = wantsUsd && pricing?.prices.usd ? usdValue : mxn;
-  const priceLine = pricing ? primaryPrice : t.price(mxn, usdValue);
+  const usingUsd = wantsUsd && !!usdAmount;
+  const primaryPrice = usingUsd ? usdValue : mxn;
+  const priceLine = primaryPrice;
 
   // Precio con descuento (solo para mostrarlo; el cobro real lo calcula Stripe)
-  const usingUsd = wantsUsd && !!pricing?.prices.usd;
-  const baseAmount = usingUsd ? pricing!.prices.usd!.amount : pricing?.prices.mxn ? pricing.prices.mxn.amount : passPriceMxn || 0;
-  const baseCurrency = usingUsd ? pricing!.prices.usd!.currency : pricing?.prices.mxn?.currency || 'MXN';
+  const baseAmount = usingUsd ? usdAmount : mxnAmount;
+  const baseCurrency = usingUsd ? 'USD' : 'MXN';
   const discounted = promo ? money(Math.round(baseAmount * (100 - promo.percentOff)) / 100, baseCurrency, locale) : null;
 
   const accent = 'text-oro-ink';
@@ -240,27 +261,39 @@ export const PaywallModal: React.FC<PaywallModalProps> = ({
 
   // Solo con código: el sitio no se vende con pase (lo dice la ficha del sitio o, si responde, el servidor)
   const codeOnly = pricing?.access ? pricing.access === 'codigo' : access === 'code';
-  // Pases combinados que abren este sitio, en la misma moneda que eligió la persona para el pase del sitio
-  const combos = (pricing?.combos || []).flatMap((c) => {
-    const amount = usingUsd && c.prices.usd ? c.prices.usd : c.prices.mxn;
-    if (!amount) return [];
-    const names = c.name as Record<string, string | undefined>;
-    return [
-      {
-        id: c.id,
-        name: names[currentLanguage] || names.es || c.id,
-        includes: c.sites === 'todos' ? t.combo.all : t.combo.includes(c.sites.map((id) => siteNames?.[id] || id).join(', ')),
-        price: money(amount.amount, amount.currency, locale),
-      },
-    ];
-  });
+  // Pases combinados que abren este sitio, en la misma moneda que eligió la persona para el pase del sitio.
+  // Salen del servidor de pagos o, si no contesta, de la tabla pública de precios.
+  type ComboOffer = { id: string; name: string; includes: string; price: string; currency: 'mxn' | 'usd' };
+  const comboRows: Array<{ id: string; name?: Record<string, string | undefined>; sites: string[] | 'todos'; mxn?: number | null; usd?: number | null }> = pricing
+    ? (pricing.combos || []).map((c) => ({ id: c.id, name: c.name as Record<string, string | undefined>, sites: c.sites as string[] | 'todos', mxn: c.prices.mxn?.amount, usd: c.prices.usd?.amount }))
+    : Object.entries(table?.combos || {})
+        .filter(([, c]) => c.sitios === 'todos' || c.sitios.includes(siteId.toLowerCase()))
+        .map(([id, c]) => ({ id, name: c.nombre, sites: c.sitios, mxn: c.mxn, usd: c.usd }));
+  const combos: ComboOffer[] = comboRows
+    .flatMap((c): ComboOffer[] => {
+      const useUsd = usingUsd && !!c.usd;
+      const amount = useUsd ? c.usd : c.mxn;
+      if (!amount) return [];
+      return [
+        {
+          id: c.id,
+          name: c.name?.[currentLanguage] || c.name?.es || c.id,
+          includes: c.sites === 'todos' ? t.combo.all : t.combo.includes(c.sites.map((id) => siteNames?.[id] || id).join(', ')),
+          price: money(amount, useUsd ? 'USD' : 'MXN', locale),
+          currency: useUsd ? 'usd' : 'mxn',
+        },
+      ];
+    })
+    .sort((a, b) => Number(b.id === featuredCombo) - Number(a.id === featuredCombo));
 
   // `target` es el sitio que se compra, o el id de un pase combinado (esos no llevan código de descuento)
   const handleCheckout = async (target: string = siteId) => {
     const isCombo = target.toLowerCase() !== siteId.toLowerCase();
+    // Se cobra en la moneda que la persona está viendo (la del pase combinado, si es uno): nunca otra
+    const currency: 'mxn' | 'usd' = isCombo ? combos.find((c) => c.id === target)?.currency || (usingUsd ? 'usd' : 'mxn') : usingUsd ? 'usd' : 'mxn';
     setError(null);
     setBusy(isCombo ? `combo:${target}` : 'checkout');
-    const r = await startCheckout(target, currentLanguage, isCombo ? undefined : manualPromo?.code, bothCurrencies || isCombo ? (usingUsd ? 'usd' : 'mxn') : undefined, ally?.slug);
+    const r = await startCheckout(target, currentLanguage, isCombo ? undefined : manualPromo?.code, currency, ally?.slug);
     if (r.ok) {
       // Solo cuenta cuando Stripe ya preparó la página de pago (no al tocar el botón: un fallo previo no es un intento)
       track('checkout_start', { l: currentLanguage, s: target });
@@ -442,6 +475,10 @@ export const PaywallModal: React.FC<PaywallModalProps> = ({
               </p>
             )}
             <p className="text-cap text-ink-3 mt-1">{t.priceNote}</p>
+            <p data-testid="pass-devices" className="mt-2 inline-flex items-center justify-center gap-1.5 text-ui font-semibold text-jade-ink">
+              <Smartphone className="w-4 h-4" aria-hidden="true" />
+              {t.devices(maxDevices)}
+            </p>
             <ul data-testid="before-pay" className="mt-3 space-y-1 text-left text-cap text-ink-2">
               {t.beforePay(hours, maxDevices, pricing?.startWindowDays ?? 30).map((line, i) => (
                 <li key={i}>{line}</li>
@@ -525,7 +562,7 @@ export const PaywallModal: React.FC<PaywallModalProps> = ({
           {!hasPass &&
             PAYMENTS_ENABLED &&
             combos.map((c) => (
-              <div key={c.id} data-testid="combo-offer" className="p-4 rounded-2xl border border-line text-center">
+              <div key={c.id} data-testid="combo-offer" className={`p-4 rounded-2xl border text-center ${c.id === featuredCombo ? 'border-oro border-2' : 'border-line'}`}>
                 <p className="text-ui font-bold">{c.name}</p>
                 <p className="text-cap leading-snug mt-1 text-ink-2">{c.includes}</p>
                 <button
@@ -639,7 +676,7 @@ export const PaywallModal: React.FC<PaywallModalProps> = ({
             </div>
           )}
 
-          {!hasPass && PAYMENTS_ENABLED && !codeOnly && pricing?.recovery && (
+          {!hasPass && PAYMENTS_ENABLED && !codeOnly && (!pricing || pricing.recovery) && (
             <div>
               <button
                 type="button"

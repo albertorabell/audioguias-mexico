@@ -1287,6 +1287,8 @@ async function handleStatus(request, env, cors) {
   // Con clave sin fecha de inicio: se dice cómo va el pase y, si ya empezó (en este u otro teléfono), se manda una clave nueva con su vencimiento real
   if (!payload.act && payload.sess) {
     const cfg = settings(env);
+    // `start: true` = la persona abrió a leer una parada de pago (lo que cuenta como uso igual que escuchar): si aún no había empezado, empieza ahora
+    if (body.start === true) await pendingPassAllows(env, cfg, payload, true);
     const pass = await loadPass(env, payload.sess);
     const st = passState(pass, cfg);
     if (!pass || !st.active) return json({ valid: false, expired: true }, 200, cors);

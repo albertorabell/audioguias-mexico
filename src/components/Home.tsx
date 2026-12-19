@@ -31,6 +31,8 @@ const enIdioma = (m: Record<string, string>, l: string) => m[l] || m.en || m.es;
 interface HomeProps {
   sites: SiteSummary[];
   onSelectSite: (site: SiteSummary) => void;
+  /** Se tocó un paquete: abre el primer sitio que incluye (y, si hay cobro, su compra con ese paquete al frente). */
+  onSelectCombo?: (comboId: string, sitios: string[] | 'todos') => void;
   /** Abre una parada concreta de un sitio (la tarjeta «De camino a Teotihuacán» va directo a su audio) */
   onSelectPiece?: (site: SiteSummary, pieceId: string) => void;
   isLoading?: boolean;
@@ -54,21 +56,20 @@ const ORDEN_REGIONES = ['cdmx', 'edomex', 'morelos', 'yucatan', 'quintana_roo'];
  * Portada: promesa, muestra de 30 s, datos clave, sitios por región (una tarjeta por fila, con su precio),
  * pases combinados y «cómo funciona» una sola vez.
  */
-export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectPiece, isLoading = false, stats, coverPiece }) => {
+export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectCombo, onSelectPiece, isLoading = false, stats, coverPiece }) => {
   const { currentLanguage, strings } = useLanguage();
   const t = portadaTexts(currentLanguage);
   const u = strings.ui.home;
   const locale = currentLanguage === 'es' ? 'es-MX' : currentLanguage;
-  // Acceso gratis por ahora: los precios se ven tachados, con $0 y el aviso de que pronto se cobrará
+  // Acceso gratis por ahora: el precio habitual se ve tachado, con la etiqueta «Gratis hoy», y un solo aviso arriba
   const gratis = isFreeAccess();
-  const cero = (s: SiteSummary) => formatPrice(0, currentLanguage !== 'es' && s.pass_price_usd ? 'USD' : 'MXN', locale);
 
   // Los sitios en revisión (status "preview") solo se ven abriendo la app con ?preview al final de la dirección
   const verPrevia = typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('preview');
   const active = sites.filter((s) => s.status === 'active' || !s.status || (verPrevia && s.status === 'preview'));
 
   // Pases combinados: la tabla pública de precios (la misma que usa el servidor de cobro)
-  const [combos, setCombos] = React.useState<Array<{ id: string; nombre: string; n: number | 'todos'; precio: string }>>([]);
+  const [combos, setCombos] = React.useState<Array<{ id: string; nombre: string; n: number | 'todos'; sitios: string[] | 'todos'; precio: string }>>([]);
   useEffect(() => {
     let vivo = true;
     fetch(getAssetUrl('data/precios.json'))
@@ -79,7 +80,7 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectPiece, 
           const usd = currentLanguage !== 'es' && c.usd ? c.usd : null;
           const monto = usd ?? c.mxn;
           if (!monto) return [];
-          return [{ id, nombre: c.nombre?.[currentLanguage] || c.nombre?.es || id, n: c.sitios === 'todos' ? ('todos' as const) : c.sitios.length, precio: formatPrice(monto, usd ? 'USD' : 'MXN', locale) }];
+          return [{ id, nombre: c.nombre?.[currentLanguage] || c.nombre?.es || id, n: c.sitios === 'todos' ? ('todos' as const) : c.sitios.length, sitios: c.sitios === 'todos' ? ('todos' as const) : c.sitios.map((x) => String(x).toLowerCase()), precio: formatPrice(monto, usd ? 'USD' : 'MXN', locale) }];
         });
         setCombos(lista);
       })
@@ -302,7 +303,7 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectPiece, 
                         </p>
                           <div className="mt-auto pt-2 flex items-end justify-between gap-2">
                             <span className="text-cap text-ink-2 leading-tight">{statsText}</span>
-                            {precio && <span className="shrink-0 rounded-full border border-line bg-raised px-2 py-0.5 text-cap font-semibold text-ink">{gratis ? <><s className="font-normal text-ink-3">{precio}</s> <span className="text-jade-ink">{cero(rawSite)}</span></> : precio}</span>}
+                            {precio && <span className="shrink-0 rounded-full border border-line bg-raised px-2 py-0.5 text-cap font-semibold text-ink">{gratis ? <><s className="font-normal text-ink-3">{precio}</s> <span className="text-jade-ink">{t.gratisHoy}</span></> : precio}</span>}
                           </div>
                       </div>
                     </div>
@@ -334,19 +335,36 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectPiece, 
             <h2 id="combos-title" className="font-serif text-h3 font-medium">{t.combosTitulo}</h2>
             <p className="mt-1 text-ui text-ink-2">{t.combosTexto}</p>
             <ul className="mt-3 border-t border-line">
-              {combos.map((c) => (
-                <li key={c.id} className="flex items-center justify-between gap-3 py-3 border-b border-line">
-                  <span className="min-w-0">
-                    <span className="block text-[1rem] font-semibold text-ink">{c.nombre}</span>
-                    {c.n !== 'todos' && <span className="block text-cap text-ink-3">{t.combosIncluye(c.n)}</span>}
-                  </span>
-                  {gratis ? (
-                    <s className="shrink-0 text-cap text-ink-3">{c.precio}</s>
-                  ) : (
-                    <span className="shrink-0 rounded-full border border-line bg-raised px-2.5 py-1 text-cap font-semibold text-ink">{c.precio}</span>
-                  )}
-                </li>
-              ))}
+              {combos.map((c) => {
+                const contenido = (
+                  <>
+                    <span className="min-w-0 text-left">
+                      <span className="block text-[1rem] font-semibold text-ink">{c.nombre}</span>
+                      {c.n !== 'todos' && <span className="block text-cap text-ink-3">{t.combosIncluye(c.n)}</span>}
+                      {onSelectCombo && <span className="block text-cap font-semibold text-jade-ink">{t.paqueteVer} →</span>}
+                    </span>
+                    {gratis ? (
+                      <span className="shrink-0 text-right">
+                        <s className="block text-cap text-ink-3">{c.precio}</s>
+                        <span className="block text-cap font-semibold text-jade-ink">{t.gratisHoy}</span>
+                      </span>
+                    ) : (
+                      <span className="shrink-0 rounded-full border border-line bg-raised px-2.5 py-1 text-cap font-semibold text-ink">{c.precio}</span>
+                    )}
+                  </>
+                );
+                return (
+                  <li key={c.id} className="border-b border-line">
+                    {onSelectCombo ? (
+                      <button type="button" data-testid="combo-card" id={`btn-combo-${c.id}`} onClick={() => onSelectCombo(c.id, c.sitios)} className="flex w-full min-h-14 items-center justify-between gap-3 py-3 cursor-pointer text-left">
+                        {contenido}
+                      </button>
+                    ) : (
+                      <div className="flex items-center justify-between gap-3 py-3">{contenido}</div>
+                    )}
+                  </li>
+                );
+              })}
             </ul>
           </section>
         )}
