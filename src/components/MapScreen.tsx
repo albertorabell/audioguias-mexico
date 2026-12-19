@@ -17,6 +17,19 @@ import { getBuildings, outlineCenter, planLang } from '../config/buildings';
 
 // MapLibre pesa bastante: solo se descarga cuando alguien abre el mapa real.
 const LiveMap = lazy(() => import('./LiveMap'));
+// Piloto de mapas (MNA, Chalcatzingo, Uxmal): apagado por defecto. Se enciende con ?atlas=1 (y se apaga con ?atlas=0).
+const AtlasPiloto = lazy(() => import('./atlas/AtlasPiloto').then((m) => ({ default: m.AtlasPiloto })));
+const SITIOS_PILOTO_ATLAS = ['mna', 'chalcatzingo', 'uxmal'];
+function atlasEncendido(): boolean {
+  try {
+    const q = new URLSearchParams(window.location.search).get('atlas');
+    if (q === '1') window.sessionStorage.setItem('xolotli_atlas', '1');
+    if (q === '0') window.sessionStorage.removeItem('xolotli_atlas');
+    return window.sessionStorage.getItem('xolotli_atlas') === '1';
+  } catch {
+    return false;
+  }
+}
 
 interface MapScreenProps {
   rooms: Room[];
@@ -119,10 +132,19 @@ export const MapScreen: React.FC<MapScreenProps> = ({ rooms, pieces, floor, onFl
   const countPB = rooms.filter((r) => r.piso === 'PB').length;
   const countPA = rooms.filter((r) => r.piso === 'PA').length;
 
-  return (
-    <div className="min-h-dvh bg-bg text-ink pb-tabbar">
-      <TopBar title={u.map.title} right={<PassButton hasPass={hasPass} onClick={onOpenPaywall} />} />
-      <main className="px-4 pt-4">
+  // Piloto de mapas: solo si está encendido, el sitio es de la prueba y se puede abrir una ficha. Abrir una ficha pasa por la misma regla de acceso de siempre; nunca reproduce audio.
+  const usarAtlas = useMemo(() => atlasEncendido(), []) && !!siteId && SITIOS_PILOTO_ATLAS.includes(siteId.toLowerCase()) && !!onOpenPiece;
+  const pedirFicha = (id: string) => {
+    if (!pieces.some((p) => p.piece_id === id)) return;
+    const coincidencias = routeIds.map((x, i) => (x === id ? i : -1)).filter((i) => i >= 0);
+    if (tour && coincidencias.length === 1 && onOpenStop) {
+      onOpenStop(coincidencias[0]);
+      return;
+    }
+    onOpenPiece?.(id);
+  };
+
+  const vistaActual = (<>
         {liveMap && scheme && (
           <div role="tablist" className="grid grid-cols-2 p-1 rounded-2xl bg-surface border border-line mb-4">
             {([['live', u.map.liveTab], ['scheme', u.map.schemeTab]] as const).map(([id, label]) => (
@@ -197,6 +219,25 @@ export const MapScreen: React.FC<MapScreenProps> = ({ rooms, pieces, floor, onFl
         </>)}
         {!hasPlan && <p className="mt-3 px-1 text-cap text-ink-3">{u.map.hint}</p>}
         </>)}
+  </>);
+
+  return (
+    <div className="min-h-dvh bg-bg text-ink pb-tabbar">
+      <TopBar title={u.map.title} right={<PassButton hasPass={hasPass} onClick={onOpenPaywall} />} />
+      <main className="px-4 pt-4">
+        {usarAtlas ? (
+          <Suspense fallback={<div className="h-[62vh] min-h-[360px] rounded-2xl bg-surface border border-line" />}>
+            <AtlasPiloto
+              siteId={siteId as string}
+              language={currentLanguage}
+              pieceId={currentId || herePieceId}
+              baseUrl={import.meta.env.BASE_URL + 'atlas/'}
+              onRequestOpen={pedirFicha}
+              fallback={vistaActual}
+              loading={<div className="h-[62vh] min-h-[360px] rounded-2xl bg-surface border border-line" />}
+            />
+          </Suspense>
+        ) : vistaActual}
       </main>
     </div>
   );
