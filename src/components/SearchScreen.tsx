@@ -4,6 +4,7 @@ import { PieceData, Room } from '../types';
 import { PieceImage } from './PieceImage';
 import { useLanguage } from '../utils/LanguageContext';
 import { getRoomLabel } from '../utils/roomLabel';
+import { coincide, idsPorAlias } from '../utils/busqueda';
 
 interface SearchScreenProps {
   pieces: PieceData[];
@@ -18,13 +19,6 @@ interface SearchScreenProps {
   autoFocus?: boolean;
   onFocused?: () => void;
 }
-
-/** Quita acentos y mayúsculas para que "teotihuacan" encuentre "Teotihuacán". */
-const fold = (s: string) =>
-  (s || '')
-    .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
-    .toLowerCase();
 
 /** Pestaña "Buscar": por obra, sala o cultura. Sin texto muestra las obras destacadas. */
 export const SearchScreen: React.FC<SearchScreenProps> = ({
@@ -58,19 +52,20 @@ export const SearchScreen: React.FC<SearchScreenProps> = ({
     return r ? `${getRoomLabel(r)} · ${r.nombre_oficial}` : '';
   };
 
-  const query = fold(q.trim());
+  // La búsqueda perdona acentos, variantes de escritura (Pakal/Pacal) y una letra equivocada, y entiende nombres populares
+  const query = q.trim();
   const matchingRooms = useMemo(
-    () => (query.length < 2 ? [] : rooms.filter((r) => fold(`${r.nombre_oficial} ${getRoomLabel(r)}`).includes(query))),
+    () => (query.length < 2 ? [] : rooms.filter((r) => coincide(`${r.nombre_oficial} ${getRoomLabel(r)}`, query))),
     [rooms, query]
   );
   const results = useMemo(() => {
     if (!query) return [...pieces].sort((a, b) => (a.orden_sugerido || 99) - (b.orden_sugerido || 99)).slice(0, 15);
+    const porNombre = idsPorAlias(query);
     return pieces.filter((p) => {
+      if (porNombre.some((id) => (p.piece_id || p.id || '').includes(id))) return true;
       const esp = (p.especificaciones || {}) as Record<string, string>;
-      const hay = fold(
-        [p.titulo, (p as any).titulo_es, p.frase_gancho, esp.Cultura, esp.cultura, esp.Culture, p.cultura, roomLine(p)].filter(Boolean).join(' ')
-      );
-      return hay.includes(query);
+      const hay = [p.titulo, (p as any).titulo_es, p.frase_gancho, esp.Cultura, esp.cultura, esp.Culture, p.cultura, roomLine(p)].filter(Boolean).join(' ');
+      return coincide(hay, query);
     });
   }, [pieces, query, roomById]);
 
