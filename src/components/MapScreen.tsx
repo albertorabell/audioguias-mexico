@@ -13,23 +13,12 @@ import { FloorSwitch } from './MuseumScreen';
 import { ActiveTour } from './RoutesScreen';
 import { ErrorBoundary } from './ErrorBoundary';
 import type { LiveStop, LiveBuilding } from './LiveMap';
+import { atlasEncendido, tieneAtlas } from '../utils/atlasPiloto';
 import { getBuildings, outlineCenter, planLang } from '../config/buildings';
 
 // MapLibre pesa bastante: solo se descarga cuando alguien abre el mapa real.
 const LiveMap = lazy(() => import('./LiveMap'));
-// Piloto de mapas (MNA, Chalcatzingo, Uxmal): apagado por defecto. Se enciende con ?atlas=1 (y se apaga con ?atlas=0).
 const AtlasPiloto = lazy(() => import('./atlas/AtlasPiloto').then((m) => ({ default: m.AtlasPiloto })));
-const SITIOS_PILOTO_ATLAS = ['mna', 'chalcatzingo', 'uxmal'];
-function atlasEncendido(): boolean {
-  try {
-    const q = new URLSearchParams(window.location.search).get('atlas');
-    if (q === '1') window.sessionStorage.setItem('xolotli_atlas', '1');
-    if (q === '0') window.sessionStorage.removeItem('xolotli_atlas');
-    return window.sessionStorage.getItem('xolotli_atlas') === '1';
-  } catch {
-    return false;
-  }
-}
 
 interface MapScreenProps {
   rooms: Room[];
@@ -133,7 +122,7 @@ export const MapScreen: React.FC<MapScreenProps> = ({ rooms, pieces, floor, onFl
   const countPA = rooms.filter((r) => r.piso === 'PA').length;
 
   // Piloto de mapas: solo si está encendido, el sitio es de la prueba y se puede abrir una ficha. Abrir una ficha pasa por la misma regla de acceso de siempre; nunca reproduce audio.
-  const usarAtlas = useMemo(() => atlasEncendido(), []) && !!siteId && SITIOS_PILOTO_ATLAS.includes(siteId.toLowerCase()) && !!onOpenPiece;
+  const usarAtlas = useMemo(() => atlasEncendido(), []) && tieneAtlas(siteId) && !!onOpenPiece;
   const pedirFicha = (id: string) => {
     if (!pieces.some((p) => p.piece_id === id)) return;
     const coincidencias = routeIds.map((x, i) => (x === id ? i : -1)).filter((i) => i >= 0);

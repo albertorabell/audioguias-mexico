@@ -4,10 +4,19 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 const mapa = fs.readFileSync(new URL('../../src/components/MapScreen.tsx', import.meta.url), 'utf8');
 const vite = fs.readFileSync(new URL('../../vite.config.ts', import.meta.url), 'utf8');
-test('el piloto está apagado salvo con ?atlas=1 y solo en 3 sitios', () => {
-  assert.match(mapa, /get\('atlas'\)/);
-  assert.match(mapa, /SITIOS_PILOTO_ATLAS = \['mna', 'chalcatzingo', 'uxmal'\]/);
+const util = fs.readFileSync(new URL('../../src/utils/atlasPiloto.ts', import.meta.url), 'utf8');
+const museo = fs.readFileSync(new URL('../../src/components/MuseumScreen.tsx', import.meta.url), 'utf8');
+test('el piloto está apagado salvo con ?atlas=1 y solo en sitios con mapas', () => {
+  assert.match(util, /get\('atlas'\)/);
+  assert.match(util, /xolotli_atlas'\) === '1'/);
+  assert.match(mapa, /tieneAtlas\(siteId\)/);
   assert.match(mapa, /: vistaActual\}/);
+});
+test('la descarga sin internet incluye los mapas solo con el piloto encendido', () => {
+  assert.match(museo, /\.\.\.archivosAtlas\(site\.id\)/);
+  assert.match(util, /!atlasEncendido\(\)\) return \[\]/);
+  assert.match(vite, /\/atlas\\\/\[\^\/\]\+\\\.\(json\|svg\|webp\)/);
+  assert.match(vite, /atlas\/\[\^\/\]\+|cacheName: 'mna-offline-tour-v1',\n\s+matchOptions/);
 });
 test('el piloto no reproduce audio ni decide accesos', () => {
   for (const f of ['AtlasPiloto.tsx', 'visor.mjs']) {
@@ -18,10 +27,14 @@ test('el piloto no reproduce audio ni decide accesos', () => {
 test('los mapas del piloto no entran al guardado sin internet', () => {
   assert.match(vite, /globIgnores: \['panel\.html', 'atlas\/\*\*'/);
 });
-test('cada paquete del piloto trae sus planos', () => {
-  for (const s of ['mna', 'chalcatzingo', 'uxmal']) {
+test('los 16 sitios tienen paquete y su lista de archivos coincide con public/atlas', async () => {
+  const ts = fs.readFileSync(new URL('../../src/config/atlasArchivos.ts', import.meta.url), 'utf8');
+  const mapaArchivos = JSON.parse(ts.slice(ts.indexOf('= {') + 2, ts.lastIndexOf('}') + 1));
+  assert.equal(Object.keys(mapaArchivos).length, 16);
+  for (const [s, lista] of Object.entries(mapaArchivos)) {
     const d = JSON.parse(fs.readFileSync(new URL(`../../public/atlas/${s}.json`, import.meta.url), 'utf8'));
-    for (const [file] of Object.values(d.sites[s].layers)) assert.ok(fs.existsSync(new URL('../../public/atlas/' + file, import.meta.url)), file);
-    assert.ok(fs.existsSync(new URL(`../../public/atlas/${s}.webp`, import.meta.url)));
+    const esperado = new Set([s + '.json', s + '.webp', 'logo.svg', ...Object.values(d.sites[s].layers).map((l) => l[0])]);
+    assert.deepEqual(new Set(lista), esperado, s);
+    for (const f of lista) assert.ok(fs.existsSync(new URL('../../public/atlas/' + f, import.meta.url)), f);
   }
 });

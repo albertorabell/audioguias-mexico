@@ -35,6 +35,7 @@ import { TopBar } from './ui/TopBar';
 import { LanguageMenu, PassButton } from './ui/HeaderControls';
 import { PieceImage } from './PieceImage';
 import { OfflineTourBanner } from './OfflineTourBanner';
+import { archivosAtlas } from '../utils/atlasPiloto';
 import { portadaTexts } from '../i18n/portada';
 import { IntroTour } from './IntroTour';
 import { RoutePreviewSheet } from './RoutePreviewSheet';
@@ -674,7 +675,7 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
           <OfflineTourBanner
             key={bajaTodo ? 'todo' : `ruta-${rutaDescarga?.id ?? ''}`}
             siteId={site.id}
-            dataUrls={[site.path, manifest?.rooms_path, manifest?.pieces_path].filter((u): u is string => !!u)}
+            dataUrls={[site.path, manifest?.rooms_path, manifest?.pieces_path, ...archivosAtlas(site.id)].filter((u): u is string => !!u)}
             pieces={bajaTodo ? pieces : piezasRuta}
             audioPieces={bajaTodo ? audioPieces : audioPieces.filter((p) => idsRuta.has(p.piece_id))}
             routeTitle={bajaTodo ? undefined : rutaDescarga?.name}

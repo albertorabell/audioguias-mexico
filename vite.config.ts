@@ -124,6 +124,16 @@ export default defineConfig(() => {
               },
             },
             {
+              // Mapas del piloto (/atlas/): se sirven del caché de "Descargar" y, si no están, se guardan al verlos. Se actualizan en segundo plano.
+              urlPattern: ({ url }: { url: URL }) => /\/atlas\/[^/]+\.(json|svg|webp)$/i.test(url.pathname),
+              handler: 'StaleWhileRevalidate',
+              options: {
+                cacheName: 'mna-offline-tour-v1',
+                matchOptions: { ignoreSearch: true },
+                cacheableResponse: { statuses: [200] },
+              },
+            },
+            {
               // Fotos de las obras: las .webp ya no se guardan al instalar la app (antes se guardaban los .png, 35 MB).
               // Ahora cada foto que se ve con internet queda guardada para verla sin conexión.
               urlPattern: ({ url }: { url: URL }) => /\/images\/pieces\/.+\.(webp|png|jpe?g)$/i.test(url.pathname),
