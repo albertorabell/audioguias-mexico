@@ -56,7 +56,7 @@ export default defineConfig(() => {
           // El tablero de uso (panel.html) es solo para el dueño: no se guarda en el teléfono de los visitantes.
           // data/pieces.json y data/rooms.json son copias de data/mna/ que usan los scripts, no la app: no se guardan dos veces.
           // sites.json (el catálogo) tampoco se guarda al instalar: se pide primero a la red (ver más abajo) para que nadie vea un catálogo viejo.
-          globIgnores: ['panel.html', 'data/pieces.json', 'data/rooms.json', 'data/sites.json'],
+          globIgnores: ['panel.html', 'atlas/**', 'data/pieces.json', 'data/rooms.json', 'data/sites.json'],
           // Las páginas de guía (/guias/...) son páginas completas para Google: la app no debe reemplazarlas por su pantalla de inicio
           navigateFallbackDenylist: [/^\/panel\.html/, /^\/terminos\//, /^\/privacidad\//, /^\/sitemap\.xml/, /^\/robots\.txt/, /^\/guias\//, /^\/en\/guides\//, /^\/fr\/guides\//, /^\/pl\/przewodniki\//, /^\/de\/fuehrer\//, /^\/pt\/guias\//, /^\/it\/guide\//],
           // pieces.json crece con cada idioma traducido (más de 2 MB con inglés, francés y polaco).
@@ -121,6 +121,16 @@ export default defineConfig(() => {
                 cacheableResponse: {
                   statuses: [200],
                 },
+              },
+            },
+            {
+              // Mapas del piloto (/atlas/): se sirven del caché de "Descargar" y, si no están, se guardan al verlos. Se actualizan en segundo plano.
+              urlPattern: ({ url }: { url: URL }) => /\/atlas\/[^/]+\.(json|svg|webp)$/i.test(url.pathname),
+              handler: 'StaleWhileRevalidate',
+              options: {
+                cacheName: 'mna-offline-tour-v1',
+                matchOptions: { ignoreSearch: true },
+                cacheableResponse: { statuses: [200] },
               },
             },
             {

@@ -13,10 +13,12 @@ import { FloorSwitch } from './MuseumScreen';
 import { ActiveTour } from './RoutesScreen';
 import { ErrorBoundary } from './ErrorBoundary';
 import type { LiveStop, LiveBuilding } from './LiveMap';
+import { atlasEncendido, tieneAtlas } from '../utils/atlasPiloto';
 import { getBuildings, outlineCenter, planLang } from '../config/buildings';
 
 // MapLibre pesa bastante: solo se descarga cuando alguien abre el mapa real.
 const LiveMap = lazy(() => import('./LiveMap'));
+const AtlasPiloto = lazy(() => import('./atlas/AtlasPiloto').then((m) => ({ default: m.AtlasPiloto })));
 
 interface MapScreenProps {
   rooms: Room[];
@@ -119,10 +121,19 @@ export const MapScreen: React.FC<MapScreenProps> = ({ rooms, pieces, floor, onFl
   const countPB = rooms.filter((r) => r.piso === 'PB').length;
   const countPA = rooms.filter((r) => r.piso === 'PA').length;
 
-  return (
-    <div className="min-h-dvh bg-bg text-ink pb-tabbar">
-      <TopBar title={u.map.title} right={<PassButton hasPass={hasPass} onClick={onOpenPaywall} />} />
-      <main className="px-4 pt-4">
+  // Piloto de mapas: solo si está encendido, el sitio es de la prueba y se puede abrir una ficha. Abrir una ficha pasa por la misma regla de acceso de siempre; nunca reproduce audio.
+  const usarAtlas = useMemo(() => atlasEncendido(), []) && tieneAtlas(siteId) && !!onOpenPiece;
+  const pedirFicha = (id: string) => {
+    if (!pieces.some((p) => p.piece_id === id)) return;
+    const coincidencias = routeIds.map((x, i) => (x === id ? i : -1)).filter((i) => i >= 0);
+    if (tour && coincidencias.length === 1 && onOpenStop) {
+      onOpenStop(coincidencias[0]);
+      return;
+    }
+    onOpenPiece?.(id);
+  };
+
+  const vistaActual = (<>
         {liveMap && scheme && (
           <div role="tablist" className="grid grid-cols-2 p-1 rounded-2xl bg-surface border border-line mb-4">
             {([['live', u.map.liveTab], ['scheme', u.map.schemeTab]] as const).map(([id, label]) => (
@@ -197,6 +208,25 @@ export const MapScreen: React.FC<MapScreenProps> = ({ rooms, pieces, floor, onFl
         </>)}
         {!hasPlan && <p className="mt-3 px-1 text-cap text-ink-3">{u.map.hint}</p>}
         </>)}
+  </>);
+
+  return (
+    <div className="min-h-dvh bg-bg text-ink pb-tabbar">
+      <TopBar title={u.map.title} right={<PassButton hasPass={hasPass} onClick={onOpenPaywall} />} />
+      <main className="px-4 pt-4">
+        {usarAtlas ? (
+          <Suspense fallback={<div className="h-[62vh] min-h-[360px] rounded-2xl bg-surface border border-line" />}>
+            <AtlasPiloto
+              siteId={siteId as string}
+              language={currentLanguage}
+              pieceId={currentId || herePieceId}
+              baseUrl={import.meta.env.BASE_URL + 'atlas/'}
+              onRequestOpen={pedirFicha}
+              fallback={vistaActual}
+              loading={<div className="h-[62vh] min-h-[360px] rounded-2xl bg-surface border border-line" />}
+            />
+          </Suspense>
+        ) : vistaActual}
       </main>
     </div>
   );
