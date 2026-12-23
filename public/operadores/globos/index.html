@@ -27,7 +27,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;text-wr
 .cielo{position:relative;color:#fff;background:linear-gradient(180deg,#14162d 0,var(--noche) 20%,var(--violeta) calc(100% - 24rem),#7d3c68 calc(100% - 11rem),#d9857c calc(100% - 3rem),var(--durazno) 100%);overflow:hidden}
 .marca{display:flex;align-items:center;gap:.7rem;padding:1.25rem 0;font-weight:700;font-size:1.125rem}
 .marca img{width:2.5rem;height:2.5rem}
-.portada{display:grid;gap:2.5rem;padding:1.5rem 0 11rem}
+.portada{position:relative;display:grid;gap:2.5rem;padding:1.5rem 0 11rem}
 .portada h1{font-size:clamp(2.35rem,8.4vw,4.4rem);line-height:1.03}
 .portada .bajada{font-size:1.1875rem;line-height:1.55;color:#e9e2ee;max-width:34rem;margin:1.25rem 0 0}
 .acciones{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
@@ -35,7 +35,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;text-wr
 .lleno{background:var(--rosa);color:#fff}
 .hueco{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
 .globo{position:absolute;pointer-events:none}
-.g1{width:9.5rem;right:-2.2rem;top:29rem}
+.g1{width:9.5rem;right:-3.4rem;top:24.5rem}
 .g2{display:none;opacity:.8}
 
 /* El teléfono con la página del pasajero */
@@ -94,12 +94,15 @@ footer a{color:inherit}
 
 @media (min-width:56rem){
   .portada{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:3rem;padding:2rem 0 11rem}
-  .portada>div:first-child{padding-top:5.5rem}
-  .g1{width:13rem;right:auto;left:47%;top:27rem}
-  .g2{display:block;width:3.4rem;left:56%;top:8.5rem}
+  .g1{display:none}
   .momentos{grid-template-columns:repeat(3,1fr);gap:2.5rem}
   .momentos time{font-size:3.9rem}
   .dos{grid-template-columns:1.25fr .75fr;gap:4.5rem}
+}
+@media (min-width:74rem){
+  .portada .bajada{max-width:29rem}
+  .g1{display:block;width:10rem;right:auto;left:33.5rem;top:19rem}
+  .g2{display:block;width:3rem;left:38.5rem;top:4rem}
 }
 @media (prefers-reduced-motion:no-preference){
   .g1{animation:sube 9s cubic-bezier(.2,.7,.2,1) both}
@@ -124,12 +127,12 @@ footer a{color:inherit}
 
 <main>
 <div class="cielo">
-  <svg class="globo g1" viewBox="0 0 120 160" aria-hidden="true"><use href="#s-globo"/></svg>
-  <svg class="globo g2" viewBox="0 0 120 160" aria-hidden="true"><use href="#s-globo"/></svg>
 
   <div class="ancho marca"><img src="/icon-oscuro.svg" alt="" width="40" height="40"><span>Xolotli</span></div>
 
   <section class="ancho portada">
+    <svg class="globo g1" viewBox="0 0 120 160" aria-hidden="true"><use href="#s-globo"/></svg>
+    <svg class="globo g2" viewBox="0 0 120 160" aria-hidden="true"><use href="#s-globo"/></svg>
     <div>
       <h1>Tu vuelo termina a las nueve. Teotihuacán apenas empieza.</h1>
       <p class="bajada">Dale a cada pasajero la audioguía de las pirámides con el nombre de tu empresa. La abre con un QR, en su idioma y sin instalar nada.</p>
