@@ -56,9 +56,9 @@ export default defineConfig(() => {
           // El tablero de uso (panel.html) es solo para el dueño: no se guarda en el teléfono de los visitantes.
           // data/pieces.json y data/rooms.json son copias de data/mna/ que usan los scripts, no la app: no se guardan dos veces.
           // sites.json (el catálogo) tampoco se guarda al instalar: se pide primero a la red (ver más abajo) para que nadie vea un catálogo viejo.
-          globIgnores: ['panel.html', 'atlas/**', 'data/pieces.json', 'data/rooms.json', 'data/sites.json'],
+          globIgnores: ['panel.html', 'atlas/**', 'data/pieces.json', 'data/rooms.json', 'data/sites.json', 'operadores/**'],
           // Las páginas de guía (/guias/...) son páginas completas para Google: la app no debe reemplazarlas por su pantalla de inicio
-          navigateFallbackDenylist: [/^\/panel\.html/, /^\/terminos\//, /^\/privacidad\//, /^\/sitemap\.xml/, /^\/robots\.txt/, /^\/guias\//, /^\/en\/guides\//, /^\/fr\/guides\//, /^\/pl\/przewodniki\//, /^\/de\/fuehrer\//, /^\/pt\/guias\//, /^\/it\/guide\//],
+          navigateFallbackDenylist: [/^\/panel\.html/, /^\/terminos\//, /^\/privacidad\//, /^\/sitemap\.xml/, /^\/robots\.txt/, /^\/guias\//, /^\/en\/guides\//, /^\/fr\/guides\//, /^\/pl\/przewodniki\//, /^\/de\/fuehrer\//, /^\/pt\/guias\//, /^\/it\/guide\//, /^\/operadores\//],
           // pieces.json crece con cada idioma traducido (más de 2 MB con inglés, francés y polaco).
           // Se sube el límite para que se siga guardando para usar sin internet.
           maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
