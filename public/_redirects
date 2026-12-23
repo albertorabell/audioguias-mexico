@@ -1,6 +1,8 @@
-https://www.xolotli.com/* https://xolotli.com/:splat 301
 # Las direcciones /sitio/… se sirven con la app (app.html es copia de index.html, la hace scripts/generar-paginas-seo.mjs).
-# Cloudflare no aplica reglas que apuntan a /index.html, por eso va a un archivo con otro nombre.
-/sitio/* /app.html 200
+# El destino va SIN «.html»: si se escribe /app.html, Cloudflare contesta con una redirección a /app y el visitante nuevo
+# pierde el sitio, el idioma y el descuento del hotel (cae en la portada). Lo cuida scripts/tests/redirecciones.test.mjs.
+/sitio/* /app 200
 # Enlaces y QR de hoteles y aliados: xolotli.com/h/<slug> abre la app (la app guarda su descuento y vuelve a la portada).
-/h/* /app.html 200
+/h/* /app 200
+# www.xolotli.com NO se puede redirigir desde este archivo (Cloudflare Pages ignora las reglas con dominio): va en el panel de
+# Cloudflare → Rules → Redirect Rules. Mientras tanto la app pasa sola a xolotli.com (src/utils/dominio.js).

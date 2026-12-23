@@ -36,7 +36,7 @@ const SESSION_RE = /^cs_(test|live)_[A-Za-z0-9]{10,200}$/;
 const DEVICE_RE = /^[A-Za-z0-9_-]{6,64}$/;
 const AUDIO_RE = /^\/audio\/(libre|pago)\/(es|en|fr|pl|de|pt|it|ru|ja)\/([A-Za-z0-9_-]+)_(corto|largo)\.mp3$/;
 const TEXT_RE = /^\/texto\/(es|en|fr|pl|de|pt|it|ru|ja)\.json$/;
-const STRIPE_LOCALES = { es: 'es-419', en: 'en', fr: 'fr', pl: 'pl', ru: 'ru', ja: 'ja' };
+const STRIPE_LOCALES = { es: 'es-419', en: 'en', fr: 'fr', pl: 'pl', de: 'de', pt: 'pt-BR', it: 'it', ru: 'ru', ja: 'ja' };
 
 /** "ES", "es-MX" o "en-US" → "es" / "en". Cualquier otra cosa (incluido "constructor") → "es". */
 function normalizeLang(v) {
@@ -918,7 +918,7 @@ async function handlePromo(request, env, cfg, cors) {
   return json({ code: r.code, percentOff: r.percentOff }, 200, cors);
 }
 
-const PASS_NAME = { es: 'Pase de visitante', en: 'Visitor pass', fr: 'Pass visiteur', pl: 'Karnet zwiedzającego', ru: 'Пропуск посетителя', ja: '訪問者パス' };
+const PASS_NAME = { es: 'Pase de visitante', en: 'Visitor pass', fr: 'Pass visiteur', pl: 'Karnet zwiedzającego', de: 'Besucherpass', pt: 'Passe de visitante', it: 'Pass visitatore', ru: 'Пропуск посетителя', ja: '訪問者パス' };
 
 const usable = (id) => Boolean(id) && !String(id).startsWith('REEMPLAZA');
 

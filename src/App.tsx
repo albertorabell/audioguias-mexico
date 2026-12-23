@@ -561,12 +561,15 @@ export default function App() {
     const url = new URL(window.location.href);
     const ruta = leerRuta(url.pathname);
     const pedido = ruta?.sitio || url.searchParams.get('sitio');
-    if (!pedido) return;
-    url.searchParams.delete('sitio');
+    // El idioma del enlace vale con o sin sitio (las portadas /en/, /fr/… abren la app con /?idioma=en) y queda guardado
     const idioma = url.searchParams.get('idioma');
-    url.searchParams.delete('idioma');
     if (isActiveLanguage(idioma)) setLanguage(idioma);
-    window.history.replaceState(window.history.state, '', url);
+    if (idioma !== null || pedido) {
+      url.searchParams.delete('sitio');
+      url.searchParams.delete('idioma');
+      window.history.replaceState(window.history.state, '', url);
+    }
+    if (!pedido) return;
     const sitio = rawSites.find((s) => s.id.toLowerCase() === pedido.toLowerCase() && s.status !== 'coming_soon');
     if (sitio) {
       paradaPedida.current = ruta?.parada || '';

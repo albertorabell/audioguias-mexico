@@ -84,6 +84,7 @@ jobs:
             } >> "$GITHUB_STEP_SUMMARY"
             echo "::notice title=Dirección de prueba::$url"
           fi
+          echo "PUBLICADA=$(grep -Eo 'Take a peek over at https://[A-Za-z0-9.-]+\.pages\.dev' subida.log | grep -Eo 'https://.*' | tail -1 || true)" >> "$GITHUB_ENV"
       - name: Recuperar las huellas de la publicación anterior (IndexNow)
         if: ${{ github.ref_name == 'main' }}
         uses: actions/cache/restore@v4
@@ -102,6 +103,10 @@ jobs:
         with:
           path: .indexnow
           key: indexnow-${{ github.run_id }}
+      - name: Entrar como visitante nuevo (enlaces de guías, idiomas, hoteles y precio)
+        # Va al final: si algo falla, lo publicado sigue arriba pero la corrida sale en rojo y GitHub avisa por correo.
+        if: ${{ !cancelled() && env.PUBLICADA != '' }}
+        run: node scripts/revisar-visitante-nuevo.mjs "${{ github.ref_name == 'main' && 'https://xolotli.com' || env.PUBLICADA }}"
       - name: Conectar el dominio xolotli.com
         if: ${{ inputs.conectar_dominio == 'si' || inputs.conectar_dominio == 'sí' }}
         run: python3 scripts/cloudflare-dominio.py

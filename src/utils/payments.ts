@@ -3,6 +3,7 @@ import { SupportedLanguage } from '../i18n/languages';
 import { PASS_HOURS } from '../config/pass';
 import { activatePass, getOrCreateDeviceId, getSiteLicense, pendingLicenses } from './license';
 import { getAssetUrl } from './urlHelper';
+import { codigoDePase } from './codigoPase';
 import type { SiteLicense } from '../types';
 
 /** Códigos de error que puede devolver el servidor de pagos (o la conexión). */
@@ -335,8 +336,7 @@ export function capturePassFromUrl(): string | null {
     params.delete('pase');
     const qs = params.toString();
     window.history.replaceState(window.history.state, '', `${window.location.pathname}${qs ? `?${qs}` : ''}${window.location.hash}`);
-    const code = raw.trim().toUpperCase();
-    return /^[A-Z0-9]{8}$/.test(code) ? code : null;
+    return codigoDePase(raw);
   } catch {
     return null;
   }

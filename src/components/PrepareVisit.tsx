@@ -167,7 +167,7 @@ export const PrepareVisit: React.FC<Props> = ({ visit, siteId, siteName, lang, r
               <ul className="pl-[2.125rem] pb-4 space-y-1.5 text-[1rem] text-ink-2">
                 {DIAS_ORDEN.map((d) => {
                   const h = visit.hours![d];
-                  const nota = h ? t(h as Record<string, unknown>, 'note', lang) : '';
+                  const nota = h ? t(h as Record<string, unknown>, 'nota', lang) : '';
                   return (
                     <li key={d} className={`flex flex-wrap justify-between gap-x-4 ${d === hoy ? 'font-bold text-ink' : ''}`}>
                       <span>{dayName(d)}</span>
@@ -189,7 +189,7 @@ export const PrepareVisit: React.FC<Props> = ({ visit, siteId, siteName, lang, r
               <div className="pl-[2.125rem] pb-4 space-y-2 text-[1rem] text-ink-2">
                 <ul className="space-y-1.5">
                   {visit.prices.map((p) => {
-                    const nota = t(p as unknown as Record<string, unknown>, 'note', lang);
+                    const nota = t(p as unknown as Record<string, unknown>, 'nota', lang);
                     return (
                       <li key={p.kind} className="flex flex-wrap justify-between gap-x-4">
                         <span>{x.kinds[p.kind]}</span>

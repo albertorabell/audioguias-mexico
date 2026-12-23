@@ -242,18 +242,18 @@ export interface SiteManifest {
   closing_time?: string;
 }
 
-/** Un día de horario: abre, cierra y último acceso (HH:MM, 24 h) y una nota con sus traducciones (`note_en`…). */
+/** Un día de horario: abre, cierra y último acceso (HH:MM, 24 h) y una nota con sus traducciones (`nota`, `nota_en`…, como en la hoja). */
 export interface VisitHours {
   open: string;
   close: string;
   last?: string;
-  [note: string]: string | undefined;
+  [nota: string]: string | undefined;
 }
 export interface VisitPrice {
   kind: 'nacional' | 'extranjero' | 'residente' | 'estudiante' | 'nino' | 'gratis';
   mxn: number;
   free_sunday?: 'nacional' | 'residente' | 'todos';
-  [note: string]: string | number | undefined;
+  [nota: string]: string | number | undefined;
 }
 export interface VisitPlanB {
   kind: 'audioguia' | 'lugar';
