@@ -32,6 +32,8 @@ export type AnalyticsEvent =
   | 'sample_tap'
   | 'sample_half'
   | 'review'
+  | 'aporte_ver'
+  | 'aporte_ir'
   | 'app_error'
   | 'visitor_new'
   | 'first_audio'

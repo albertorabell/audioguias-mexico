@@ -1100,3 +1100,44 @@ test('dispositivo anónimo: solo listas cerradas, solo en los eventos permitidos
   assert.equal(Object.keys(c).some((k) => k.includes('raro') || k.includes('xx1')), false);
   assert.equal(c['audios|0'], 2); // los desgloses de siempre no cambian
 });
+
+// ---- «Paga lo que valió» (pago voluntario) ----
+const aporte = (body) => call('/aporte', { body: { siteId: 'mna', lang: 'es', monto: 100, moneda: 'mxn', returnUrl: `${ORIGIN}/sitio/mna`, ...body } });
+
+test('/aporte: apagado no cobra ni se anuncia; encendido ofrece solo los montos de la lista', async () => {
+  assert.equal((await aporte()).status, 503);
+  assert.equal('aportes' in (await (await call('/config', { method: 'GET' })).json()), false);
+  env.APORTES = '1';
+  env.ACCESO_LIBRE = '1';
+  assert.deepEqual((await (await call('/config', { method: 'GET' })).json()).aportes, { mxn: [50, 100, 200], usd: [3, 5, 10] });
+  for (const malo of [{ monto: 1 }, { monto: 100.5 }, { monto: '100' }, { moneda: 'eur' }, { siteId: 'nada' }, { returnUrl: 'https://malo.example/' }]) assert.equal((await aporte(malo)).status, 400);
+  assert.equal(stripeCalls.length, 0);
+});
+
+test('/aporte: manda a Stripe el monto elegido, en su idioma, y nunca lleva site_id (no se puede canjear como pase)', async () => {
+  env.APORTES = '1';
+  const r = await aporte({ lang: 'de', monto: 5, moneda: 'usd' });
+  assert.match((await r.json()).url, /^https:\/\/checkout\.stripe\.com\//);
+  const p = new URLSearchParams(stripeCalls[0].body);
+  assert.equal(p.get('line_items[0][price_data][unit_amount]'), '500');
+  assert.equal(p.get('line_items[0][price_data][currency]'), 'usd');
+  assert.equal(p.get('locale'), 'de');
+  assert.equal(p.get('metadata[tipo]'), 'aporte');
+  assert.equal(p.get('metadata[site_id]'), null);
+  assert.equal(p.get('success_url'), `${ORIGIN}/sitio/mna?aporte=ok&session_id={CHECKOUT_SESSION_ID}`);
+});
+
+test('un aporte pagado se cuenta una sola vez y no sirve como pase; uno sin pagar no cuenta', async () => {
+  env.APORTES = '1';
+  const now = Math.floor(Date.now() / 1000);
+  stripeSessions.cs_test_APORTE1234567 = { id: 'cs_test_APORTE1234567', payment_status: 'paid', created: now, amount_total: 10000, currency: 'mxn', metadata: { tipo: 'aporte', aporte_sitio: 'mna' } };
+  stripeSessions.cs_test_APORTENO12345 = { ...stripeSessions.cs_test_APORTE1234567, id: 'cs_test_APORTENO12345', payment_status: 'unpaid' };
+  assert.equal((await call('/aporte/confirmar', { body: { sessionId: 'cs_test_APORTE1234567' } })).status, 200);
+  assert.equal((await call('/aporte/confirmar', { body: { sessionId: 'cs_test_APORTE1234567' } })).status, 200);
+  assert.equal((await call('/aporte/confirmar', { body: { sessionId: 'cs_test_APORTENO12345' } })).status, 402);
+  assert.equal((await call('/aporte/confirmar', { body: { sessionId: 'cs_test_PAGADA123456' } })).status, 402);
+  const dia = JSON.parse(await env.PASES.get(`ev:${new Date().toISOString().slice(0, 10)}`)).c;
+  assert.deepEqual(Object.entries(dia).filter(([k]) => k.startsWith('aporte_ok')), [['aporte_ok|mna||||mxn100', 1]]);
+  assert.equal((await call('/redeem', { body: { sessionId: 'cs_test_APORTE1234567', deviceId: DEV1 } })).status, 403);
+  assert.equal((await call('/evento', { body: { e: 'aporte_ok', s: 'mna', k: 'mxn100' } })).status, 400);
+});

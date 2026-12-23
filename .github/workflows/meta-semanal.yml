@@ -1,6 +1,7 @@
-name: Reporte semanal de la meta de cobro
+name: Reporte semanal de la meta (Paga lo que valió)
 
-# Cada lunes manda por correo cuántas visitas escucharon al menos un audio la semana pasada (meta: 200 por semana, 2 semanas seguidas).
+# Cada lunes manda por correo cómo va «Paga lo que valió»: cuántos vieron el botón, cuántos pagaron y cuánto (meta: 1 de cada 100, con 300
+# personas como mínimo). También dice cuántas visitas escucharon audio.
 # También se puede correr a mano desde Actions. Necesita los secretos STATS_KEY y RESEND_API_KEY, y CONTACT_TO como destino.
 on:
   schedule:
