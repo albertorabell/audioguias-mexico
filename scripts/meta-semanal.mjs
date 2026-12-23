@@ -1,10 +1,13 @@
-// Reporte semanal de la meta de cobro: visitas que escuchan al menos un audio ("first_audio", una por visita).
-// Meta (decisión 29-nov-2026): empezar a cobrar cuando haya 200 o más por semana, 2 semanas seguidas.
+// Reporte semanal de la meta: la prueba «Paga lo que valió» (pago voluntario al terminar un recorrido).
+// Meta (decisión 23-dic-2026): que pague al menos 1 de cada 100 personas que ven el botón, con 300 personas como mínimo.
+// Reemplaza a la del 29-nov-2026 (200 visitas con audio por semana, 2 semanas seguidas), que medía uso y no si la gente pagaría.
 // Uso:  PAGOS_API_URL=... STATS_KEY=... [RESEND_API_KEY=... CORREO_A=... CORREO_DE=...] node scripts/meta-semanal.mjs
 // Sin RESEND_API_KEY solo escribe el reporte en pantalla. Semanas de lunes a domingo, en UTC (igual que los contadores).
 
-export const META = 200;
-export const SEMANAS_SEGUIDAS = 2;
+/** Personas que tienen que ver el botón antes de sacar conclusiones. */
+export const VISTOS_MINIMOS = 300;
+/** De cada 100 que lo ven, cuántas tienen que pagar. */
+export const META_POR_100 = 1;
 
 const iso = (d) => d.toISOString().slice(0, 10);
 
@@ -28,15 +31,29 @@ export function sumaSemana(conteos, lunes, evento) {
   return total;
 }
 
-/** Cuántas de las últimas semanas completas (de la más reciente hacia atrás) llegaron a la meta, seguidas. */
-export function semanasSeguidas(conteos, lunesReciente, maxSemanas = 8) {
-  let seguidas = 0;
-  for (let i = 0; i < maxSemanas; i++) {
-    const l = new Date(lunesReciente.getTime() - i * 7 * 86400_000);
-    if (sumaSemana(conteos, l, 'first_audio') >= META) seguidas++;
-    else break;
+/**
+ * Prueba «Paga lo que valió»: de quienes vieron el botón, cuántos pagaron, contando desde que se encendió.
+ * Estado: apagado (nadie lo ha visto) · juntando (aún son pocos) · si (pagó la proporción de la meta) · no.
+ */
+export function pruebaAportes(conteos) {
+  let vistos = 0;
+  let tocaron = 0;
+  let pagaron = 0;
+  const montos = {};
+  for (const dia of Object.values(conteos || {})) {
+    for (const [clave, n] of Object.entries(dia || {})) {
+      const c = clave.split('|');
+      if (c[0] === 'aporte_ver') vistos += n;
+      else if (c[0] === 'aporte_ir') tocaron += n;
+      else if (c[0] === 'aporte_ok') {
+        pagaron += n;
+        montos[c[5]] = (montos[c[5]] || 0) + n;
+      }
+    }
   }
-  return seguidas;
+  const por100 = vistos ? (pagaron / vistos) * 100 : 0;
+  const estado = !vistos ? 'apagado' : vistos < VISTOS_MINIMOS ? 'juntando' : por100 >= META_POR_100 ? 'si' : 'no';
+  return { vistos, tocaron, pagaron, montos, por100, estado };
 }
 
 /** Líneas del reporte: qué tanto interés comercial hay entre quienes sí escuchan. Solo contadores anónimos. */
@@ -59,6 +76,9 @@ export function intencion(conteos, lunes, con) {
   ];
 }
 
+/** «mxn100» → «$100 MXN»; «usd5» → «US$5». */
+const monto = (k) => (/^usd/.test(k) ? `US$${k.slice(3)}` : `$${String(k).slice(3)} MXN`);
+
 export function armarReporte(conteos, hoy = new Date()) {
   const lunes = lunesSemanaPasada(hoy);
   const previo = new Date(lunes.getTime() - 7 * 86400_000);
@@ -66,39 +86,34 @@ export function armarReporte(conteos, hoy = new Date()) {
   const con = sumaSemana(conteos, lunes, 'first_audio');
   const conPrev = sumaSemana(conteos, previo, 'first_audio');
   const aperturas = sumaSemana(conteos, lunes, 'app_open');
-  const precio = sumaSemana(conteos, lunes, 'paywall_open');
-  const seguidas = semanasSeguidas(conteos, lunes);
-  const listo = seguidas >= SEMANAS_SEGUIDAS;
-  const falta = Math.max(META - con, 0);
+  const p = pruebaAportes(conteos);
   const rango = `${iso(lunes)} al ${iso(domingo)}`;
-  const asunto = listo
-    ? `Xolotli: ya puedes empezar a cobrar (${con} esta semana)`
-    : `Xolotli · semana ${iso(lunes)}: ${con} de ${META} visitas con audio`;
+  const resumen = { apagado: 'el botón está apagado', juntando: `${p.pagaron} de ${p.vistos} pagaron, faltan datos`, si: `la gente sí paga (${p.por100.toFixed(1)} de cada 100)`, no: `casi nadie paga (${p.por100.toFixed(1)} de cada 100)` }[p.estado];
+  const asunto = `Xolotli · semana ${iso(lunes)}: ${resumen}`;
   const lineas = [
     `Semana del ${rango} (lunes a domingo, hora UTC)`,
     '',
-    `Visitas que escucharon al menos un audio: ${con}  (meta: ${META} por semana)`,
-    `Semana anterior: ${conPrev}`,
-    con >= META ? 'Esta semana SÍ llegó a la meta.' : `Faltaron ${falta} para llegar a la meta.`,
-    `Semanas seguidas en la meta: ${seguidas} de ${SEMANAS_SEGUIDAS} necesarias`,
+    'META: «Paga lo que valió». ¿Pagaría la gente por esto?',
+    ...(p.estado === 'apagado'
+      ? ['El botón todavía está apagado: nadie lo ha visto.']
+      : [
+          `- Vieron el botón: ${p.vistos}`,
+          `- Tocaron un monto: ${p.tocaron}`,
+          `- Pagaron: ${p.pagaron} (${p.por100.toFixed(1)} de cada 100)`,
+          ...(p.pagaron ? [`- Cuánto: ${Object.entries(p.montos).map(([k, n]) => `${n} × ${monto(k)}`).join(', ')}`] : []),
+        ]),
+    p.estado === 'juntando' ? `Faltan ${VISTOS_MINIMOS - p.vistos} personas que lo vean para poder decidir (mínimo ${VISTOS_MINIMOS}).` : '',
+    p.estado === 'si' ? `Se cumplió: pagó al menos ${META_POR_100} de cada 100. Hay motivo para poner precio. Pídele a Claude: «ya pagan, prepara el cobro». Antes: abogado y contador.` : '',
+    p.estado === 'no' ? `Pagó menos de ${META_POR_100} de cada 100. Conviene dejar gratis al turista y apostar por operadores y recintos.` : '',
     '',
-    `Para contexto: la app se abrió ${aperturas} veces y ${precio} personas vieron la pantalla de precios.`,
+    'Cuánta gente la usa:',
+    `- Visitas que escucharon al menos un audio: ${con} (semana anterior: ${conPrev})`,
+    `- Aperturas de la app: ${aperturas}`,
     '',
-    'Intención de compra (por cada 100 visitas que escucharon audio; entre paréntesis, el total de la semana):',
+    'Por cada 100 visitas que escucharon audio (entre paréntesis, el total de la semana):',
     ...intencion(conteos, lunes, con),
-  ];
-  if (listo) {
-    lineas.push(
-      '',
-      'YA SE CUMPLIÓ LA META. Para empezar a cobrar:',
-      '1. En pagos/wrangler.toml cambia ACCESO_LIBRE a "0".',
-      '2. En scripts/seo-lib.mjs cambia PROMO_GRATIS a false.',
-      '3. Quita el código PRUEBAS de la hoja CODIGOS.',
-      '4. Haz visibles los pases (PASE_COMBINADO) y publica el servidor de cobro y el sitio.',
-      '   (Pídeselo a Claude: "ya llegamos a la meta, activa el cobro".)',
-    );
-  }
-  return { asunto, texto: lineas.join('\n'), listo, con };
+  ].filter((l, i, a) => !(l === '' && a[i - 1] === ''));
+  return { asunto, texto: lineas.join('\n'), listo: p.estado === 'si', con };
 }
 
 async function main() {
@@ -108,7 +123,7 @@ async function main() {
     console.error('Faltan PAGOS_API_URL (variable) o STATS_KEY (secreto) en GitHub.');
     process.exit(1);
   }
-  const res = await fetch(`${base}/estadisticas?dias=35`, { headers: { Authorization: `Bearer ${key}` } });
+  const res = await fetch(`${base}/estadisticas?dias=120`, { headers: { Authorization: `Bearer ${key}` } });
   if (!res.ok) {
     console.error(`El servidor respondió ${res.status}. ¿Está bien STATS_KEY?`);
     process.exit(1);

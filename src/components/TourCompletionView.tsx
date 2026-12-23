@@ -4,6 +4,7 @@ import { RouteStop } from '../types';
 import { formatRouteDuration } from '../utils/routeOptimizer';
 import { useStrings } from '../utils/LanguageContext';
 import { ReviewCard } from './ReviewCard';
+import { AporteCard } from './AporteCard';
 
 interface TourCompletionViewProps {
   routeName: string;
@@ -58,6 +59,7 @@ export const TourCompletionView: React.FC<TourCompletionViewProps> = ({
         </dl>
 
         <ReviewCard routeName={routeName} />
+        <AporteCard finDeRuta />
 
         <div className="mt-10 flex flex-col gap-2.5">
           <button type="button" onClick={onExploreRooms} className="btn-primary w-full">

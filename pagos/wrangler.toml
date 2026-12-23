@@ -16,6 +16,9 @@ MAX_DEVICES = "2"
 RECOVERY_FROM = "Xolotli <pases@xolotli.com>"
 # MODO DE PRUEBAS: "1" = todos entran gratis (no se pide pase). Para volver a cobrar, cambia a "0" y vuelve a publicar el servidor.
 ACCESO_LIBRE = "1"
+# «PAGA LO QUE VALIÓ»: pago voluntario al terminar un recorrido (50, 100 o 200 MXN; US$3, 5 o 10). "0" = apagado, el botón no sale.
+# Encenderlo ("1") cobra dinero real si la clave de Stripe es la real. Antes: ver docs/PAGA_LO_QUE_VALIO.md. Solo con la orden de Alberto.
+APORTES = "0"
 # Identificadores de precio de Stripe (empiezan con price_). Se crean en el panel de Stripe.
 STRIPE_PRICE_ID_MXN = "price_1UNkSRPWcFq3JIhnDC2ZhLZJ"
 STRIPE_PRICE_ID_USD = ""
@@ -70,6 +73,8 @@ PASS_DAYS = "30"
 MAX_DEVICES = "2"
 # Aquí SÍ se pide pase: es la razón de existir de este entorno.
 ACCESO_LIBRE = "0"
+# El pago voluntario, encendido para ensayarlo con tarjetas de prueba.
+APORTES = "1"
 # El price_ de Stripe en modo de prueba (el mismo que usa hoy el servidor real mientras Stripe esté en pruebas).
 STRIPE_PRICE_ID_MXN = "price_1UNkSRPWcFq3JIhnDC2ZhLZJ"
 STRIPE_PRICE_ID_USD = ""
