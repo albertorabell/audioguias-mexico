@@ -124,6 +124,16 @@ test('/checkout crea la sesión de Stripe con los datos correctos (español → 
   assert.equal(r.headers.get('Access-Control-Allow-Origin'), ORIGIN);
 });
 
+test('/checkout: alemán, portugués e italiano llegan a un pago en su idioma (antes salía en español)', async () => {
+  for (const [lang, locale] of [['de', 'de'], ['pt', 'pt-BR'], ['it', 'it'], ['fr', 'fr'], ['pl', 'pl']]) {
+    stripeCalls.length = 0;
+    await call('/checkout', { body: { siteId: 'mna', lang, deviceId: DEV1, returnUrl: `${ORIGIN}/audioguias-mexico/` } });
+    const p = new URLSearchParams(stripeCalls[0].body);
+    assert.equal(p.get('locale'), locale);
+    assert.equal(p.get('line_items[0][price]'), 'price_usd_1');
+  }
+});
+
 test('/checkout: inglés usa el precio en dólares; sin precio en dólares usa pesos', async () => {
   await call('/checkout', { body: { siteId: 'mna', lang: 'en', deviceId: DEV1, returnUrl: `${ORIGIN}/audioguias-mexico/` } });
   assert.equal(new URLSearchParams(stripeCalls[0].body).get('line_items[0][price]'), 'price_usd_1');

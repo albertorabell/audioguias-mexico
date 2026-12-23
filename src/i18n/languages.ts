@@ -1,3 +1,5 @@
+import { idiomaDelTelefono } from '../utils/idiomaTelefono';
+
 export type SupportedLanguage = 'es' | 'en' | 'fr' | 'pl' | 'de' | 'pt' | 'it' | 'ru' | 'ja';
 
 export interface LanguageOption {
@@ -12,11 +14,10 @@ export interface LanguageOption {
 export const LANG_STORAGE_KEY = 'audioguias_lang';
 
 /**
- * Si es true, la primera visita usa el idioma del navegador cuando está activo.
- * Se deja apagado hasta que los textos de las piezas estén traducidos: así nadie ve
- * la interfaz en inglés con las piezas en español sin haberlo elegido.
+ * La primera visita usa el idioma del teléfono (los siete idiomas ya tienen textos y audios completos).
+ * Con false, todo visitante nuevo vería español.
  */
-export const AUTO_DETECT_LANGUAGE = false;
+export const AUTO_DETECT_LANGUAGE = true;
 
 /** Todos los idiomas que la app conoce. Que el público los vea depende de PUBLISHED_LANGUAGES (más abajo). */
 const ALL_LANGUAGES: LanguageOption[] = [
@@ -34,7 +35,7 @@ const ALL_LANGUAGES: LanguageOption[] = [
 /**
  * Idiomas que ve el público. Un idioma se agrega a esta lista SOLO cuando está completo:
  * interfaz, textos de las piezas, audios y revisión de una persona nativa. Así no se publica nada a medias.
- * Hoy (modo de prueba): español, inglés, francés, polaco, alemán, portugués e italiano, para revisar los textos. El francés aún no tiene audios y el polaco los tiene de forma parcial (donde falta usa la voz del teléfono).
+ * Hoy: español, inglés, francés, polaco, alemán, portugués e italiano.
  * Con un solo idioma el selector ni siquiera aparece.
  */
 const DEFAULT_PUBLISHED_LANGUAGES: SupportedLanguage[] = ['es', 'en', 'fr', 'pl', 'de', 'pt', 'it'];
@@ -75,18 +76,30 @@ export const SPEECH_LOCALE: Record<SupportedLanguage, string> = {
   ja: 'ja-JP',
 };
 
+/**
+ * Idioma con el que abre la app, en este orden:
+ *  1. el que pide el enlace (?idioma=en: las guías, las portadas por idioma y los QR);
+ *  2. el que la persona eligió antes en este teléfono;
+ *  3. el del teléfono; si no es uno de los publicados (japonés, neerlandés…), inglés.
+ * Los buscadores siempre ven español en «/», que es la portada en español (cada idioma tiene la suya: /en/, /fr/…).
+ */
 export function detectInitialLanguage(): SupportedLanguage {
+  try {
+    const pedido = typeof window !== 'undefined' ? new URLSearchParams(window.location.search).get('idioma') : null;
+    if (isActiveLanguage(pedido)) return pedido;
+  } catch {
+    /* sin acceso a la dirección */
+  }
   try {
     const saved = typeof localStorage !== 'undefined' ? localStorage.getItem(LANG_STORAGE_KEY) : null;
     if (isActiveLanguage(saved)) return saved;
-    if (AUTO_DETECT_LANGUAGE && typeof navigator !== 'undefined') {
-      for (const raw of navigator.languages || [navigator.language]) {
-        const code = String(raw || '').slice(0, 2).toLowerCase();
-        if (isActiveLanguage(code)) return code;
-      }
-    }
   } catch {
-    /* sin almacenamiento: se usa español */
+    /* sin almacenamiento */
   }
-  return 'es';
+  if (!AUTO_DETECT_LANGUAGE || typeof navigator === 'undefined') return 'es';
+  return idiomaDelTelefono(
+    navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language],
+    navigator.userAgent,
+    availableLanguages.map((l) => l.code)
+  ) as SupportedLanguage;
 }
