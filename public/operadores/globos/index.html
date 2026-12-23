@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audioguía de Teotihuacán para operadores de globos · Xolotli</title>
+<meta name="description" content="La audioguía de Teotihuacán con el nombre de tu empresa, en 7 idiomas. Tus pasajeros la abren con un QR, sin descargar una app.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="same-origin">
+<meta name="theme-color" content="#1b1d3a">
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400..800&family=Newsreader:opsz,wght@6..72,400..600&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#1b1d3a;--violeta:#4b3563;--rosa:#e5195f;--durazno:#f3a683;--crema:#fbf6ee;--tinta:#241b2e;--tinta2:#5b4f60;--linea:#e2d6c8;
+--serif:'Newsreader',Georgia,'Times New Roman',serif;--sans:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--tinta);font:400 1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+button,a{font:inherit}
+:focus-visible{outline:3px solid var(--durazno);outline-offset:3px;border-radius:6px}
+.ancho{width:min(70rem,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;text-wrap:balance;margin:0}
+/* El cielo: de noche en la camioneta a pleno día en las pirámides. Es la única parte vistosa de la página. */
+.cielo{position:relative;color:#fff;background:linear-gradient(180deg,#14162d 0,var(--noche) 20%,var(--violeta) calc(100% - 24rem),#7d3c68 calc(100% - 11rem),#d9857c calc(100% - 3rem),var(--durazno) 100%);overflow:hidden}
+.marca{display:flex;align-items:center;gap:.7rem;padding:1.25rem 0;font-weight:700;font-size:1.125rem}
+.marca img{width:2.5rem;height:2.5rem}
+.portada{display:grid;gap:2.5rem;padding:1.5rem 0 11rem}
+.portada h1{font-size:clamp(2.35rem,8.4vw,4.4rem);line-height:1.03}
+.portada .bajada{font-size:1.1875rem;line-height:1.55;color:#e9e2ee;max-width:34rem;margin:1.25rem 0 0}
+.acciones{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:0 1.5rem;border-radius:999px;font-weight:700;text-decoration:none;cursor:pointer;border:0}
+.lleno{background:var(--rosa);color:#fff}
+.hueco{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.globo{position:absolute;pointer-events:none}
+.g1{width:9.5rem;right:-2.2rem;top:29rem}
+.g2{display:none;opacity:.8}
+
+/* El teléfono con la página del pasajero */
+.telefono{width:min(20.5rem,100%);margin-inline:auto;background:var(--crema);color:var(--tinta);border-radius:2.4rem;border:.6rem solid #0f1022;overflow:hidden;position:relative;z-index:1}
+.telefono .foto{height:9.25rem;background:url(/images/pieces/teo_00_vistazo.webp) center 40%/cover}
+.de-quien{display:flex;align-items:center;gap:.7rem;padding:.9rem 1.1rem 0}
+.de-quien svg{width:1.9rem;flex:none}
+.de-quien b{font-size:1rem;line-height:1.2;overflow-wrap:anywhere}
+.telefono h2{font-size:1.5rem;line-height:1.15;padding:.55rem 1.1rem 0}
+.idiomas{display:flex;flex-wrap:wrap;gap:.25rem;padding:.8rem 1.1rem 0;margin:0;border:0}
+.idiomas legend{font-size:.8125rem;color:var(--tinta2);padding:0;margin-bottom:.35rem}
+.idiomas button{flex:1 0 2rem;min-height:2.6rem;padding:0;border-radius:.6rem;border:1px solid var(--linea);background:#fff;color:var(--tinta);font-size:.8125rem;font-weight:700;cursor:pointer}
+.idiomas button[aria-pressed=true]{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.pistas{list-style:none;margin:.9rem 0 0;padding:0 1.1rem 1.1rem}
+.pistas li{border-top:1px solid var(--linea)}
+.pistas button,.pistas a{display:flex;width:100%;align-items:center;gap:.8rem;min-height:3.6rem;padding:.55rem 0;background:none;border:0;text-align:left;color:inherit;text-decoration:none;cursor:pointer;line-height:1.3}
+.pistas span span{display:block}
+.pistas .t{font-weight:700;font-size:.9688rem}
+.pistas .d{font-size:.8438rem;color:var(--tinta2)}
+.icono{flex:none;width:2.25rem;height:2.25rem;border-radius:50%;display:grid;place-items:center;background:var(--rosa);color:#fff}
+.icono svg{width:.95rem;height:.95rem}
+.icono.camina{background:var(--linea);color:var(--tinta)}
+.tu-nombre{width:min(20.5rem,100%);margin:1.25rem auto 0;position:relative;z-index:1}
+.tu-nombre label{display:block;font-weight:700;line-height:1.35}
+.tu-nombre input{width:100%;min-height:3rem;margin-top:.55rem;padding:0 .95rem;border-radius:.75rem;border:0;background:#fff;color:var(--tinta);font:inherit}
+.tu-nombre input::placeholder{color:#7d7181}
+.tu-nombre p{margin:.55rem 0 0;font-size:.875rem;line-height:1.45}
+
+/* La mañana del pasajero */
+.manana{padding:3rem 0 4.5rem;background:linear-gradient(180deg,var(--durazno) 0,#f8d3bd 55%,var(--crema) 100%)}
+.manana>.ancho>h2{font-size:clamp(1.9rem,5vw,2.9rem);line-height:1.1;max-width:24ch}
+.momentos{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;gap:2.75rem}
+.momentos time{font-family:var(--serif);font-size:3.1rem;line-height:1;letter-spacing:-.03em;font-variant-numeric:lining-nums}
+.momentos h3{font-size:1.5rem;line-height:1.2;margin-top:.6rem}
+.momentos p{margin:.5rem 0 0;max-width:30rem}
+.escuchar{margin-top:1rem;min-height:2.9rem;padding:0 1.25rem;gap:.6rem}
+.escuchar svg{width:.9rem;height:.9rem}
+.sin-audio{min-height:1.4rem;font-size:.9375rem}
+
+/* De día: lo que recibe y lo que cuesta */
+.dia{padding:1rem 0 4.5rem}
+.dos{display:grid;gap:3rem}
+.dia h2{font-size:clamp(1.8rem,4.6vw,2.5rem);line-height:1.12}
+.recibe{margin:1.25rem 0 0;padding:0}
+.recibe div{padding:1rem 0;border-top:1px solid var(--linea)}
+.recibe dt{font-weight:700}
+.recibe dd{margin:.15rem 0 0;color:var(--tinta2)}
+.precio{background:var(--noche);color:#fff;border-radius:1.25rem;padding:2rem 1.6rem 2.1rem;align-self:start}
+.precio p{color:#e2dcec;margin:.9rem 0 0}
+.precio .boton{margin-top:1.5rem;width:100%}
+.precio .correo{font-size:.9375rem;text-align:center;margin-top:.9rem;overflow-wrap:anywhere}
+.precio a:not(.boton){color:#fff}
+footer{border-top:1px solid var(--linea);padding:1.75rem 0 3rem;font-size:.9063rem;color:var(--tinta2)}
+footer p{margin:0 0 .6rem;max-width:62rem}
+footer a{color:inherit}
+
+@media (min-width:56rem){
+  .portada{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:3rem;padding:2rem 0 11rem}
+  .portada>div:first-child{padding-top:5.5rem}
+  .g1{width:13rem;right:auto;left:47%;top:27rem}
+  .g2{display:block;width:3.4rem;left:56%;top:8.5rem}
+  .momentos{grid-template-columns:repeat(3,1fr);gap:2.5rem}
+  .momentos time{font-size:3.9rem}
+  .dos{grid-template-columns:1.25fr .75fr;gap:4.5rem}
+}
+@media (prefers-reduced-motion:no-preference){
+  .g1{animation:sube 9s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes sube{from{transform:translateY(7rem)}to{transform:none}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="s-globo" viewBox="0 0 120 160">
+    <path d="M60 2C27 2 4 26 4 57c0 27 24 48 40 66h32c16-18 40-39 40-66C116 26 93 2 60 2Z" fill="#e5195f"/>
+    <path d="M60 2C41 2 30 28 30 57c0 27 12 48 20 66h20c8-18 20-39 20-66C90 28 79 2 60 2Z" fill="#f3a683"/>
+    <path d="M60 2c-7 0-12 26-12 55 0 27 5 48 8 66h8c3-18 8-39 8-66C72 28 67 2 60 2Z" fill="#fbf6ee"/>
+    <path d="M46 123l5 18M74 123l-5 18" stroke="#fbf6ee" stroke-width="1.6"/>
+    <rect x="48" y="140" width="24" height="17" rx="3" fill="#7a4a35"/>
+  </symbol>
+  <symbol id="s-play" viewBox="0 0 16 16"><path d="M4 2.2v11.6c0 .7.8 1.1 1.4.7l8.4-5.8c.5-.3.5-1.1 0-1.4L5.4 1.5C4.8 1.1 4 1.5 4 2.2Z" fill="currentColor"/></symbol>
+  <symbol id="s-pausa" viewBox="0 0 16 16"><path d="M4 2h3v12H4zM9 2h3v12H9z" fill="currentColor"/></symbol>
+  <symbol id="s-ruta" viewBox="0 0 16 16"><path d="M4 13.5a2 2 0 1 1 0-4h7a2 2 0 1 0 0-4H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="4" cy="3.6" r="1.8" fill="currentColor"/></symbol>
+</svg>
+
+<main>
+<div class="cielo">
+  <svg class="globo g1" viewBox="0 0 120 160" aria-hidden="true"><use href="#s-globo"/></svg>
+  <svg class="globo g2" viewBox="0 0 120 160" aria-hidden="true"><use href="#s-globo"/></svg>
+
+  <div class="ancho marca"><img src="/icon-oscuro.svg" alt="" width="40" height="40"><span>Xolotli</span></div>
+
+  <section class="ancho portada">
+    <div>
+      <h1>Tu vuelo termina a las nueve. Teotihuacán apenas empieza.</h1>
+      <p class="bajada">Dale a cada pasajero la audioguía de las pirámides con el nombre de tu empresa. La abre con un QR, en su idioma y sin instalar nada.</p>
+      <div class="acciones">
+        <a class="boton lleno" href="#precio">Pedir mi precio</a>
+        <a class="boton hueco" href="#manana">Oír cómo suena</a>
+      </div>
+    </div>
+
+    <div>
+      <div class="telefono" id="telefono" lang="es">
+        <div class="foto"></div>
+        <div class="de-quien"><svg viewBox="0 0 120 160" aria-hidden="true"><use href="#s-globo"/></svg><b data-op>Globos Amanecer</b></div>
+        <h2 id="t-regalo">Te regala la audioguía de Teotihuacán</h2>
+        <fieldset class="idiomas" id="idiomas"><legend id="t-idioma">Elige tu idioma</legend></fieldset>
+        <ul class="pistas">
+          <li><button type="button" data-audio="teo_de_camino"><span class="icono"><svg aria-hidden="true"><use href="#s-play"/></svg></span><span><span class="t" id="t-camino">De camino a Teotihuacán</span><span class="d" id="d-camino">Para la camioneta, 4 min</span></span></button></li>
+          <li><button type="button" data-audio="teo_00_vistazo"><span class="icono"><svg aria-hidden="true"><use href="#s-play"/></svg></span><span><span class="t" id="t-vistazo">Teotihuacán de un vistazo</span><span class="d" id="d-vistazo">La primera parada, 40 s</span></span></button></li>
+          <li><a id="abrir" href="/sitio/teotihuacan?idioma=es" target="_blank" rel="noopener"><span class="icono camina"><svg aria-hidden="true"><use href="#s-ruta"/></svg></span><span><span class="t" id="t-rutas">Rutas de 1 hora a todo el día</span><span class="d" id="d-rutas">Abrir la guía completa</span></span></a></li>
+        </ul>
+      </div>
+      <div class="tu-nombre">
+        <label for="empresa">Escribe el nombre de tu empresa y míralo en el teléfono</label>
+        <input id="empresa" type="text" maxlength="34" autocomplete="organization" placeholder="Globos Amanecer">
+        <p>No se guarda ni se envía. «Globos Amanecer» es un nombre inventado para esta muestra.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+  <section class="manana" id="manana">
+    <div class="ancho">
+      <h2>Una mañana con tu pasajero</h2>
+      <ol class="momentos">
+        <li>
+          <time datetime="05:00">5:00</time>
+          <h3>En la camioneta</h3>
+          <p>Oye la historia de la ciudad que va a ver desde arriba. Cuando sube al globo, ya sabe qué está mirando.</p>
+          <button type="button" class="boton hueco escuchar" data-audio="teo_de_camino"><svg aria-hidden="true"><use href="#s-play"/></svg><span>Escuchar 4 minutos</span></button>
+        </li>
+        <li>
+          <time datetime="06:30">6:30</time>
+          <h3>En el aire</h3>
+          <p>El vuelo es tuyo. La audioguía espera callada: nunca suena sola.</p>
+        </li>
+        <li>
+          <time datetime="10:00">10:00</time>
+          <h3>En las pirámides</h3>
+          <p>Después del desayuno camina la zona a su paso y en su idioma, por la ruta que le alcance el tiempo.</p>
+          <button type="button" class="boton hueco escuchar" data-audio="teo_00_vistazo"><svg aria-hidden="true"><use href="#s-play"/></svg><span>Escuchar la primera parada</span></button>
+        </li>
+      </ol>
+      <p class="sin-audio" id="aviso" role="status"></p>
+    </div>
+  </section>
+
+<section class="dia">
+  <div class="ancho dos">
+    <div>
+      <h2>Lo que recibes</h2>
+      <dl class="recibe">
+        <div><dt>Tu página</dt><dd>Con tu nombre y tu logo. La ven tus pasajeros al abrir el QR.</dd></div>
+        <div><dt>Siete idiomas</dt><dd>Español, inglés, francés, alemán, italiano, portugués y polaco.</dd></div>
+        <div><dt>Teotihuacán completo</dt><dd>33 paradas y cuatro rutas, de 55 minutos a casi cinco horas. Se descarga antes y funciona sin señal.</dd></div>
+        <div><dt>Tu QR, listo para imprimir</dt><dd>Para la camioneta, la mesa del desayuno o el correo de reservación. En español e inglés.</dd></div>
+        <div><dt>Un número cada mes</dt><dd>Cuántas personas abrieron tu guía. Sin nombres ni datos de tus pasajeros.</dd></div>
+      </dl>
+    </div>
+    <aside class="precio" id="precio">
+      <h2>Pagas por pasajero</h2>
+      <p>Entre más vuelas, menos cuesta cada uno. Sin aparatos que prestar ni nada que instalar.</p>
+      <p>Dinos cuántos pasajeros llevas al mes y te contestamos con tu precio.</p>
+      <a class="boton lleno" id="pedir" href="mailto:contacto@xolotli.com?subject=Audiogu%C3%ADa%20para%20mis%20vuelos%20en%20globo">Pedir mi precio</a>
+      <p class="correo">O escribe a <a href="mailto:contacto@xolotli.com">contacto@xolotli.com</a></p>
+    </aside>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="ancho">
+    <p>Xolotli es un proyecto independiente. No es del INAH ni del Gobierno de México. La entrada a la zona arqueológica se paga aparte.</p>
+    <p>Guiones cuidadosamente documentados, narrados con voz digital. Las horas son un ejemplo; cada operador tiene las suyas.</p>
+    <p>Foto: <a href="https://commons.wikimedia.org/wiki/File:Avenue_of_the_Dead_from_Pyramid_of_the_Moon,_Teotihuacan.jpg">Daniel Case</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es">CC BY-SA 3.0</a>, recortada.</p>
+  </div>
+</footer>
+<script src="/operadores/globos/demo.js" defer></script>
+</body>
+</html>
