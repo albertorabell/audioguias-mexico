@@ -19,7 +19,9 @@ import { TextSizeControl } from './ui/TextSizeControl';
 import { TextoIluminado } from './TextoIluminado';
 import { LinkedText } from './LinkedText';
 import { PiecePeek } from './PiecePeek';
-import { ReviewCard, anotarParadaOida, tocaResenaParcial } from './ReviewCard';
+import { ReviewCard, anotarParadaOida, paradasOidas, tocaResenaParcial } from './ReviewCard';
+import { AporteCard } from './AporteCard';
+import { APORTE_TRAS } from '../utils/aporteReglas';
 import { getAnalyticsSite } from '../utils/analytics';
 import { PieceFeedback } from './PieceFeedback';
 import { aDigitos } from '../utils/numerosPantalla.js';
@@ -801,6 +803,11 @@ export const PieceDetail: React.FC<PieceDetailProps> = ({
         {pedirResena && (
           <div className="px-5">
             <ReviewCard parcial routeName={contextTitle || ''} />
+          </div>
+        )}
+        {started && paradasOidas(getAnalyticsSite() || '') >= APORTE_TRAS && !tocaResenaParcial(getAnalyticsSite() || '') && (
+          <div className="px-5">
+            <AporteCard />
           </div>
         )}
       </article>

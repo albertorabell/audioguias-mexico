@@ -97,6 +97,34 @@ export async function startCheckout(siteId: string, lang: SupportedLanguage, pro
   return { ok: true, data: { url: r.data.url } };
 }
 
+/** Montos de «Paga lo que valió» por moneda; null si está apagado, sin internet o con un servidor anterior. */
+export interface MontosAporte { mxn: number[]; usd: number[] }
+let aportesPromise: Promise<MontosAporte | null> | null = null;
+export function fetchAportes(): Promise<MontosAporte | null> {
+  if (!aportesPromise) {
+    aportesPromise = pedirAportes();
+    // Sin internet o apagado: la próxima vez se vuelve a preguntar
+    void aportesPromise.then((m) => { if (!m) aportesPromise = null; });
+  }
+  return aportesPromise;
+}
+async function pedirAportes(): Promise<MontosAporte | null> {
+  const r = await call('/config');
+  const a = r.ok ? r.data?.aportes : null;
+  const lista = (v: unknown) => Array.isArray(v) && v.length > 0 && v.every((n) => Number.isFinite(n) && n > 0);
+  return a && lista(a.mxn) && lista(a.usd) ? (a as MontosAporte) : null;
+}
+
+/** Pide la página de Stripe del pago voluntario. No crea ningún pase. */
+export async function iniciarAporte(siteId: string, monto: number, moneda: 'mxn' | 'usd', lang: SupportedLanguage): Promise<PaymentResult<{ url: string }>> {
+  const r = await post('/aporte', { siteId: siteId.toLowerCase(), monto, moneda, lang, returnUrl: `${window.location.origin}${window.location.pathname}` });
+  if (!r.ok) return r;
+  if (typeof r.data?.url !== 'string' || !/^https:\/\//.test(r.data.url)) return { ok: false, error: 'stripe_error' };
+  return { ok: true, data: { url: r.data.url } };
+}
+
+export const confirmarAporte = (sessionId: string): Promise<PaymentResult<any>> => post('/aporte/confirmar', { sessionId });
+
 function storeGrant(fallbackSite: string, d: any): SiteLicense {
   return activatePass(String(d.site || fallbackSite), PASS_HOURS, { token: d.token, expiresAt: d.expiresAt, code: d.code, covers: Array.isArray(d.covers) ? d.covers.map(String) : undefined, activated: d.activated === false ? false : undefined, days: Number(d.days) || undefined });
 }

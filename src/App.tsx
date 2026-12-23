@@ -4,7 +4,10 @@ import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useSta
 import { X } from 'lucide-react';
 import { SiteSummary, SiteManifest, SiteRoute, PieceData, SiteLicense, Room } from './types';
 import { getSiteLicense, activatePass, revokePass, hasActivePass, isFreeAccess, isFreeSite, setFreeAccess, setFreeSites, setCurrentSite } from './utils/license';
-import { fetchAccessMode, readPaymentReturn, redeemPendingSession, refreshPendingPasses, RETRYABLE_ERRORS, capturePromoFromUrl, capturePassFromUrl, redeemCode, fetchAliado } from './utils/payments';
+import { fetchAccessMode, readPaymentReturn, redeemPendingSession, refreshPendingPasses, RETRYABLE_ERRORS, capturePromoFromUrl, capturePassFromUrl, redeemCode, fetchAliado, confirmarAporte } from './utils/payments';
+import { leerRegresoAporte } from './utils/aporteReglas';
+import { aporteTexts } from './i18n/aporte';
+import { marcarAportado } from './components/AporteCard';
 import { PASS_HOURS, PASS_DAYS } from './config/pass';
 import { Home } from './components/Home';
 import { MuseumScreen, ContinueInfo, byOrder } from './components/MuseumScreen';
@@ -337,6 +340,22 @@ export default function App() {
           setPaymentNotice({ kind: 'error', text: t.paywall.errors[r.error] });
         }
       });
+      return;
+    }
+    // Regreso de «Paga lo que valió»: se agradece (no hay pase que activar)
+    const aporte = leerRegresoAporte(window.location.search);
+    if (aporte) {
+      window.history.replaceState(window.history.state, '', `${window.location.pathname}${aporte.resto}${window.location.hash}`);
+      const x = aporteTexts(currentLanguage);
+      if (aporte.estado === 'cancelado') setPaymentNotice({ kind: 'info', text: x.cancelado });
+      else if (aporte.sesion) {
+        const sitio = leerRuta(window.location.pathname)?.sitio;
+        void confirmarAporte(aporte.sesion).then((r) => {
+          if (!r.ok) return;
+          if (sitio) marcarAportado(sitio);
+          setPaymentNotice({ kind: 'success', text: x.gracias });
+        });
+      }
       return;
     }
     const returned = readPaymentReturn();

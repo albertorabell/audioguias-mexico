@@ -52,10 +52,13 @@ export function anotarParadaOida(site: string, pieceId: string): void {
   }
 }
 
+/** Cuántas paradas distintas se han escuchado en este sitio (dato que solo vive en el teléfono). */
+export const paradasOidas = (site: string): number => leerLista(OIDAS).filter((x) => x.startsWith(`${site}:`)).length;
+
 /** ¿Toca pedir opinión a media visita? (4 paradas escuchadas en este sitio, sin reseña enviada ni «ahora no») */
 export function tocaResenaParcial(site: string): boolean {
   if (!site || yaEnvio(site) || leerLista(OMITIDA).includes(site)) return false;
-  return leerLista(OIDAS).filter((x) => x.startsWith(`${site}:`)).length >= RESENA_TRAS;
+  return paradasOidas(site) >= RESENA_TRAS;
 }
 
 function omitir(site: string): void {

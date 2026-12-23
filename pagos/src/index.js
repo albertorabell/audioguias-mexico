@@ -19,6 +19,8 @@
 //   GET  /config     precios y forma de acceso (del sitio pedido con ?site=, o los de Stripe si no hay tabla) y reglas del pase
 //   POST /admin/codigos  el robot de GitHub publica los códigos de acceso (hoja CODIGOS); solo con la clave CODES_KEY
 //   GET  /admin/canjes   reporte de cuántas veces se usó cada código de acceso (solo con la clave CODES_KEY)
+//   POST /aporte         «Paga lo que valió»: pago voluntario que no abre ni cierra nada (apagado con APORTES = "0"); ver aportes.js
+//   POST /aporte/confirmar  la persona regresó de Stripe: se comprueba y se cuenta una sola vez
 //   POST /recuperar      manda al correo de la compra el código del pase (solo si hay servicio de correo configurado)
 //   GET  /audio/libre/<idioma>/<pieza>_<modo>.mp3          audios de piezas gratis (públicos, sin clave)
 //   GET  /audio/pago/<idioma>/<pieza>_<modo>.mp3?t=<clave> audios de piezas de pago (solo con clave vigente)
@@ -30,6 +32,7 @@
 
 import { signToken, verifyToken } from './token.js';
 import { COMBO, coverageOf, coversSite, getPrecios, siteForPiece } from './precios.js';
+import { MONTOS, aportePagado, aportesActivos, datosDeAporte } from './aportes.js';
 
 const CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'; // sin 0, O, 1, I, L para que no se confundan al dictarlo
 const SESSION_RE = /^cs_(test|live)_[A-Za-z0-9]{10,200}$/;
@@ -312,6 +315,10 @@ async function handleStripeWebhook(request, env, cfg, cors) {
     return json({ error: 'bad_request' }, 400, cors);
   }
   const obj = event?.data?.object || {};
+  if (event.type === 'checkout.session.completed' && obj.metadata?.tipo === 'aporte') {
+    await registrarAporte(env, obj);
+    return json({ received: true }, 200, cors);
+  }
   // Reembolso total o disputa (contracargo): el pase se cancela. Un reembolso parcial no lo cancela.
   const cancels = (event.type === 'charge.refunded' && obj.refunded === true) || event.type === 'charge.dispute.created';
   if (!cancels) return json({ received: true, ignored: true }, 200, cors);
@@ -342,6 +349,7 @@ const EVENTS = new Set([
   'screen_view', 'visit_country', 'audio_stop', 'util_si', 'util_no',
   'pass_code_shared', 'sample_play', 'app_error', 'visitor_new',
   'first_audio', 'audio_error', 'paywall_block', 'free_end', 'route_stop', 'ally_visit', 'second_audio', 'pass_start', 'pass_recover', 'guide_sample', 'sample_tap', 'sample_half', 'review',
+  'aporte_ver', 'aporte_ir', 'aporte_ok',
 ]);
 const PIECE_RE = /^[a-z0-9_]{3,60}$/;
 // Dispositivo anónimo: «sistema-navegador» con listas cerradas (nada del texto del navegador ni del modelo).
@@ -432,7 +440,7 @@ async function handleEvent(request, env, cfg, cors) {
   // Solo desde la app (sitio permitido): evita que cualquiera infle los números con un script suelto
   if (!cors['Access-Control-Allow-Origin']) return json({ error: 'origin_not_allowed' }, 403);
   const body = await readJson(request);
-  if (!body || typeof body.e !== 'string' || !EVENTS.has(body.e) || body.e === 'purchase' || body.e === 'refund' || body.e === 'visit_country') return json({ error: 'bad_request' }, 400, cors);
+  if (!body || typeof body.e !== 'string' || !EVENTS.has(body.e) || body.e === 'purchase' || body.e === 'aporte_ok' || body.e === 'refund' || body.e === 'visit_country') return json({ error: 'bad_request' }, 400, cors);
   const book = await loadBook(env, cfg);
   // Sin sitio (por ejemplo, la pantalla de inicio) el evento se cuenta sin sitio, no en el primero de la lista
   const site = siteKey(body.s);
@@ -1028,6 +1036,56 @@ async function handleCheckout(request, env, cfg, cors) {
   }
 }
 
+/** «Paga lo que valió»: crea el pago voluntario. Solo si está encendido y con un monto de la lista. */
+async function handleAporte(request, env, cfg, cors) {
+  if (!aportesActivos(env)) return json({ error: 'not_configured' }, 503, cors);
+  const body = await readJson(request);
+  if (!body) return json({ error: 'bad_request' }, 400, cors);
+  const book = await loadBook(env, cfg);
+  const siteId = siteKey(body.siteId);
+  if (!book.ids.has(siteId)) return json({ error: 'bad_request' }, 400, cors);
+  let ret;
+  try {
+    ret = new URL(String(body.returnUrl));
+  } catch {
+    return json({ error: 'bad_return_url' }, 400, cors);
+  }
+  if (!cfg.origins.includes(ret.origin)) return json({ error: 'bad_return_url' }, 400, cors);
+  const lang = normalizeLang(body.lang);
+  const params = datosDeAporte({ monto: body.monto, moneda: body.moneda, lang, locale: STRIPE_LOCALES[lang], siteId, base: `${ret.origin}${ret.pathname}` });
+  if (!params) return json({ error: 'bad_request' }, 400, cors);
+  try {
+    const session = await stripeCall(env, 'POST', 'checkout/sessions', params);
+    return json({ url: session.url }, 200, cors);
+  } catch (e) {
+    console.error('aporte', e.message);
+    return json({ error: 'stripe_error' }, 502, cors);
+  }
+}
+
+/** Cuenta un aporte pagado una sola vez, llegue por el regreso de la persona o por el aviso de Stripe. */
+async function registrarAporte(env, session) {
+  const a = aportePagado(session);
+  if (!a) return false;
+  const clave = `ap:${sid12(session.id)}`;
+  if (await env.PASES.get(clave)) return true;
+  await env.PASES.put(clave, '1', { expirationTtl: 60 * 86400 });
+  await countEvent(env, 'aporte_ok', a);
+  return true;
+}
+
+async function handleAporteConfirmar(request, env, cors) {
+  const body = await readJson(request);
+  if (!body || !SESSION_RE.test(String(body.sessionId || ''))) return json({ error: 'bad_request' }, 400, cors);
+  try {
+    const session = await stripeCall(env, 'GET', `checkout/sessions/${body.sessionId}`);
+    return (await registrarAporte(env, session)) ? json({ ok: true }, 200, cors) : json({ error: 'not_paid' }, 402, cors);
+  } catch (e) {
+    if (e.status === 404 || e.stripe?.code === 'resource_missing') return json({ error: 'session_not_found' }, 404, cors);
+    return json({ error: 'stripe_error' }, 502, cors);
+  }
+}
+
 async function handleRedeem(request, env, cfg, cors) {
   const body = await readJson(request);
   if (!body) return json({ error: 'bad_request' }, 400, cors);
@@ -1308,7 +1366,8 @@ const toPrices = (e) => ({
 });
 
 async function handleConfig(env, cfg, cors, url) {
-  if (cfg.free) return json({ free: true, prices: {}, passHours: hoursOf(cfg), passDays: cfg.days, maxDevices: cfg.maxDevices }, 200, { ...cors, 'Cache-Control': 'no-store' });
+  const aportes = aportesActivos(env) ? { aportes: MONTOS } : {};
+  if (cfg.free) return json({ free: true, ...aportes, prices: {}, passHours: hoursOf(cfg), passDays: cfg.days, maxDevices: cfg.maxDevices }, 200, { ...cors, 'Cache-Control': 'no-store' });
   const book = await loadBook(env, cfg);
   const siteId = siteKey(url.searchParams.get('site'));
   const site = book.table ? book.table.sites[siteId] : null;
@@ -1326,7 +1385,7 @@ async function handleConfig(env, cfg, cors, url) {
       return json({ error: 'stripe_error' }, 502, cors);
     }
   }
-  return json({ prices, access: site?.acceso || 'pago', ...(combos.length ? { combos } : {}), passHours: hoursOf(cfg), passDays: cfg.days, maxDevices: cfg.maxDevices, startWindowDays: cfg.sessionDays, ...(recoveryReady(env) ? { recovery: true } : {}) }, 200, { ...cors, 'Cache-Control': 'public, max-age=300' });
+  return json({ prices, access: site?.acceso || 'pago', ...(combos.length ? { combos } : {}), passHours: hoursOf(cfg), passDays: cfg.days, maxDevices: cfg.maxDevices, startWindowDays: cfg.sessionDays, ...(recoveryReady(env) ? { recovery: true } : {}), ...aportes }, 200, { ...cors, 'Cache-Control': 'public, max-age=300' });
 }
 
 /**
@@ -1485,6 +1544,8 @@ export default {
       if (request.method === 'POST') {
         if (!env.TOKEN_SECRET || !env.STRIPE_SECRET_KEY) return json({ error: 'not_configured' }, 503, cors);
         if (url.pathname === '/checkout') return handleCheckout(request, env, cfg, cors);
+        if (url.pathname === '/aporte') return handleAporte(request, env, cfg, cors);
+        if (url.pathname === '/aporte/confirmar') return handleAporteConfirmar(request, env, cors);
         if (url.pathname === '/promo') return handlePromo(request, env, cfg, cors);
         if (url.pathname === '/redeem') return handleRedeem(request, env, cfg, cors);
         if (url.pathname === '/code') return handleCode(request, env, cfg, cors);

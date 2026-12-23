@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { lunesSemanaPasada, sumaSemana, semanasSeguidas, armarReporte } from '../meta-semanal.mjs';
+import { lunesSemanaPasada, sumaSemana, pruebaAportes, armarReporte } from '../meta-semanal.mjs';
 
 const dia = (f, n, ev = 'first_audio') => ({ [f]: { [`${ev}|||||10`]: n } });
 
@@ -14,12 +14,30 @@ test('suma solo el evento y solo la semana pedida', () => {
   assert.equal(sumaSemana(c, new Date('2026-11-30T00:00:00Z'), 'first_audio'), 200);
 });
 
-test('dos semanas seguidas en la meta activan el aviso; una sola no', () => {
-  const una = { ...dia('2026-12-01', 200) };
+const lunes14 = new Date('2026-12-14T14:00:00Z');
+
+test('«Paga lo que valió»: apagado, juntando datos, sí pagan y no pagan', () => {
+  assert.equal(pruebaAportes({}).estado, 'apagado');
+  assert.equal(pruebaAportes({ '2026-12-01': { 'aporte_ver|mna||||fin': 299, 'aporte_ok|mna||||mxn100': 20 } }).estado, 'juntando');
+  assert.equal(pruebaAportes({ '2026-12-01': { 'aporte_ver|mna||||fin': 200 }, '2026-12-05': { 'aporte_ver|mna||||media': 100, 'aporte_ok|mna||||usd5': 3 } }).estado, 'si');
+  assert.equal(pruebaAportes({ '2026-12-01': { 'aporte_ver|mna||||fin': 400, 'aporte_ok|mna||||usd5': 3 } }).estado, 'no');
+});
+
+test('el correo dice cuántos vieron el botón, cuántos pagaron y cuánto', () => {
+  const c = { '2026-12-08': { 'aporte_ver|mna||||fin': 300, 'aporte_ir|mna||||mxn100': 9, 'aporte_ok|mna||||mxn100': 4, 'aporte_ok|mna||||usd5': 1, 'first_audio|||||10': 80 } };
+  const r = armarReporte(c, lunes14);
+  assert.equal(r.listo, true);
+  assert.match(r.texto, /Vieron el botón: 300/);
+  assert.match(r.texto, /Pagaron: 5 \(1\.7 de cada 100\)/);
+  assert.match(r.texto, /4 × \$100 MXN, 1 × US\$5/);
+  assert.match(r.texto, /al menos un audio: 80/);
+  assert.match(armarReporte({}, lunes14).texto, /todavía está apagado/);
+  assert.equal(armarReporte({}, lunes14).listo, false);
+});
+
+test('200 visitas por semana ya no activan nada: la meta cambió el 23-dic-2026', () => {
   const dos = { ...dia('2026-12-01', 200), ...dia('2026-12-08', 250) };
-  assert.equal(armarReporte(una, new Date('2026-12-07T14:00:00Z')).listo, false);
-  assert.equal(armarReporte(dos, new Date('2026-12-14T14:00:00Z')).listo, true);
-  assert.equal(semanasSeguidas(dos, new Date('2026-12-07T00:00:00Z')), 2);
+  assert.equal(armarReporte(dos, lunes14).listo, false);
 });
 
 test('el reporte incluye la intención de compra por cada 100 visitas con audio', () => {
