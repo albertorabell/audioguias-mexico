@@ -319,6 +319,19 @@ async function handleStripeWebhook(request, env, cfg, cors) {
     await registrarAporte(env, obj);
     return json({ received: true }, 200, cors);
   }
+  // Compra pagada: el pase se crea aquí también, sin esperar a que la persona regrese a la app (cerró la ventana, se le acabó la batería...).
+  // El pago con retraso (p. ej. una transferencia) llega después como async_payment_succeeded.
+  if ((event.type === 'checkout.session.completed' || event.type === 'checkout.session.async_payment_succeeded') && obj.metadata?.tipo !== 'aporte') {
+    if (obj.payment_status !== 'paid' || typeof obj.id !== 'string' || !SESSION_RE.test(obj.id) || !book.ids.has(obj.metadata?.site_id)) return json({ received: true, ignored: true }, 200, cors);
+    if (await isRevoked(env, sid12(obj.id))) return json({ received: true, ignored: true }, 200, cors);
+    try {
+      await createPassFromSession(env, cfg, book, obj);
+    } catch (e) {
+      console.error('webhook pase', e.message);
+      return json({ error: 'pass_error' }, 500, cors); // Stripe lo reintenta
+    }
+    return json({ received: true, pass: true }, 200, cors);
+  }
   // Reembolso total o disputa (contracargo): el pase se cancela. Un reembolso parcial no lo cancela.
   const cancels = (event.type === 'charge.refunded' && obj.refunded === true) || event.type === 'charge.dispute.created';
   if (!cancels) return json({ received: true, ignored: true }, 200, cors);
@@ -1086,6 +1099,29 @@ async function handleAporteConfirmar(request, env, cors) {
   }
 }
 
+/**
+ * Crea (una sola vez) el pase de una sesión de Stripe ya pagada. Lo usan dos caminos: el canje cuando la persona regresa a la app
+ * (/redeem) y el aviso de Stripe (checkout.session.completed), para que el pase exista aunque cierre la ventana antes de volver.
+ * Devuelve el pase (nuevo o ya existente), o null si la sesión ya es demasiado vieja para canjearse por primera vez.
+ */
+async function createPassFromSession(env, cfg, book, session) {
+  const sessionId = session.id;
+  const existing = await loadPass(env, sessionId);
+  if (existing) return existing;
+  // Una sesión pagada solo se puede canjear por primera vez dentro de sessionDays. Sin este límite, quien conserve el
+  // enlace de regreso (historial, captura de pantalla) podría canjearlo otra vez cuando el registro del pase ya no exista.
+  const ageSeconds = Date.now() / 1000 - Number(session.created);
+  if (!Number.isFinite(ageSeconds) || ageSeconds > cfg.sessionDays * 86400) return null;
+  const site = session.metadata?.site_id;
+  // Primera vez: el pase queda comprado; su vigencia empieza con el primer audio de pago
+  const pass = newPass(cfg, book, site, { boughtAt: Number.isFinite(Number(session.created)) ? Number(session.created) * 1000 : Date.now(), via: 'compra', email: session.customer_details?.email ? String(session.customer_details.email).toLowerCase().slice(0, 200) : undefined });
+  await env.PASES.put(codeKey(pass.code), sessionId, { expirationTtl: Math.ceil(passState(pass, cfg).expiresAt / 1000 - Date.now() / 1000) + 7 * 86400 });
+  await savePass(env, cfg, sessionId, pass);
+  await countEvent(env, 'purchase', { s: site, k: String(session.currency || '').toLowerCase() });
+  await recordAllySale(env, session);
+  return pass;
+}
+
 async function handleRedeem(request, env, cfg, cors) {
   const body = await readJson(request);
   if (!body) return json({ error: 'bad_request' }, 400, cors);
@@ -1109,16 +1145,8 @@ async function handleRedeem(request, env, cfg, cors) {
   if (await isRevoked(env, sid12(sessionId))) return json({ error: 'revoked' }, 403, cors);
   let pass = await loadPass(env, sessionId);
   if (!pass) {
-    // Una sesión pagada solo se puede canjear por primera vez dentro de sessionDays. Sin este límite, quien conserve el
-    // enlace de regreso (historial, captura de pantalla) podría canjearlo otra vez cuando el registro del pase ya no exista.
-    const ageSeconds = Date.now() / 1000 - Number(session.created);
-    if (!Number.isFinite(ageSeconds) || ageSeconds > cfg.sessionDays * 86400) return json({ error: 'expired' }, 410, cors);
-    // Primera vez que se canjea: el pase queda comprado; su vigencia empieza con el primer audio de pago
-    pass = newPass(cfg, book, site, { boughtAt: Number.isFinite(Number(session.created)) ? Number(session.created) * 1000 : Date.now(), via: 'compra', email: session.customer_details?.email ? String(session.customer_details.email).toLowerCase().slice(0, 200) : undefined });
-    await env.PASES.put(codeKey(pass.code), sessionId, { expirationTtl: Math.ceil(passState(pass, cfg).expiresAt / 1000 - Date.now() / 1000) + 7 * 86400 });
-    await savePass(env, cfg, sessionId, pass);
-    await countEvent(env, 'purchase', { s: site, k: String(session.currency || '').toLowerCase() });
-    await recordAllySale(env, session);
+    pass = await createPassFromSession(env, cfg, book, session);
+    if (!pass) return json({ error: 'expired' }, 410, cors);
   }
   const r = await grantAccess(env, cfg, book, sessionId, pass, deviceId);
   return r.error ? json({ error: r.error }, r.status, cors) : json(r.body, 200, cors);
@@ -1424,7 +1452,8 @@ async function handleAudio(request, env, cfg, cors, url) {
       const payload = await verifyToken(url.searchParams.get('t'), env.TOKEN_SECRET);
       if (!tokenAllowsPiece(book, payload, m[3]) || (await isRevoked(env, payload.sid))) return new Response('Sin acceso', { status: 401, headers: cors });
       // El primer audio de pago hace que empiece a contar el pase (solo al pedir el archivo, no al comprobar su tamaño)
-      if (!(await pendingPassAllows(env, cfg, payload, request.method !== 'HEAD'))) return new Response('Sin acceso', { status: 401, headers: cors });
+      // `d=1` = la app lo está DESCARGANDO para usarlo sin internet: se entrega, pero no cuenta como «primer audio» (los días empiezan al escucharlo)
+      if (!(await pendingPassAllows(env, cfg, payload, request.method !== 'HEAD' && url.searchParams.get('d') !== '1'))) return new Response('Sin acceso', { status: 401, headers: cors });
     }
   }
 
