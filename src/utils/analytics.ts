@@ -69,6 +69,8 @@ export function classifySource(search: string, referrer: string, ownHost: string
     if (/\bqr\b/.test(utm)) return 'qr';
     return 'otro_sitio';
   }
+  // Las guías públicas enlazan a la app con ?desde=guia: no se depende del «referrer», que el navegador o una política pueden quitar
+  if (params.get('desde') === 'guia') return 'desde_guia';
   if (!referrer) return 'directo';
   let host = '';
   try {

@@ -468,7 +468,7 @@ export function botonMuestra(lang, src, medir = {}) {
 }
 
 /** Dirección de un sitio (y de una pieza) dentro de la app. */
-export const enApp = (sitioId, lang, piezaId = '') => `/sitio/${encodeURIComponent(String(sitioId).toLowerCase())}${piezaId ? `/${encodeURIComponent(piezaId)}` : ''}?idioma=${lang}`;
+export const enApp = (sitioId, lang, piezaId = '') => `/sitio/${encodeURIComponent(String(sitioId).toLowerCase())}${piezaId ? `/${encodeURIComponent(piezaId)}` : ''}?idioma=${lang}&desde=guia`;
 
 const ESTILOS = `<style>
 :root{--bg:#FBF6EE;--ink:#2a1f1a;--ink2:#5a4a40;--linea:#e4d9c9;--acento:#a30f48}
