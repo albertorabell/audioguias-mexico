@@ -138,7 +138,7 @@ function mountXolotli(host,db,asset,settings={}){
    all('[data-id]').forEach(b=>b.onclick=()=>{d.close();pick(+b.dataset.id);if(root.host.getBoundingClientRect().top< -150)$('.head').scrollIntoView({block:'start'})});
    $('.results').scrollTop=0
   }
-  $('#q').oninput=()=>{group=null;results()};$('#zone').onchange=()=>{group=null;results()};$('#close').onclick=()=>d.close();results();d.showModal();if(z===null&&!group)$('#q').focus()
+  $('#q').oninput=()=>{group=null;results()};$('#zone').onchange=()=>{group=null;results()};$('#close').onclick=()=>d.close();results();(d.showModal?d.showModal():d.setAttribute('open',''));if(z===null&&!group)$('#q').focus()
  }
  function center(pt){
   const [w,h]=s.layers[F][1];mx=(w/2-pt[0])*scale;my=(h/2-pt[1])*scale

@@ -527,8 +527,8 @@ test('recorrido: al empezar uno sugerido se ve "Parada 1 de N", avanza y aparece
   await expect(page.locator('#active-tour')).toContainText(/Parada 2 de \d+/);
 });
 
-test('mapa: muestra las salas del piso y al tocar una se abre la sala', async ({ page }) => {
-  await page.goto('/');
+test('mapa (interruptor ?atlas=0, el de antes): muestra las salas del piso y al tocar una se abre la sala', async ({ page }) => {
+  await page.goto('/?atlas=0');
   await page.locator('#sites-grid-section [role=button]').first().click();
   await page.locator('#dock-tab-mapa').click();
   await page.locator('#map-view-scheme').click();
@@ -537,6 +537,18 @@ test('mapa: muestra las salas del piso y al tocar una se abre la sala', async ({
   await page.locator('#floor-plan [aria-label*="Mexica"]').click();
   await page.locator('#btn-plan-open-room').click();
   await expect(page.locator('#btn-start-room')).toBeVisible();
+});
+
+test('mapa nuevo: se ve por defecto, se busca una obra y se abre su ficha sin audio automático', async ({ page }) => {
+  await page.goto('/');
+  await page.locator('#sites-grid-section [role=button]').first().click();
+  await page.locator('#dock-tab-mapa').click();
+  await expect(page.locator('.paper').first()).toBeVisible({ timeout: 15000 });
+  await page.getByRole('button', { name: /Buscar obra o zona/ }).click();
+  await page.locator('dialog button[data-id]').first().click();
+  await page.locator('#open').click();
+  await expect(page.locator('#museum-top-header')).toBeVisible();
+  expect(await page.evaluate(() => [...document.querySelectorAll('audio')].every((a) => a.paused))).toBe(true);
 });
 
 test('atrás: después de cambiar de pestaña desde una pieza, un solo "atrás" lleva al inicio (sin toques muertos)', async ({ page }) => {

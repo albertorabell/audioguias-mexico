@@ -6,13 +6,14 @@ const mapa = fs.readFileSync(new URL('../../src/components/MapScreen.tsx', impor
 const vite = fs.readFileSync(new URL('../../vite.config.ts', import.meta.url), 'utf8');
 const util = fs.readFileSync(new URL('../../src/utils/atlasPiloto.ts', import.meta.url), 'utf8');
 const museo = fs.readFileSync(new URL('../../src/components/MuseumScreen.tsx', import.meta.url), 'utf8');
-test('el piloto está apagado salvo con ?atlas=1 y solo en sitios con mapas', () => {
+test('los mapas están encendidos por defecto, con interruptor ?atlas=0, y solo en sitios con mapas', () => {
   assert.match(util, /get\('atlas'\)/);
-  assert.match(util, /xolotli_atlas'\) === '1'/);
+  assert.match(util, /xolotli_atlas'\) !== '0'/);
+  assert.match(util, /catch \{\n    return true;/);
   assert.match(mapa, /tieneAtlas\(siteId\)/);
   assert.match(mapa, /: vistaActual\}/);
 });
-test('la descarga sin internet incluye los mapas solo con el piloto encendido', () => {
+test('la descarga sin internet incluye los mapas mientras estén encendidos', () => {
   assert.match(museo, /\.\.\.archivosAtlas\(site\.id\)/);
   assert.match(util, /!atlasEncendido\(\)\) return \[\]/);
   assert.match(vite, /\/atlas\\\/\[\^\/\]\+\\\.\(json\|svg\|webp\)/);
