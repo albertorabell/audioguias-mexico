@@ -60,3 +60,10 @@ test('en la portada, con acceso gratis, el precio tachado lleva «Gratis hoy» e
   assert.match(home, /t\.gratisHoy/);
   assert.equal((leer('src/i18n/portada.ts').match(/gratisHoy: '/g) || []).length, 7);
 });
+
+test('P03 (app): la descarga sin internet pide los audios de pago con d=1 y los guarda con la dirección de siempre', () => {
+  const t = leer('src/utils/offlineTourManager.ts');
+  assert.match(t, /\/audio\\\/pago\\\//);
+  assert.match(t, /d=1/);
+  assert.match(t, /cache\.put\(url, response\)/);
+});

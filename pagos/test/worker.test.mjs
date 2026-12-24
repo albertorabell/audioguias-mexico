@@ -550,6 +550,51 @@ test('webhook: firma falsa → 400; sin secreto configurado → 503; Stripe caí
   assert.equal((await enviarWebhook(ev)).status, 502);
 });
 
+test('P02 webhook: una compra pagada crea el pase aunque la persona nunca regrese; al regresar recibe ese mismo pase', async () => {
+  env.STRIPE_WEBHOOK_SECRET = WH;
+  const sesion = (id, extra = {}) => ({ type: 'checkout.session.completed', data: { object: { id, payment_status: 'paid', created: Math.floor(Date.now() / 1000), metadata: { site_id: 'mna' }, customer_details: { email: 'A@B.COM' }, currency: 'mxn', ...extra } } });
+  assert.equal(await env.PASES.get('s:cs_test_PAGADA123456'), null);
+  const r = await enviarWebhook(sesion('cs_test_PAGADA123456'));
+  assert.equal(r.status, 200);
+  assert.equal((await r.json()).pass, true);
+  const guardado = JSON.parse(await env.PASES.get('s:cs_test_PAGADA123456'));
+  assert.equal(guardado.activatedAt, 0, 'comprado, sin empezar');
+  assert.equal(guardado.email, 'a@b.com');
+  // Aviso repetido (Stripe reintenta): no crea otro pase ni cambia el código
+  await enviarWebhook(sesion('cs_test_PAGADA123456'));
+  assert.equal(JSON.parse(await env.PASES.get('s:cs_test_PAGADA123456')).code, guardado.code);
+  // Al regresar a la app, canjea ese mismo pase
+  const a = await (await call('/redeem', { body: { sessionId: 'cs_test_PAGADA123456', deviceId: DEV1 } })).json();
+  assert.equal(a.code, guardado.code);
+  assert.equal(a.activated, false);
+});
+
+test('P02 webhook: no paga, otro sitio, sesión vieja, cancelada o aporte → no crean pase', async () => {
+  env.STRIPE_WEBHOOK_SECRET = WH;
+  const ahora = Math.floor(Date.now() / 1000);
+  const ev = (id, obj) => ({ type: 'checkout.session.completed', data: { object: { id, payment_status: 'paid', created: ahora, metadata: { site_id: 'mna' }, ...obj } } });
+  await enviarWebhook(ev('cs_test_SINPAGAR12345', { payment_status: 'unpaid' }));
+  await enviarWebhook(ev('cs_test_OTROSITIO1234', { metadata: { site_id: 'otro' } }));
+  await enviarWebhook(ev('cs_test_VIEJA12345678', { created: ahora - 40 * 86400 }));
+  await enviarWebhook(ev('cs_test_APORTE1234567', { metadata: { tipo: 'aporte', site_id: 'mna' } }));
+  await env.PASES.put(`r:${'cs_test_CANCELADA1'.slice(-12)}`, '1');
+  await enviarWebhook(ev('cs_test_CANCELADA1', {}));
+  for (const id of ['cs_test_SINPAGAR12345', 'cs_test_OTROSITIO1234', 'cs_test_VIEJA12345678', 'cs_test_APORTE1234567', 'cs_test_CANCELADA1']) {
+    assert.equal(await env.PASES.get(`s:${id}`), null, id);
+  }
+});
+
+test('P03: descargar un audio de pago (d=1) lo entrega pero no empieza los días del pase; escucharlo sí', async () => {
+  const a = await (await call('/redeem', { body: { sessionId: 'cs_test_PAGADA123456', deviceId: DEV1 } })).json();
+  const t = encodeURIComponent(a.token);
+  const baja = await call(`/audio/pago/es/p01_corto.mp3?t=${t}&d=1`, { method: 'GET', origin: null });
+  assert.equal(baja.status, 200);
+  assert.equal(JSON.parse(await env.PASES.get('s:cs_test_PAGADA123456')).activatedAt, 0, 'descargar no empieza el pase');
+  const escucha = await call(`/audio/pago/es/p01_corto.mp3?t=${t}`, { method: 'GET', origin: null });
+  assert.equal(escucha.status, 200);
+  assert.ok(JSON.parse(await env.PASES.get('s:cs_test_PAGADA123456')).activatedAt > 0, 'escuchar sí lo empieza');
+});
+
 test('/evento: cuenta lo permitido, rechaza lo raro y /estadisticas pide la clave', async () => {
   env.STATS_KEY = 'clave-de-estadisticas';
   const ev = (body, origin = ORIGIN) => call('/evento', { body, origin });

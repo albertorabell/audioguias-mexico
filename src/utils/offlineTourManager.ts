@@ -153,8 +153,11 @@ export async function downloadTourOffline(
           continue;
         }
         // Use no-cors fallback if cors fails for external image CDNs
-        const response = await fetch(url, { mode: 'cors' }).catch(async () => {
-          return await fetch(url, { mode: 'no-cors' });
+        // Descargar no es escuchar: los audios de pago se piden con d=1 para que el servidor no empiece a contar los días del pase.
+        // Se guardan con la dirección de siempre (sin d=1), que es la que usa el reproductor.
+        const pedir = /\/audio\/pago\//.test(url) ? `${url}${url.includes('?') ? '&' : '?'}d=1` : url;
+        const response = await fetch(pedir, { mode: 'cors' }).catch(async () => {
+          return await fetch(pedir, { mode: 'no-cors' });
         });
 
         if (response && (response.ok || response.type === 'opaque')) {
