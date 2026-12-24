@@ -36,7 +36,7 @@ test('página: título, descripción, dirección canónica, datos estructurados 
   assert.match(titulo, /Museo Nacional de Antropología: audioguía y qué ver/);
   assert.ok(descripcion.length <= 160);
   assert.ok(html.includes('<link rel="canonical" href="https://xolotli.com/guias/museo-nacional-de-antropologia/">'));
-  assert.ok(html.includes('href="/sitio/mna?idioma=es"'));
+  assert.ok(html.includes('href="/sitio/mna?idioma=es&amp;desde=guia"'));
   assert.ok(html.includes('<h1>Museo Nacional de Antropología: audioguía para tu visita</h1>'));
   assert.ok(html.includes('Qué ver en el Museo Nacional de Antropología: Corta'));
   const ld = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);
@@ -95,7 +95,7 @@ test('página en inglés: dirección propia, hreflang, botón con idioma y nada 
   assert.ok(html.includes('<html lang="en">'));
   assert.ok(html.includes('hreflang="es" href="https://xolotli.com/guias/museo/"'));
   assert.ok(html.includes('hreflang="x-default"'));
-  assert.ok(html.includes('href="/sitio/mna?idioma=en"'));
+  assert.ok(html.includes('href="/sitio/mna?idioma=en&amp;desde=guia"'));
   assert.ok(html.includes('Hours') && html.includes('Tue to Sun.'));
   assert.ok(!html.includes('Martes a domingo'));
   assert.ok(!html.includes('Larga'));
@@ -149,7 +149,7 @@ test('pieza: página con su texto, sin marcas de enlace, escapada, y botón a la
   assert.ok(html.includes('<h2>Lo que cuenta la audioguía</h2>'));
   assert.ok(!html.includes('Más paradas gratis'), 'sin hermanas no hay sección');
   assert.ok(html.includes('hreflang="en" href="https://xolotli.com/en/guides/museum/sun-stone/"'));
-  assert.ok(html.includes('href="/sitio/mna/a?idioma=es"'));
+  assert.ok(html.includes('href="/sitio/mna/a?idioma=es&amp;desde=guia"'));
 });
 
 test('pieza: enlaces a paradas hermanas, título con el nombre del museo y sin pasar de 60 caracteres', () => {
@@ -234,8 +234,8 @@ test('llms.txt: sitios, idiomas, paradas gratis y precio; nada de texto de pago'
 test('mapa de guías para la canónica de /sitio/, y dirección dentro de la app', () => {
   const m = armarMapaGuias([{ id: 'MNA', urlSitio: '/guias/museo/', paradas: { a: '/guias/museo/piedra-del-sol/' } }, { id: 'X' }]);
   assert.deepEqual(m, { v: 1, sitios: { mna: '/guias/museo/' }, paradas: { 'mna/a': '/guias/museo/piedra-del-sol/' } });
-  assert.equal(enApp('MNA', 'fr'), '/sitio/mna?idioma=fr');
-  assert.equal(enApp('MNA', 'fr', 'a b'), '/sitio/mna/a%20b?idioma=fr');
+  assert.equal(enApp('MNA', 'fr'), '/sitio/mna?idioma=fr&desde=guia');
+  assert.equal(enApp('MNA', 'fr', 'a b'), '/sitio/mna/a%20b?idioma=fr&desde=guia');
 });
 
 test('botón «Escuchar 30 s»: con servidor de medición lleva sitio, pieza, idioma y dirección; sin él no mide', () => {
@@ -460,4 +460,12 @@ test('hubs: «zonas mayas» reúne Chichén Itzá, Uxmal, Tulum y Chacchoben, y 
   const entradas = HUBS.maya.sitios.map((id) => ({ nombre: id, url: `/guias/${id.toLowerCase()}/`, lead: '' }));
   const r = armarHub({ hub: HUBS.maya, lang: 'de', idiomas: ['es', 'de'], entradas });
   assert.ok(r.html.includes('/de/fuehrer/maya-staetten-auf-der-halbinsel-yucatan/') && r.html.includes('hreflang="es"'));
+});
+
+test('D03: las guías enlazan a la app con ?desde=guia y la app lo cuenta como «desde_guia» sin depender del referrer', async () => {
+  const { readFileSync } = await import('node:fs');
+  const a = readFileSync(new URL('../../src/utils/analytics.ts', import.meta.url), 'utf8');
+  assert.match(a, /params\.get\('desde'\) === 'guia'\) return 'desde_guia'/);
+  assert.ok(a.indexOf("params.get('desde')") < a.indexOf("if (!referrer) return 'directo'"), 'se revisa antes de caer en «directo»');
+  assert.ok(enApp('mna', 'es').endsWith('&desde=guia'));
 });
