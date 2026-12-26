@@ -518,6 +518,48 @@ test('regreso de Stripe con una página de error de Cloudflare (502 en HTML): el
   expect(await page.evaluate(() => localStorage.getItem('audioguias_pending_session'))).toBeNull();
 });
 
+test('paga y cierra la ventana sin volver: al abrir la app otra vez, el pase se activa solo', async ({ page }) => {
+  const api = await simularCobro(page);
+  await page.goto('/');
+  await abrirPieza(page, FREE.title);
+  await page.locator('#btn-unlock-pass-nav').click();
+  await Promise.all([page.waitForURL(/checkout\.stripe\.com/), page.locator('#btn-stripe-checkout').click()]);
+  // Nunca regresa por el botón de Stripe: abre la app de nuevo por su cuenta
+  await page.goto('/');
+  await expect(page.getByTestId('payment-notice')).toContainText('Pago confirmado');
+  expect(api.calls.filter((c) => c.path === '/redeem').map((c) => c.body.sessionId)).toEqual([SESSION]);
+  expect(JSON.parse(await page.evaluate(() => localStorage.getItem('audioguias_pass_mna'))).code).toBe('ABCD-1234');
+  expect(await page.evaluate(() => localStorage.getItem('audioguias_pending_session'))).toBeNull();
+});
+
+test('sale a Stripe y no paga: al volver a abrir la app no aparece ningún aviso ni pase', async ({ page }) => {
+  const api = await simularCobro(page, { redeem: 'not_paid' });
+  await page.goto('/');
+  await abrirPieza(page, FREE.title);
+  await page.locator('#btn-unlock-pass-nav').click();
+  await Promise.all([page.waitForURL(/checkout\.stripe\.com/), page.locator('#btn-stripe-checkout').click()]);
+  await page.goto('/');
+  await expect.poll(() => api.calls.filter((c) => c.path === '/redeem').length).toBe(1);
+  await expect(page.locator('#sites-grid-section')).toBeVisible();
+  await expect(page.getByTestId('payment-notice')).toHaveCount(0);
+  expect(await page.evaluate(() => localStorage.getItem('audioguias_pass_mna'))).toBeNull();
+  // Si cancela en Stripe, ya no se vuelve a preguntar
+  await page.goto('/?pago=cancelado');
+  await expect(page.getByTestId('payment-notice')).toBeVisible();
+  expect(await page.evaluate(() => localStorage.getItem('audioguias_pending_session'))).toBeNull();
+});
+
+test('enlace del correo de la compra: abre el sitio en el idioma de la compra, activa el pase y limpia la dirección', async ({ page }) => {
+  const api = await simularCobro(page);
+  await page.goto('/sitio/mna?idioma=en&pase=ABCD-1234');
+  await expect(page.getByTestId('payment-notice')).toContainText('Pass activated');
+  expect(api.calls.find((c) => c.path === '/code').body.code).toBe('ABCD-1234');
+  expect(JSON.parse(await page.evaluate(() => localStorage.getItem('audioguias_pass_mna'))).token).toBe(TOKEN);
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  expect(new URL(page.url()).pathname).toBe('/sitio/mna');
+  expect(new URL(page.url()).search).toBe('');
+});
+
 test('pago cancelado en Stripe: se avisa y no se activa nada', async ({ page }) => {
   await simularCobro(page);
   await page.goto('/?pago=cancelado');
