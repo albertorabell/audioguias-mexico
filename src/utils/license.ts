@@ -1,6 +1,7 @@
 import { SiteLicense } from '../types';
 import { PASS_HOURS } from '../config/pass';
 import cobro from '../config/cobro.json';
+import { PAYMENTS_ENABLED } from '../config/payments';
 
 const STORAGE_KEY_PREFIX = 'audioguias_pass_';
 const DEVICE_ID_KEY = 'audioguias_device_id';
@@ -80,7 +81,8 @@ let paySites: string[] = (() => {
   } catch {
     /* sin almacenamiento o dato roto: la lista compilada */
   }
-  return limpiar(cobro.sitiosDePago);
+  // Sin servidor de cobro no hay quien entregue los audios de los sitios gratis: la lista no aplica
+  return PAYMENTS_ENABLED ? limpiar(cobro.sitiosDePago) : [];
 })();
 
 /** Guarda la lista de sitios que se cobran. Devuelve true si cambió (hay que volver a pintar). */
@@ -97,8 +99,8 @@ export function setPaySites(ids: unknown): boolean {
 }
 
 /** ¿Hoy solo se cobran algunos sitios? */
-export const cobroParcial = (): boolean => paySites.length > 0;
-const gratisPorAhora = (siteId: string): boolean => paySites.length > 0 && !paySites.includes(siteId.toLowerCase()) && !codeSites.has(siteId.toLowerCase());
+export const cobroParcial = (): boolean => paySites.length > 0 && !isFreeAccess();
+const gratisPorAhora = (siteId: string): boolean => cobroParcial() && !paySites.includes(siteId.toLowerCase()) && !codeSites.has(siteId.toLowerCase());
 
 /** Un pase combinado solo se ofrece si se cobran todos sus sitios: nadie paga por algo que hoy es gratis. */
 export const comboEnVenta = (sitios: string[] | 'todos'): boolean => paySites.length === 0 || (sitios !== 'todos' && sitios.every((s) => paySites.includes(s.toLowerCase())));
