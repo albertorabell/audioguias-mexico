@@ -39,10 +39,16 @@ export function generarLote({ prefijo, cantidad, sitio = 'todos', dias = 30, uso
 /** Texto para pegar en la hoja (columnas separadas por tabulador). */
 export const filasATexto = (filas) => filas.map((f) => f.join('\t')).join('\n');
 
-/** Tabla legible del reporte de /admin/canjes. */
+/** Tapa la parte secreta de un código: el repositorio es público y cualquiera puede leer lo que imprime GitHub Actions. */
+export const taparCodigo = (codigo) => {
+  const c = String(codigo ?? '');
+  return c.length > 8 ? `${c.slice(0, -8)}····${c.slice(-2)}` : `${c.slice(0, 3)}····`;
+};
+
+/** Tabla legible del reporte de /admin/canjes. Nunca enseña los códigos completos. */
 export function reporteATexto(r) {
   const fecha = (ms) => (ms ? new Date(ms).toISOString().slice(0, 10) : '—');
   const lineas = [`Códigos: ${r.total} · usados: ${r.used} · canjes: ${r.redemptions}`, '', 'codigo\tsitio\tusos\tmáximo\tvence'];
-  for (const c of r.codes || []) lineas.push(`${c.code}\t${c.site}\t${c.uses}\t${c.maxUses || '∞'}\t${fecha(c.expiresAt)}`);
+  for (const c of r.codes || []) lineas.push(`${taparCodigo(c.code)}\t${c.site}\t${c.uses}\t${c.maxUses || '∞'}\t${fecha(c.expiresAt)}`);
   return lineas.join('\n');
 }
