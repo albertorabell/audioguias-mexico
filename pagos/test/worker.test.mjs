@@ -1300,3 +1300,23 @@ test('correo de la compra: existe en los 7 idiomas, con enlace, código y reglas
   }
   assert.equal(vistos.size, 7);
 });
+
+import { makeCode } from '../src/codigo.js';
+
+test('código del pase: al azar, siempre con letras y números, sin caracteres que se confundan y sin repetirse', () => {
+  const vistos = new Set();
+  const usados = new Set();
+  for (let i = 0; i < 20000; i++) {
+    const c = makeCode();
+    assert.match(c, /^[A-HJKMNP-Z2-9]{4}-[A-HJKMNP-Z2-9]{4}$/);
+    assert.match(c, /[A-Z]/);
+    assert.match(c, /[2-9]/);
+    vistos.add(c);
+    for (const x of c.replace('-', '')) usados.add(x);
+  }
+  assert.equal(vistos.size, 20000);
+  assert.equal(usados.size, 31, 'se usan todos los caracteres');
+  // Si el azar da solo letras (o solo números), se vuelve a tirar
+  const tiradas = [new Uint8Array(8).fill(0), new Uint8Array(8).fill(30), Uint8Array.from([255, 0, 23, 1, 24, 2, 25, 3]), Uint8Array.from([26, 0, 0, 0, 0, 0, 0, 0])];
+  assert.equal(makeCode(() => tiradas.shift()), 'A2B3-C4D5');
+});
