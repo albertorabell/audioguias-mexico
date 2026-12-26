@@ -43,7 +43,7 @@ jobs:
         run: |
           node scripts/ci-run.mjs build -- npm run build || { echo "::warning::La compilación falló; se reintenta en 60 s"; sleep 60; node scripts/ci-run.mjs build-reintento -- npm run build; }
         env:
-          VITE_PAYMENTS_API_URL: ${{ (github.ref_name == 'feature/pagos-prueba' && vars.PAGOS_API_URL_PRUEBAS) || vars.PAGOS_API_URL }}
+          VITE_PAYMENTS_API_URL: ${{ ((github.ref_name == 'feature/pagos-prueba' || github.ref_name == 'feature/cobro-teotihuacan') && vars.PAGOS_API_URL_PRUEBAS) || vars.PAGOS_API_URL }}
           SYNC_PREVIEW: '1'
       - name: Crear el proyecto en Cloudflare Pages (si no existe)
         # Antes se intentaba crear siempre y, como el proyecto ya existe, el paso salía en rojo («A project with this name already exists»).

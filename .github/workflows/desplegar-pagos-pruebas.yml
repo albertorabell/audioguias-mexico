@@ -16,7 +16,8 @@ jobs:
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-      STRIPE_SECRET_KEY_PRUEBAS: ${{ secrets.STRIPE_SECRET_KEY_PRUEBAS }}
+      # Si no existe la clave propia de este entorno, sirve la de prueba de siempre (STRIPE_SECRET_KEY). Abajo se comprueba que sea sk_test_
+      STRIPE_SECRET_KEY_PRUEBAS: ${{ secrets.STRIPE_SECRET_KEY_PRUEBAS || secrets.STRIPE_SECRET_KEY }}
       TOKEN_SECRET_PRUEBAS: ${{ secrets.TOKEN_SECRET_PRUEBAS }}
       STRIPE_WEBHOOK_SECRET_PRUEBAS: ${{ secrets.STRIPE_WEBHOOK_SECRET_PRUEBAS }}
     steps:
@@ -79,3 +80,19 @@ jobs:
           else
             echo "::notice::No hay STRIPE_WEBHOOK_SECRET_PRUEBAS: los reembolsos no cancelarán el pase en pruebas (se puede agregar después)."
           fi
+
+      - name: Código de ensayo para la página de una empresa (10 usos, solo en el servidor de pruebas)
+        # Sirve para probar xolotli.com/con/<empresa>?pase=… sin tocar los códigos reales. La clave se inventa en cada corrida y no se guarda en ningún lado.
+        run: |
+          url=$(grep -Eo 'https://[A-Za-z0-9.-]+\.workers\.dev' despliegue.log | tail -1)
+          clave=$(openssl rand -hex 32)
+          echo "::add-mask::$clave"
+          (cd pagos && printf '%s' "$clave" | npx --yes wrangler@4 secret put CODES_KEY --env pruebas)
+          for i in 1 2 3 4 5 6; do
+            sleep 10
+            r=$(curl -sS -X POST "$url/admin/codigos" -H "Authorization: Bearer $clave" -H 'Content-Type: application/json' \
+              --data '{"codes":[{"code":"ENSAYO-GLOBOS-26","site":"teotihuacan","hours":720,"uses":10,"active":true}]}' || true)
+            echo "$r"
+            if echo "$r" | grep -q '"saved":1'; then exit 0; fi
+          done
+          echo "::error::No se pudo guardar el código de ensayo."; exit 1

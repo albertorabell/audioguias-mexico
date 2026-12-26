@@ -26,9 +26,10 @@ test('regreso de Stripe: limpia la dirección y solo acepta sesiones con forma v
   assert.equal(leerRegresoAporte('?pago=ok'), null);
 });
 
-test('en el servidor real está apagado hasta que Alberto lo pida', () => {
+test('en el servidor real se cobra solo Teotihuacán, y el pago voluntario sigue siendo un interruptor aparte', () => {
   const toml = readFileSync(new URL('../../pagos/wrangler.toml', import.meta.url), 'utf8');
   const real = toml.slice(0, toml.indexOf('[env.pruebas]'));
-  assert.match(real, /^ACCESO_LIBRE = "1"$/m);
+  assert.match(real, /^ACCESO_LIBRE = "0"$/m);
+  assert.match(real, /^SITIOS_DE_PAGO = "teotihuacan"$/m);
   assert.match(real, /^APORTES = "[01]"$/m);
 });
