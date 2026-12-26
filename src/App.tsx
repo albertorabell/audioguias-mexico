@@ -567,6 +567,8 @@ export default function App() {
   const enlaceAbriendo = useRef(false);
   // Empresa que da la guía a sus pasajeros (xolotli.com/con/<empresa>): su logo sale en la pantalla del sitio
   const [operador, setOperador] = useState<Operador | null>(() => operadorGuardado());
+  // Mientras se abre la página de una empresa no se enseña la portada general (sería lo primero que vería)
+  const [abriendoEmpresa, setAbriendoEmpresa] = useState(() => !!slugOperador(window.location.pathname));
   // Mapa de páginas de guía (data/guias.json): solo se pide si la visita llega por una dirección /sitio/… (la ve Google)
   const [mapaGuias, setMapaGuias] = useState<{ sitios?: Record<string, string>; paradas?: Record<string, string> } | null>(null);
   useEffect(() => {
@@ -605,6 +607,7 @@ export default function App() {
           window.history.replaceState(window.history.state, '', '/');
         }
         enlaceAbriendo.current = false;
+        setAbriendoEmpresa(false);
       })();
       return;
     }
@@ -932,7 +935,13 @@ export default function App() {
   }, [mapaPmtiles]);
   const hasMap = !isZones || !!manifest?.zone_map || !!liveMap;
   let content: React.ReactNode = null;
-  if (screen.kind === 'home' || !site) {
+  if (abriendoEmpresa && screen.kind === 'home' && !errorMessage) {
+    content = (
+      <div className="min-h-dvh grid place-items-center" aria-busy="true">
+        <img src={getAssetUrl('icon.svg')} alt="Xolotli" width={96} height={96} className="animate-pulse" />
+      </div>
+    );
+  } else if (screen.kind === 'home' || !site) {
     const mna = rawSites.find((s) => s.status !== 'coming_soon');
     content = (
       <Home
