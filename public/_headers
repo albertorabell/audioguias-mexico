@@ -11,3 +11,9 @@
 
 /h/*
   X-Robots-Tag: noindex, follow
+
+/con/*
+  X-Robots-Tag: noindex, nofollow
+
+/operadores/*
+  X-Robots-Tag: noindex, nofollow

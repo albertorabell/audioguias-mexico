@@ -1,4 +1,5 @@
 import { slugDeRuta } from './aliado';
+import { slugOperador } from './operador';
 import { PAYMENTS_API_URL } from '../config/payments';
 import { clasificarDispositivo } from './dispositivo';
 
@@ -104,7 +105,7 @@ export function allyTag(search: string, pathname = ''): string {
     const params = new URLSearchParams(search);
     const utm = params.get('utm_source') || '';
     // Un asistente de IA (utm_source=chatgpt.com) no es un aliado: se cuenta como origen «ia», no en la lista de hoteles
-    const raw = slugDeRuta(pathname) || params.get('aliado') || (esAsistenteIA(utm) ? '' : utm);
+    const raw = slugDeRuta(pathname) || slugOperador(pathname) || params.get('aliado') || (esAsistenteIA(utm) ? '' : utm);
     return raw.toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 20);
   } catch {
     return '';

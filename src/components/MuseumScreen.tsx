@@ -44,6 +44,7 @@ import { RouteListRow, routeCovers } from './RouteListRow';
 import { esCaminata } from '../utils/caminata';
 import { PrimeraParada, elegirPrimeraParada } from './PrimeraParada';
 import { TodasLasParadas } from './TodasLasParadas';
+import { FranjaOperador, Operador } from './FranjaOperador';
 
 export interface ContinueInfo {
   eyebrow: string;
@@ -78,6 +79,8 @@ interface MuseumScreenProps {
   onOpenRoutes?: () => void;
   /** Sitio al aire libre: sin selector de pisos. */
   zones?: boolean;
+  /** Empresa que da la guía a sus pasajeros: su logo va arriba de la foto. */
+  operador?: Operador | null;
 }
 
 /** Ordena las piezas de una sala como se recorren. */
@@ -163,6 +166,7 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
   onOpenMap,
   onOpenRoutes,
   zones = false,
+  operador = null,
 }) => {
   const { strings, currentLanguage } = useLanguage();
   const u = strings.ui;
@@ -289,6 +293,7 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
       />
 
       <main>
+        {operador && <FranjaOperador operador={operador} />}
         {/* Portada: foto a todo lo ancho y, debajo, el nombre, dónde está y de qué trata */}
         <header id="site-hero">
           {coverPiece && (
