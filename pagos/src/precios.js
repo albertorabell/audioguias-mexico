@@ -79,6 +79,22 @@ export function coverageOf(table, passSite) {
   return c.sitios === 'todos' ? [COMBO] : [...c.sitios];
 }
 
+/**
+ * Cobrar solo algunos sitios (variable SITIOS_DE_PAGO): los demás se entregan gratis, sin tocar la hoja CONTROL.
+ * Un sitio que solo se abre con código sigue igual. Un pase combinado solo se vende si TODOS sus sitios se cobran: nadie paga por algo que hoy es gratis.
+ * No cambia lo que abre un pase ya comprado. Lista vacía = se cobra todo lo que la hoja dice. No modifica la tabla original.
+ */
+export function soloCobrar(table, pagan = []) {
+  if (!table || !pagan.length) return table;
+  const paga = (id) => pagan.includes(id);
+  const sites = Object.fromEntries(Object.entries(table.sites).map(([id, s]) => [id, paga(id) || s.acceso !== 'pago' ? s : { ...s, acceso: 'gratis' }]));
+  const combos = Object.fromEntries(Object.entries(table.combos).map(([id, c]) => {
+    const suyos = c.sitios === 'todos' ? Object.keys(table.sites) : c.sitios;
+    return [id, suyos.every(paga) ? c : { ...c, acceso: 'gratis' }];
+  }));
+  return { sites, combos };
+}
+
 let cache = { at: 0, url: '', data: null };
 
 /** La tabla vigente, o null si no hay (se usa entonces la configuración fija). Aguanta fallos pasajeros usando la última copia buena. */

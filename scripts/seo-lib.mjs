@@ -8,6 +8,7 @@
 import { stripLinks } from '../src/utils/pieceLinks.js';
 import { aDigitos } from '../src/utils/numerosPantalla.js';
 import { ogNombre } from './og-lib.mjs';
+import { readFileSync } from 'node:fs';
 
 export const DOMINIO = 'https://xolotli.com';
 export const IDIOMAS = ['es', 'en', 'fr', 'pl', 'de', 'pt', 'it'];
@@ -615,12 +616,13 @@ export function armarPagina({ sitio, manifiesto = {}, salas = [], piezas = [], c
   // Precio del pase (para buscadores y asistentes de IA): solo cuando el sitio ya se vende
   const mxnN = Number(sitio.pass_price_mxn ?? manifiesto.pass_price_mxn) || 0;
   const usdN = Number(sitio.pass_price_usd ?? manifiesto.pass_price_usd) || 0;
-  // Mientras todo sea gratis, la oferta que leen los buscadores también dice 0
-  const ofertas = [mxnN ? ofertaDigital(PROMO_GRATIS ? 0 : mxnN, 'MXN', url, lang) : null, usdN ? ofertaDigital(PROMO_GRATIS ? 0 : usdN, 'USD', url, lang) : null].filter(Boolean);
+  // Mientras el sitio sea gratis, la oferta que leen los buscadores también dice 0
+  const gratisHoy = esGratisHoy(sitio.id);
+  const ofertas = [mxnN ? ofertaDigital(gratisHoy ? 0 : mxnN, 'MXN', url, lang) : null, usdN ? ofertaDigital(gratisHoy ? 0 : usdN, 'USD', url, lang) : null].filter(Boolean);
   const producto = !cfg.proximamente && ofertas.length
     ? [{ '@type': 'Product', '@id': `${url}#audioguia`, name: titulo, description: descripcion, brand: { '@type': 'Brand', name: 'Xolotli' }, ...(portada ? { image: `${DOMINIO}${portada}` } : {}), offers: ofertas }]
     : [];
-  const preguntas = cfg.proximamente ? [] : faqDeGuia({ lang, nombre, precioTexto: precio ? t.precio(precio) : '', nGratis, idiomas });
+  const preguntas = cfg.proximamente ? [] : faqDeGuia({ lang, nombre, siteId: sitio.id, precioTexto: precio ? t.precio(precio) : '', nGratis, idiomas });
   const grafo = [
     lugar,
     ...producto,
@@ -678,7 +680,7 @@ export function armarPagina({ sitio, manifiesto = {}, salas = [], piezas = [], c
   const cta = () => cfg.proximamente
     ? `<p class="nota"><strong>${esc(t.pronto)}</strong></p>`
     : `<p class="cta"><a class="boton" href="${esc(abrir)}">${esc(t.abrir)}</a></p>
-${notaDePrecio(lang, precio ? t.precio(precio) : '', gratis.length ? t.gratis(contar(lang, gratis.length, aireLibre)) : '')}`;
+${notaDePrecio(lang, sitio.id, precio ? t.precio(precio) : '', gratis.length ? t.gratis(contar(lang, gratis.length, aireLibre)) : '')}`;
 
   const enlacesOtras = otras.length
     ? `<div data-nosnippet><h2>${esc(t.otras)}</h2>\n<ul class="otras">${otras.map((o) => `<li><a href="${esc(o.url)}">${esc(o.nombre)}</a></li>`).join('')}</ul></div>`
@@ -786,11 +788,12 @@ const FAQ = {
 };
 
 /** Preguntas y respuestas de una guía: [[pregunta, respuesta]]. Solo afirma lo que vale para todos los sitios (cómo funciona, sin internet, precio, idiomas, prueba, teléfonos). */
-export function faqDeGuia({ lang, nombre, precioTexto = '', nGratis = '', idiomas = [lang] }) {
+export function faqDeGuia({ lang, nombre, siteId = '', precioTexto = '', nGratis = '', idiomas = [lang] }) {
   const f = FAQ[lang];
   if (!f) return [];
   const r = f.a;
-  const costo = PROMO_GRATIS ? `${PORTADA[lang].gratis} ${PORTADA[lang].nota}` : precioTexto ? precioTexto.trim() : '';
+  // Sin siteId es una página de varios sitios
+  const costo = !siteId || esGratisHoy(siteId) ? `${siteId ? fraseGratisSitio(lang) : fraseGratisGeneral(lang)} ${PORTADA[lang].nota}` : precioTexto ? precioTexto.trim() : '';
   return [
     [f.q[0], r.como(nombre)],
     [f.q[1], r.red],
@@ -898,7 +901,7 @@ export function armarPiezaPagina({ sitio, manifiesto = {}, cfg, pieza, sala = nu
   ];
   const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': grafo }).replace(/</g, '\\u003c');
 
-  const nota = notaDePrecio(lang, precio ? t.precio(precio) : '');
+  const nota = notaDePrecio(lang, sitio.id, precio ? t.precio(precio) : '');
   const cta = `<p class="cta"><a class="boton" href="${esc(abrir)}">${esc(t.piezaCta(nombre))}</a></p>
 ${nota}`;
 
@@ -928,23 +931,24 @@ ${otrasParadas ? `<h2>${esc(t.pzMas(nombre))}</h2>\n${otrasParadas}` : ''}
 
 /**
  * llms.txt: un resumen del sitio para asistentes de IA (formato llmstxt.org). Solo lo que ya es público: nunca texto de pago.
- * sitios: [{ nombre, resumen, precio, paginas: { es: url, en: url… }, gratis: [{ titulo, url }] }]
+ * sitios: [{ id, nombre, resumen, precio, paginas: { es: url, en: url… }, gratis: [{ titulo, url }] }]
  */
 export function armarLlms(sitios) {
   const linea = (x) => {
     const otros = Object.entries(x.paginas).filter(([l]) => l !== 'es').map(([l, u]) => `[${l}](${u})`);
     const gratis = (x.gratis || []).map((g) => `[${g.titulo}](${g.url})`);
     return [
-      `- [${x.nombre}](${x.paginas.es || Object.values(x.paginas)[0]})${x.resumen ? `: ${x.resumen}` : ''}${x.precio && !PROMO_GRATIS ? ` Acceso completo de 30 días: ${x.precio}.` : ''}`,
+      `- [${x.nombre}](${x.paginas.es || Object.values(x.paginas)[0]})${x.resumen ? `: ${x.resumen}` : ''}${x.precio && !esGratisHoy(x.id) ? ` Acceso completo de 30 días: ${x.precio}.` : ''}`,
       otros.length ? `  - Otros idiomas: ${otros.join(' · ')}` : '',
       gratis.length ? `  - Texto gratuito de estas paradas: ${gratis.join(' · ')}` : '',
     ].filter(Boolean).join('\n');
   };
+  const dePago = sitios.filter((x) => !esGratisHoy(x.id)).map((x) => x.nombre).join(', ') || 'los sitios que lo indican';
   return `# Xolotli
 
 > Audioguías en el celular para museos y zonas arqueológicas de México (Ciudad de México, Teotihuacán, Chichén Itzá, Cuernavaca, Xochicalco, Chalcatzingo y más). Se escuchan frente a la obra, sin grupo, y funcionan sin internet una vez descargadas. Disponibles en español, inglés, francés, polaco, alemán, portugués e italiano. La marca de la app es Xolotli; el sitio es xolotli.com.
 
-${PROMO_GRATIS ? 'Precio hoy: gratis. Por tiempo limitado, todos los recorridos de todos los sitios se escuchan completos sin pagar y sin registro (la entrada al museo o a la zona arqueológica se paga aparte).\n\n' : ''}Cada guía tiene una página pública con su descripción, recorridos, salas o zonas y el texto de algunas paradas. El texto completo de las demás se escucha y se lee en la app.
+${PROMO_GRATIS ? 'Precio hoy: gratis. Por tiempo limitado, todos los recorridos de todos los sitios se escuchan completos sin pagar y sin registro (la entrada al museo o a la zona arqueológica se paga aparte).\n\n' : `Precio hoy: por tiempo limitado, los recorridos se escuchan completos y gratis, sin registro, salvo en ${dePago}, que se paga (su precio está en la lista). La entrada al museo o a la zona arqueológica se paga aparte.\n\n`}Cada guía tiene una página pública con su descripción, recorridos, salas o zonas y el texto de algunas paradas. El texto completo de las demás se escucha y se lee en la app.
 
 ## Guías por sitio
 
@@ -952,7 +956,7 @@ ${sitios.map(linea).join('\n')}
 
 ## Cómo funciona
 
-${PROMO_GRATIS ? '- Hoy todo es gratis por tiempo limitado, sin registro ni tarjeta. La entrada al recinto no está incluida.' : '- Cada sitio se vende como acceso completo de 30 días, sin suscripción (la entrada al recinto no está incluida); también hay pases que juntan varios sitios.\n- Cada sitio incluye paradas gratuitas para probar, sin registro.'}
+${PROMO_GRATIS ? '- Hoy todo es gratis por tiempo limitado, sin registro ni tarjeta. La entrada al recinto no está incluida.' : `- ${dePago}: acceso completo de 30 días, sin suscripción, con paradas gratuitas para probar sin registro. Los demás sitios son gratis por tiempo limitado. La entrada al recinto no está incluida.`}
 - Los recorridos sugeridos (de menos de una hora a varias horas) llevan al visitante parada por parada.
 - Sitemap: https://xolotli.com/sitemap.xml
 `;
@@ -1147,7 +1151,7 @@ export function detalleDeSitio({ sitio, manifiesto = {}, piezas = [], cfg, lang 
   return {
     intro: lleno(intro) ? recortar(intro.replace(/\s+/g, ' '), 420) : '',
     rutas,
-    precio: PROMO_GRATIS || !precio ? '' : t.precio(precio).trim(),
+    precio: esGratisHoy(sitio.id) || !precio ? '' : t.precio(precio).trim(),
     gratisTitulo: gratis.length ? t.gratisTitulo(aireLibre) : '',
     gratis: gratis.slice(0, 6),
     recorridosTitulo: t.recorridos,
@@ -1205,7 +1209,8 @@ export function armarHub({ hub, lang, idiomas = [lang], entradas = [], guia = nu
   const cuerpo = `<h1>${esc(hub.h1[lang])}</h1>
 <p class="lead">${esc(hub.lead[lang])}</p>
 <p>${esc(hub.intro[lang])}</p>
-${PROMO_GRATIS ? `<p class="nota"><strong>${esc(PORTADA[lang].gratis)}</strong></p>\n` : ''}<h2>${esc(HUB_ETIQUETAS.guias[lang])}</h2>
+<p class="nota"><strong>${esc(fraseGratisGeneral(lang))}</strong></p>
+<h2>${esc(HUB_ETIQUETAS.guias[lang])}</h2>
 ${entradas.map(ficha).join('\n')}
 ${hub.editorial?.[lang] || guias.length ? `<h2>${esc(HUB_ETIQUETAS.planear[lang])}</h2>\n${hub.editorial?.[lang] ? `${textoEnHtml(hub.editorial[lang])}\n` : ''}${guias.map((g) => `<p><a href="${esc(g.url)}"><strong>${esc(g.nombre)}</strong></a>: ${esc(g.resumen || HUB_ETIQUETAS.guiaPractica[lang])}</p>\n`).join('')}` : ''}${preguntas.length ? `<h2>${esc(HUB_ETIQUETAS.faq[lang])}</h2>\n<dl class="faq">${preguntas.map(([q, a]) => `<dt><strong>${esc(q)}</strong></dt><dd>${esc(a)}</dd>`).join('')}</dl>` : ''}
 <p class="cta"><a class="boton" href="/">${esc(HUB_ETIQUETAS.todas[lang])}</a></p>`;
@@ -1247,15 +1252,45 @@ export function ofertaDigital(price, priceCurrency, url, lang = 'es') {
 // de <div id="root"> (React lo reemplaza al arrancar, así que a la persona no le cambia nada). Los otros idiomas son páginas
 // estáticas propias (/en/, /fr/, /pl/, /de/, /pt/, /it/) con su título, descripción y lista de guías, enlazadas entre sí con hreflang.
 
-/** Un solo interruptor: mientras todo sea gratis por tiempo limitado, las portadas lo dicen. Ponlo en false al empezar a cobrar. */
-export const PROMO_GRATIS = true;
+/**
+ * Qué sitios se cobran hoy (src/config/cobro.json, el mismo archivo que usa la app). Lista vacía = todo gratis por tiempo limitado.
+ * Las guías lo dicen sitio por sitio: el que se cobra enseña su precio y los demás dicen que son gratis. COBRO_ENSAYO es solo para pruebas.
+ */
+export const SITIOS_DE_PAGO = (process.env.COBRO_ENSAYO !== undefined ? process.env.COBRO_ENSAYO.split(',') : JSON.parse(readFileSync(new URL('../src/config/cobro.json', import.meta.url), 'utf8')).sitiosDePago)
+  .map((x) => String(x).trim().toLowerCase())
+  .filter(Boolean);
+/** ¿Todo es gratis hoy? */
+export const PROMO_GRATIS = SITIOS_DE_PAGO.length === 0;
+export const esGratisHoy = (siteId) => !SITIOS_DE_PAGO.includes(String(siteId || '').toLowerCase());
+
+const GRATIS_SITIO = {
+  es: 'Por tiempo limitado, esta audioguía es gratis.',
+  en: 'For a limited time, this audio guide is free.',
+  fr: 'Pour une durée limitée, cet audioguide est gratuit.',
+  pl: 'Przez ograniczony czas ten audioprzewodnik jest bezpłatny.',
+  de: 'Für begrenzte Zeit ist dieser Audioguide kostenlos.',
+  pt: 'Por tempo limitado, este audioguia é gratuito.',
+  it: 'Per un periodo limitato, questa audioguida è gratuita.',
+};
+const GRATIS_CASI = {
+  es: 'Por tiempo limitado, casi todos los recorridos son gratis.',
+  en: 'For a limited time, almost all tours are free.',
+  fr: 'Pour une durée limitée, presque tous les parcours sont gratuits.',
+  pl: 'Przez ograniczony czas prawie wszystkie trasy są bezpłatne.',
+  de: 'Für begrenzte Zeit sind fast alle Touren kostenlos.',
+  pt: 'Por tempo limitado, quase todos os roteiros são gratuitos.',
+  it: 'Per un periodo limitato, quasi tutti i percorsi sono gratuiti.',
+};
+/** La frase de un sitio que hoy es gratis, y la de las páginas que hablan de varios sitios. */
+const fraseGratisSitio = (lang) => (PROMO_GRATIS ? PORTADA[lang].gratis : GRATIS_SITIO[lang]);
+const fraseGratisGeneral = (lang) => (PROMO_GRATIS ? PORTADA[lang].gratis : GRATIS_CASI[lang]);
 
 /**
  * Lo que va debajo del botón «Abrir la audioguía»: mientras todo sea gratis, «Por tiempo limitado, todos los recorridos son gratis»
  * (sin precio al lado, para no dar dos mensajes a la vez); al cobrar, el precio y las paradas de prueba.
  */
-function notaDePrecio(lang, precioTexto = '', gratisTexto = '') {
-  if (PROMO_GRATIS) return `<p class="nota"><strong>${esc(PORTADA[lang].gratis)}</strong> ${esc(PORTADA[lang].nota)}</p>`;
+function notaDePrecio(lang, siteId, precioTexto = '', gratisTexto = '') {
+  if (esGratisHoy(siteId)) return `<p class="nota"><strong>${esc(fraseGratisSitio(lang))}</strong> ${esc(PORTADA[lang].nota)}</p>`;
   return `<p class="nota">${esc(precioTexto)}${esc(gratisTexto)}</p>`;
 }
 
@@ -1363,7 +1398,7 @@ function contenidoPortada({ lang, sitios, hubs, idiomas }) {
   const lista = visibles
     .map((s) => {
       const precio = precioDe(s, lang);
-      return `<li><strong><a href="${esc(s.urls[lang])}">${esc(nombreDe(s))}</a></strong>${lang === 'es' && lleno(s.lugar) ? ` <span>${esc(s.lugar)}</span>` : ''}${lleno(leadDe(s)) ? `<br>${esc(recortar(leadDe(s), 170))}` : ''}${precio && !PROMO_GRATIS ? `<br><small>${esc(t.acceso(precio))}</small>` : ''}</li>`;
+      return `<li><strong><a href="${esc(s.urls[lang])}">${esc(nombreDe(s))}</a></strong>${lang === 'es' && lleno(s.lugar) ? ` <span>${esc(s.lugar)}</span>` : ''}${lleno(leadDe(s)) ? `<br>${esc(recortar(leadDe(s), 170))}` : ''}${precio && !esGratisHoy(s.id) ? `<br><small>${esc(t.acceso(precio))}</small>` : ''}</li>`;
     })
     .join('\n');
   const temas = hubs.length ? `<h2>${esc(t.temas)}</h2>\n<ul>\n${hubs.map((h) => `<li><a href="${esc(h.url)}">${esc(h.nombre)}</a></li>`).join('\n')}\n</ul>\n` : '';
@@ -1383,7 +1418,8 @@ function contenidoPortada({ lang, sitios, hubs, idiomas }) {
 <ul>
 ${t.ben.map(([a, b]) => `<li><strong>${esc(a)}.</strong> ${esc(b)}</li>`).join('\n')}
 </ul>
-${PROMO_GRATIS ? `<p>${esc(t.gratis)}</p>\n` : ''}<p><a href="/?idioma=${lang}">${esc(t.cta)}</a></p>
+<p>${esc(fraseGratisGeneral(lang))}</p>
+<p><a href="/?idioma=${lang}">${esc(t.cta)}</a></p>
 <h2>${esc(t.guias)}</h2>
 <ul>
 ${lista}

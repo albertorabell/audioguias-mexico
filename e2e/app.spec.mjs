@@ -257,6 +257,19 @@ test('acceso libre (pruebas): si el servidor lo avisa, la pieza de pago se abre 
   await expect(page.locator('#modal-paywall')).toHaveCount(0);
 });
 
+test('cobro solo en Teotihuacán: el museo se abre gratis, sin botón de pase ni pases combinados', async ({ page }) => {
+  await simularCobro(page, { paySites: ['teotihuacan'] });
+  await simularAudio(page, { privado: true });
+  await page.goto('/');
+  await expect(page.getByTestId('badge-gratis').first()).toBeVisible();
+  await expect(page.getByTestId('combo-card')).toHaveCount(0);
+  await abrirPieza(page, PREMIUM.title);
+  await expect(page.locator('#btn-unlock-pass-nav')).toHaveCount(0);
+  await page.locator('#btn-master-play-piece').click();
+  await expect.poll(() => page.evaluate(() => window.__plays.length)).toBeGreaterThan(0);
+  await expect(page.locator('#modal-paywall')).toHaveCount(0);
+});
+
 // ───────────────────────── Cobro ─────────────────────────
 
 test('cobro: la ventana muestra el precio real, y "Pagar" manda a Stripe con los datos correctos', async ({ page }) => {

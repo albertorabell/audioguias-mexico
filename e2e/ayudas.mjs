@@ -95,6 +95,7 @@ export async function simularCobro(page, opciones = {}) {
       case '/config':
         if (api.libre) return json(200, { free: true, prices: {}, passHours: 720, passDays: 30, maxDevices: 2 });
         return json(200, {
+          ...(api.paySites ? { paySites: api.paySites } : {}),
           prices: { mxn: { amount: 79, currency: 'mxn' }, usd: { amount: 4.99, currency: 'usd' } },
           ...(api.acceso ? { access: api.acceso } : {}),
           ...(api.combo
