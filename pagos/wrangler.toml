@@ -16,6 +16,9 @@ MAX_DEVICES = "2"
 RECOVERY_FROM = "Xolotli <pases@xolotli.com>"
 # MODO DE PRUEBAS: "1" = todos entran gratis (no se pide pase). Para volver a cobrar, cambia a "0" y vuelve a publicar el servidor.
 ACCESO_LIBRE = "1"
+# Con el cobro encendido (ACCESO_LIBRE = "0"): qué sitios se cobran, separados por comas. Los demás siguen gratis. Vacío = todos.
+# Mientras ACCESO_LIBRE sea "1" no hace nada. Debe decir lo mismo que src/config/cobro.json (lo revisa scripts/tests/cobro-por-sitio.test.mjs).
+SITIOS_DE_PAGO = ""
 # «PAGA LO QUE VALIÓ»: pago voluntario al terminar un recorrido (50, 100 o 200 MXN; US$3, 5 o 10). "0" = apagado, el botón no sale.
 # Encenderlo ("1") cobra dinero real si la clave de Stripe es la real. Antes: ver docs/PAGA_LO_QUE_VALIO.md. Solo con la orden de Alberto.
 APORTES = "0"
@@ -66,13 +69,15 @@ name = "audioguias-pagos-pruebas"
 
 [env.pruebas.vars]
 # Solo la dirección de prueba de la rama feature/pagos-prueba (Cloudflare cambia la diagonal de la rama por un guion).
-ALLOWED_ORIGINS = "https://feature-pagos-prueba.audioguias.pages.dev"
+ALLOWED_ORIGINS = "https://feature-pagos-prueba.audioguias.pages.dev,https://feature-cobro-teotihuacan.audioguias.pages.dev"
 SITE_IDS = "mna,teotihuacan,chapultepec,centro_historico,chichen_itza,templo_mayor_catedral,museo_frida_kahlo,cuernavaca_historica,xochicalco,chalcatzingo,coyoacan,basilica_guadalupe,tulum,chacchoben,uxmal"
 PRECIOS_URL = "https://xolotli.com/data/precios.json"
 PASS_DAYS = "30"
 MAX_DEVICES = "2"
 # Aquí SÍ se pide pase: es la razón de existir de este entorno.
 ACCESO_LIBRE = "0"
+# Ensaya el plan de cobro: solo Teotihuacán pide pase.
+SITIOS_DE_PAGO = "teotihuacan"
 # El pago voluntario, encendido para ensayarlo con tarjetas de prueba.
 APORTES = "1"
 # El price_ de Stripe en modo de prueba (el mismo que usa hoy el servidor real mientras Stripe esté en pruebas).

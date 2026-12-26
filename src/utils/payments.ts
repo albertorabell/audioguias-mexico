@@ -83,9 +83,9 @@ export async function fetchPricing(siteId: string): Promise<PricingInfo | null> 
 }
 
 /** ¿El servidor está en modo de pruebas (todo gratis)? null si no se pudo saber (sin internet o sin servidor): entonces no se cambia nada. */
-export async function fetchAccessMode(): Promise<boolean | null> {
+export async function fetchAccessMode(): Promise<{ free: boolean; paySites: string[] } | null> {
   const r = await call('/config');
-  return r.ok ? r.data?.free === true : null;
+  return r.ok ? { free: r.data?.free === true, paySites: Array.isArray(r.data?.paySites) ? r.data.paySites : [] } : null;
 }
 
 /** Pide la página de pago de Stripe. Si sale bien, hay que mandar al visitante a `url`. */

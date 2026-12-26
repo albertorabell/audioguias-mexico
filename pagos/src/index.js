@@ -31,7 +31,7 @@
 // "¿esta sesión está pagada?" con la clave secreta, y entrega una clave firmada que dura lo que dura el pase.
 
 import { signToken, verifyToken } from './token.js';
-import { COMBO, coverageOf, coversSite, getPrecios, siteForPiece } from './precios.js';
+import { COMBO, coverageOf, coversSite, getPrecios, siteForPiece, soloCobrar } from './precios.js';
 import { MONTOS, aportePagado, aportesActivos, datosDeAporte } from './aportes.js';
 
 const CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'; // sin 0, O, 1, I, L para que no se confundan al dictarlo
@@ -66,6 +66,8 @@ function settings(env) {
     sessionDays: num(env.SESSION_MAX_DAYS, 30),
     // Modo de pruebas: con "1" todo el contenido de pago se entrega sin pase (no se necesita Stripe)
     free: String(env.ACCESO_LIBRE ?? '0').trim() === '1',
+    // Con el cobro encendido: qué sitios se cobran. Vacío = todos los que la hoja marca como de pago; con ids, los demás quedan gratis
+    paySites: list(env.SITIOS_DE_PAGO, '').map((x) => x.toLowerCase()),
   };
 }
 
@@ -105,7 +107,7 @@ function newPass(cfg, book, site, extra = {}) {
  * `ids` incluye "todos" cuando hay pase combinado.
  */
 async function loadBook(env, cfg) {
-  const table = await getPrecios(env);
+  const table = soloCobrar(await getPrecios(env), cfg.paySites);
   const ids = new Set(table ? [...Object.keys(table.sites), ...Object.keys(table.combos)] : cfg.sites);
   return { table, ids, first: table ? Object.keys(table.sites)[0] : cfg.sites[0] };
 }
@@ -1401,7 +1403,7 @@ async function handleConfig(env, cfg, cors, url) {
   const site = book.table ? book.table.sites[siteId] : null;
   // Pases combinados que abren este sitio (todos, si no se pidió uno)
   const combos = Object.entries(book.table?.combos || {})
-    .filter(([id]) => !siteId || coversSite(book.table, id, siteId))
+    .filter(([id, c]) => c.acceso !== 'gratis' && (!siteId || coversSite(book.table, id, siteId)))
     .map(([id, c]) => ({ id, name: c.nombre, sites: c.sitios, prices: toPrices(c), days: c.dias || cfg.days }));
   let prices = toPrices(site);
   // Sitio sin precio propio (o sin tabla): el precio general de Stripe
@@ -1413,7 +1415,7 @@ async function handleConfig(env, cfg, cors, url) {
       return json({ error: 'stripe_error' }, 502, cors);
     }
   }
-  return json({ prices, access: site?.acceso || 'pago', ...(combos.length ? { combos } : {}), passHours: hoursOf(cfg), passDays: cfg.days, maxDevices: cfg.maxDevices, startWindowDays: cfg.sessionDays, ...(recoveryReady(env) ? { recovery: true } : {}), ...aportes }, 200, { ...cors, 'Cache-Control': 'public, max-age=300' });
+  return json({ prices, access: site?.acceso || 'pago', ...(cfg.paySites.length ? { paySites: cfg.paySites } : {}), ...(combos.length ? { combos } : {}), passHours: hoursOf(cfg), passDays: cfg.days, maxDevices: cfg.maxDevices, startWindowDays: cfg.sessionDays, ...(recoveryReady(env) ? { recovery: true } : {}), ...aportes }, 200, { ...cors, 'Cache-Control': 'public, max-age=300' });
 }
 
 /**

@@ -6,7 +6,7 @@ import { localizeSite } from '../i18n/content';
 import { portadaTexts } from '../i18n/portada';
 import { PASS_DAYS, PASS_MAX_DEVICES } from '../config/pass';
 import { formatPrice } from '../utils/price';
-import { isFreeAccess } from '../utils/license';
+import { isFreeAccess, cobroParcial, comboEnVenta } from '../utils/license';
 import { InstallCard } from './InstallHelp';
 import { FooterLinks } from './FooterLinks';
 import { MuestraBoton } from './MuestraBoton';
@@ -90,6 +90,9 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectCombo, 
     };
   }, [currentLanguage, locale]);
 
+  // Con todo gratis se siguen enseñando (con el precio tachado); con cobro solo en algunos sitios, los que se pueden comprar
+  const combosEnVenta = combos.filter((c) => gratis || comboEnVenta(c.sitios));
+
   // Precio de un sitio en la moneda del idioma (pesos en español; dólares en los demás si el sitio los tiene)
   const precioDe = (s: SiteSummary): string => {
     if (s.access === 'free') return '';
@@ -138,7 +141,7 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectCombo, 
     }
   })();
 
-  const franja = [t.paradas(datos.paradas), t.idiomas, t.sinSenal, !gratis && datos.desde ? t.desde(datos.desde) : '', t.telefonos(PASS_MAX_DEVICES)].filter((x) => x && !x.startsWith('0 '));
+  const franja = [t.paradas(datos.paradas), t.idiomas, t.sinSenal, !gratis && !cobroParcial() && datos.desde ? t.desde(datos.desde) : '', t.telefonos(PASS_MAX_DEVICES)].filter((x) => x && !x.startsWith('0 '));
 
   return (
     <div className="min-h-dvh bg-bg text-ink pb-12">
@@ -334,12 +337,12 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectCombo, 
           <span className="shrink-0 font-bold text-jade-ink text-[0.6875rem]">{t.leer} →</span>
         </a>
 
-        {combos.length > 0 && (
+        {combosEnVenta.length > 0 && (
           <section aria-labelledby="combos-title" className="mt-2">
             <h2 id="combos-title" className="font-serif text-h3 font-medium">{t.combosTitulo}</h2>
             <p className="mt-1 text-ui text-ink-2">{t.combosTexto}</p>
             <ul className="mt-3 border-t border-line">
-              {combos.map((c) => {
+              {combosEnVenta.map((c) => {
                 const contenido = (
                   <>
                     <span className="min-w-0 text-left">

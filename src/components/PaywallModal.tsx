@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useDialogA11y } from '../utils/useDialogA11y';
 import { X, Sparkles, CheckCircle, Shield, WifiOff, Clock, ExternalLink, RefreshCw, LogOut, KeyRound, Copy, Lock, Tag, Share2, Play, Square, Smartphone } from 'lucide-react';
-import { formatRemainingHours } from '../utils/license';
+import { formatRemainingHours, comboEnVenta } from '../utils/license';
 import { formatPrice } from '../utils/price';
 import { useLanguage } from '../utils/LanguageContext';
 import { PASS_DAYS, PASS_MAX_DEVICES } from '../config/pass';
@@ -271,7 +271,7 @@ export const PaywallModal: React.FC<PaywallModalProps> = ({
   const comboRows: Array<{ id: string; name?: Record<string, string | undefined>; sites: string[] | 'todos'; mxn?: number | null; usd?: number | null }> = pricing
     ? (pricing.combos || []).map((c) => ({ id: c.id, name: c.name as Record<string, string | undefined>, sites: c.sites as string[] | 'todos', mxn: c.prices.mxn?.amount, usd: c.prices.usd?.amount }))
     : Object.entries(table?.combos || {})
-        .filter(([, c]) => c.sitios === 'todos' || c.sitios.includes(siteId.toLowerCase()))
+        .filter(([, c]) => comboEnVenta(c.sitios) && (c.sitios === 'todos' || c.sitios.includes(siteId.toLowerCase())))
         .map(([id, c]) => ({ id, name: c.nombre, sites: c.sitios, mxn: c.mxn, usd: c.usd }));
   const combos: ComboOffer[] = comboRows
     .flatMap((c): ComboOffer[] => {

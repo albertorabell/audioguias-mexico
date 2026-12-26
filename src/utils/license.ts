@@ -1,5 +1,7 @@
 import { SiteLicense } from '../types';
 import { PASS_HOURS } from '../config/pass';
+import cobro from '../config/cobro.json';
+import { PAYMENTS_ENABLED } from '../config/payments';
 
 const STORAGE_KEY_PREFIX = 'audioguias_pass_';
 const DEVICE_ID_KEY = 'audioguias_device_id';
@@ -59,20 +61,58 @@ function clearPass(siteId: string): void {
 export const COMBO_SITE = 'todos';
 
 let freeSites = new Set<string>();
+/** Sitios que solo se abren con un código: nunca pasan a ser gratis por el cobro parcial. */
+let codeSites = new Set<string>();
 
 /** Sitios que no piden pase (columna `acceso` = gratis en la hoja CONTROL). La app los recibe en sites.json. */
-export function setFreeSites(ids: string[]): void {
+export function setFreeSites(ids: string[], soloCodigo: string[] = []): void {
   freeSites = new Set(ids.map((id) => id.toLowerCase()));
+  codeSites = new Set(soloCodigo.map((id) => id.toLowerCase()));
 }
 
-export const isFreeSite = (siteId: string): boolean => freeSites.has(siteId.toLowerCase());
+// Cobro solo en algunos sitios: la lista la da el servidor de cobro; sin respuesta (sin internet, primera pintada) vale la
+// última que dio y, si nunca ha dado una, la que se compiló en src/config/cobro.json. Vacía = se cobra lo que diga la hoja.
+const PAY_SITES_KEY = 'audioguias_sitios_de_pago';
+const limpiar = (v: unknown): string[] => (Array.isArray(v) ? v.map((x) => String(x).toLowerCase()).filter((x) => /^[a-z0-9_]{1,60}$/.test(x)) : []);
+let paySites: string[] = (() => {
+  try {
+    const guardado = localStorage.getItem(PAY_SITES_KEY);
+    if (guardado !== null) return limpiar(JSON.parse(guardado));
+  } catch {
+    /* sin almacenamiento o dato roto: la lista compilada */
+  }
+  // Sin servidor de cobro no hay quien entregue los audios de los sitios gratis: la lista no aplica
+  return PAYMENTS_ENABLED ? limpiar(cobro.sitiosDePago) : [];
+})();
+
+/** Guarda la lista de sitios que se cobran. Devuelve true si cambió (hay que volver a pintar). */
+export function setPaySites(ids: unknown): boolean {
+  const nueva = limpiar(ids);
+  const cambio = nueva.join() !== paySites.join();
+  paySites = nueva;
+  try {
+    localStorage.setItem(PAY_SITES_KEY, JSON.stringify(nueva));
+  } catch {
+    /* sin almacenamiento: vale para esta visita */
+  }
+  return cambio;
+}
+
+/** ¿Hoy solo se cobran algunos sitios? */
+export const cobroParcial = (): boolean => paySites.length > 0 && !isFreeAccess();
+const gratisPorAhora = (siteId: string): boolean => cobroParcial() && !paySites.includes(siteId.toLowerCase()) && !codeSites.has(siteId.toLowerCase());
+
+/** Un pase combinado solo se ofrece si se cobran todos sus sitios: nadie paga por algo que hoy es gratis. */
+export const comboEnVenta = (sitios: string[] | 'todos'): boolean => paySites.length === 0 || (sitios !== 'todos' && sitios.every((s) => paySites.includes(s.toLowerCase())));
+
+export const isFreeSite = (siteId: string): boolean => freeSites.has(siteId.toLowerCase()) || gratisPorAhora(siteId);
 
 /** Sitio abierto en pantalla (lo fija la app al entrar a un sitio). Sirve para no mostrar nada del pase en un sitio gratis. */
 let currentSite = '';
 export function setCurrentSite(siteId?: string): void {
   currentSite = (siteId || '').toLowerCase();
 }
-export const isCurrentSiteFree = (): boolean => !!currentSite && freeSites.has(currentSite);
+export const isCurrentSiteFree = (): boolean => !!currentSite && isFreeSite(currentSite);
 
 /** El pase guardado con esa clave, si sigue vigente (si venció, se borra). */
 function readStored(siteId: string): SiteLicense | null {

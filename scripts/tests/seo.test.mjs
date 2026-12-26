@@ -1,10 +1,12 @@
 // Páginas públicas para Google: lo que dicen, y que NUNCA lleven texto de pago.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { direccionPostal, ajustes, clipDe, botonMuestra, armarLlms, armarMapaGuias, enApp, armarPagina, armarSitemap, duracion, recorridoPrincipal, textoEnHtml, recortar, idiomaDisponible, direccion, contar, slugificar, armarPiezaPagina, piezaPublicable, direccionPieza, PROMO_GRATIS } from '../seo-lib.mjs';
+import { direccionPostal, ajustes, clipDe, botonMuestra, armarLlms, armarMapaGuias, enApp, armarPagina, armarSitemap, duracion, recorridoPrincipal, textoEnHtml, recortar, idiomaDisponible, direccion, contar, slugificar, armarPiezaPagina, piezaPublicable, direccionPieza, PROMO_GRATIS, esGratisHoy } from '../seo-lib.mjs';
 
 const cfg = { articulo: 'el', slugs: { es: 'museo', en: 'museum', fr: 'musee', pl: 'muzeum' }, nombres: { en: 'The Museum', fr: 'Le Musée', pl: 'Muzeum' } };
 
+/** ¿El sitio de estas pruebas (MNA) es gratis hoy? Todo gratis, o cobro solo en otros sitios. */
+const MNA_GRATIS = esGratisHoy('MNA');
 const sitio = { id: 'MNA', name: 'Museo Nacional de Antropología', location: 'Bosque de Chapultepec, Ciudad de México', description: 'El recinto más importante.', intro: 'Primer párrafo.\n\nSegundo párrafo.', pass_price_mxn: 99 };
 const piezas = [
   { piece_id: 'a', title: 'Piedra del Sol', frase_gancho: 'El calendario mexica.', is_free: true, image_filename: 'a.webp', guion_corto: 'SECRETO DE PAGO', avance: 'Adelanto' },
@@ -210,20 +212,20 @@ test('precio: oferta en datos estructurados y «30 días» en el texto (ya no 72
   const { html } = armarPagina({ sitio: { ...sitio, pass_price_usd: 7 }, manifiesto, salas, piezas, cfg });
   const ld = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);
   const prod = ld['@graph'].find((x) => x['@type'] === 'Product');
-  assert.deepEqual(prod.offers.map((o) => [o.price, o.priceCurrency]), PROMO_GRATIS ? [[0, 'MXN'], [0, 'USD']] : [[99, 'MXN'], [7, 'USD']]);
+  assert.deepEqual(prod.offers.map((o) => [o.price, o.priceCurrency]), MNA_GRATIS ? [[0, 'MXN'], [0, 'USD']] : [[99, 'MXN'], [7, 'USD']]);
   // Un solo mensaje de precio: mientras todo sea gratis, el precio no aparece junto al botón
-  assert.equal(html.includes('Acceso completo de 30 días por $99 MXN'), !PROMO_GRATIS);
+  assert.equal(html.includes('Acceso completo de 30 días por $99 MXN'), !MNA_GRATIS);
   assert.equal(html.includes('Por tiempo limitado, todos los recorridos son gratis.'), PROMO_GRATIS);
   assert.ok(!html.includes('72'));
   const en = armarPagina({ sitio: { ...sitio, pass_price_usd: 7, name_en: 'Museum' }, manifiesto, salas, piezas, cfg, lang: 'en', idiomas: ['es', 'en'] }).html;
-  assert.equal(en.includes('30-day full access for US$7'), !PROMO_GRATIS);
+  assert.equal(en.includes('30-day full access for US$7'), !MNA_GRATIS);
   assert.equal(en.includes('For a limited time, all tours are free.'), PROMO_GRATIS);
 });
 
 test('llms.txt: sitios, idiomas, paradas gratis y precio; nada de texto de pago', () => {
-  const t = armarLlms([{ nombre: 'Museo', resumen: 'El recinto.', precio: 'MX$99 / US$7', paginas: { es: 'https://xolotli.com/guias/museo/', en: 'https://xolotli.com/en/guides/museum/' }, gratis: [{ titulo: 'Piedra del Sol', url: 'https://xolotli.com/guias/museo/piedra-del-sol/' }] }]);
+  const t = armarLlms([{ id: 'MNA', nombre: 'Museo', resumen: 'El recinto.', precio: 'MX$99 / US$7', paginas: { es: 'https://xolotli.com/guias/museo/', en: 'https://xolotli.com/en/guides/museum/' }, gratis: [{ titulo: 'Piedra del Sol', url: 'https://xolotli.com/guias/museo/piedra-del-sol/' }] }]);
   assert.ok(t.startsWith('# Xolotli'));
-  assert.ok(t.includes(`- [Museo](https://xolotli.com/guias/museo/): El recinto.${PROMO_GRATIS ? '' : ' Acceso completo de 30 días: MX$99 / US$7.'}`));
+  assert.ok(t.includes(`- [Museo](https://xolotli.com/guias/museo/): El recinto.${MNA_GRATIS ? '' : ' Acceso completo de 30 días: MX$99 / US$7.'}`));
   assert.equal(t.includes('Precio hoy: gratis.'), PROMO_GRATIS);
   if (PROMO_GRATIS) assert.ok(!/MX\$|US\$|es de pago|se vende/.test(t), 'llms.txt no debe decir que se paga mientras todo es gratis');
   assert.ok(t.includes('[en](https://xolotli.com/en/guides/museum/)'));
@@ -311,13 +313,13 @@ test('portada con texto: enlaces a las guías, otros idiomas y JSON-LD con la li
 
 test('portadas por idioma: título, hreflang recíproco con x-default, lista de guías y aviso de entrada', async () => {
   const { armarPortadaIdioma, hreflangPortadas } = await import('../seo-lib.mjs');
-  const sitios = [{ nombre: 'Museo Uno', nombres: { en: 'Museum One' }, lugar: 'CDMX', lead: 'x', leads: { en: 'The museum.' }, mxn: 99, usd: 7, urls: { es: '/guias/museo-uno/', en: '/en/guides/museum-one/' } }];
+  const sitios = [{ id: 'MNA', nombre: 'Museo Uno', nombres: { en: 'Museum One' }, lugar: 'CDMX', lead: 'x', leads: { en: 'The museum.' }, mxn: 99, usd: 7, urls: { es: '/guias/museo-uno/', en: '/en/guides/museum-one/' } }];
   const r = armarPortadaIdioma({ lang: 'en', sitios, hubs: [], idiomas: ['es', 'en', 'fr'] });
   assert.equal(r.url, 'https://xolotli.com/en/');
   assert.ok(r.titulo.length <= 60);
   assert.ok(r.descripcion.length <= 160);
   assert.ok(r.html.includes('href="/en/guides/museum-one/"'));
-  assert.equal(r.html.includes('30-day full access: US$7'), !PROMO_GRATIS);
+  assert.equal(r.html.includes('30-day full access: US$7'), !MNA_GRATIS);
   assert.ok(r.html.includes('Admission to the site is not included.'));
   assert.ok(r.html.includes('hreflang="x-default" href="https://xolotli.com/"'));
   assert.ok(r.html.includes('hreflang="fr" href="https://xolotli.com/fr/"'));
@@ -394,7 +396,7 @@ test('hubs: cada sitio sale con ficha (resumen, recorridos, piezas gratis, preci
   assert.equal(d.rutas.length, 2);
   assert.deepEqual(d.gratis.map((g) => g.titulo), ['Piedra del Sol']);
   assert.match(d.gratis[0].url, /^\/guias\/museo\/piedra-del-sol\/$/);
-  if (PROMO_GRATIS) assert.equal(d.precio, ''); else assert.match(d.precio, /99/);
+  if (MNA_GRATIS) assert.equal(d.precio, ''); else assert.match(d.precio, /99/);
   const entradas = [
     { nombre: 'Museo A', url: '/guias/museo/', lead: 'Centro.', detalle: d },
     { nombre: 'Museo B', url: '/guias/otro/', lead: '', detalle: detalleDeSitio({ sitio, manifiesto, piezas, cfg, lang: 'es' }) },

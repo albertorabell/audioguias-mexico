@@ -462,3 +462,44 @@ test('/admin/canjes: reporte de usos por código, solo con la clave', async () =
   assert.equal(d.redemptions, 1);
   assert.deepEqual(d.codes.find((c) => c.code === 'VIATORAAAABBBB'), { code: 'VIATORAAAABBBB', site: 'hotel', hours: 720, maxUses: 1, uses: 1, expiresAt: 0 });
 });
+
+// ---- Cobrar solo algunos sitios (SITIOS_DE_PAGO) ----
+test('SITIOS_DE_PAGO: solo ese sitio pide pase; los demás se escuchan y se leen sin pagar', async () => {
+  env.SITIOS_DE_PAGO = 'teotihuacan';
+  const audio = (id, t = 'libre') => call(`/audio/pago/es/${id}_corto.mp3?t=${encodeURIComponent(t)}`, { method: 'GET', origin: null });
+  assert.equal((await audio('mna_p1')).status, 200);
+  assert.equal((await audio('teo_p1')).status, 401);
+  assert.equal((await audio('teo_p1', await token('teotihuacan'))).status, 200);
+  const texto = async (site) => call(`/texto/es.json?t=libre&site=${site}`, { method: 'GET' });
+  assert.deepEqual(Object.keys((await (await texto('mna')).json()).pieces), ['mna_p1']);
+  assert.equal((await texto('teotihuacan')).status, 401);
+  assert.equal((await texto('hotel')).status, 401, 'un sitio solo por código no se abre');
+});
+
+test('SITIOS_DE_PAGO: no se vende lo que hoy es gratis, ni los pases combinados que lo incluyen', async () => {
+  env.SITIOS_DE_PAGO = 'teotihuacan';
+  assert.equal((await checkout('teotihuacan')).status, 200);
+  assert.equal(lastCheckout().get('line_items[0][price_data][unit_amount]'), '14900');
+  for (const id of ['mna', 'todos', 'centro']) assert.equal((await (await checkout(id)).json()).error, 'not_for_sale', id);
+  const c = await (await call('/config?site=teotihuacan', { method: 'GET' })).json();
+  assert.deepEqual(c.paySites, ['teotihuacan']);
+  assert.equal(c.combos, undefined);
+  assert.equal(c.free, undefined);
+  assert.equal((await (await call('/config?site=mna', { method: 'GET' })).json()).access, 'gratis');
+});
+
+test('SITIOS_DE_PAGO no quita nada a quien ya compró un pase combinado', async () => {
+  env.SITIOS_DE_PAGO = 'teotihuacan';
+  const audio = (id, t) => call(`/audio/pago/es/${id}_corto.mp3?t=${encodeURIComponent(t)}`, { method: 'GET', origin: null });
+  assert.equal((await audio('teo_p1', await token('centro'))).status, 200);
+  assert.equal((await audio('teo_p1', await token('todos'))).status, 200);
+});
+
+test('SITIOS_DE_PAGO vacío: todo sigue como antes, y con ACCESO_LIBRE=1 no hace nada', async () => {
+  env.SITIOS_DE_PAGO = '';
+  assert.equal((await call('/audio/pago/es/mna_p1_corto.mp3', { method: 'GET', origin: null })).status, 401);
+  env.SITIOS_DE_PAGO = 'teotihuacan';
+  env.ACCESO_LIBRE = '1';
+  assert.equal((await call('/audio/pago/es/teo_p1_corto.mp3', { method: 'GET', origin: null })).status, 200);
+  assert.equal((await (await call('/config', { method: 'GET' })).json()).free, true);
+});

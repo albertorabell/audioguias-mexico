@@ -3,7 +3,7 @@ import { computePlan } from './config/mnaGeo';
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { X } from 'lucide-react';
 import { SiteSummary, SiteManifest, SiteRoute, PieceData, SiteLicense, Room } from './types';
-import { getSiteLicense, activatePass, revokePass, hasActivePass, isFreeAccess, isFreeSite, setFreeAccess, setFreeSites, setCurrentSite } from './utils/license';
+import { getSiteLicense, activatePass, revokePass, hasActivePass, isFreeAccess, isFreeSite, setFreeAccess, setFreeSites, setPaySites, setCurrentSite } from './utils/license';
 import { fetchAccessMode, readPaymentReturn, redeemPendingSession, refreshPendingPasses, RETRYABLE_ERRORS, capturePromoFromUrl, capturePassFromUrl, redeemCode, fetchAliado, confirmarAporte } from './utils/payments';
 import { leerRegresoAporte } from './utils/aporteReglas';
 import { aporteTexts } from './i18n/aporte';
@@ -283,7 +283,11 @@ export default function App() {
   const [searchQuery, setSearchQuery] = useState('');
   const selectingRef = useRef(false);
 
-  const sites = useMemo(() => rawSites.map((s) => localizeSite(s, currentLanguage)), [rawSites, currentLanguage]);
+  // Con cobro solo en algunos sitios, los demás se enseñan como gratis (en la portada y en su pantalla)
+  const sites = useMemo(
+    () => rawSites.map((s) => localizeSite(!isFreeAccess() && isFreeSite(s.id) ? { ...s, access: 'free' as const } : s, currentLanguage)),
+    [rawSites, currentLanguage, licenseVersion]
+  );
   const activeRawRooms = siteData && siteData.siteId === selectedSite?.id ? siteData.rooms : EMPTY_ROOMS;
   const activeRawPieces = siteData && siteData.siteId === selectedSite?.id ? siteData.pieces : EMPTY_PIECES;
   const rooms = useMemo(() => activeRawRooms.map((r) => localizeRoom(r)), [activeRawRooms, localizeRoom]);
@@ -314,7 +318,7 @@ export default function App() {
         if (!res.ok) throw new Error(`Error ${res.status}`);
         const list: SiteSummary[] = await res.json();
         // Los sitios marcados como gratis en la hoja no piden pase
-        setFreeSites(list.filter((s) => s.access === 'free').map((s) => s.id));
+        setFreeSites(list.filter((s) => s.access === 'free').map((s) => s.id), list.filter((s) => s.access === 'code').map((s) => s.id));
         setSites(list);
         setLicenseVersion((v) => v + 1);
       } catch (err) {
@@ -387,9 +391,12 @@ export default function App() {
   // Modo de pruebas: se pregunta al servidor si todo es gratis. Sin respuesta (sin internet) se deja como estaba.
   useEffect(() => {
     let alive = true;
-    void fetchAccessMode().then((free) => {
-      if (!alive || free === null || free === isFreeAccess()) return;
-      setFreeAccess(free);
+    void fetchAccessMode().then((modo) => {
+      if (!alive || !modo) return;
+      // Con todo gratis, la lista de sitios de pago no aplica: se deja la que había para no pintar dos veces
+      const otraLista = !modo.free && setPaySites(modo.paySites);
+      if (modo.free !== isFreeAccess()) setFreeAccess(modo.free);
+      else if (!otraLista) return;
       setLicenseVersion((v) => v + 1);
     });
     return () => {

@@ -168,6 +168,7 @@ for (const h of hechas) {
     const mxn = Number(h.sitio.pass_price_mxn ?? h.manifiesto.pass_price_mxn) || 0;
     const usd = Number(h.sitio.pass_price_usd ?? h.manifiesto.pass_price_usd) || 0;
     llms.push({
+      id: h.id,
       nombre: nombreEs,
       resumen: String(h.sitio.description || '').trim(),
       precio: [mxn ? `MX$${mxn}` : '', usd ? `US$${usd}` : ''].filter(Boolean).join(' / '),
@@ -278,6 +279,7 @@ const sitiosPortada = hechas
   .filter((o) => !o.cfg.proximamente)
   .sort((a, b) => ordenSitio(a) - ordenSitio(b))
   .map((o) => ({
+    id: o.id,
     nombre: o.sitio.name,
     nombres: Object.fromEntries(IDIOMAS.map((l) => [l, nombreEn(o, l)])),
     lugar: o.sitio.location || '',
