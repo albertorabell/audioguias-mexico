@@ -15,15 +15,15 @@ MAX_DEVICES = "2"
 # Remitente del correo «recuperar mi pase». Solo funciona cuando el dominio xolotli.com está verificado en Resend y existe el secreto RESEND_API_KEY en GitHub; sin esa clave la función queda oculta.
 RECOVERY_FROM = "Xolotli <pases@xolotli.com>"
 # MODO DE PRUEBAS: "1" = todos entran gratis (no se pide pase). Para volver a cobrar, cambia a "0" y vuelve a publicar el servidor.
-ACCESO_LIBRE = "1"
+ACCESO_LIBRE = "0"
 # Con el cobro encendido (ACCESO_LIBRE = "0"): qué sitios se cobran, separados por comas. Los demás siguen gratis. Vacío = todos.
 # Mientras ACCESO_LIBRE sea "1" no hace nada. Debe decir lo mismo que src/config/cobro.json (lo revisa scripts/tests/cobro-por-sitio.test.mjs).
-SITIOS_DE_PAGO = ""
+SITIOS_DE_PAGO = "teotihuacan"
 # «PAGA LO QUE VALIÓ»: pago voluntario al terminar un recorrido (50, 100 o 200 MXN; US$3, 5 o 10). "0" = apagado, el botón no sale.
 # Encenderlo ("1") cobra dinero real si la clave de Stripe es la real. Antes: ver docs/PAGA_LO_QUE_VALIO.md. Solo con la orden de Alberto.
 APORTES = "0"
 # Identificadores de precio de Stripe (empiezan con price_). Se crean en el panel de Stripe.
-STRIPE_PRICE_ID_MXN = "price_1UNkSRPWcFq3JIhnDC2ZhLZJ"
+STRIPE_PRICE_ID_MXN = "price_1UcqykBUMxJ31o2zhCVAb1lu"
 STRIPE_PRICE_ID_USD = ""
 
 # Aquí se guardan los pases comprados
