@@ -116,6 +116,7 @@ export const MapScreen: React.FC<MapScreenProps> = ({ rooms, pieces, floor, onFl
   }, [buildingList, pieces, insideOf, routeIds, tour, lang, hasPlan, sitePlan]);
   const missingCoords = useMemo(() => pieces.some((p) => !insideOf[p.piece_id] && (typeof p.lat !== 'number' || typeof p.lng !== 'number')), [pieces, insideOf]);
   const currentId = tour ? routeIds[tour.index] : undefined;
+  const rutaEnCurso = useMemo(() => (tour ? routeIds : []), [tour, routeIds]);
 
   const hereRoom = rooms.find((r) => r.room_id === hereRoomId);
   const countPB = rooms.filter((r) => r.piso === 'PB').length;
@@ -220,6 +221,7 @@ export const MapScreen: React.FC<MapScreenProps> = ({ rooms, pieces, floor, onFl
               siteId={siteId as string}
               language={currentLanguage}
               pieceId={currentId || herePieceId}
+              routeIds={rutaEnCurso}
               baseUrl={import.meta.env.BASE_URL + 'atlas/'}
               onRequestOpen={pedirFicha}
               fallback={vistaActual}

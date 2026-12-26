@@ -39,3 +39,20 @@ test('los 16 sitios tienen paquete y su lista de archivos coincide con public/at
     for (const f of lista) assert.ok(fs.existsSync(new URL('../../public/atlas/' + f, import.meta.url)), f);
   }
 });
+test('la ficha del mapa no enseña datos internos al turista', async () => {
+  const visor = fs.readFileSync(new URL('../../src/components/atlas/visor.mjs', import.meta.url), 'utf8');
+  assert.doesNotMatch(visor, /Δ|OSM ↗|data-old|9b7a04dc/);
+  const { translations } = await import('../../src/components/atlas/visor.mjs');
+  for (const [k, v] of Object.entries(translations)) {
+    assert.equal(v.split('|').length, 7, `${k}: faltan idiomas`);
+    // La mención a OpenStreetMap vive solo en los créditos (la pide su licencia)
+    assert.doesNotMatch(v, /\bOSM\b|por confirmar|unverified|ungeprüft/i, k);
+  }
+  assert.match(visor, /© OpenStreetMap contributors · ODbL/);
+});
+test('«Siguiente» en el mapa avanza por el recorrido en curso', () => {
+  const visor = fs.readFileSync(new URL('../../src/components/atlas/visor.mjs', import.meta.url), 'utf8');
+  assert.match(visor, /next=order\[k\+1\]/);
+  assert.match(mapa, /routeIds=\{rutaEnCurso\}/);
+  assert.match(mapa, /rutaEnCurso = useMemo\(\(\) => \(tour \? routeIds : \[\]\)/);
+});

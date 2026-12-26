@@ -9,15 +9,15 @@ find:'Buscar parada o zona|Find a stop or area|Chercher un arrêt ou une zone|Sz
 previous:'Anterior|Previous|Précédent|Wstecz|Zurück|Anterior|Indietro',
 next:'Siguiente|Next|Suivant|Dalej|Weiter|Próxima|Avanti',
 open:'Abrir parada|Open stop|Ouvrir la fiche|Otwórz opis|Station öffnen|Abrir parada|Apri tappa',
-list:'Catálogo|Catalogue|Catalogue|Katalog|Katalog|Catálogo|Catalogo',
+list:'Todas las paradas|All stops|Tous les arrêts|Wszystkie przystanki|Alle Stationen|Todas as paradas|Tutte le tappe',
 zone:'Solo se conoce la zona. Elige una referencia visible.|Only the area is known. Use a visible landmark.|Seule la zone est connue. Repérez un point visible.|Znana jest tylko strefa. Znajdź punkt orientacyjny.|Nur der Bereich ist bekannt. Orientiere dich an sichtbaren Merkmalen.|Só a zona é conhecida. Procure uma referência visível.|È nota solo la zona. Cerca un punto di riferimento.',
 byRoom:'Sala de referencia. Busca la cédula de la obra.|Room only. Look for the exhibit label.|Salle de référence. Cherchez le cartel de l’œuvre.|Wskazana jest sala. Poszukaj podpisu przy eksponacie.|Der Saal ist markiert. Suche das Objektschild.|Sala de referência. Procure a etiqueta da obra.|Sala di riferimento. Cerca la didascalia dell’opera.',
-story:'Contenido sin punto fijo.|No fixed location for this stop.|Contenu sans emplacement fixe.|Treść bez stałej lokalizacji.|Inhalt ohne festen Standort.|Conteúdo sem ponto fixo.|Contenuto senza posizione fissa.',
-catalog:'Posición del catálogo, por confirmar.|Catalogue position, unverified.|Position du catalogue à confirmer.|Pozycja z katalogu do potwierdzenia.|Katalogposition, noch zu prüfen.|Posição do catálogo a confirmar.|Posizione da catalogo da verificare.',
+story:'Puedes escucharla en cualquier punto del sitio.|You can listen to it anywhere at the site.|Vous pouvez l’écouter n’importe où sur le site.|Możesz jej posłuchać w dowolnym miejscu.|Du kannst sie überall vor Ort anhören.|Você pode ouvi-la em qualquer ponto do local.|Puoi ascoltarla in qualsiasi punto del sito.',
+catalog:'Posición aproximada. Guíate por la señalización del sitio.|Approximate position. Follow the signs at the site.|Position approximative. Suivez les panneaux du site.|Przybliżona pozycja. Kieruj się znakami na miejscu.|Ungefähre Position. Folge der Beschilderung vor Ort.|Posição aproximada. Siga as placas do local.|Posizione approssimativa. Segui i cartelli del sito.',
 diagram:'Plano orientativo. Posición aproximada.|Schematic plan. Approximate position.|Schéma indicatif. Position approximative.|Plan poglądowy. Pozycja przybliżona.|Schematischer Plan. Ungefähre Position.|Planta ilustrativa. Posição aproximada.|Pianta indicativa. Posizione approssimativa.',
-interior:'Referencia del plano, por comprobar en sala.|Plan reference, pending on-site check.|Repère sur le plan à vérifier en salle.|Punkt na planie do sprawdzenia na miejscu.|Planposition vor Ort prüfen.|Referência da planta a confirmar no local.|Riferimento della pianta da verificare in sala.',
-reference:'Referencia OSM del monumento. Acceso por confirmar.|OSM landmark. Access unverified.|Repère OSM. Accès à confirmer.|Obiekt OSM. Dostęp do potwierdzenia.|OSM-Objekt. Zugang ungeprüft.|Referência OSM. Acesso a confirmar.|Riferimento OSM. Accesso da verificare.',
-compare:'El catálogo y OSM difieren. Sigue la señalización.|Catalogue and OSM differ. Follow posted signs.|Le catalogue et OSM diffèrent. Suivez les panneaux.|Katalog i OSM różnią się. Kieruj się znakami.|Katalog und OSM weichen ab. Folge der Beschilderung.|Catálogo e OSM divergem. Siga as placas.|Catalogo e OSM divergono. Segui i cartelli.',
+interior:'Posición aproximada en el plano. Busca la cédula en la sala.|Approximate position on the plan. Look for the label in the room.|Position approximative sur le plan. Cherchez le cartel dans la salle.|Przybliżona pozycja na planie. Poszukaj podpisu w sali.|Ungefähre Position im Plan. Suche das Schild im Raum.|Posição aproximada na planta. Procure a etiqueta na sala.|Posizione approssimativa sulla pianta. Cerca la didascalia in sala.',
+reference:'Posición aproximada. Guíate por la señalización del sitio.|Approximate position. Follow the signs at the site.|Position approximative. Suivez les panneaux du site.|Przybliżona pozycja. Kieruj się znakami na miejscu.|Ungefähre Position. Folge der Beschilderung vor Ort.|Posição aproximada. Siga as placas do local.|Posizione approssimativa. Segui i cartelli del sito.',
+compare:'Posición aproximada. Guíate por la señalización del sitio.|Approximate position. Follow the signs at the site.|Position approximative. Suivez les panneaux du site.|Przybliżona pozycja. Kieruj się znakami na miejscu.|Ungefähre Position. Folge der Beschilderung vor Ort.|Posição aproximada. Siga as placas do local.|Posizione approssimativa. Segui i cartelli del sito.',
 approx:'Referencias aproximadas · Sin navegación GPS|Approximate landmarks · No GPS guidance|Repères approximatifs · Sans guidage GPS|Punkty orientacyjne · Bez nawigacji GPS|Ungefähre Lage · Keine GPS-Navigation|Referências aproximadas · Sem navegação GPS|Riferimenti indicativi · Senza navigazione GPS',
 reset:'Ver todo|Fit map|Vue entière|Cały plan|Alles zeigen|Ver tudo|Mostra tutto',
 close:'Cerrar|Close|Fermer|Zamknij|Schließen|Fechar|Chiudi',
@@ -51,7 +51,8 @@ short11:'Norte|North|Nord|Północ|Norden|Norte|Nord',
 levels:'Sectores|Sectors|Secteurs|Sektory|Sektoren|Setores|Settori',
 sequence:'Orden de visita · Sin escala|Visit order · Not to scale|Ordre de visite · Sans échelle|Kolejność zwiedzania · Bez skali|Reihenfolge · Ohne Maßstab|Ordem da visita · Sem escala|Ordine di visita · Non in scala',
 stop:'Parada|Stop|Arrêt|Przystanek|Station|Parada|Tappa',
-draft:'Vista previa de la selección|Selection preview|Aperçu de la sélection|Podgląd wyboru|Vorschau der Auswahl|Prévia da seleção|Anteprima della selezione'
+of:'de|of|sur|z|von|de|di',
+draft:'Parada elegida|Selected stop|Arrêt choisi|Wybrany przystanek|Gewählte Station|Parada escolhida|Tappa scelta'
 };
 const alias={
  mna_s06_piedra_sol:'calendario azteca aztec calendar sun stone pierre du soleil calendrier aztèque kamień słońca kalendarz aztecki sonnenstein aztekenkalender pedra do sol calendário asteca pietra del sole calendario azteco',
@@ -76,23 +77,26 @@ const clip=(n,a,b)=>Math.min(b,Math.max(a,n));
 const getText=(key,l)=>(translations[key]||'').split('|')[l]||'';
 function mountXolotli(host,db,asset,settings={}){
  const root=host.shadowRoot||host.attachShadow({mode:'open'}), $=q=>root.querySelector(q), all=q=>[...root.querySelectorAll(q)];
+ // order: por dónde avanza «Siguiente». Con un recorrido en curso son sus paradas; sin recorrido, todas las del sitio.
+ let route=settings.route||[],order=[];
+ const setOrder=()=>{const r=[...new Set(route)].map(id=>s.p.findIndex(x=>x.id===id)).filter(i=>i>=0);order=r.length?r:s.p.map((_,i)=>i)},num=i=>{const k=order.indexOf(i);return k<0?'•':pad(k+1)};
  let lang=Math.max(0,db.langs.indexOf(settings.lang||'es')),s,idx,p,F,theme=null,zoom=1,mx=0,my=0,drag=null,moved=false,scale=1;
  const T=k=>getText(k,lang),museum=()=>s.id==='mna',chac=()=>s.id==='chacchoben',cz=()=>s.id==='chalcatzingo'||chac(),name=q=>q.t[lang],zPrefix=()=>T(museum()?'room':'area'),zLabel=z=>zPrefix()+' '+pad(z.n)+' · '+name(z),layerName=f=>f==='map'?T('map'):f==='seq'?T('levels'):s.layers[f][2][lang];
  function start(key,id){
-  s=db.sites[key]||Object.values(db.sites)[0];idx=searchIndex(s);
+  s=db.sites[key]||Object.values(db.sites)[0];idx=searchIndex(s);setOrder();
   const def={museo_frida_kahlo:'fri_01_',xochicalco:'xoc_13_',tacos:'taco_10_',chacchoben:'chc_03_'};
   p=s.p.find(x=>x.id===id)||s.p.find(x=>def[s.id]&&x.id.startsWith(def[s.id]))||s.p.find(x=>x.id===s.cover)||s.p[0];F=cz()&&p.f==='map'&&(!id||!p.pt)?'seq':p.f;reset();draw()
  }
  function reset(){zoom=1;mx=0;my=0;theme=null}
  function draw(){
   const choices=[...Object.keys(s.layers),...(cz()?['seq']:[])];
-  root.innerHTML='<style>'+cssText+'</style><div class="root" lang="'+db.langs[lang]+'"><header class="top"><div class="brand"><img src="'+asset('logo')+'" alt="">Xolotli</div><span class="small">'+T('preview')+'</span><div class="between">'+(settings.fixed?'':'<select id="site" aria-label="'+T('site')+'">'+Object.values(db.sites).map(q=>'<option value="'+q.id+'" '+(q.id===s.id?'selected':'')+'>'+E(lang?q.name[lang]:q.short)+'</option>').join('')+'</select>')+(settings.fixed?'':'<select id="language" aria-label="'+T('language')+'">'+db.langs.map((l,i)=>'<option value="'+i+'" '+(lang===i?'selected':'')+'>'+l.toUpperCase()+'</option>').join('')+'</select>')+'</div></header>'+
+  root.innerHTML='<style>'+cssText+'</style><div class="root" lang="'+db.langs[lang]+'"><header class="top"><div class="brand"><img src="'+asset('logo')+'" alt="">Xolotli</div>'+(settings.fixed?'':'<span class="small">'+T('preview')+'</span>')+'<div class="between">'+(settings.fixed?'':'<select id="site" aria-label="'+T('site')+'">'+Object.values(db.sites).map(q=>'<option value="'+q.id+'" '+(q.id===s.id?'selected':'')+'>'+E(lang?q.name[lang]:q.short)+'</option>').join('')+'</select>')+(settings.fixed?'':'<select id="language" aria-label="'+T('language')+'">'+db.langs.map((l,i)=>'<option value="'+i+'" '+(lang===i?'selected':'')+'>'+l.toUpperCase()+'</option>').join('')+'</select>')+'</div></header>'+
   '<div class="head"><div><small>'+(F==='map'?T('map'):T('map')+' &nbsp; / &nbsp; '+E(layerName(F)))+'</small><h1>'+E(s.name[lang])+'</h1></div><button class="search primary"><i class="glass"></i>'+T(museum()?'search':'find')+'</button></div>'+
   '<div class="grid"><section class="board">'+(choices.length>1?'<div class="layers">'+choices.map(f=>'<button data-layer="'+f+'" class="'+(f===F?'on':'')+'" aria-pressed="'+(f===F)+'">'+E(layerName(f))+'</button>').join('')+'</div>':'')+
   '<div class="viewport" tabindex="0" role="region" aria-label="'+E(s.name[lang])+'">'+(F!=='seq'?'<img class="paper" alt="" draggable="false" src="'+asset(s.layers[F][0])+'">':'')+'<div class="overlay"></div>'+(F==='map'?'<span class="north">N</span>':'')+'</div>'+
   '<div class="selected" aria-live="polite"></div><div class="bar"><span>'+((F==='map'||F==='catedral')?'<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a> · ODbL':E(layerName(F)))+'</span><div class="controls" '+(F==='seq'?'style="display:none"':'')+'><button id="minus" aria-label="'+T('out')+'">−</button><button id="plus" aria-label="'+T('zoom')+'">+</button><button class="fit">'+T('reset')+'</button></div></div></section><article class="panel"></article></div>'+
   '<div class="foot"><span>'+T('approx')+'</span><span class="swatches"><span>'+T('group')+'</span><span>'+T('draft')+'</span></span></div>'+
-  '<details><summary>'+T('sources')+'</summary><p>Xolotli · 9b7a04dc · 79432ad &nbsp; / &nbsp; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL 1.0</a></p><p>'+T('photo')+' · <a target="_blank" rel="noopener" href="'+E(s.photo[2])+'">'+E(s.photo[0])+'</a> · <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/'+(s.photo[1].includes('SA')?'by-sa/':'by/')+s.photo[1].split(' ').pop()+'/">'+E(s.photo[1])+'</a></p></details></div><dialog></dialog>';
+  '<details><summary>'+T('sources')+'</summary><p>Xolotli &nbsp; / &nbsp; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL 1.0</a></p><p>'+T('photo')+' · <a target="_blank" rel="noopener" href="'+E(s.photo[2])+'">'+E(s.photo[0])+'</a> · <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/'+(s.photo[1].includes('SA')?'by-sa/':'by/')+s.photo[1].split(' ').pop()+'/">'+E(s.photo[1])+'</a></p></details></div><dialog></dialog>';
   if($('#site'))$('#site').onchange=e=>start(e.target.value);
   if($('#language'))$('#language').onchange=e=>{lang=+e.target.value;draw()};
   $('.search').onclick=()=>search();all('[data-layer]').forEach(b=>b.onclick=()=>switchLayer(b.dataset.layer));
@@ -106,18 +110,18 @@ function mountXolotli(host,db,asset,settings={}){
   if(F==='map'&&cz()&&!p.pt)p=s.p[0];if(F==='seq'&&p.f!=='map')p=s.p[0];draw()
  }
  function card(){
-  const j=s.p.indexOf(p),z=s.zones[p.z],selected=F===p.f||F==='seq',upper=museum()&&F==='PA';
+  const j=s.p.indexOf(p),k=order.indexOf(j),prev=order[k-1],next=order[k+1],z=s.zones[p.z],selected=F===p.f||F==='seq',upper=museum()&&F==='PA';
   let text=T(p.quality==='room'?'byRoom':p.quality);
-  if(F==='seq'&&p.quality==='catalog')text=T('sequence');if(p.quality==='compare')text+=' Δ '+p.delta+' m · ? '+T('list')+'.';if(p.ref)text+=' <a href="'+E(p.ref)+'" target="_blank" rel="noopener">OSM ↗</a>';
-  const photo=asset(s.id);$('.selected').textContent=upper?(theme===null?layerName(F):db.upper[theme][1][lang]):selected?pad(j+1)+' · '+name(p):layerName(F);
+  if(F==='seq'&&p.quality==='catalog')text=T('sequence');
+  const photo=asset(s.id);$('.selected').textContent=upper?(theme===null?layerName(F):db.upper[theme][1][lang]):selected?(k<0?'':num(j)+' · ')+name(p):layerName(F);
   $('.panel').innerHTML=(photo?'<div class="hero"><img alt="'+E(T('photo')+' · '+s.name[lang])+'" src="'+photo+'"><span class="credit">'+T('photo')+' · '+E(lang?s.name[lang]:s.short)+'</span></div>':'')+'<div class="content">'+
   (upper?'<small>'+T('theme')+'</small><h2>'+E(theme===null?layerName('PA'):db.upper[theme][1][lang])+'</h2><p class="notice">'+T('diagram')+'</p><button id="return" class="primary">'+layerName('PB')+'</button>':
    !selected?'<small>'+T('map')+'</small><h2>'+E(lang?s.name[lang]:s.short)+'</h2><p class="notice">'+T('select')+'</p><button class="primary" id="return">'+E(layerName(p.f))+'</button>':
-   '<small>'+zPrefix()+' '+pad(z.n)+' &nbsp; / &nbsp; '+T('list')+' '+(j+1)+' · '+s.p.length+'</small><h2>'+E(name(p))+'</h2><p class="where">'+E(name(z))+'</p><p class="notice">'+text+'</p>'+
-   '<button class="action" id="open">'+(settings.onOpen?T('open'):T('list')+' · '+zPrefix()+' '+pad(z.n))+' &nbsp; ↗</button><div class="row"><button id="prev" '+(!j?'disabled':'')+'>← '+T('previous')+'</button><button class="primary" id="next" '+(j===s.p.length-1?'disabled':'')+'>'+T('next')+' →</button></div>')+'</div>';
+   '<small>'+zPrefix()+' '+pad(z.n)+(k<0?'':' &nbsp; / &nbsp; '+T('stop')+' '+(k+1)+' '+T('of')+' '+order.length)+'</small><h2>'+E(name(p))+'</h2><p class="where">'+E(name(z))+'</p><p class="notice">'+text+'</p>'+
+   '<button class="action" id="open">'+(settings.onOpen?T('open'):zPrefix()+' '+pad(z.n))+' &nbsp; ↗</button>'+(k<0?'':'<div class="row"><button id="prev" '+(prev===undefined?'disabled':'')+'>← '+T('previous')+'</button><button class="primary" id="next" '+(next===undefined?'disabled':'')+'>'+T('next')+' →</button></div>'))+'</div>';
   if($('#return'))$('#return').onclick=()=>switchLayer(p.f);
   if($('#open')){
-   $('#prev').onclick=()=>pick(j-1);$('#next').onclick=()=>pick(j+1);
+   if($('#prev')){$('#prev').onclick=()=>pick(prev);$('#next').onclick=()=>pick(next)}
    $('#open').onclick=()=>{if(settings.onOpen)settings.onOpen(p.id);else search(p.z)}
   }
  }
@@ -133,7 +137,7 @@ function mountXolotli(host,db,asset,settings={}){
    let q=$('#q').value,a=$('#zone').value;
    const ids=findStops(idx,q).filter(i=>(a===''||s.p[i].z===Number(a))&&(!group||group.includes(i)));
    const themes=museum()&&a===''&&!group&&norm(q)?db.upper.map(([,names],k)=>norm(q).split(' ').every(t=>norm(names.join(' ')+' '+translations['pa'+k]+' '+s.layers.PA[2].join(' ')).includes(t))?'<button data-pa="'+k+'"><b>↑</b>'+E(names[lang])+'<span>'+E(layerName('PA'))+'</span></button>':'').join(''):'';
-   $('.results').innerHTML=themes+ids.map(i=>'<button data-id="'+i+'"><b>'+pad(i+1)+'</b>'+E(name(s.p[i]))+'<span>'+E(zLabel(s.zones[s.p[i].z]))+'</span></button>').join('')||'<p class="fine">'+T('empty')+'</p>';
+   $('.results').innerHTML=themes+ids.map(i=>'<button data-id="'+i+'"><b>'+num(i)+'</b>'+E(name(s.p[i]))+'<span>'+E(zLabel(s.zones[s.p[i].z]))+'</span></button>').join('')||'<p class="fine">'+T('empty')+'</p>';
    all('[data-pa]').forEach(b=>b.onclick=()=>{d.close();switchLayer('PA');theme=+b.dataset.pa;paint();card()});
    all('[data-id]').forEach(b=>b.onclick=()=>{d.close();pick(+b.dataset.id);if(root.host.getBoundingClientRect().top< -150)$('.head').scrollIntoView({block:'start'})});
    $('.results').scrollTop=0
@@ -196,7 +200,6 @@ function mountXolotli(host,db,asset,settings={}){
    let g=chunks.find(c=>intersects(c.xy,xy,39,39));if(g)g.ids.push(i);else chunks.push({xy,ids:[i]})
   }
   const used=chunks.map(g=>g.xy);
-  if(p.alt&&F===p.f)used.push(loc(p.alt));
   const boxes=[];
   for(const g of chunks){
    const isChosen=g.ids.includes(j),a=s.p[g.ids[0]],title=isChosen?name(p).split(/: | · | — /)[0]:a.osm;
@@ -217,17 +220,15 @@ function mountXolotli(host,db,asset,settings={}){
   }
   chunks.forEach(({xy,ids},k)=>{
    const active=ids.includes(j),multi=ids.length>1,cap=multi?T('group')+' · '+ids.length:name(s.p[ids[0]]);
-   out+='<button class="marker '+(active?'current ':'')+(multi?'many':'')+'" title="'+E(cap)+'" aria-label="'+E(cap)+'" data-marker="'+k+'" style="'+at(...xy)+'"><span>'+(multi?ids.length+'×':pad(ids[0]+1))+'</span></button>'
+   out+='<button class="marker '+(active?'current ':'')+(multi?'many':'')+'" title="'+E(cap)+'" aria-label="'+E(cap)+'" data-marker="'+k+'" style="'+at(...xy)+'"><span>'+(multi?ids.length+'×':num(ids[0]))+'</span></button>'
   });
-  if(p.f===F&&p.alt){const [x,y]=loc(p.alt);out+='<button data-old="yes" class="marker old" title="'+T('catalog')+'" aria-label="'+T('catalog')+'" style="'+at(x,y)+'"><span>?</span></button>'}
   if(museum()&&F==='map')out+='<button class="rl active" data-pb="1" style="'+at(X(w*.35),Y(h*.38))+'">MNA · '+layerName('PB')+' ↗</button>';
   o.innerHTML=out;all('[data-marker]').forEach(b=>b.onclick=()=>{let group=chunks[+b.dataset.marker];if(group.ids.length>1)search(null,group.ids);else pick(group.ids[0])});
   if($('[data-pb]'))$('[data-pb]').onclick=()=>switchLayer('PB');
-  if($('[data-old]'))$('[data-old]').onclick=()=>search(p.z);
  }
  const watch=new ResizeObserver(()=>paint());
  start(settings.site,settings.piece);
- return {destroy(){watch.disconnect();root.replaceChildren()},setLanguage(code){lang=Math.max(0,db.langs.indexOf(code));draw()},show(site,id){start(site,id)}}
+ return {destroy(){watch.disconnect();root.replaceChildren()},setLanguage(code){lang=Math.max(0,db.langs.indexOf(code));draw()},show(site,id){start(site,id)},setRoute(ids){if(String(ids||[])===String(route))return;route=ids||[];setOrder();paint();card()}}
 }
 
 export {mountXolotli,findStops,searchIndex,translations};
