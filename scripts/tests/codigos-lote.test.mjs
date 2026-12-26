@@ -29,6 +29,12 @@ test('texto para pegar y reporte legible', () => {
   assert.equal(filasATexto([['A', 'b'], ['C', 'd']]), 'A\tb\nC\td');
   const t = reporteATexto({ total: 2, used: 1, redemptions: 1, codes: [{ code: 'VIATOR1', site: 'todos', uses: 1, maxUses: 1, expiresAt: Date.UTC(2027, 11, 31) }, { code: 'HOTEL2', site: 'mna', uses: 0, maxUses: 0, expiresAt: 0 }] });
   assert.match(t, /Códigos: 2 · usados: 1 · canjes: 1/);
-  assert.match(t, /VIATOR1\ttodos\t1\t1\t2027-12-31/);
-  assert.match(t, /HOTEL2\tmna\t0\t∞\t—/);
+  assert.match(t, /VIA····\ttodos\t1\t1\t2027-12-31/);
+  assert.match(t, /HOT····\tmna\t0\t∞\t—/);
+});
+
+test('el reporte no enseña códigos completos: lo que imprime GitHub Actions es público', () => {
+  const t = reporteATexto({ total: 1, used: 1, redemptions: 3, codes: [{ code: 'GLOBOAB12CD34', site: 'teotihuacan', uses: 3, maxUses: 10, expiresAt: 0 }] });
+  assert.match(t, /GLOBO····34\tteotihuacan\t3\t10/);
+  assert.doesNotMatch(t, /AB12CD34/);
 });
