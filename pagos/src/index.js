@@ -34,8 +34,8 @@ import { signToken, verifyToken } from './token.js';
 import { COMBO, coverageOf, coversSite, getPrecios, siteForPiece, soloCobrar } from './precios.js';
 import { MONTOS, aportePagado, aportesActivos, datosDeAporte } from './aportes.js';
 import { correoDeCompra, enlaceDelPase } from './correoCompra.js';
+import { makeCode } from './codigo.js';
 
-const CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'; // sin 0, O, 1, I, L para que no se confundan al dictarlo
 const SESSION_RE = /^cs_(test|live)_[A-Za-z0-9]{10,200}$/;
 const DEVICE_RE = /^[A-Za-z0-9_-]{6,64}$/;
 const AUDIO_RE = /^\/audio\/(libre|pago)\/(es|en|fr|pl|de|pt|it|ru|ja)\/([A-Za-z0-9_-]+)_(corto|largo)\.mp3$/;
@@ -183,11 +183,6 @@ async function getPrices(env) {
 // ---------------------------------------------------------------------------
 // Pases (se guardan en KV)
 // ---------------------------------------------------------------------------
-function makeCode() {
-  const bytes = crypto.getRandomValues(new Uint8Array(8));
-  const chars = Array.from(bytes, (b) => CODE_ALPHABET[b % CODE_ALPHABET.length]).join('');
-  return `${chars.slice(0, 4)}-${chars.slice(4)}`;
-}
 const normalizeCode = (c) => String(c || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
 const codeKey = (c) => `c:${normalizeCode(c)}`;
 
