@@ -32,8 +32,8 @@ import { withCoordFixes } from './config/coordFixes';
 import { leerRuta, rutaDe, canonicaDe } from './utils/rutas';
 import { guardarParada, leerRegistro } from './utils/reanudar';
 import { slugDeRuta, guardarAliado } from './utils/aliado';
-import { slugOperador, rutaOperador, cargarOperador, operadorGuardado } from './utils/operador';
-import type { Operador } from './components/FranjaOperador';
+import { slugOperador, rutaOperador, cargarOperador, operadorGuardado, codigoDeEmpresa } from './utils/operador';
+import type { Operador, EstadoRegalo } from './components/FranjaOperador';
 import { ttsPlayer } from './utils/ttsPlayer';
 import { useBackClose } from './utils/useBackClose';
 import { useLanguage } from './utils/LanguageContext';
@@ -575,6 +575,8 @@ export default function App() {
   // Empresa que da la guía a sus pasajeros (xolotli.com/con/<empresa>): su logo sale en la pantalla del sitio
   const [operador, setOperador] = useState<Operador | null>(() => operadorGuardado());
   // Mientras se abre la página de una empresa no se enseña la portada general (sería lo primero que vería)
+  // Pase de regalo que trae el enlace de la empresa: lo activa el pasajero con un botón (abrir la página no lo gasta)
+  const [pasoRegalo, setPasoRegalo] = useState<EstadoRegalo>({ paso: 'listo' });
   const [abriendoEmpresa, setAbriendoEmpresa] = useState(() => !!slugOperador(window.location.pathname));
   // Mapa de páginas de guía (data/guias.json): solo se pide si la visita llega por una dirección /sitio/… (la ve Google)
   const [mapaGuias, setMapaGuias] = useState<{ sitios?: Record<string, string>; paradas?: Record<string, string> } | null>(null);
@@ -605,7 +607,7 @@ export default function App() {
     if (empresa) {
       enlaceAbriendo.current = true;
       void (async () => {
-        const op = await cargarOperador(empresa);
+        const op = await cargarOperador(empresa, codigoDeEmpresa(url.search));
         const suSitio = op && rawSites.find((s) => s.id.toLowerCase() === op.sitio.toLowerCase() && s.status !== 'coming_soon');
         if (op && suSitio) {
           setOperador(op);
@@ -655,6 +657,24 @@ export default function App() {
 
   const operadorDelSitio = operador && selectedSite && operador.sitio.toLowerCase() === selectedSite.id.toLowerCase() ? operador : null;
 
+  // Se ofrece solo si trae código y este teléfono no tiene ya la guía completa (por un pase o porque hoy es gratis)
+  const regalo: EstadoRegalo | null = !operadorDelSitio?.codigo ? null : pasoRegalo.paso === 'activado' ? pasoRegalo : hasPass ? null : pasoRegalo;
+  const activarRegalo = useCallback(() => {
+    if (!operadorDelSitio?.codigo) return;
+    setPasoRegalo({ paso: 'activando' });
+    void redeemCode(operadorDelSitio.codigo, operadorDelSitio.sitio).then((r) => {
+      if (r.ok) setLicenseVersion((v) => v + 1);
+      setPasoRegalo(r.ok ? { paso: 'activado' } : { paso: 'error', error: r.error });
+    });
+  }, [operadorDelSitio]);
+  // Con un pase de regalo por activar, los candados llevan al botón de la empresa y no a la ventana de compra
+  const regaloPendiente = !!regalo && (regalo.paso === 'listo' || regalo.paso === 'activando');
+  const pedirPase = useCallback(() => {
+    if (!regaloPendiente) return openPaywall();
+    goTab('salas');
+    window.scrollTo({ top: 0 });
+  }, [regaloPendiente, openPaywall, goTab]);
+
   // La dirección de la barra sigue a la pantalla: inicio = /, un sitio = /sitio/<sitio>, una parada = /sitio/<sitio>/<parada>.
   // Cada pantalla apilada tiene su entrada en el historial, así "atrás" también regresa a la dirección anterior.
   // La etiqueta canónica va con la misma dirección, para que Google sepa cuál es la «oficial» de cada página.
@@ -668,7 +688,12 @@ export default function App() {
     const ruta = !pieza && oficial !== '/' && operadorDelSitio ? rutaOperador(operadorDelSitio.slug) : oficial;
     if (window.location.pathname !== ruta) {
       try {
-        window.history.replaceState(window.history.state, '', `${ruta}${window.location.search}${window.location.hash}`);
+        // El código de la empresa solo acompaña a su página: ahí sirve para compartirla; en las demás direcciones estorba
+        const params = new URLSearchParams(window.location.search);
+        if (operadorDelSitio?.codigo && ruta === rutaOperador(operadorDelSitio.slug)) params.set('pase', operadorDelSitio.codigo);
+        else params.delete('pase');
+        const busqueda = params.toString();
+        window.history.replaceState(window.history.state, '', `${ruta}${busqueda ? `?${busqueda}` : ''}${window.location.hash}`);
       } catch {
         /* sin historial */
       }
@@ -978,7 +1003,7 @@ export default function App() {
           continueInfo={continueInfo}
           audioPieces={offlineAudioPieces}
           onBack={goBack}
-          onOpenPaywall={openPaywall}
+          onOpenPaywall={pedirPase}
           onOpenPiece={openPieceInRoom}
           onSelectRoom={openRoom}
           onStartRoute={startRoute}
@@ -987,6 +1012,8 @@ export default function App() {
           onOpenRoutes={() => goTab('recorridos')}
           zones={isZones}
           operador={operadorDelSitio}
+          regalo={regalo}
+          onActivarRegalo={activarRegalo}
         />
       );
     } else if (screen.tab === 'recorridos') {
@@ -997,7 +1024,7 @@ export default function App() {
           pieces={pieces}
           rooms={rooms}
           hasPass={hasPass}
-          onOpenPaywall={openPaywall}
+          onOpenPaywall={pedirPase}
           onContinueTour={() => activeTour && openTourStop(activeTour.route, activeTour.index)}
           onOpenStop={(i) => activeTour && openTourStop(activeTour.route, i)}
           onStartRoute={startRoute}
@@ -1016,7 +1043,7 @@ export default function App() {
           hereRoomId={currentPiece?.room_id || null}
           tour={activeTour}
           hasPass={hasPass}
-          onOpenPaywall={openPaywall}
+          onOpenPaywall={pedirPase}
           onSelectRoom={openRoom}
           liveMap={liveMap}
           hasScheme={!isZones || !!manifest?.zone_map || !!getSitePlan(selectedSite?.id)}
@@ -1053,7 +1080,7 @@ export default function App() {
         currentPieceId={currentPiece?.room_id === room.room_id ? currentPiece.piece_id : null}
         onBack={goBack}
         backLabel={below?.kind === 'tab' ? tabLabel(below.tab, u) : undefined}
-        onOpenPaywall={openPaywall}
+        onOpenPaywall={pedirPase}
         onSelectPiece={openPieceInRoom}
       />
     ) : null;
@@ -1098,7 +1125,7 @@ export default function App() {
           hasPass={hasPass}
           textState={textState}
           onRetryText={() => setTextReload((v) => v + 1)}
-          onOpenPaywall={openPaywall}
+          onOpenPaywall={pedirPase}
           onBack={goBack}
           onOpenSearch={() => goTab('teclado')}
           onOpenMap={hasMap ? () => goTab('mapa') : undefined}

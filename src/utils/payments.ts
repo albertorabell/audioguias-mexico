@@ -3,6 +3,7 @@ import { SupportedLanguage } from '../i18n/languages';
 import { PASS_HOURS } from '../config/pass';
 import { activatePass, getOrCreateDeviceId, getSiteLicense, pendingLicenses } from './license';
 import { getAssetUrl } from './urlHelper';
+import { slugOperador } from './operador';
 import { codigoDePase } from './codigoPase';
 import type { SiteLicense } from '../types';
 
@@ -360,7 +361,8 @@ export function capturePassFromUrl(): string | null {
   try {
     const params = new URLSearchParams(window.location.search);
     const raw = params.get('pase');
-    if (raw === null) return null;
+    // En la página de una empresa (/con/…) el código es de ella: lo activa el pasajero con su botón y se queda en la dirección para compartirla
+    if (raw === null || slugOperador(window.location.pathname)) return null;
     params.delete('pase');
     const qs = params.toString();
     window.history.replaceState(window.history.state, '', `${window.location.pathname}${qs ? `?${qs}` : ''}${window.location.hash}`);

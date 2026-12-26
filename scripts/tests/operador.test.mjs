@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { slugOperador, leerOperador } from '../../src/utils/operador.js';
+import { slugOperador, leerOperador, codigoDeEmpresa } from '../../src/utils/operador.js';
 import { slugDeRuta } from '../../src/utils/aliado.js';
 
 const DIR = 'public/operadores';
@@ -43,4 +43,16 @@ test('leerOperador rechaza datos raros', () => {
   assert.equal(leerOperador('x1', { nombre: '', sitio: 'mna' }), null);
   assert.equal(leerOperador('x1', { nombre: 'X', sitio: 'mna', logo: 'https://otro.com/a.png', ancho: 1, alto: 1 }).logo, '');
   assert.equal(leerOperador('x1', { nombre: 'X', sitio: 'mna', fondo: 'red;x' }).fondo, '#ffffff');
+});
+
+test('codigoDeEmpresa: lee el código del enlace, con o sin guiones, y descarta lo raro', () => {
+  assert.equal(codigoDeEmpresa('?pase=WEFLY-AB12-CD34'), 'WEFLYAB12CD34');
+  assert.equal(codigoDeEmpresa('?idioma=es&pase=wefly ab12cd34'), 'WEFLYAB12CD34');
+  for (const mala of ['', '?pase=', '?pase=abc', '?pase=<script>', '?pase=' + 'A'.repeat(25)]) assert.equal(codigoDeEmpresa(mala), '');
+});
+
+test('los textos del regalo están en los 7 idiomas y sin español de más', () => {
+  const ts = fs.readFileSync('src/i18n/operador.ts', 'utf8');
+  for (const l of ['es', 'en', 'fr', 'pl', 'de', 'pt', 'it']) assert.match(ts, new RegExp(`^  ${l}: \\{`, 'm'), l);
+  for (const k of ['cortesia', 'muestra', 'regalo', 'regaloTexto', 'activar', 'activando', 'activado', 'agotado', 'vencido']) assert.equal((ts.match(new RegExp(`\\b${k}: [('\\u0060]`, 'g')) || []).length >= 7, true, k);
 });

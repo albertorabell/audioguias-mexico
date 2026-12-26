@@ -80,7 +80,7 @@ export async function aislar(page) {
 export async function simularCobro(page, opciones = {}) {
   const api = { calls: [], redeem: 'ok', code: 'ok', ...opciones };
   const grant = () => ({ token: TOKEN, site: 'mna', expiresAt: Date.now() + 72 * 3600_000, code: 'ABCD-1234', devices: 1, maxDevices: 2 });
-  const STATUS = { not_paid: 402, device_limit: 403, code_not_found: 404, expired: 410, server_error: 500 };
+  const STATUS = { code_exhausted: 410, not_paid: 402, device_limit: 403, code_not_found: 404, expired: 410, server_error: 500 };
 
   await page.route('https://pagos.test/**', async (route) => {
     const req = route.request();
