@@ -19,7 +19,7 @@ test('_redirects: ninguna regla apunta a un .html (Cloudflare lo cambia por una 
     assert.ok(origen.startsWith('/'), `Cloudflare Pages ignora las reglas con dominio: ${origen}`);
     assert.equal(codigo, '200');
   }
-  assert.deepEqual(reglas.map((r) => r[0]), ['/sitio/*', '/h/*']);
+  assert.deepEqual(reglas.map((r) => r[0]), ['/sitio/*', '/h/*', '/con/*']);
 });
 
 test('idioma de la primera visita: el del teléfono; si no lo tenemos, inglés; los buscadores ven español', () => {

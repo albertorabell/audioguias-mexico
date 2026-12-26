@@ -32,6 +32,8 @@ import { withCoordFixes } from './config/coordFixes';
 import { leerRuta, rutaDe, canonicaDe } from './utils/rutas';
 import { guardarParada, leerRegistro } from './utils/reanudar';
 import { slugDeRuta, guardarAliado } from './utils/aliado';
+import { slugOperador, rutaOperador, cargarOperador, operadorGuardado } from './utils/operador';
+import type { Operador } from './components/FranjaOperador';
 import { ttsPlayer } from './utils/ttsPlayer';
 import { useBackClose } from './utils/useBackClose';
 import { useLanguage } from './utils/LanguageContext';
@@ -563,6 +565,10 @@ export default function App() {
   const enlaceDirectoUsado = useRef(false);
   const paradaPedida = useRef('');
   const enlaceAbriendo = useRef(false);
+  // Empresa que da la guía a sus pasajeros (xolotli.com/con/<empresa>): su logo sale en la pantalla del sitio
+  const [operador, setOperador] = useState<Operador | null>(() => operadorGuardado());
+  // Mientras se abre la página de una empresa no se enseña la portada general (sería lo primero que vería)
+  const [abriendoEmpresa, setAbriendoEmpresa] = useState(() => !!slugOperador(window.location.pathname));
   // Mapa de páginas de guía (data/guias.json): solo se pide si la visita llega por una dirección /sitio/… (la ve Google)
   const [mapaGuias, setMapaGuias] = useState<{ sitios?: Record<string, string>; paradas?: Record<string, string> } | null>(null);
   useEffect(() => {
@@ -587,6 +593,23 @@ export default function App() {
       url.searchParams.delete('sitio');
       url.searchParams.delete('idioma');
       window.history.replaceState(window.history.state, '', url);
+    }
+    const empresa = slugOperador(url.pathname);
+    if (empresa) {
+      enlaceAbriendo.current = true;
+      void (async () => {
+        const op = await cargarOperador(empresa);
+        const suSitio = op && rawSites.find((s) => s.id.toLowerCase() === op.sitio.toLowerCase() && s.status !== 'coming_soon');
+        if (op && suSitio) {
+          setOperador(op);
+          await handleSelectSite(suSitio);
+        } else {
+          window.history.replaceState(window.history.state, '', '/');
+        }
+        enlaceAbriendo.current = false;
+        setAbriendoEmpresa(false);
+      })();
+      return;
     }
     if (!pedido) return;
     const sitio = rawSites.find((s) => s.id.toLowerCase() === pedido.toLowerCase() && s.status !== 'coming_soon');
@@ -623,6 +646,8 @@ export default function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [siteData, selectedSite]);
 
+  const operadorDelSitio = operador && selectedSite && operador.sitio.toLowerCase() === selectedSite.id.toLowerCase() ? operador : null;
+
   // La dirección de la barra sigue a la pantalla: inicio = /, un sitio = /sitio/<sitio>, una parada = /sitio/<sitio>/<parada>.
   // Cada pantalla apilada tiene su entrada en el historial, así "atrás" también regresa a la dirección anterior.
   // La etiqueta canónica va con la misma dirección, para que Google sepa cuál es la «oficial» de cada página.
@@ -631,7 +656,9 @@ export default function App() {
     if (rawSites.length === 0 || enlaceAbriendo.current) return;
     const pieza = screen.kind === 'piece' ? screen.nav.ids[screen.nav.index] || '' : '';
     if (pieza && selectedSite) guardarParada(selectedSite.id, screen.kind === 'piece' && screen.nav.kind === 'tour' ? tour?.route.id || '' : '', pieza);
-    const ruta = screen.kind === 'home' || !selectedSite ? '/' : rutaDe(selectedSite.id, pieza);
+    const oficial = screen.kind === 'home' || !selectedSite ? '/' : rutaDe(selectedSite.id, pieza);
+    // Con el logo de una empresa, la pantalla del sitio conserva su dirección: así se puede compartir o recargar
+    const ruta = !pieza && oficial !== '/' && operadorDelSitio ? rutaOperador(operadorDelSitio.slug) : oficial;
     if (window.location.pathname !== ruta) {
       try {
         window.history.replaceState(window.history.state, '', `${ruta}${window.location.search}${window.location.hash}`);
@@ -640,7 +667,7 @@ export default function App() {
       }
     }
     const canonica = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
-    if (canonica) canonica.href = canonicaDe(ruta, mapaGuias);
+    if (canonica) canonica.href = canonicaDe(oficial, mapaGuias);
     // Las pantallas de la app no compiten en Google con las guías (que son las que deben salir en los resultados)
     let robots = document.querySelector<HTMLMetaElement>('meta[name="robots"]');
     if (!robots) {
@@ -649,7 +676,7 @@ export default function App() {
       document.head.appendChild(robots);
     }
     robots.content = ruta === '/' ? 'index, follow' : 'noindex, follow';
-  }, [screen, selectedSite, rawSites, mapaGuias]);
+  }, [screen, selectedSite, rawSites, mapaGuias, operadorDelSitio]);
 
   /** Abre una pieza dentro de su sala (anterior / siguiente recorren la sala). */
   const openPieceInRoom = useCallback(
@@ -908,7 +935,13 @@ export default function App() {
   }, [mapaPmtiles]);
   const hasMap = !isZones || !!manifest?.zone_map || !!liveMap;
   let content: React.ReactNode = null;
-  if (screen.kind === 'home' || !site) {
+  if (abriendoEmpresa && screen.kind === 'home' && !errorMessage) {
+    content = (
+      <div className="min-h-dvh grid place-items-center" aria-busy="true">
+        <img src={getAssetUrl('icon.svg')} alt="Xolotli" width={96} height={96} className="animate-pulse" />
+      </div>
+    );
+  } else if (screen.kind === 'home' || !site) {
     const mna = rawSites.find((s) => s.status !== 'coming_soon');
     content = (
       <Home
@@ -946,6 +979,7 @@ export default function App() {
           onOpenMap={hasMap ? () => goTab('mapa') : undefined}
           onOpenRoutes={() => goTab('recorridos')}
           zones={isZones}
+          operador={operadorDelSitio}
         />
       );
     } else if (screen.tab === 'recorridos') {
