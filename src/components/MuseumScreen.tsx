@@ -453,7 +453,7 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
         )}
 
         {/* Prueba gratis: las obras abiertas, para que se escuche cómo suena antes de comprar */}
-        {freePieces.length > 0 && onOpenPiece && (
+        {freePieces.length > 0 && onOpenPiece && !porActivar && (
           <section id="free-pieces" className="mt-10 scroll-mt-20" aria-labelledby="free-title">
             <div className="px-5">
               <h2 id="free-title" className="font-serif text-[1.625rem] leading-tight font-medium text-balance">

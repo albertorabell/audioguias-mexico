@@ -281,6 +281,8 @@ test('pases de una empresa: abrir su enlace no gasta el pase; el botón lo activ
   await page.goto('/con/we-fly?pase=WEFLY-AB12-CD34');
   await expect(page.locator('#regalo-operador')).toContainText('te regala la guía completa');
   await expect(page.locator('#franja-operador')).not.toContainText('todavía no la ofrece');
+  // A quien ya le regalaron la guía no se le habla de comprar
+  await expect(page.locator('#free-pieces')).toHaveCount(0);
   expect(api.calls.filter((c) => c.path === '/code')).toEqual([]);
   // El candado lleva al regalo, no a la ventana de compra
   await page.locator('#btn-unlock-pass-nav').click();
