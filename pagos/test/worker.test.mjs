@@ -1186,3 +1186,117 @@ test('un aporte pagado se cuenta una sola vez y no sirve como pase; uno sin paga
   assert.equal((await call('/redeem', { body: { sessionId: 'cs_test_APORTE1234567', deviceId: DEV1 } })).status, 403);
   assert.equal((await call('/evento', { body: { e: 'aporte_ok', s: 'mna', k: 'mxn100' } })).status, 400);
 });
+
+// ---------------------------------------------------------------------------
+// Correo con el pase al terminar la compra
+// ---------------------------------------------------------------------------
+import { IDIOMAS_CORREO, correoDeCompra, enlaceDelPase } from '../src/correoCompra.js';
+
+/** Servicio de correo simulado: guarda lo que se manda y contesta con `estado` (0 = sin conexión). */
+function conCorreo(estado = 200) {
+  env.STRIPE_WEBHOOK_SECRET = WH;
+  env.RESEND_API_KEY = 're_x';
+  env.RECOVERY_FROM = 'Xolotli <pases@xolotli.com>';
+  const buzon = { estado, enviados: [] };
+  const previa = globalThis.fetch;
+  globalThis.fetch = async (url, init = {}) => {
+    if (String(url) !== 'https://api.resend.com/emails') return previa(url, init);
+    if (!buzon.estado) throw new Error('sin conexión');
+    buzon.enviados.push({ ...JSON.parse(init.body), unico: init.headers['Idempotency-Key'] });
+    return new Response('{}', { status: buzon.estado });
+  };
+  return buzon;
+}
+const compra = (extra = {}, type = 'checkout.session.completed') => ({
+  type,
+  data: { object: { id: 'cs_test_PAGADA123456', payment_status: 'paid', created: Math.floor(Date.now() / 1000), metadata: { site_id: 'mna' }, customer_details: { email: 'Ana@Correo.mx' }, locale: 'es-419', currency: 'mxn', ...extra } },
+});
+
+test('compra: el pase llega al correo con su enlace y su código, y ese código abre el pase en un teléfono que nunca volvió de Stripe', async () => {
+  const buzon = conCorreo();
+  const r = await enviarWebhook(compra());
+  assert.equal(r.status, 200);
+  const respuesta = await r.json();
+  assert.deepEqual(respuesta, { received: true, pass: true, correo: 'enviado' });
+  const { code } = JSON.parse(await env.PASES.get('s:cs_test_PAGADA123456'));
+  assert.equal(buzon.enviados.length, 1);
+  const m = buzon.enviados[0];
+  assert.deepEqual(m.to, ['ana@correo.mx']);
+  assert.equal(m.reply_to, 'contacto@xolotli.com');
+  assert.equal(m.unico, 'compra/cs_test_PAGADA123456');
+  assert.match(m.subject, /^Tu pase de Xolotli/);
+  for (const parte of [m.text, m.html]) assert.ok(parte.includes(code));
+  const enlace = m.text.match(/https:\/\/\S+/)[0];
+  assert.equal(new URL(enlace).searchParams.get('pase'), code);
+  assert.equal(new URL(enlace).searchParams.get('idioma'), 'es');
+  const activado = await call('/code', { body: { code: new URL(enlace).searchParams.get('pase'), deviceId: DEV2, siteId: '' } });
+  assert.equal(activado.status, 200);
+  assert.equal((await activado.json()).activated, false, 'activarlo no empieza los 30 días');
+});
+
+test('compra: aviso repetido o pase ya canjeado en la app → un solo correo', async () => {
+  const buzon = conCorreo();
+  const red = await (await call('/redeem', { body: { sessionId: 'cs_test_PAGADA123456', deviceId: DEV1 } })).json();
+  await enviarWebhook(compra());
+  const otra = await enviarWebhook(compra());
+  assert.equal((await otra.json()).correo, 'ya');
+  assert.equal(buzon.enviados.length, 1);
+  assert.ok(buzon.enviados[0].text.includes(red.code));
+  assert.deepEqual(JSON.parse(await env.PASES.get('s:cs_test_PAGADA123456')).devices, [DEV1], 'el teléfono que ya entró se conserva');
+});
+
+test('compra: si el correo falla por algo pasajero, Stripe vuelve a avisar y entonces sí sale; el pase ya existía', async () => {
+  for (const estado of [0, 429, 500]) {
+    env.PASES = new FakeKV();
+    const buzon = conCorreo(estado);
+    assert.equal((await enviarWebhook(compra())).status, 500, String(estado));
+    assert.ok(await env.PASES.get('s:cs_test_PAGADA123456'));
+    buzon.estado = 200;
+    buzon.enviados.length = 0;
+    assert.equal((await (await enviarWebhook(compra())).json()).correo, 'enviado');
+    assert.equal(buzon.enviados.length, 1);
+  }
+});
+
+test('compra: sin servicio de correo, sin dirección o con una dirección rechazada, el pase se crea y Stripe no insiste', async () => {
+  conCorreo(422);
+  assert.deepEqual(await (await enviarWebhook(compra())).json(), { received: true, pass: true, correo: 'no' });
+  env.PASES = new FakeKV();
+  const buzon = conCorreo();
+  assert.equal((await (await enviarWebhook(compra({ customer_details: null }))).json()).correo, 'no');
+  delete env.RESEND_API_KEY;
+  assert.equal((await (await enviarWebhook(compra())).json()).correo, 'no');
+  assert.equal(buzon.enviados.length, 0);
+  assert.ok(await env.PASES.get('s:cs_test_PAGADA123456'));
+});
+
+test('compra: no se manda ningún pase si no está pagada o si ya se devolvió el dinero', async () => {
+  const buzon = conCorreo();
+  await enviarWebhook(compra({ payment_status: 'unpaid' }));
+  await env.PASES.put(`r:${'cs_test_PAGADA123456'.slice(-12)}`, '1');
+  await enviarWebhook(compra());
+  assert.equal(buzon.enviados.length, 0);
+  // El pago que se confirma más tarde también manda el correo
+  await env.PASES.delete(`r:${'cs_test_PAGADA123456'.slice(-12)}`);
+  await enviarWebhook(compra({ locale: 'pt-BR' }, 'checkout.session.async_payment_succeeded'));
+  assert.equal(buzon.enviados.length, 1);
+  assert.match(buzon.enviados[0].subject, /^Seu passe Xolotli/);
+});
+
+test('correo de la compra: existe en los 7 idiomas, con enlace, código y reglas, y no deja pasar HTML en el nombre', () => {
+  assert.deepEqual(IDIOMAS_CORREO.slice().sort(), ['de', 'en', 'es', 'fr', 'it', 'pl', 'pt']);
+  assert.equal(enlaceDelPase({ base: 'https://xolotli.com/', sitio: 'teotihuacan', idioma: 'en', codigo: 'ABCD-2345' }), 'https://xolotli.com/sitio/teotihuacan?idioma=en&pase=ABCD-2345');
+  assert.equal(enlaceDelPase({ base: 'https://xolotli.com', sitio: '', idioma: 'es', codigo: 'ABCD-2345' }), 'https://xolotli.com/?idioma=es&pase=ABCD-2345');
+  const vistos = new Set();
+  for (const idioma of IDIOMAS_CORREO) {
+    const enlace = enlaceDelPase({ base: 'https://xolotli.com', sitio: 'teotihuacan', idioma, codigo: 'ABCD-2345' });
+    const m = correoDeCompra({ idioma, nombre: 'Teotihuacán <b>', codigo: 'ABCD-2345', enlace, dias: 30, plazo: 21, telefonos: 2 });
+    vistos.add(m.subject);
+    assert.ok(m.text.includes(enlace) && m.text.includes('ABCD-2345'), idioma);
+    assert.ok(m.html.includes(enlace.replace('&', '&amp;')) && m.html.includes(`lang="${idioma}"`), idioma);
+    for (const n of ['30', '21', '2']) assert.ok(m.text.split('\n').some((l) => new RegExp(`\\b${n}\\b`).test(l)), `${idioma}: ${n}`);
+    assert.ok(!m.html.includes('<b>'), idioma);
+    assert.ok(!/undefined|NaN/.test(m.text + m.html), idioma);
+  }
+  assert.equal(vistos.size, 7);
+});

@@ -115,7 +115,7 @@ export async function simularCobro(page, opciones = {}) {
           : json(404, { error: 'promo_invalid' });
       case '/checkout':
         if (body?.promo && String(body.promo).toUpperCase() !== 'HOTEL10') return json(404, { error: 'promo_invalid' });
-        return json(200, { url: 'https://checkout.stripe.com/c/pay/cs_test_mock' });
+        return json(200, { url: 'https://checkout.stripe.com/c/pay/cs_test_mock', sessionId: SESSION });
       case '/redeem':
         if (api.redeem === 'html502') {
           return route.fulfill({ status: 502, headers: { ...CORS, 'content-type': 'text/html' }, body: '<html><body>Bad gateway</body></html>' });

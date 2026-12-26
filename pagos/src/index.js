@@ -5,7 +5,7 @@
 //   POST /redeem     el visitante regresó de pagar: se confirma con Stripe y se le da una clave de acceso
 //   POST /code       un segundo dispositivo entra con el código corto del pase
 //   POST /status     revisa si una clave sigue vigente
-//   POST /stripe-webhook  Stripe avisa de reembolsos y disputas: el pase se cancela solo
+//   POST /stripe-webhook  Stripe avisa de compras (se crea el pase y se manda al correo de la compra) y de reembolsos o disputas (el pase se cancela solo)
 //   POST /evento      la app cuenta (sin datos personales) qué se usa: obra vista, audio, pantalla del pase...
 //   POST /recorrido    al cerrar la app, el resumen anónimo de la visita (pantallas, audios, duración, tipo de dispositivo); sin identificador
 //   GET  /recorridos   resumen de esas visitas (solo con la clave STATS_KEY); se borran a los 60 días
@@ -33,6 +33,7 @@
 import { signToken, verifyToken } from './token.js';
 import { COMBO, coverageOf, coversSite, getPrecios, siteForPiece, soloCobrar } from './precios.js';
 import { MONTOS, aportePagado, aportesActivos, datosDeAporte } from './aportes.js';
+import { correoDeCompra, enlaceDelPase } from './correoCompra.js';
 
 const CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'; // sin 0, O, 1, I, L para que no se confundan al dictarlo
 const SESSION_RE = /^cs_(test|live)_[A-Za-z0-9]{10,200}$/;
@@ -326,13 +327,17 @@ async function handleStripeWebhook(request, env, cfg, cors) {
   if ((event.type === 'checkout.session.completed' || event.type === 'checkout.session.async_payment_succeeded') && obj.metadata?.tipo !== 'aporte') {
     if (obj.payment_status !== 'paid' || typeof obj.id !== 'string' || !SESSION_RE.test(obj.id) || !book.ids.has(obj.metadata?.site_id)) return json({ received: true, ignored: true }, 200, cors);
     if (await isRevoked(env, sid12(obj.id))) return json({ received: true, ignored: true }, 200, cors);
+    let correo;
     try {
-      await createPassFromSession(env, cfg, book, obj);
+      const pass = await createPassFromSession(env, cfg, book, obj);
+      correo = pass ? await mandarCorreoDeCompra(env, cfg, book, obj, pass) : 'no';
     } catch (e) {
       console.error('webhook pase', e.message);
       return json({ error: 'pass_error' }, 500, cors); // Stripe lo reintenta
     }
-    return json({ received: true, pass: true }, 200, cors);
+    // El pase ya existe; solo falló el correo por algo pasajero: Stripe vuelve a avisar y se intenta otra vez
+    if (correo === 'reintentar') return json({ error: 'mail_error' }, 500, cors);
+    return json({ received: true, pass: true, correo }, 200, cors);
   }
   // Reembolso total o disputa (contracargo): el pase se cancela. Un reembolso parcial no lo cancela.
   const cancels = (event.type === 'charge.refunded' && obj.refunded === true) || event.type === 'charge.dispute.created';
@@ -1280,7 +1285,7 @@ async function handleAdminCodes(request, env, cors) {
 }
 
 // ---------------------------------------------------------------------------
-// Recuperar el pase con el correo de la compra (C3). El código NUNCA se muestra en pantalla: solo se manda al correo con el que se pagó.
+// Correos con el pase: uno al terminar la compra (mandarCorreoDeCompra) y otro para recuperarlo (C3). El código NUNCA se muestra en pantalla: solo se manda al correo con el que se pagó.
 // Necesita un servicio de correo (Resend): variables RESEND_API_KEY y RECOVERY_FROM. Sin ellas la función no se ofrece.
 // ---------------------------------------------------------------------------
 const MAX_RESETS = 3;
@@ -1296,14 +1301,48 @@ const RECOVERY_TEXT = {
   it: { subject: 'Il tuo pass Xolotli', hello: 'Ecco i tuoi pass Xolotli. Inserisci il codice nell’app (Pass → «Ho un codice») sul tuo nuovo telefono.', line: (n, c, d) => `${n}: codice ${c} (vale ${d} giorni dal primo audio a pagamento)`, bye: 'Se non hai richiesto questa e-mail, ignorala: nessuno può usare il tuo pass senza il codice.' },
 };
 
+/** Manda un correo con Resend. `unico` evita que el mismo correo salga dos veces si se pide de nuevo (Resend lo recuerda 24 horas). */
+const enviarCorreo = (env, to, mensaje, unico = '') =>
+  fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json', ...(unico ? { 'Idempotency-Key': unico } : {}) },
+    body: JSON.stringify({ from: env.RECOVERY_FROM, reply_to: 'contacto@xolotli.com', to: [to], ...mensaje }),
+  });
+
+/** Nombre de un sitio o de un pase combinado, como lo lee la gente. */
+const nombreDelPase = (book, site, lang) => book.table?.combos[site]?.nombre?.[lang] || book.table?.combos[site]?.nombre?.es || book.table?.sites[site]?.nombre || site;
+
 async function sendRecoveryEmail(env, to, lang, lines) {
   const t = RECOVERY_TEXT[lang] || RECOVERY_TEXT.es;
-  const res = await fetch('https://api.resend.com/emails', {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ from: env.RECOVERY_FROM, reply_to: 'contacto@xolotli.com', to: [to], subject: t.subject, text: `${t.hello}\n\n${lines.map((l) => `• ${l}`).join('\n')}\n\n${t.bye}\n\nXolotli · xolotli.com` }),
-  });
+  const res = await enviarCorreo(env, to, { subject: t.subject, text: `${t.hello}\n\n${lines.map((l) => `• ${l}`).join('\n')}\n\n${t.bye}\n\nXolotli · xolotli.com` });
   return res.ok;
+}
+
+/**
+ * Al terminar una compra: manda el pase (enlace y código) al correo con el que se pagó, una sola vez por compra.
+ * Devuelve 'enviado', 'ya' (se mandó antes), 'no' (sin servicio de correo, sin dirección, o Resend la rechazó) o 'reintentar' (fallo pasajero).
+ */
+async function mandarCorreoDeCompra(env, cfg, book, session, pass) {
+  const to = String(session.customer_details?.email || '').trim().toLowerCase();
+  if (!recoveryReady(env) || !EMAIL_RE.test(to)) return 'no';
+  const marca = `m:${session.id}`;
+  if (await env.PASES.get(marca)) return 'ya';
+  const idioma = normalizeLang(session.locale);
+  const enlace = enlaceDelPase({ base: cfg.origins[0] || 'https://xolotli.com', sitio: book.table?.sites[pass.site] ? pass.site : '', idioma, codigo: pass.code });
+  const mensaje = correoDeCompra({ idioma, nombre: nombreDelPase(book, pass.site, idioma), codigo: pass.code, enlace, dias: pass.days || cfg.days, plazo: cfg.sessionDays, telefonos: cfg.maxDevices });
+  let status;
+  try {
+    status = (await enviarCorreo(env, to, mensaje, `compra/${session.id}`)).status;
+  } catch {
+    status = 0;
+  }
+  // 409: el mismo correo ya se pidió hace un momento (dos avisos a la vez)
+  if ((status >= 200 && status < 300) || status === 409) {
+    await env.PASES.put(marca, '1', { expirationTtl: cfg.sessionDays * 86400 });
+    return 'enviado';
+  }
+  console.error('correo de compra', status);
+  return status === 0 || status === 429 || status >= 500 ? 'reintentar' : 'no';
 }
 
 async function handleRecover(request, env, cfg, cors) {
@@ -1335,8 +1374,7 @@ async function handleRecover(request, env, cfg, cors) {
       pass.resets = (pass.resets || 0) + 1;
       await savePass(env, cfg, sess.id, pass);
     }
-    const name = book.table?.combos[site]?.nombre?.[lang] || book.table?.combos[site]?.nombre?.es || book.table?.sites[site]?.nombre || site;
-    lines.push((RECOVERY_TEXT[lang] || RECOVERY_TEXT.es).line(name, pass.code, pass.days || cfg.days));
+    lines.push((RECOVERY_TEXT[lang] || RECOVERY_TEXT.es).line(nombreDelPase(book, site, lang), pass.code, pass.days || cfg.days));
   }
   // Misma respuesta haya o no pases: no se confirma a nadie si un correo tiene compras
   if (lines.length) {

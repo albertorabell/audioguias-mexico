@@ -95,6 +95,8 @@ export async function startCheckout(siteId: string, lang: SupportedLanguage, pro
   const r = await post('/checkout', { siteId: siteId.toLowerCase(), lang, deviceId: getOrCreateDeviceId(), returnUrl, ...(promo ? { promo } : {}), ...(currency ? { currency } : {}), ...(aliado ? { aliado } : {}) });
   if (!r.ok) return r;
   if (typeof r.data?.url !== 'string' || !/^https:\/\//.test(r.data.url)) return { ok: false, error: 'stripe_error' };
+  // Se anota antes de salir a Stripe: si paga y cierra la ventana sin volver, el pase se activa solo al abrir la app otra vez en este teléfono
+  savePendingSession(r.data.sessionId);
   return { ok: true, data: { url: r.data.url } };
 }
 
@@ -206,14 +208,15 @@ export type PaymentReturn = { status: 'paid'; sessionId: string } | { status: 'c
 
 const PENDING_KEY = 'audioguias_pending_session';
 const PENDING_SINCE_KEY = 'audioguias_pending_since';
+const SESSION_ID_RE = /^cs_(test|live)_[A-Za-z0-9]{10,200}$/;
 // Un pago pendiente se sigue intentando canjear hasta por 7 días; después se olvida (el servidor tampoco lo aceptaría mucho más tiempo)
 const PENDING_MAX_AGE_MS = 7 * 24 * 3600 * 1000;
 
-/** Pago de regreso de Stripe que todavía no se pudo canjear (por ejemplo, no había internet). Se reintenta al abrir la app. */
+/** Pago que todavía no se canjea: salió a Stripe y no ha vuelto, o volvió sin internet. Se reintenta al abrir la app. */
 function getPendingSession(): string | null {
   try {
     const v = localStorage.getItem(PENDING_KEY);
-    if (!v || !/^cs_(test|live)_[A-Za-z0-9]{10,200}$/.test(v)) return null;
+    if (!v || !SESSION_ID_RE.test(v)) return null;
     const since = parseInt(localStorage.getItem(PENDING_SINCE_KEY) || '0', 10);
     if (since && Date.now() - since > PENDING_MAX_AGE_MS) {
       clearPendingSession();
@@ -222,6 +225,16 @@ function getPendingSession(): string | null {
     return v;
   } catch {
     return null;
+  }
+}
+
+function savePendingSession(id: unknown): void {
+  if (typeof id !== 'string' || !SESSION_ID_RE.test(id)) return;
+  try {
+    localStorage.setItem(PENDING_KEY, id);
+    localStorage.setItem(PENDING_SINCE_KEY, String(Date.now()));
+  } catch {
+    /* si no se puede guardar, el canje se intenta igual al regresar de Stripe */
   }
 }
 
@@ -259,17 +272,13 @@ export function readPaymentReturn(): PaymentReturn | null {
     const flag = params.get('pago');
     if (flag === 'ok') {
       const id = params.get('session_id') || '';
-      if (/^cs_(test|live)_[A-Za-z0-9]{10,200}$/.test(id)) {
+      if (SESSION_ID_RE.test(id)) {
         result = { status: 'paid', sessionId: id };
-        try {
-          localStorage.setItem(PENDING_KEY, id);
-          localStorage.setItem(PENDING_SINCE_KEY, String(Date.now()));
-        } catch {
-          /* si no se puede guardar, el canje se intenta igual una vez */
-        }
+        savePendingSession(id);
       }
     } else if (flag === 'cancelado') {
       result = { status: 'cancelled' };
+      clearPendingSession(); // no pagó: no hay nada que confirmar después
     }
     if (flag) {
       params.delete('pago');
