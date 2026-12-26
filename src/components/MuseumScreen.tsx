@@ -44,7 +44,7 @@ import { RouteListRow, routeCovers } from './RouteListRow';
 import { esCaminata } from '../utils/caminata';
 import { PrimeraParada, elegirPrimeraParada } from './PrimeraParada';
 import { TodasLasParadas } from './TodasLasParadas';
-import { FranjaOperador, Operador } from './FranjaOperador';
+import { FranjaOperador, Operador, EstadoRegalo } from './FranjaOperador';
 
 export interface ContinueInfo {
   eyebrow: string;
@@ -81,6 +81,9 @@ interface MuseumScreenProps {
   zones?: boolean;
   /** Empresa que da la guía a sus pasajeros: su logo va arriba de la foto. */
   operador?: Operador | null;
+  /** Pase de regalo de esa empresa (null si no trae, o si este teléfono ya tiene la guía completa). */
+  regalo?: EstadoRegalo | null;
+  onActivarRegalo?: () => void;
 }
 
 /** Ordena las piezas de una sala como se recorren. */
@@ -167,6 +170,8 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
   onOpenRoutes,
   zones = false,
   operador = null,
+  regalo = null,
+  onActivarRegalo,
 }) => {
   const { strings, currentLanguage } = useLanguage();
   const u = strings.ui;
@@ -263,7 +268,8 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
   const freePieces = useMemo(() => (hasPass || !onOpenPiece ? [] : pieces.filter((p) => p.is_free).sort(byOrder).slice(0, 8)), [pieces, hasPass, onOpenPiece]);
 
   /** Qué se compra y cómo: solo para quien aún no tiene pase y en sitios que se venden con pase (no los de código ni los gratis). */
-  const showPass = !hasPass && site.access !== 'code' && site.access !== 'free';
+  const porActivar = !!regalo && regalo.paso !== 'activado' && !(regalo.paso === 'error' && /^code_(exhausted|expired)$/.test(regalo.error));
+  const showPass = !hasPass && !porActivar && site.access !== 'code' && site.access !== 'free';
   const price = passPrice(site, currentLanguage, SPEECH_LOCALE[currentLanguage]);
 
   // «Escucha la primera parada»: la primera del recorrido principal; si es de pago y no hay pase, la primera gratis
@@ -293,7 +299,7 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
       />
 
       <main>
-        {operador && <FranjaOperador operador={operador} />}
+        {operador && <FranjaOperador operador={operador} regalo={regalo} onActivar={onActivarRegalo} />}
         {/* Portada: foto a todo lo ancho y, debajo, el nombre, dónde está y de qué trata */}
         <header id="site-hero">
           {coverPiece && (
@@ -447,7 +453,7 @@ export const MuseumScreen: React.FC<MuseumScreenProps> = ({
         )}
 
         {/* Prueba gratis: las obras abiertas, para que se escuche cómo suena antes de comprar */}
-        {freePieces.length > 0 && onOpenPiece && (
+        {freePieces.length > 0 && onOpenPiece && !porActivar && (
           <section id="free-pieces" className="mt-10 scroll-mt-20" aria-labelledby="free-title">
             <div className="px-5">
               <h2 id="free-title" className="font-serif text-[1.625rem] leading-tight font-medium text-balance">

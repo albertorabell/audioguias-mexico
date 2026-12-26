@@ -270,6 +270,62 @@ test('cobro solo en Teotihuacán: el museo se abre gratis, sin botón de pase ni
   await expect(page.locator('#modal-paywall')).toHaveCount(0);
 });
 
+/** Una empresa de ensayo que da el museo (los datos de Teotihuacán no están en el repositorio). */
+const conEmpresa = (page) =>
+  page.route('**/operadores/we-fly.json', (r) => r.fulfill({ json: { nombre: 'We Fly', sitio: 'mna', muestra: true } }));
+
+test('pases de una empresa: abrir su enlace no gasta el pase; el botón lo activa y quita los candados', async ({ page }) => {
+  const api = await simularCobro(page);
+  await simularAudio(page, { privado: true });
+  await conEmpresa(page);
+  await page.goto('/con/we-fly?pase=WEFLY-AB12-CD34');
+  await expect(page.locator('#regalo-operador')).toContainText('te regala la guía completa');
+  await expect(page.locator('#franja-operador')).not.toContainText('todavía no la ofrece');
+  // A quien ya le regalaron la guía no se le habla de comprar
+  await expect(page.locator('#free-pieces')).toHaveCount(0);
+  expect(api.calls.filter((c) => c.path === '/code')).toEqual([]);
+  // El candado lleva al regalo, no a la ventana de compra
+  await page.locator('#btn-unlock-pass-nav').click();
+  await expect(page.locator('#modal-paywall')).toHaveCount(0);
+  await page.locator('#btn-activar-regalo').click();
+  await expect(page.locator('#regalo-operador')).toContainText('Listo.');
+  const canjes = api.calls.filter((c) => c.path === '/code');
+  expect(canjes).toHaveLength(1);
+  expect(canjes[0].body).toMatchObject({ code: 'WEFLYAB12CD34', siteId: 'mna' });
+  await expect(page.locator('#btn-unlock-pass-nav')).toHaveCount(0);
+  // El enlace se puede volver a compartir con su código
+  await expect(page).toHaveURL(/\/con\/we-fly\?pase=WEFLY-AB12-CD34$/);
+  // …pero no se queda en la dirección de cada obra
+  await page.locator('#btn-start-tour').click();
+  await page.locator('[role=dialog] button.btn-primary').first().click();
+  await expect(page).toHaveURL(/\/sitio\/mna\/[^?]+$/);
+  await page.goBack();
+  await expect(page).toHaveURL(/\/con\/we-fly\?pase=/);
+  await page.reload();
+  await expect(page.locator('#franja-operador')).toContainText('Cortesía de');
+  await expect(page.locator('#btn-activar-regalo')).toHaveCount(0);
+});
+
+test('pases de una empresa: si ya se usaron todos, lo dice y se puede comprar', async ({ page }) => {
+  const api = await simularCobro(page, { code: 'code_exhausted' });
+  await conEmpresa(page);
+  await page.goto('/con/we-fly?pase=WEFLYAB12CD34');
+  await page.locator('#btn-activar-regalo').click();
+  await expect(page.locator('#regalo-operador')).toContainText('Ya se usaron todos los pases');
+  await expect(page.locator('#btn-activar-regalo')).toHaveCount(0);
+  await page.locator('#btn-unlock-pass-nav').click();
+  await expect(page.locator('#modal-paywall')).toBeVisible();
+  expect(api.calls.filter((c) => c.path === '/code')).toHaveLength(1);
+});
+
+test('página de una empresa sin código: es una muestra y no ofrece pases', async ({ page }) => {
+  await simularCobro(page);
+  await conEmpresa(page);
+  await page.goto('/con/we-fly');
+  await expect(page.locator('#franja-operador')).toContainText('todavía no la ofrece');
+  await expect(page.locator('#regalo-operador')).toHaveCount(0);
+});
+
 // ───────────────────────── Cobro ─────────────────────────
 
 test('cobro: la ventana muestra el precio real, y "Pagar" manda a Stripe con los datos correctos', async ({ page }) => {
