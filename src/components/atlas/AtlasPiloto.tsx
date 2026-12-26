@@ -5,6 +5,8 @@ type Props = {
   siteId:string;
   language:string;
   pieceId?:string|null;
+  /** Paradas del recorrido en curso, en orden: «Siguiente» avanza por ellas. Vacío sin recorrido. */
+  routeIds?:string[];
   baseUrl:string; // Directorio servido por la misma app, por ejemplo /atlas/
   onRequestOpen:(pieceId:string)=>void; // Resolver en MapScreen con la política de acceso existente
   fallback:ReactNode; // Vista anterior si falta el paquete
@@ -12,13 +14,13 @@ type Props = {
 };
 
 // Probar en una vista opcional dentro de MapScreen. No toma control del reproductor.
-export function AtlasPiloto({siteId,language,pieceId,baseUrl,onRequestOpen,fallback,loading}:Props){
+export function AtlasPiloto({siteId,language,pieceId,routeIds,baseUrl,onRequestOpen,fallback,loading}:Props){
  const id=siteId.toLowerCase(), lang=language.toLowerCase().split(/[-_]/)[0];
  const host=useRef<HTMLDivElement>(null);
  const view=useRef<Viewer|null>(null);
- const latest=useRef({lang,pieceId,onRequestOpen});
+ const latest=useRef({lang,pieceId,routeIds,onRequestOpen});
  const [status,setStatus]=useState<'loading'|'error'|'ready'>('loading');
- useEffect(()=>{latest.current={lang,pieceId,onRequestOpen}},[lang,pieceId,onRequestOpen]);
+ useEffect(()=>{latest.current={lang,pieceId,routeIds,onRequestOpen}},[lang,pieceId,routeIds,onRequestOpen]);
  useEffect(()=>{
   const node=host.current;
   const controller=new AbortController();
@@ -39,7 +41,7 @@ export function AtlasPiloto({siteId,language,pieceId,baseUrl,onRequestOpen,fallb
     return new URL(file,base).href;
    };
    view.current=mountXolotli(node,db,asset,{site:id,piece:latest.current.pieceId||undefined,
-    lang:latest.current.lang,fixed:true,onOpen:pid=>latest.current.onRequestOpen(pid)});
+    lang:latest.current.lang,fixed:true,route:latest.current.routeIds,onOpen:pid=>latest.current.onRequestOpen(pid)});
    node.shadowRoot?.addEventListener('error',missing,true);
    setStatus('ready');
   }
@@ -48,6 +50,7 @@ export function AtlasPiloto({siteId,language,pieceId,baseUrl,onRequestOpen,fallb
   return ()=>{alive=false;controller.abort();node?.shadowRoot?.removeEventListener('error',missing,true);view.current?.destroy();view.current=null};
  },[id,baseUrl]);
  useEffect(()=>{view.current?.setLanguage(lang)},[lang]);
+ useEffect(()=>{view.current?.setRoute(routeIds||[])},[routeIds]);
  useEffect(()=>{if(pieceId)view.current?.show(id,pieceId)},[id,pieceId]);
  return <>{status==='error'?fallback:status==='loading'?loading:null}<div ref={host} hidden={status!=='ready'} style={{display:status==='ready'?'block':'none'}}/></>;
 }
