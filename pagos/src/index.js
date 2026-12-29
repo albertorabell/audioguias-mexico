@@ -1320,17 +1320,19 @@ async function sendRecoveryEmail(env, to, lang, lines) {
 async function mandarCorreoDeCompra(env, cfg, book, session, pass) {
   const to = String(session.customer_details?.email || '').trim().toLowerCase();
   if (!recoveryReady(env) || !EMAIL_RE.test(to)) return 'no';
-  const marca = `m:${session.id}`;
+  const marca = `mq:${session.id}`;
   if (await env.PASES.get(marca)) return 'ya';
   const idioma = normalizeLang(session.locale);
   const destino = { base: cfg.origins[0] || 'https://xolotli.com', sitio: book.table?.sites[pass.site] ? pass.site : '', codigo: pass.code };
   const enlace = enlaceDelPase({ ...destino, idioma });
-  const mensaje = correoDeCompra({ idioma, nombre: nombreDelPase(book, pass.site, idioma), codigo: pass.code, enlace, enlaceSegundo: enlaceDelPase(destino), dias: pass.days || cfg.days, plazo: cfg.sessionDays, telefonos: cfg.maxDevices });
-  let status;
-  try {
-    status = (await enviarCorreo(env, to, mensaje, `compra/${session.id}`)).status;
-  } catch {
-    status = 0;
+  const datos = { idioma, nombre: nombreDelPase(book, pass.site, idioma), codigo: pass.code, enlace, enlaceSegundo: enlaceDelPase(destino), dias: pass.days || cfg.days, plazo: cfg.sessionDays, telefonos: cfg.maxDevices };
+  const intentar = (mensaje, unico) => enviarCorreo(env, to, mensaje, unico).then((r) => r.status, () => 0);
+  const mensaje = correoDeCompra(datos);
+  let status = await intentar(mensaje, `compra/${session.id}`);
+  // Rechazado: puede ser por la imagen del QR. El pase importa más que la imagen, así que se manda sin ella
+  if (mensaje.attachments && status >= 400 && status < 500 && status !== 409 && status !== 429) {
+    console.error('correo de compra con QR', status);
+    status = await intentar(correoDeCompra({ ...datos, conQr: false }), `compra/${session.id}/sin-qr`);
   }
   // 409: el mismo correo ya se pidió hace un momento (dos avisos a la vez)
   if ((status >= 200 && status < 300) || status === 409) {

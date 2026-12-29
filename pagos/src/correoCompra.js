@@ -137,11 +137,11 @@ export function qrGif(enlace) {
 }
 
 /** Arma el correo de la compra: { subject, text, html } y, con segundo teléfono, el QR en `attachments` (la imagen va dentro del correo). */
-export function correoDeCompra({ idioma, nombre, codigo, enlace, enlaceSegundo = '', dias, plazo, telefonos }) {
+export function correoDeCompra({ idioma, nombre, codigo, enlace, enlaceSegundo = '', dias, plazo, telefonos, conQr = true }) {
   const t = TEXTOS[idioma] || TEXTOS.es;
   const reglas = t.reglas(dias, plazo, telefonos);
   const segundo = telefonos > 1 ? enlaceSegundo : '';
-  const qr = segundo ? qrGif(segundo) : '';
+  const qr = segundo && conQr ? qrGif(segundo) : '';
   const text = [t.titulo, `${nombre}\n${t.guardar}`, `${t.abrir}\n${enlace}`, t.activo, `${t.codigo}\n${codigo}`, ...(segundo ? [`${t.dos}\n${t.dosSinQr}\n${segundo}`, t.navegador] : []), reglas, t.ayuda, 'Xolotli · xolotli.com'].join('\n\n');
   const p = (s, extra = '') => `<p style="margin:0 0 16px;${extra}">${s}</p>`;
   const html = `<!doctype html><html lang="${TEXTOS[idioma] ? idioma : 'es'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t.asunto(nombre))}</title></head>`

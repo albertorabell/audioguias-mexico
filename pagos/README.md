@@ -27,7 +27,7 @@ Este archivo es la referencia técnica.
 
 ## Correo con el pase
 
-Cuando Stripe avisa que una compra se pagó (`checkout.session.completed`), el servidor crea el pase y lo manda al correo de la compra: enlace que lo activa y código, en el idioma en que se pagó (`src/correoCompra.js`). Trae también el enlace y el QR para el segundo teléfono; el QR se dibuja en el servidor (`src/vendor/qrcode-generator.mjs`, licencia MIT) y va como imagen dentro del correo. Sale una sola vez por compra (marca `m:<sesión>` en KV). Si Resend falla por algo pasajero (sin conexión, 429 o 5xx) se contesta 500 y Stripe vuelve a avisar. Necesita `RESEND_API_KEY` y `RECOVERY_FROM`; sin ellas no se manda nada y el pase se crea igual.
+Cuando Stripe avisa que una compra se pagó (`checkout.session.completed`), el servidor crea el pase y lo manda al correo de la compra: enlace que lo activa y código, en el idioma en que se pagó (`src/correoCompra.js`). Trae también el enlace y el QR para el segundo teléfono; el QR se dibuja en el servidor (`src/vendor/qrcode-generator.mjs`, licencia MIT) y va como imagen dentro del correo. Sale una sola vez por compra (marca `mq:<sesión>` en KV). Si Resend falla por algo pasajero (sin conexión, 429 o 5xx) se contesta 500 y Stripe vuelve a avisar. Necesita `RESEND_API_KEY` y `RECOVERY_FROM`; sin ellas no se manda nada y el pase se crea igual.
 
 Además, la app anota la compra antes de salir a Stripe: si la persona paga y cierra la ventana, el pase se activa al abrir la app otra vez en ese teléfono.
 

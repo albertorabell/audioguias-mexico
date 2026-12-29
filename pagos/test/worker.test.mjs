@@ -1202,7 +1202,9 @@ function conCorreo(estado = 200) {
   globalThis.fetch = async (url, init = {}) => {
     if (String(url) !== 'https://api.resend.com/emails') return previa(url, init);
     if (!buzon.estado) throw new Error('sin conexión');
-    buzon.enviados.push({ ...JSON.parse(init.body), unico: init.headers['Idempotency-Key'] });
+    const cuerpo = JSON.parse(init.body);
+    if (buzon.sinImagenes && cuerpo.attachments) return new Response('{}', { status: 422 });
+    buzon.enviados.push({ ...cuerpo, unico: init.headers['Idempotency-Key'] });
     return new Response('{}', { status: buzon.estado });
   };
   return buzon;
@@ -1340,4 +1342,16 @@ test('correo de la compra: sección del segundo teléfono en los 7 idiomas; si e
     const uno = correoDeCompra({ ...base, idioma, enlace, enlaceSegundo, telefonos: 1 });
     assert.ok(!uno.attachments && !uno.html.includes('cid:') && !uno.text.includes(enlaceSegundo), idioma);
   }
+});
+
+test('compra: si el servicio de correo rechaza la imagen del QR, el pase sale igual, sin imagen y con su enlace', async () => {
+  const buzon = conCorreo();
+  buzon.sinImagenes = true;
+  assert.equal((await (await enviarWebhook(compra())).json()).correo, 'enviado');
+  assert.equal(buzon.enviados.length, 1);
+  const { code } = JSON.parse(await env.PASES.get('s:cs_test_PAGADA123456'));
+  const m = buzon.enviados[0];
+  assert.ok(!m.attachments && !m.html.includes('cid:') && !/QR/.test(m.html));
+  assert.ok(m.html.includes(code) && m.html.includes(`?pase=${code}`));
+  assert.equal(m.unico, 'compra/cs_test_PAGADA123456/sin-qr');
 });
