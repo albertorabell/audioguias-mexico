@@ -21,6 +21,7 @@ import { PL_GROUPS } from './pl';
 import { DE_GROUPS } from './de';
 import { PT_GROUPS } from './pt';
 import { IT_GROUPS } from './it';
+import { JA_GROUPS } from './ja';
 import { SITE_OVERRIDES, SiteKind } from './sitio';
 import { getCurrentSiteKind, getCurrentSiteName } from './runtime';
 
@@ -81,7 +82,7 @@ function baseStrings(lang: SupportedLanguage, kind: SiteKind): Strings {
   if (cache[key]) return cache[key]!;
   const out: any = {};
   for (const [name, g] of Object.entries(groups) as [string, any][]) {
-    out[name] = lang === 'es' ? g.es : mergeGroup(g.es, g[lang] ?? (lang === 'pl' ? PL_GROUPS[name] : lang === 'de' ? DE_GROUPS[name] : lang === 'pt' ? PT_GROUPS[name] : lang === 'it' ? IT_GROUPS[name] : undefined));
+    out[name] = lang === 'es' ? g.es : mergeGroup(g.es, g[lang] ?? (lang === 'pl' ? PL_GROUPS[name] : lang === 'de' ? DE_GROUPS[name] : lang === 'pt' ? PT_GROUPS[name] : lang === 'it' ? IT_GROUPS[name] : lang === 'ja' ? JA_GROUPS[name] : undefined));
   }
   if (kind === 'site') {
     // Palabras de sitio arqueológico: primero las del español y encima las del idioma (si las hay)
