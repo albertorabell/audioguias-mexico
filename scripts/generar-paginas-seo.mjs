@@ -7,7 +7,7 @@ import { hacerOg, ogNombre } from './og-lib.mjs';
 import path from 'node:path';
 import { TERMS, TERMS_UPDATED } from '../src/i18n/terminos.js';
 import { PRIVACY } from '../src/i18n/privacidad.js';
-import { PAGINAS, IDIOMAS, DOMINIO, detalleDeSitio, armarPagina, armarSitemap, direccion, idiomaDisponible, armarPiezaPagina, piezaPublicable, direccionPieza, tituloDePieza, clipDe, armarLlms, armarMapaGuias, ajustes, HUBS, armarHub, direccionHub, leerGuiaDestino, armarGuiaDestino, direccionDestino, recortar, OG_LEMA, armarPortadaEstatica, inyectarPortada, armarPortadaIdioma, hreflangPortadas, direccionPortada } from './seo-lib.mjs';
+import { PAGINAS, IDIOMAS, IDIOMAS_GUIAS, DOMINIO, detalleDeSitio, armarPagina, armarSitemap, direccion, idiomaDisponible, armarPiezaPagina, piezaPublicable, direccionPieza, tituloDePieza, clipDe, armarLlms, armarMapaGuias, ajustes, HUBS, armarHub, direccionHub, leerGuiaDestino, armarGuiaDestino, direccionDestino, recortar, OG_LEMA, armarPortadaEstatica, inyectarPortada, armarPortadaIdioma, hreflangPortadas, direccionPortada } from './seo-lib.mjs';
 
 import { armarCalendario, IDIOMAS_CALENDARIO } from './calendario-lib.mjs';
 
@@ -185,7 +185,7 @@ const destinos = {};
 if (fs.existsSync(DESTINOS_DIR)) {
   for (const d of fs.readdirSync(DESTINOS_DIR)) {
     const versiones = {};
-    for (const l of IDIOMAS) {
+    for (const l of IDIOMAS_GUIAS) {
       const f = path.join(DESTINOS_DIR, d, `${l}.md`);
       if (fs.existsSync(f)) versiones[l] = leerGuiaDestino(fs.readFileSync(f, 'utf-8'));
     }
@@ -220,7 +220,7 @@ for (const hub of Object.values(HUBS)) {
 for (const versiones of Object.values(destinos)) {
   const hub = Object.values(HUBS).find((h) => h.destino === versiones.destino);
   const g = [];
-  for (const lang of IDIOMAS.filter((l) => versiones[l])) {
+  for (const lang of IDIOMAS_GUIAS.filter((l) => versiones[l])) {
     const hubLink = hub && idiomasHub(hub).includes(lang) ? { nombre: hub.h1[lang], url: direccionHub(hub, lang) } : null;
     const r = armarGuiaDestino({ lang, versiones, enlaceGuia: enlaceGuiaEn(lang), hub: hubLink });
     escribir(direccionDestino(versiones[lang].meta, lang), r.html);
