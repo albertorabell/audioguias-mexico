@@ -25,7 +25,7 @@ export function leerDefinicionesRutas(filas) {
     if (/^(si|sí|true|verdadero|1|x)$/i.test(String(o.principal || ''))) def.principal = true;
     // resumen = una línea que dice de qué trata el recorrido; sale en la portada del sitio, bajo el nombre
     if (o.resumen) def.summary = o.resumen;
-    for (const l of ['en', 'fr', 'pl', 'de', 'pt', 'it']) {
+    for (const l of ['en', 'fr', 'pl', 'de', 'pt', 'it', 'ja']) {
       if (o[`nombre_${l}`]) def[`name_${l}`] = o[`nombre_${l}`];
       if (o[`descripcion_${l}`]) def[`description_${l}`] = o[`descripcion_${l}`];
       if (o[`resumen_${l}`]) def[`summary_${l}`] = o[`resumen_${l}`];
@@ -96,7 +96,7 @@ export function leerAntesDeIr(filas) {
       item.link = o.enlace;
       if (o.enlace_texto) item.link_label = o.enlace_texto;
     }
-    for (const l of ['en', 'fr', 'pl', 'de', 'pt', 'it']) {
+    for (const l of ['en', 'fr', 'pl', 'de', 'pt', 'it', 'ja']) {
       if (o[`titulo_${l}`]) item[`title_${l}`] = o[`titulo_${l}`];
       if (o[`texto_${l}`]) item[`text_${l}`] = o[`texto_${l}`];
       if (o[`enlace_texto_${l}`]) item[`link_label_${l}`] = o[`enlace_texto_${l}`];
@@ -150,7 +150,7 @@ export function entradaSitio(sitio, salas, piezas, previa = {}, { preview = fals
     description: sitio.descripcion || previa.description || '',
     // Presentación larga del sitio (columna `introduccion` de CONTROL; párrafos separados por una línea en blanco)
     intro: sitio.introduccion || previa.intro || '',
-    ...Object.fromEntries(['en', 'fr', 'pl', 'de', 'pt', 'it'].map((l) => [`intro_${l}`, sitio[`introduccion_${l}`] || previa[`intro_${l}`] || '']).filter(([, v]) => v)),
+    ...Object.fromEntries(['en', 'fr', 'pl', 'de', 'pt', 'it', 'ja'].map((l) => [`intro_${l}`, sitio[`introduccion_${l}`] || previa[`intro_${l}`] || '']).filter(([, v]) => v)),
     // Descripción corta, insignia y ubicación por idioma (columnas descripcion_en, insignia_en, ubicacion_en… de CONTROL)
     ...Object.fromEntries(
       ['en', 'fr', 'pl', 'de', 'pt', 'it', 'ja', 'zh', 'ko', 'ru'].flatMap((l) =>
@@ -240,7 +240,7 @@ export function leerCombos(filas, avisar = () => {}) {
     if (!mxn) { avisar(`PASE_COMBINADO: «${id}» no tiene precio_mxn; no se vende.`); return; }
     const sitios = quitarAcentos(o.sitios).toLowerCase().trim() === 'todos' ? 'todos' : o.sitios.split(/[,;]/).map((x) => x.trim().toLowerCase()).filter(Boolean);
     const nombre = { es: o.nombre || id };
-    for (const l of ['en', 'fr', 'pl', 'de', 'pt', 'it']) if (o[`nombre_${l}`]) nombre[l] = o[`nombre_${l}`];
+    for (const l of ['en', 'fr', 'pl', 'de', 'pt', 'it', 'ja']) if (o[`nombre_${l}`]) nombre[l] = o[`nombre_${l}`];
     const dias = Math.round(Number(String(o.dias || '').replace(',', '.')));
     if (o.dias && !(dias >= 1 && dias <= 400)) avisar(`PASE_COMBINADO «${id}»: dias «${o.dias}» no es un número de 1 a 400; se usan 30.`);
     out.push({ id, nombre, sitios, mxn, usd: monto(o.precio_usd), ...(dias >= 1 && dias <= 400 ? { dias } : {}) });
