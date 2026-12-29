@@ -270,6 +270,39 @@ const it: ContactoText = {
   privacy: ['Se ci scrivi', 'Se ci scrivi o lasci un’opinione al termine di un percorso, salviamo ciò che scrivi, le stelle, il sito, la tappa e la lingua che stavi vedendo e, solo se lo digiti, la tua e-mail per risponderti. I dati vengono cancellati dopo 90 giorni. Un’opinione viene pubblicata solo se spunti il permesso, e sempre senza il tuo nome. Le risposte a «Ti è piaciuta questa tappa?» sono un conteggio anonimo per tappa, senza nulla che ti identifichi.'],
 };
 
-const TEXTS: Partial<Record<SupportedLanguage, ContactoText>> = { es, en, fr, pl, de, pt, it };
+const ja: ContactoText = {
+  messageLabel: 'メッセージ',
+  messagePlaceholder: '質問、アイデア、直してほしいことなど',
+  emailLabel: 'メールアドレス（任意）',
+  emailHint: '返信が必要な場合のみ。ほかの目的には使いません。',
+  send: '送信',
+  sending: '送信中…',
+  sent: 'ありがとうございます。受け取りました。',
+  failed: '送信できませんでした。接続を確認して、もう一度お試しください。',
+  badEmail: 'このメールアドレスは正しくないようです。',
+  busy: '本日はメッセージが多く届いています。明日もう一度お試しいただくか、メールでご連絡ください。',
+  orWrite: 'またはこちらへ',
+  attached: (w) => `次の情報とともに送信されます：${w}`,
+  reportBtn: '誤りを報告',
+  reportTitle: '誤りを報告',
+  reportPlaceholder: '何がおかしいですか？例：音声が途切れる、テキストの内容が違う、写真がこの停留所のものではない。',
+  likeAsk: 'この停留所はいかがでしたか？',
+  likeYes: 'よかった',
+  likeNo: 'いまいち',
+  likeThanks: 'ご回答ありがとうございます。',
+  likeNoMore: '改善してほしい点を教えていただけますか？',
+  reviewTitle: 'このルートはいかがでしたか？',
+  reviewMidTitle: '見学はいかがですか？',
+  reviewLater: '今はしない',
+  reviewSub: 'あなたの感想は、ほかの人が選ぶ助けになります。',
+  reviewStars: (n) => `5つ星のうち${n}`,
+  reviewPlaceholder: '一言どうぞ（任意）',
+  reviewPermit: 'お名前なしで、感想を公開してもかまいません。',
+  reviewSend: '感想を送る',
+  reviewThanks: '感想をありがとうございます。',
+  privacy: ['ご連絡をいただいたとき', 'ご連絡をいただいた場合や、ルートの最後に感想を残していただいた場合は、書かれた内容、星の数、閲覧中のサイトと停留所と言語、そして入力された場合に限り、返信のためのメールアドレスを保存します。データは90日後に削除されます。感想は、許可にチェックを入れた場合にのみ公開され、お名前は載せません。「この停留所はいかがでしたか？」への回答は、停留所ごとの匿名の集計で、あなたを特定するものは含まれません。'],
+};
+
+const TEXTS: Partial<Record<SupportedLanguage, ContactoText>> = { es, en, fr, pl, de, pt, it, ja };
 
 export const contactoText = (lang: SupportedLanguage): ContactoText => TEXTS[lang] ?? en;

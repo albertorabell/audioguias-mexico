@@ -17,6 +17,7 @@ const NOMBRE = {
   de: 'Freiwillige Zahlung · Xolotli',
   pt: 'Pagamento voluntário · Xolotli',
   it: 'Pagamento volontario · Xolotli',
+  ja: '任意のお支払い · Xolotli',
 };
 
 export const aportesActivos = (env) => String(env.APORTES ?? '0').trim() === '1' && Boolean(env.STRIPE_SECRET_KEY);

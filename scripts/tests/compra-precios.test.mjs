@@ -58,7 +58,7 @@ test('el texto de «cuándo empieza» y el de «2 teléfonos» existen en las 7 
 test('en la portada, con acceso gratis, el precio tachado lleva «Gratis hoy» en vez de $0', () => {
   assert.doesNotMatch(home, /const cero = /);
   assert.match(home, /t\.gratisHoy/);
-  assert.equal((leer('src/i18n/portada.ts').match(/gratisHoy: '/g) || []).length, 7);
+  assert.equal((leer('src/i18n/portada.ts').match(/gratisHoy: '/g) || []).length, 8);
 });
 
 test('P03 (app): la descarga sin internet pide los audios de pago con d=1 y los guarda con la dirección de siempre', () => {

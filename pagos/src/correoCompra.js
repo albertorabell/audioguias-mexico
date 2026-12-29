@@ -80,6 +80,17 @@ const TEXTOS = {
     reglas: (d, s, t) => `Vale ${d} giorni dalla prima volta che ascolti o leggi una tappa a pagamento, e puoi iniziare fino a ${s} giorni dopo l’acquisto. Funziona su un massimo di ${t} telefoni.`,
     ayuda: 'Qualcosa non funziona? Rispondi a questa e-mail.',
   },
+  ja: {
+    asunto: (n) => `Xolotliのパス：${n}`,
+    titulo: 'ありがとうございます！パスの準備ができました',
+    guardar: 'このメールは保管してください。パスはここにあります。',
+    activo: 'お支払いの時点でパスがすでに有効になっている場合は、ほかに何もする必要はありません。',
+    abrir: 'アプリに戻る前にページを閉じてしまった場合は、持ち歩くスマートフォンで次のリンクを開いてください：',
+    boton: 'パスを有効にする',
+    codigo: 'アプリでこのコードを入力することもできます（パス →「コードを持っています」）：',
+    reglas: (d, s, t) => `有料スポットを初めて聞いたり読んだりした時から${d}日間有効です。購入から${s}日以内に使い始めてください。最大${t}台のスマートフォンで使えます。`,
+    ayuda: 'うまく動かない場合は、このメールに返信してください。',
+  },
 };
 
 export const IDIOMAS_CORREO = Object.keys(TEXTOS);

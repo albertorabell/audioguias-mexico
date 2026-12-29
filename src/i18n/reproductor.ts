@@ -17,6 +17,7 @@ const TEXTS: Partial<Record<SupportedLanguage, ReproductorText>> = {
   de: { seek: 'Audioposition', back: '10 Sekunden zurück', forward: '10 Sekunden vor', mini: 'Laufendes Audio', cerrar: 'Audio schließen' },
   pt: { seek: 'Posição do áudio', back: 'Voltar 10 segundos', forward: 'Avançar 10 segundos', mini: 'Áudio em reprodução', cerrar: 'Fechar o áudio' },
   it: { seek: 'Posizione dell’audio', back: 'Indietro di 10 secondi', forward: 'Avanti di 10 secondi', mini: 'Audio in riproduzione', cerrar: 'Chiudi l’audio' },
+  ja: { seek: '音声の再生位置', back: '10秒戻る', forward: '10秒進む', mini: '再生中の音声', cerrar: '音声を閉じる' },
 };
 
 export const reproductorText = (lang: SupportedLanguage): ReproductorText => TEXTS[lang] ?? (TEXTS.en as ReproductorText);

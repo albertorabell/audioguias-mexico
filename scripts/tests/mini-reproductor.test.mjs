@@ -17,8 +17,8 @@ test('el mini reproductor se muestra junto a las pestañas y tiene pausa, volver
   for (const id of ['btn-mini-play', 'btn-mini-abrir', 'btn-mini-cerrar']) assert.ok(m.includes(id), id);
 });
 
-test('textos del mini reproductor en las 7 lenguas', () => {
+test('textos del mini reproductor en las 8 lenguas', () => {
   const r = leer('src/i18n/reproductor.ts');
-  assert.equal((r.match(/mini: '/g) || []).length, 7);
-  assert.equal((r.match(/cerrar: '/g) || []).length, 7);
+  assert.equal((r.match(/mini: '/g) || []).length, 8);
+  assert.equal((r.match(/cerrar: '/g) || []).length, 8);
 });

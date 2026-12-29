@@ -160,6 +160,12 @@ export const Home: React.FC<HomeProps> = ({ sites, onSelectSite, onSelectCombo, 
         </div>
       </header>
 
+      {currentLanguage === 'ja' && (
+        <p className="mx-5 mb-3 rounded-lg bg-raised px-3 py-2 text-cap text-ink-3" role="note">
+          日本語版は現在、ネイティブによる確認中です。音声はスマートフォンの音声読み上げで再生されます。表現がおかしい箇所は、お知らせください。
+        </p>
+      )}
+
       <main className="px-5">
         <section className="-mx-5 relative h-[26rem] overflow-hidden bg-raised">
           <img

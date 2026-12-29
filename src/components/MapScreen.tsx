@@ -111,7 +111,7 @@ export const MapScreen: React.FC<MapScreenProps> = ({ rooms, pieces, floor, onFl
       const ids = pieces.filter((p) => insideOf[p.piece_id] === b.id).map((p) => p.piece_id);
       const nums = ids.map((id) => idx.get(id)).filter((i): i is number => i !== undefined && (!tour || i >= tour.index)).map((i) => i + 1).sort((a, c) => a - c);
       const stops = pieces.filter((p) => insideOf[p.piece_id] === b.id).sort((a, c) => (a.orden_sugerido || 0) - (c.orden_sugerido || 0)).map((p) => { const i = idx.get(p.piece_id); return { id: p.piece_id, title: p.titulo, num: i === undefined ? p.orden_sugerido : i + 1 }; });
-      return { id: b.id, name: b.name[lang], outline: b.outline && b.outline.length >= 3 ? b.outline : [], center: b.outline && b.outline.length >= 3 ? outlineCenter(b.outline) : b.center!, count: ids.length, tourNums: nums, stops, hasPlan: hasPlan && (b.pieces === 'plan' || !!b.area || !sitePlan || b.pieces.some((id) => !!sitePlan.pins[id])) };
+      return { id: b.id, name: b.name[lang] ?? b.name.en, outline: b.outline && b.outline.length >= 3 ? b.outline : [], center: b.outline && b.outline.length >= 3 ? outlineCenter(b.outline) : b.center!, count: ids.length, tourNums: nums, stops, hasPlan: hasPlan && (b.pieces === 'plan' || !!b.area || !sitePlan || b.pieces.some((id) => !!sitePlan.pins[id])) };
     }).filter((b) => b.count > 0);
   }, [buildingList, pieces, insideOf, routeIds, tour, lang, hasPlan, sitePlan]);
   const missingCoords = useMemo(() => pieces.some((p) => !insideOf[p.piece_id] && (typeof p.lat !== 'number' || typeof p.lng !== 'number')), [pieces, insideOf]);
