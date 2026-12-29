@@ -19,7 +19,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const BUCKET_RESPALDO = process.env.R2_BUCKET_RESPALDO || 'audioguias-respaldo';
 export const SHEET_RESPALDO = process.env.RESPALDO_SHEET_ID || '1Ddn0nZbpTDkXcr0s0__Q9KIDrYiRohHmXTcHH0jNxvE';
 const LIMITE_CELDA = 45000;
-const IDIOMAS = ['en', 'fr', 'pl', 'de', 'pt', 'it'];
+const IDIOMAS = ['en', 'fr', 'pl', 'de', 'pt', 'it', 'ru', 'ja']; // los mismos que sincroniza sync-sheets.js
+const CAMPO_TRADUCIDO = new RegExp(`^(.*)_(${IDIOMAS.join('|')})$`);
 
 const flag = (n) => process.argv.includes('--' + n);
 const wr = (args, opts = {}) => run('npx', ['--yes', 'wrangler@4', ...args, '--remote'], { maxBuffer: 1 << 26, ...opts });
@@ -30,7 +31,7 @@ export function filasDeTexto(tipo, id, obj) {
   const filas = [];
   for (const [k, v] of Object.entries(obj)) {
     if (typeof v !== 'string' || !v.trim()) continue;
-    const m = k.match(/^(.*)_(en|fr|pl)$/);
+    const m = k.match(CAMPO_TRADUCIDO);
     const campo = m ? m[1] : k;
     const idioma = m ? m[2] : 'es';
     const texto = v.length > LIMITE_CELDA ? v.slice(0, LIMITE_CELDA) + ' […cortado por límite de celda]' : v;
@@ -58,7 +59,7 @@ async function respaldarTextosEnDrive() {
   if (filas.length < 50) throw new Error(`Solo se encontraron ${filas.length} textos: algo salió mal, no se sobrescribe el respaldo.`);
   const fecha = new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC';
   await reemplazarPestana(SHEET_RESPALDO, 'TEXTOS', [['sitio', 'tipo', 'id', 'campo', 'idioma', `texto (respaldo del ${fecha})`], ...filas]);
-  const porIdioma = Object.fromEntries(['es', ...IDIOMAS].map((l) => [l, filas.filter((f) => f[4] === l).length]));
+  const porIdioma = Object.fromEntries(['es', ...IDIOMAS].map((l) => [l, filas.filter((f) => f[4] === l).length]).filter(([, n]) => n));
   log(`✅ Textos respaldados en Drive: ${filas.length} (${Object.entries(porIdioma).map(([l, n]) => `${l}: ${n}`).join(', ')}).`);
   console.log(`::notice title=Respaldo de textos en Drive::${filas.length} textos (${Object.entries(porIdioma).map(([l, n]) => `${l}: ${n}`).join(', ')})`);
 }
