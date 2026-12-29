@@ -317,6 +317,7 @@ export const PT_GROUPS: Record<string, any> = {
       success: (h: number) => `Pagamento confirmado! Seu passe de ${h} dias já está ativo.`,
       cancelled: 'O pagamento foi cancelado. Nenhuma cobrança foi feita.',
       codeOk: 'Passe ativado neste dispositivo.',
+      segundo: 'Ativar o segundo celular',
     },
   },
   ui: {

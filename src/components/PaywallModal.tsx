@@ -222,13 +222,13 @@ export const PaywallModal: React.FC<PaywallModalProps> = ({
     }
     let alive = true;
     import('qrcode')
-      .then((m) => m.toString(passShareUrl(passCode), { type: 'svg', margin: 1, width: 176, errorCorrectionLevel: 'M' }))
+      .then((m) => m.toString(passShareUrl(passCode, siteId), { type: 'svg', margin: 1, width: 176, errorCorrectionLevel: 'M' }))
       .then((svg) => alive && setQrSvg(svg))
       .catch(() => alive && setQrSvg(''));
     return () => {
       alive = false;
     };
-  }, [passCode]);
+  }, [passCode, siteId]);
 
   if (!isOpen) return null;
 
@@ -363,7 +363,7 @@ export const PaywallModal: React.FC<PaywallModalProps> = ({
   const handleShare = async () => {
     if (!passCode) return;
     try {
-      await navigator.share({ title: siteName, text: t.shareText(siteName, passCode), url: passShareUrl(passCode) });
+      await navigator.share({ title: siteName, text: t.shareText(siteName, passCode), url: passShareUrl(passCode, siteId) });
       track('pass_code_shared');
     } catch {
       /* la persona cerró el menú de compartir: no pasa nada */

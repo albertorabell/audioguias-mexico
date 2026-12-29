@@ -98,6 +98,7 @@ export const paywall = defineGroup(
       success: (hours: number) => `¡Pago confirmado! Tu pase de ${hours} días ya está activo.`,
       cancelled: 'El pago se canceló. No se hizo ningún cargo.',
       codeOk: 'Pase activado en este dispositivo.',
+      segundo: 'Activar el segundo teléfono',
     },
   },
   {
@@ -195,6 +196,7 @@ export const paywall = defineGroup(
       success: (hours: number) => `Payment confirmed! Your ${hours}-day pass is now active.`,
       cancelled: 'The payment was cancelled. You were not charged.',
       codeOk: 'Pass activated on this device.',
+      segundo: 'Activate the second phone',
     },
   },
   {
@@ -292,6 +294,7 @@ export const paywall = defineGroup(
       success: (hours: number) => `Paiement confirmé ! Votre pass de ${hours} jours est maintenant actif.`,
       cancelled: 'Le paiement a été annulé. Aucun montant n’a été débité.',
       codeOk: 'Pass activé sur cet appareil.',
+      segundo: 'Activer le deuxième téléphone',
     },
   }
 );

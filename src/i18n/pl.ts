@@ -286,9 +286,10 @@ export const PL_GROUPS: Record<string, any> = {
     },
     notice: {
       confirming: 'Potwierdzam płatność…',
-      success: (h: number) => `Płatność potwierdzona! Twój ${h}-godzinny karnet jest aktywny.`,
+      success: (h: number) => `Płatność potwierdzona! Twój karnet na ${h} dni jest aktywny.`,
       cancelled: 'Płatność anulowana. Nic nie pobrano.',
       codeOk: 'Karnet aktywowany na tym urządzeniu.',
+      segundo: 'Aktywuj drugi telefon',
     },
   },
   media: {

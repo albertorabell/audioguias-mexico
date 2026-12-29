@@ -4,6 +4,7 @@ import { PASS_HOURS } from '../config/pass';
 import { activatePass, getOrCreateDeviceId, getSiteLicense, pendingLicenses } from './license';
 import { getAssetUrl } from './urlHelper';
 import { slugOperador } from './operador';
+import { rutaDe } from './rutas';
 import { codigoDePase } from './codigoPase';
 import type { SiteLicense } from '../types';
 
@@ -381,9 +382,9 @@ export function capturePassFromUrl(): string | null {
   }
 }
 
-/** Dirección que activa el pase en otro teléfono (la usa el QR y el botón de compartir). */
-export function passShareUrl(code: string): string {
-  return `https://xolotli.com/?pase=${encodeURIComponent(code)}`;
+/** Dirección que activa el pase en otro teléfono y abre ahí el mismo sitio (la usa el QR y el botón de compartir). */
+export function passShareUrl(code: string, siteId = ''): string {
+  return `https://xolotli.com${rutaDe(siteId)}?pase=${encodeURIComponent(code)}`;
 }
 
 /** Nombre y descuento de un aliado activo (hotel, Airbnb…), para su enlace xolotli.com/h/<slug>. */

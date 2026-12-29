@@ -560,6 +560,39 @@ test('enlace del correo de la compra: abre el sitio en el idioma de la compra, a
   expect(new URL(page.url()).search).toBe('');
 });
 
+test('recién pagado: el aviso ofrece el segundo teléfono, muestra el QR y ese QR abre el mismo sitio con el pase activo', async ({ page, browser }) => {
+  await simularCobro(page);
+  await page.goto('/?sitio=MNA&idioma=es&pago=ok&session_id=' + SESSION);
+  await expect(page.getByTestId('payment-notice')).toContainText('Pago confirmado');
+  await page.locator('#btn-segundo-telefono').click();
+  await expect(page.getByTestId('payment-notice')).toHaveCount(0);
+  await expect(page.getByTestId('pass-qr').locator('svg')).toBeVisible();
+  await expect(page.getByTestId('pass-code')).toHaveText('ABCD-1234');
+  // Lo mismo que lleva el QR, abierto en otro teléfono
+  const otro = await (await browser.newContext()).newPage();
+  await aislar(otro);
+  await simularCobro(otro);
+  await otro.goto('/sitio/mna?pase=ABCD-1234');
+  await expect(otro.locator('#btn-pass-indicator').first()).toBeVisible();
+  expect(new URL(otro.url()).pathname).toBe('/sitio/mna');
+  await expect(otro.locator('#btn-segundo-telefono'), 'en el segundo teléfono ya no se ofrece otro').toHaveCount(0);
+  await otro.context().close();
+});
+
+test('pagó, cerró la ventana y volvió por la portada: el botón del segundo teléfono abre su sitio y el QR', async ({ page }) => {
+  await simularCobro(page);
+  await page.goto('/');
+  await page.evaluate((s) => {
+    localStorage.setItem('audioguias_pending_session', s);
+    localStorage.setItem('audioguias_pending_since', String(Date.now()));
+  }, SESSION);
+  await page.reload();
+  await page.locator('#btn-segundo-telefono').click();
+  await expect(page.getByTestId('pass-qr').locator('svg')).toBeVisible();
+  await page.locator('#btn-close-paywall-modal').click();
+  await expect(page.locator('#btn-pass-indicator').first()).toBeVisible();
+});
+
 test('pago cancelado en Stripe: se avisa y no se activa nada', async ({ page }) => {
   await simularCobro(page);
   await page.goto('/?pago=cancelado');
