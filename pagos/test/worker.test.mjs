@@ -1291,8 +1291,8 @@ test('compra: no se manda ningún pase si no está pagada o si ya se devolvió e
   assert.match(buzon.enviados[0].subject, /^Seu passe Xolotli/);
 });
 
-test('correo de la compra: existe en los 7 idiomas, con enlace, código y reglas, y no deja pasar HTML en el nombre', () => {
-  assert.deepEqual(IDIOMAS_CORREO.slice().sort(), ['de', 'en', 'es', 'fr', 'it', 'pl', 'pt']);
+test('correo de la compra: existe en los 8 idiomas, con enlace, código y reglas, y no deja pasar HTML en el nombre', () => {
+  assert.deepEqual(IDIOMAS_CORREO.slice().sort(), ['de', 'en', 'es', 'fr', 'it', 'ja', 'pl', 'pt']);
   assert.equal(enlaceDelPase({ base: 'https://xolotli.com/', sitio: 'teotihuacan', idioma: 'en', codigo: 'ABCD-2345' }), 'https://xolotli.com/sitio/teotihuacan?idioma=en&pase=ABCD-2345');
   assert.equal(enlaceDelPase({ base: 'https://xolotli.com', sitio: '', idioma: 'es', codigo: 'ABCD-2345' }), 'https://xolotli.com/?idioma=es&pase=ABCD-2345');
   const vistos = new Set();
@@ -1306,7 +1306,7 @@ test('correo de la compra: existe en los 7 idiomas, con enlace, código y reglas
     assert.ok(!m.html.includes('<b>'), idioma);
     assert.ok(!/undefined|NaN/.test(m.text + m.html), idioma);
   }
-  assert.equal(vistos.size, 7);
+  assert.equal(vistos.size, 8);
 });
 
 import { makeCode } from '../src/codigo.js';

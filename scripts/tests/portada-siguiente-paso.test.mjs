@@ -29,6 +29,6 @@ test('el audio de regalo para el camino a Teotihuacán va antes de la lista de s
   assert.ok(regalo < home.indexOf('{grupos.map((g) =>'));
 });
 
-test('las tres etiquetas nuevas existen en las 7 lenguas', () => {
-  for (const k of ['gratisSolo', 'muestraContinuar', 'muestraExplorar']) assert.equal((portada.match(new RegExp(`  ${k}: '`, 'g')) || []).length, 7, k);
+test('las tres etiquetas nuevas existen en las 8 lenguas', () => {
+  for (const k of ['gratisSolo', 'muestraContinuar', 'muestraExplorar']) assert.equal((portada.match(new RegExp(`  ${k}: '`, 'g')) || []).length, 8, k);
 });

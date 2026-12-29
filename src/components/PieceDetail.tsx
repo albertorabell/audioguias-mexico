@@ -123,6 +123,7 @@ const REANUDAR: Record<string, (t: string) => string> = {
   de: (t) => `Weiter ab ${t}`,
   pt: (t) => `Continuar de ${t}`,
   it: (t) => `Riprendi da ${t}`,
+  ja: (t) => `${t}から再開`,
 };
 
 const fmtClock = (sec: number) => {

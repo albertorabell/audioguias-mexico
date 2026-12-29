@@ -50,6 +50,7 @@ export const BUILDING_UI: Record<PlanLang, { enter: string; inside: (n: number) 
   de: { enter: 'Hineingehen', inside: (n) => (n === 1 ? '1 Station innen' : `${n} Stationen innen`), youAreIn: (b) => `Du bist hier: ${b}`, seePlan: 'Grundriss ansehen', nextInside: (n) => `Deine nächste Station (${n}) ist drinnen` },
   pt: { enter: 'Entrar', inside: (n) => (n === 1 ? '1 parada lá dentro' : `${n} paradas lá dentro`), youAreIn: (b) => `Você está em ${b}`, seePlan: 'Ver a planta', nextInside: (n) => `Sua próxima parada (${n}) fica lá dentro` },
   it: { enter: 'Entra', inside: (n) => (n === 1 ? '1 tappa all’interno' : `${n} tappe all’interno`), youAreIn: (b) => `Sei a ${b}`, seePlan: 'Vedi la pianta', nextInside: (n) => `La tua prossima tappa (${n}) è all’interno` },
+  ja: { enter: '中に入る', inside: (n) => `内部に${n}か所`, youAreIn: (b) => `現在地：${b}`, seePlan: '平面図を見る', nextInside: (n) => `次のスポット（${n}）は内部にあります` },
 };
 
 export const planLang = (l: string): PlanLang => ((Object.keys(PLAN_UI) as PlanLang[]).includes(l as PlanLang) ? (l as PlanLang) : 'es');

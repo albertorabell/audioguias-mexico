@@ -321,6 +321,45 @@ const it: VisitaText = {
   buy: 'Acquista il biglietto ufficiale',
 };
 
-const TEXTS: Partial<Record<SupportedLanguage, VisitaText>> = { es, en, fr, pl, de, pt, it };
+const ja: VisitaText = {
+  openUntil: (h) => `本日営業中 · ${h}まで`,
+  closingSoon: (h) => `まもなく閉まります · ${h}`,
+  opensLater: (h) => `本日は${h}から`,
+  closedNow: '本日の営業は終了しました',
+  closedToday: '本日は休み',
+  opensNext: (d, h) => `${d} ${h}から`,
+  lastEntry: (h) => `最終入場：${h}`,
+  hours: '営業時間',
+  closedDay: '休み',
+  prices: '入場料',
+  kinds: { nacional: 'メキシコ国民', extranjero: '外国人', residente: 'メキシコ居住者', estudiante: '学生', nino: '子ども', gratis: '入場無料' },
+  free: '無料',
+  freeSunday: { nacional: '日曜はメキシコ国民が無料', residente: '日曜はメキシコ国民と居住者が無料', todos: '日曜は誰でも無料' },
+  timeLabel: 'おすすめの所要時間',
+  bestLabel: 'おすすめの時間帯',
+  best: { manana: '午前', tarde: '午後', cualquiera: 'いつでも' },
+  cardLabel: 'カード払い',
+  card: { si: '可', no: '現金のみ', parcial: '一部の窓口のみ' },
+  cloakLabel: '手荷物預かり',
+  cloak: { si: 'あり', no: 'なし', parcial: '制限あり' },
+  takeMe: '連れて行って',
+  copy: '住所をコピー',
+  copied: '住所をコピーしました',
+  didiHint: 'DiDiをお使いの場合は、住所をコピーしてアプリに貼りつけてください。',
+  whatsapp: 'WhatsAppで送る',
+  shareText: (n) => `${n}：Xolotliで、あなたの言葉の音声ガイドを。`,
+  planB: 'プランB',
+  planBSub: '閉まっていた時や、時間が余った時に',
+  planBAudio: 'Xolotliの音声ガイドつき',
+  planBPlace: '音声ガイドはありませんが、行く価値があります',
+  guideTitle: '出かける前に',
+  guideSub: '移動、お金、安全、緊急時',
+  verified: (m) => `${m}に確認済み`,
+  stale: 'この情報は3か月以上前のものです。出かける前に確認してください。',
+  confirm: '出かける前に、必ず公式サイトで確認してください。',
+  buy: '公式チケットを購入',
+};
+
+const TEXTS: Partial<Record<SupportedLanguage, VisitaText>> = { es, en, fr, pl, de, pt, it, ja };
 
 export const visitaText = (lang: SupportedLanguage): VisitaText => TEXTS[lang] ?? en;

@@ -202,7 +202,32 @@ const it: AvisoText = {
   shareText: 'Xolotli: la tua audioguida tascabile per i musei e le zone archeologiche del Messico.',
 };
 
-const TEXTS: Partial<Record<SupportedLanguage, AvisoText>> = { es, en, fr, pl, de, pt, it };
+const ja: AvisoText = {
+  privacy: 'プライバシー',
+  about: 'このガイドをつくった人',
+  contact: 'お問い合わせ',
+  share: 'アプリを共有',
+  shared: 'リンクをコピーしました',
+  close: '閉じる',
+  tagline: 'Xolotli · メキシコの旅の相棒',
+  privacyTitle: PRIVACY.ja.title,
+  privacyIntro: PRIVACY.ja.intro,
+  privacyBlocks: PRIVACY.ja.blocks as [string, string][],
+  privacyUpdated: PRIVACY.ja.updated,
+  aboutTitle: 'このガイドをつくった人',
+  aboutBody: [
+    'このガイドは、独立記念塔のすぐそばで生まれたチランゴ（メキシコシティっ子）がつくりました。わたしの愛する国のすばらしさを、誇りをもって見せたいと思っています。',
+    'すてきな妻が手伝ってくれ、愛犬と愛猫がそばにいてくれます。タコスとサルサが大好きで、メキシコと世界を旅する人間として、お金をかけすぎずに何を見て何を学びたいかがわかります。',
+    '小さなプロジェクトを応援してくださってありがとうございます。変更や新しい場所の提案、不具合の報告、お礼、ただのあいさつ（文句でも）は、contacto@xolotli.com までどうぞ。どんなご意見も歓迎です。',
+    '気に入っていただけたらうれしいです。ありがとう！ところで、ロゴの犬のXoloは？ショロイツクイントレという犬です。メシカの伝承では、この犬たちは死者の魂がミクトランへ向かう川を渡るのに寄りそったといいます。メキシコを案内するのに、これ以上の相棒はいません。',
+  ],
+  contactTitle: 'お問い合わせ',
+  contactBody: '疑問、訂正したい情報、アプリを良くするアイデアはありますか？どの場所のどの停留所か、どのスマートフォンかを添えてご連絡ください。',
+  contactCta: 'メールを書く',
+  shareText: 'Xolotli：メキシコの博物館と遺跡のための、ポケットサイズの音声ガイド。',
+};
+
+const TEXTS: Partial<Record<SupportedLanguage, AvisoText>> = { es, en, fr, pl, de, pt, it, ja };
 
 /** Idiomas sin texto propio usan inglés. */
 export const avisoText = (lang: SupportedLanguage): AvisoText => TEXTS[lang] ?? en;

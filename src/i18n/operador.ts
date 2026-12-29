@@ -58,6 +58,12 @@ const TEXTS: Record<string, OperadorTexts> = {
     activado: (d) => `Fatto. La guida completa è tua per ${d} giorni dal primo audio.`,
     agotado: (n) => `Tutti i pass di ${n} sono stati usati. Puoi ascoltare le tappe gratuite.`, vencido: (n) => `Il regalo di ${n} è scaduto. Puoi ascoltare le tappe gratuite.`,
   },
+  ja: {
+    cortesia: (n) => `${n}からのご提供`, muestra: (n) => `Xolotliのサンプル：乗客の方にはこのように見えます。${n}ではまだ提供していません。`,
+    regalo: (n) => `${n}から完全版ガイドのプレゼント`, regaloTexto: (d) => `お手持ちのスマートフォンで有効にしてください。最初の音声を最後まで聞いた時から${d}日間有効です。`, activar: 'ガイドを有効にする', activando: '有効にしています…',
+    activado: (d) => `完了です。最初の音声から${d}日間、完全版ガイドをご利用いただけます。`,
+    agotado: (n) => `${n}のパスはすべて使われました。無料のスポットは引き続きお聞きいただけます。`, vencido: (n) => `${n}からのプレゼントは期限切れです。無料のスポットは引き続きお聞きいただけます。`,
+  },
 };
 
 export const operadorTexts = (lang: SupportedLanguage): OperadorTexts => TEXTS[lang] ?? TEXTS.en;

@@ -12,12 +12,14 @@ import { readFileSync } from 'node:fs';
 
 export const DOMINIO = 'https://xolotli.com';
 export const IDIOMAS = ['es', 'en', 'fr', 'pl', 'de', 'pt', 'it'];
+/** Las guías de destino (contenido/destinos) también salen en japonés; las páginas de sitios y de piezas siguen en IDIOMAS. */
+export const IDIOMAS_GUIAS = [...IDIOMAS, 'ja'];
 
 /** Frase corta de marca que va en las imágenes para compartir. */
-export const OG_LEMA = { es: 'Audioguías de México', en: 'Audio guides for Mexico', fr: 'Audioguides du Mexique', pl: 'Audioprzewodniki po Meksyku', de: 'Audioguides für Mexiko', pt: 'Audioguias do México', it: 'Audioguide del Messico' };
+export const OG_LEMA = { es: 'Audioguías de México', en: 'Audio guides for Mexico', fr: 'Audioguides du Mexique', pl: 'Audioprzewodniki po Meksyku', de: 'Audioguides für Mexiko', pt: 'Audioguias do México', it: 'Audioguide del Messico', ja: 'メキシコの音声ガイド' };
 
-const RUTA = { es: '/guias/', en: '/en/guides/', fr: '/fr/guides/', pl: '/pl/przewodniki/', de: '/de/fuehrer/', pt: '/pt/guias/', it: '/it/guide/' };
-const OG_LOCALE = { es: 'es_MX', en: 'en_US', fr: 'fr_FR', pl: 'pl_PL', de: 'de_DE', pt: 'pt_BR', it: 'it_IT' };
+const RUTA = { es: '/guias/', en: '/en/guides/', fr: '/fr/guides/', pl: '/pl/przewodniki/', de: '/de/fuehrer/', pt: '/pt/guias/', it: '/it/guide/', ja: '/ja/guides/' };
+const OG_LOCALE = { es: 'es_MX', en: 'en_US', fr: 'fr_FR', pl: 'pl_PL', de: 'de_DE', pt: 'pt_BR', it: 'it_IT', ja: 'ja_JP' };
 
 /**
  * Qué sitios tienen página. slugs = nombre en la dirección, por idioma; nombres = cómo se llama el sitio en cada idioma
@@ -977,6 +979,7 @@ export function armarMapaGuias(hechas) {
 // ───────────── Páginas agrupadas (hubs): «Zonas arqueológicas de México», «Qué ver en la Ciudad de México», «Qué ver en Morelos» ─────────────
 // Reúnen los sitios que ya tienen página y llevan a cada uno. Solo salen los sitios disponibles en ese idioma.
 const L = ['es', 'en', 'fr', 'pl', 'de', 'pt', 'it'];
+T.ja = { pie: 'メキシコの博物館と遺跡のための、スマートフォンの音声ガイド。ダウンロードすれば、インターネットなしで使えます。' };
 const por = (o) => Object.fromEntries(L.map((l, i) => [l, o[i]]));
 
 export const HUBS = {
@@ -1374,7 +1377,8 @@ const PORTADA = {
   },
 };
 
-const ETIQUETAS_IDIOMA = { es: 'Español', en: 'English', fr: 'Français', pl: 'Polski', de: 'Deutsch', pt: 'Português', it: 'Italiano' };
+HUB_ETIQUETAS.todas.ja = 'すべての音声ガイドを見る';
+const ETIQUETAS_IDIOMA = { es: 'Español', en: 'English', fr: 'Français', pl: 'Polski', de: 'Deutsch', pt: 'Português', it: 'Italiano', ja: '日本語' };
 
 /** Dirección de la portada de un idioma: «/» para español y «/en/», «/fr/»… para los demás. */
 export const direccionPortada = (lang) => (lang === 'es' ? '/' : `/${lang}/`);
@@ -1564,7 +1568,7 @@ export function separarGlosario(md) {
   return { cuerpo: texto.slice(0, m.index), glosario };
 }
 
-const CREDITO_FOTO = { es: 'Foto:', en: 'Photo:', fr: 'Photo :', pl: 'Fot.', de: 'Foto:', pt: 'Foto:', it: 'Foto:' };
+const CREDITO_FOTO = { es: 'Foto:', en: 'Photo:', fr: 'Photo :', pl: 'Fot.', de: 'Foto:', pt: 'Foto:', it: 'Foto:', ja: '写真：' };
 const FOTO_MD = /^!\[([^\]]*)\]\((\/images\/[^)\s]+)(?:\s+"([^"]*)")?\)\s*$/;
 
 /** Markdown sencillo a HTML. Devuelve { html, indice: [{ id, texto }] } con los títulos «## ». */
@@ -1637,13 +1641,13 @@ export const direccionDestino = (meta, lang) => `${RUTA[lang]}${meta.slug}/`;
 export function armarGuiaDestino({ lang, versiones, enlaceGuia, hub = null }) {
   const { meta, cuerpo } = versiones[lang];
   const url = `${DOMINIO}${direccionDestino(meta, lang)}`;
-  const idiomas = L.filter((l) => versiones[l]);
+  const idiomas = IDIOMAS_GUIAS.filter((l) => versiones[l]);
   const alternativas = idiomas.map((l) => ({ l, href: `${DOMINIO}${direccionDestino(versiones[l].meta, l)}` }));
   const hreflang = [...alternativas.map((a) => `<link rel="alternate" hreflang="${a.l}" href="${a.href}">`), `<link rel="alternate" hreflang="x-default" href="${alternativas.find((a) => a.l === 'es')?.href || url}">`].join('\n');
   const selector = idiomas.length > 1 ? `<nav class="idiomas" data-nosnippet aria-label="Idioma">${alternativas.map((a) => (a.l === lang ? `<span aria-current="true">${a.l.toUpperCase()}</span>` : `<a href="${a.href}" hreflang="${a.l}" lang="${a.l}">${a.l.toUpperCase()}</a>`)).join('')}</nav>` : '';
   const { html, indice } = mdEnHtml(cuerpo, { enlaceGuia, lang });
   const descripcion = elegirCompleta([meta.descripcion]);
-  const migas = [{ name: 'Xolotli', item: `${DOMINIO}${lang === 'es' ? '/' : `/${lang}/`}` }];
+  const migas = [{ name: 'Xolotli', item: `${DOMINIO}${lang === 'es' || lang === 'ja' ? '/' : `/${lang}/`}` }];
   if (hub) migas.push({ name: hub.nombre, item: `${DOMINIO}${hub.url}` });
   migas.push({ name: meta.h1, item: url });
   const jsonld = JSON.stringify({
@@ -1666,6 +1670,6 @@ export function armarGuiaDestino({ lang, versiones, enlaceGuia, hub = null }) {
   }).replace(/</g, '\\u003c');
   const cuerpoHtml = `<h1>${esc(meta.h1)}</h1>
 ${meta.lead ? `<p class="lead">${esc(meta.lead)}</p>\n` : ''}${meta.revisado ? `<p class="nota">${esc(meta.revisado)}</p>\n` : ''}${indice.length > 2 ? `<nav class="indice" aria-label="${esc(DESTINO_ETIQUETAS.indice[lang])}"><strong>${esc(DESTINO_ETIQUETAS.indice[lang])}</strong>\n<ol>${indice.map((h) => `<li><a href="#${h.id}">${esc(h.texto)}</a></li>`).join('')}</ol></nav>\n` : ''}${html}
-${hub ? `<p class="nota"><a href="${esc(hub.url)}">${esc(hub.nombre)}</a></p>\n` : ''}<p class="cta"><a class="boton" href="${lang === 'es' ? '/' : `/${lang}/`}">${esc(HUB_ETIQUETAS.todas[lang])}</a></p>`;
+${hub ? `<p class="nota"><a href="${esc(hub.url)}">${esc(hub.nombre)}</a></p>\n` : ''}<p class="cta"><a class="boton" href="${lang === 'es' || lang === 'ja' ? '/' : `/${lang}/`}">${esc(HUB_ETIQUETAS.todas[lang])}</a></p>`;
   return { html: plantilla({ lang, titulo: meta.titulo, descripcion, url, hreflang, portada: '', jsonld, selector, cuerpo: cuerpoHtml, pie: T[lang].pie, terminos: html.includes('class="term"') }), url, titulo: meta.titulo, descripcion, idiomas };
 }

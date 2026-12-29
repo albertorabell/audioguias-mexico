@@ -10,6 +10,7 @@ const ETIQUETAS: Record<string, { menos: string; mas: string; tamano: string; no
   de: { menos: 'Kleinerer Text', mas: 'Größerer Text', tamano: 'Textgröße', normal: 'Normale Größe' },
   pt: { menos: 'Texto menor', mas: 'Texto maior', tamano: 'Tamanho do texto', normal: 'Tamanho normal' },
   it: { menos: 'Testo più piccolo', mas: 'Testo più grande', tamano: 'Dimensione del testo', normal: 'Dimensione normale' },
+  ja: { menos: '文字を小さく', mas: '文字を大きく', tamano: '文字の大きさ', normal: '標準の大きさ' },
 };
 
 /** Dos botones: texto más pequeño (A−) y más grande (A+). Se recuerda la elección. */

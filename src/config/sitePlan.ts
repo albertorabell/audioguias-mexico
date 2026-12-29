@@ -7,12 +7,12 @@ import { getAssetUrl } from '../utils/urlHelper';
  * - Las posiciones (at) están en unidades del dibujo del SVG de su planta.
  * - approx = posición por confirmar en sitio (se dibuja con borde punteado).
  */
-export type PlanLang = 'es' | 'en' | 'fr' | 'pl' | 'de' | 'pt' | 'it';
+export type PlanLang = 'es' | 'en' | 'fr' | 'pl' | 'de' | 'pt' | 'it' | 'ja';
 /** Planta o edificio del plano. PB y PA son planta baja y alta; un sitio con varios edificios usa sus propias claves (p. ej. 'catedral', 'museo'). */
 export type PlanFloor = string;
 export type Pt = [number, number];
 export type Rect = [number, number, number, number];
-export type PlanText = Record<PlanLang, string>;
+export type PlanText = Record<Exclude<PlanLang, 'ja'>, string> & { ja?: string };
 
 export interface PlanPin { floor: PlanFloor; at: Pt; approx?: boolean }
 export interface PlanArea { id: string; floor: PlanFloor; view: Rect; name: PlanText }
@@ -51,4 +51,5 @@ export const PLAN_UI: Record<PlanLang, Record<string, string>> = {
   de: { all: 'Alles zeigen', center: 'Auf mich zentrieren', zin: 'Vergrößern', zout: 'Verkleinern', next: 'Nächste Station', arrived: 'Ich bin da', hint: 'Tippe auf einen Punkt, um die Station zu sehen. Zum Zoomen zusammenziehen, zum Verschieben ziehen.', here: 'Du bist hier', approx: 'Ungefähr: Die genaue Position bestätigen wir vor Ort.', locked: 'Station mit Pass', unlock: 'Mit Pass freischalten', open: 'Station öffnen', areas: 'Bereiche', goUp: 'Geh ins Obergeschoss', goDown: 'Geh ins Erdgeschoss', otherFloor: 'Diese Station liegt auf der anderen Ebene.', stopWord: 'Station', roomStops: 'Stationen in diesem Bereich', viewFloor: 'Ansehen', source: 'Quelle des Plans' },
   pt: { all: 'Ver tudo', center: 'Centralizar em mim', zin: 'Aproximar', zout: 'Afastar', next: 'Próxima parada', arrived: 'Cheguei', hint: 'Toque em um ponto para ver a parada. Use dois dedos para dar zoom e arraste para mover.', here: 'Você está aqui', approx: 'Aproximado: a posição exata é confirmada no local.', locked: 'Parada com passe', unlock: 'Desbloquear com passe', open: 'Abrir parada', areas: 'Áreas', goUp: 'Suba ao andar superior', goDown: 'Desça ao térreo', otherFloor: 'Esta parada está no outro andar.', stopWord: 'Parada', roomStops: 'paradas nesta área', viewFloor: 'Ver', source: 'Fonte da planta' },
   it: { all: 'Mostra tutto', center: 'Centra su di me', zin: 'Avvicina', zout: 'Allontana', next: 'Prossima tappa', arrived: 'Sono arrivato', hint: 'Tocca un punto per vedere la tappa. Pizzica per ingrandire e trascina per spostare.', here: 'Sei qui', approx: 'Approssimativo: la posizione esatta viene confermata sul posto.', locked: 'Tappa con il pass', unlock: 'Sblocca con il pass', open: 'Apri la tappa', areas: 'Zone', goUp: 'Sali al piano superiore', goDown: 'Scendi al piano terra', otherFloor: 'Questa tappa è all’altro piano.', stopWord: 'Tappa', roomStops: 'tappe in questa zona', viewFloor: 'Vedi', source: 'Fonte della pianta' },
+  ja: { all: 'すべて表示', center: '現在地を中央に', zin: '拡大', zout: '縮小', next: '次のスポット', arrived: '着きました', hint: '点をタップするとスポットが見られます。ピンチで拡大、ドラッグで移動できます。', here: '現在地', approx: 'おおよその位置です。正確な位置は現地で確認します。', locked: 'パスで聞けるスポット', unlock: 'パスで開放する', open: 'スポットを開く', areas: 'エリア', goUp: '上の階へ', goDown: '下の階へ', otherFloor: 'このスポットは別の階にあります。', stopWord: 'スポット', roomStops: 'このエリアのスポット', viewFloor: '見る', source: '図の出典' },
 };

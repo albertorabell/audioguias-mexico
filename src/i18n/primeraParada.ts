@@ -19,6 +19,7 @@ const TEXTS: Record<string, PrimeraParadaTexts> = {
   de: { escuchar: 'Hören Sie die erste Station', pausa: 'Pause', seguir: 'Weiterhören', detalle: (t, d) => `${t} · ${d}`, verCompleta: 'Ganze Station öffnen' },
   pt: { escuchar: 'Ouça a primeira parada', pausa: 'Pausar', seguir: 'Continuar ouvindo', detalle: (t, d) => `${t} · ${d}`, verCompleta: 'Ver a parada completa' },
   it: { escuchar: 'Ascolta la prima tappa', pausa: 'Pausa', seguir: 'Continua ad ascoltare', detalle: (t, d) => `${t} · ${d}`, verCompleta: 'Apri la tappa completa' },
+  ja: { escuchar: '最初のスポットを聞く', pausa: '一時停止', seguir: '聞き続ける', detalle: (t, d) => `${t} · ${d}`, verCompleta: 'スポットの全体を見る' },
 };
 
 export const primeraParadaTexts = (lang: SupportedLanguage): PrimeraParadaTexts => TEXTS[lang] ?? TEXTS.en;

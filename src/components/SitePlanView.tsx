@@ -18,7 +18,7 @@ const inPoly = (p: Pt, poly: Pt[]) => {
 
 type Mode = 'follow' | 'overview' | 'area' | 'free';
 
-const LANGS: PlanLang[] = ['es', 'en', 'fr', 'pl', 'de', 'pt', 'it'];
+const LANGS: PlanLang[] = ['es', 'en', 'fr', 'pl', 'de', 'pt', 'it', 'ja'];
 
 interface Props {
   plan: SitePlan;
@@ -47,6 +47,7 @@ export const SitePlanView: React.FC<Props> = ({ plan, pieces, floor: floorProp, 
   const [selRoom, setSelRoom] = useState<string | null>(null);
   const lang = (LANGS.includes(currentLanguage as PlanLang) ? currentLanguage : 'es') as PlanLang;
   const t = PLAN_UI[lang];
+  const dl = (lang === 'ja' ? 'en' : lang) as Exclude<PlanLang, 'ja'>; // textos del plano aún sin japonés: inglés
   const fl = plan.floors[floor] ?? plan.floors[floorKeys[0]]!;
   const wrapRef = useRef<HTMLDivElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);
@@ -229,13 +230,13 @@ export const SitePlanView: React.FC<Props> = ({ plan, pieces, floor: floorProp, 
         <div role="tablist" className="grid p-1 rounded-2xl bg-surface border border-line mb-3" style={{ gridTemplateColumns: `repeat(${floorsAvailable.length}, minmax(0, 1fr))` }}>
           {floorsAvailable.map((f) => (
             <button key={f} type="button" role="tab" id={`plan-floor-${f}`} aria-selected={floor === f} onClick={() => onFloorChange(f)} className={`min-h-11 rounded-xl text-ui font-bold cursor-pointer transition-colors ${floor === f ? 'bg-raised text-ink shadow-sm' : 'text-ink-3'}`}>
-              {plan.floors[f]!.name[lang]}
+              {plan.floors[f]!.name[dl]}
             </button>
           ))}
         </div>
       )}
       <div ref={wrapRef} className="relative h-[62vh] min-h-[380px] rounded-[20px] bg-surface border border-line overflow-hidden">
-        <svg ref={svgRef} viewBox={vb.join(' ')} role="group" aria-label={plan.aria[lang]} className="w-full h-full block select-none" style={{ touchAction: 'none', cursor: 'grab' }}>
+        <svg ref={svgRef} viewBox={vb.join(' ')} role="group" aria-label={plan.aria[dl]} className="w-full h-full block select-none" style={{ touchAction: 'none', cursor: 'grab' }}>
           <rect x={-400} y={-400} width={1400} height={1800} fill="#f8f8f8" className="dark:[filter:invert(0.9)_hue-rotate(180deg)]" pointerEvents="none" />
           <image href={fl.img} x={0} y={0} width={fl.size[0]} height={fl.size[1]} className="dark:[filter:invert(0.9)_hue-rotate(180deg)]" pointerEvents="none" />
           {/* salas al estilo del plano del MNA: color, número y nombre; al tocar se listan sus paradas */}
@@ -248,12 +249,12 @@ export const SitePlanView: React.FC<Props> = ({ plan, pieces, floor: floorProp, 
               <g key={r.id} style={{ cursor: 'pointer' }} onClick={() => { setSel(null); setSelRoom(r.id); }}>
                 <polygon points={r.poly.map((p) => p.join(',')).join(' ')} fill={roomFill(r.hue, on)} stroke={on ? 'var(--c-jade)' : 'var(--c-ink-3)'} strokeWidth={on ? 2.4 : 1} strokeLinejoin="round" />
                 {fs > 0 && r.num && <text x={lx} y={ly} fontSize={15 * fs} fontWeight={700} fill="var(--c-ink)" pointerEvents="none" className="font-serif">{r.num}</text>}
-                {fs > 0 && <text x={lx + (r.num ? (r.num.length * 9 + 4) * fs : 0)} y={ly - 1} fontSize={7.4 * fs} fontWeight={600} fill="var(--c-ink-3)" pointerEvents="none">{r.name[lang]}</text>}
+                {fs > 0 && <text x={lx + (r.num ? (r.num.length * 9 + 4) * fs : 0)} y={ly - 1} fontSize={7.4 * fs} fontWeight={600} fill="var(--c-ink-3)" pointerEvents="none">{r.name[dl]}</text>}
               </g>
             );
           })}
           {(plan.labels || []).filter((l) => l.floor === floor).map((l, i) => (
-            <text key={i} x={l.at[0]} y={l.at[1]} textAnchor="middle" fontSize={l.size || 8} fontWeight={l.bold ? 700 : 600} fill="var(--c-ink-3)" pointerEvents="none">{l.text[lang]}</text>
+            <text key={i} x={l.at[0]} y={l.at[1]} textAnchor="middle" fontSize={l.size || 8} fontWeight={l.bold ? 700 : 600} fill="var(--c-ink-3)" pointerEvents="none">{l.text[dl]}</text>
           ))}
           {/* camino de la ruta activa (solo entre paradas consecutivas de esta planta) */}
           {stops.slice(0, -1).map((s, k) => {
@@ -327,7 +328,7 @@ export const SitePlanView: React.FC<Props> = ({ plan, pieces, floor: floorProp, 
         <div className="mt-3 flex flex-wrap gap-2">
           {areas.map((a) => (
             <button key={a.id} type="button" onClick={() => { setAreaId(a.id); setMode('area'); }} className={`min-h-11 px-3 rounded-full border text-ui font-semibold cursor-pointer active:bg-raised ${areaId === a.id && mode === 'area' ? 'border-jade bg-raised text-ink' : 'border-line bg-bg text-ink'}`}>
-              {a.name[lang]}
+              {a.name[dl]}
             </button>
           ))}
         </div>
@@ -345,7 +346,7 @@ export const SitePlanView: React.FC<Props> = ({ plan, pieces, floor: floorProp, 
               <div className="flex items-start gap-3">
                 {r.num && <span className="font-serif text-[2rem] leading-none text-ink tabular-nums">{r.num}</span>}
                 <div className="min-w-0 flex-1">
-                  <p className="font-serif text-h3 text-ink leading-tight">{r.name[lang]}</p>
+                  <p className="font-serif text-h3 text-ink leading-tight">{r.name[dl]}</p>
                   <p className="text-cap text-ink-3">{inside.length} {t.roomStops}</p>
                 </div>
                 <button type="button" onClick={() => setSelRoom(null)} aria-label="×" className="w-9 h-9 -mr-2 -mt-1 rounded-full flex items-center justify-center text-ink-3 cursor-pointer active:bg-raised">×</button>
@@ -393,7 +394,7 @@ export const SitePlanView: React.FC<Props> = ({ plan, pieces, floor: floorProp, 
             <p className="font-serif text-h3 text-ink leading-tight mt-0.5">{open(nextPiece) ? nextPiece.titulo : t.locked}</p>
             <div className="mt-3 rounded-2xl bg-bg px-3 py-2.5">
               {nextPin && nextPin.floor !== floor ? (
-                <button type="button" onClick={() => onFloorChange(nextPin.floor)} className="text-cap font-semibold text-jade-ink cursor-pointer">{standardFloors ? `${nextPin.floor === 'PA' ? t.goUp : t.goDown} · ${t.otherFloor}` : `${t.viewFloor}: ${plan.floors[nextPin.floor]?.name[lang] || ''}`}</button>
+                <button type="button" onClick={() => onFloorChange(nextPin.floor)} className="text-cap font-semibold text-jade-ink cursor-pointer">{standardFloors ? `${nextPin.floor === 'PA' ? t.goUp : t.goDown} · ${t.otherFloor}` : `${t.viewFloor}: ${plan.floors[nextPin.floor]?.name[dl] || ''}`}</button>
               ) : (
                 <span className="text-cap text-ink-2 line-clamp-3">{open(nextPiece) ? nextPiece.puente_narrativo : ''}</span>
               )}
@@ -404,7 +405,7 @@ export const SitePlanView: React.FC<Props> = ({ plan, pieces, floor: floorProp, 
           <p className="text-cap text-ink-3">{t.hint}</p>
         )}
       </div>
-      {plan.source && <p className="mt-2 px-1 text-[0.6875rem] text-ink-3">{t.source}: {plan.source[lang]}</p>}
+      {plan.source && <p className="mt-2 px-1 text-[0.6875rem] text-ink-3">{t.source}: {plan.source[dl]}</p>}
     </div>
   );
 };

@@ -42,7 +42,7 @@ interface Props {
 /** Tarjeta "cómo llegar": mini-mapa recortado con el camino y una frase corta (sala, lado del museo y pasos). */
 export const PlanGuide: React.FC<Props> = ({ id, kind, geo, rooms, fromId, toId }) => {
   const { currentLanguage } = useLanguage();
-  const lang = (['es', 'en', 'fr', 'pl', 'de', 'pt', 'it'].includes(currentLanguage) ? currentLanguage : 'es') as Lang;
+  const lang = (['es', 'en', 'fr', 'pl', 'de', 'pt', 'it'].includes(currentLanguage) ? currentLanguage : currentLanguage === 'ja' ? 'en' : 'es') as Lang;
   const t = T[lang];
 
   const data = useMemo(() => {

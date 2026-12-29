@@ -47,7 +47,7 @@ const roomNum = (r: Room) => parseInt(String(r.numero_oficial ?? r.room_id.match
 
 export const MuseumPlan: React.FC<Props> = ({ rooms, pieces, floor, hereRoomId, herePieceId, tour, onSelectRoom, onOpenPiece, onOpenStop, hasPass = false, onOpenPaywall }) => {
   const { currentLanguage } = useLanguage();
-  const lang = (['es', 'en', 'fr', 'pl', 'de', 'pt', 'it'].includes(currentLanguage) ? currentLanguage : 'es') as Lang;
+  const lang = (['es', 'en', 'fr', 'pl', 'de', 'pt', 'it'].includes(currentLanguage) ? currentLanguage : currentLanguage === 'ja' ? 'en' : 'es') as Lang;
   const t = L[lang];
   const wrapRef = useRef<HTMLDivElement>(null);
   const svgRef = useRef<SVGSVGElement>(null);

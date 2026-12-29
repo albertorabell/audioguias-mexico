@@ -29,16 +29,16 @@ const ALL_LANGUAGES: LanguageOption[] = [
   { code: 'pt', label: 'Português', flag: '🇧🇷', isActive: true },
   { code: 'it', label: 'Italiano', flag: '🇮🇹', isActive: true },
   { code: 'ru', label: 'Русский', flag: '🇷🇺', isActive: false, comingSoon: true },
-  { code: 'ja', label: '日本語', flag: '🇯🇵', isActive: false, comingSoon: true },
+  { code: 'ja', label: '日本語', flag: '🇯🇵', isActive: true },
 ];
 
 /**
  * Idiomas que ve el público. Un idioma se agrega a esta lista SOLO cuando está completo:
  * interfaz, textos de las piezas, audios y revisión de una persona nativa. Así no se publica nada a medias.
- * Hoy: español, inglés, francés, polaco, alemán, portugués e italiano.
+ * Hoy: español, inglés, francés, polaco, alemán, portugués, italiano y japonés (japonés con aviso «en revisión» y voz del teléfono, sin MP3).
  * Con un solo idioma el selector ni siquiera aparece.
  */
-const DEFAULT_PUBLISHED_LANGUAGES: SupportedLanguage[] = ['es', 'en', 'fr', 'pl', 'de', 'pt', 'it'];
+const DEFAULT_PUBLISHED_LANGUAGES: SupportedLanguage[] = ['es', 'en', 'fr', 'pl', 'de', 'pt', 'it', 'ja'];
 
 /**
  * Las pruebas de navegador compilan con VITE_PUBLISHED_LANGUAGES=es,en para ensayar el selector y el inglés.
