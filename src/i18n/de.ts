@@ -317,6 +317,7 @@ export const DE_GROUPS: Record<string, any> = {
       success: (h: number) => `Zahlung bestätigt! Dein ${h}-Tage-Pass ist jetzt aktiv.`,
       cancelled: 'Die Zahlung wurde abgebrochen. Es wurde nichts abgebucht.',
       codeOk: 'Pass auf diesem Gerät aktiviert.',
+      segundo: 'Zweites Handy aktivieren',
     },
   },
   ui: {

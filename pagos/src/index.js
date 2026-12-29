@@ -1323,8 +1323,9 @@ async function mandarCorreoDeCompra(env, cfg, book, session, pass) {
   const marca = `m:${session.id}`;
   if (await env.PASES.get(marca)) return 'ya';
   const idioma = normalizeLang(session.locale);
-  const enlace = enlaceDelPase({ base: cfg.origins[0] || 'https://xolotli.com', sitio: book.table?.sites[pass.site] ? pass.site : '', idioma, codigo: pass.code });
-  const mensaje = correoDeCompra({ idioma, nombre: nombreDelPase(book, pass.site, idioma), codigo: pass.code, enlace, dias: pass.days || cfg.days, plazo: cfg.sessionDays, telefonos: cfg.maxDevices });
+  const destino = { base: cfg.origins[0] || 'https://xolotli.com', sitio: book.table?.sites[pass.site] ? pass.site : '', codigo: pass.code };
+  const enlace = enlaceDelPase({ ...destino, idioma });
+  const mensaje = correoDeCompra({ idioma, nombre: nombreDelPase(book, pass.site, idioma), codigo: pass.code, enlace, enlaceSegundo: enlaceDelPase(destino), dias: pass.days || cfg.days, plazo: cfg.sessionDays, telefonos: cfg.maxDevices });
   let status;
   try {
     status = (await enviarCorreo(env, to, mensaje, `compra/${session.id}`)).status;

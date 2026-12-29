@@ -1229,6 +1229,12 @@ test('compra: el pase llega al correo con su enlace y su código, y ese código 
   const enlace = m.text.match(/https:\/\/\S+/)[0];
   assert.equal(new URL(enlace).searchParams.get('pase'), code);
   assert.equal(new URL(enlace).searchParams.get('idioma'), 'es');
+  // Segundo teléfono: enlace sin idioma (cada quien el suyo) y el QR como imagen dentro del correo
+  assert.ok(m.text.includes(`?pase=${code}`));
+  assert.ok(m.html.includes('src="cid:qr-segundo-telefono"'));
+  assert.equal(m.attachments.length, 1);
+  assert.equal(m.attachments[0].content_id, 'qr-segundo-telefono');
+  assert.equal(Buffer.from(m.attachments[0].content, 'base64').subarray(0, 3).toString(), 'GIF');
   const activado = await call('/code', { body: { code: new URL(enlace).searchParams.get('pase'), deviceId: DEV2, siteId: '' } });
   assert.equal(activado.status, 200);
   assert.equal((await activado.json()).activated, false, 'activarlo no empieza los 30 días');
@@ -1319,4 +1325,19 @@ test('código del pase: al azar, siempre con letras y números, sin caracteres q
   // Si el azar da solo letras (o solo números), se vuelve a tirar
   const tiradas = [new Uint8Array(8).fill(0), new Uint8Array(8).fill(30), Uint8Array.from([255, 0, 23, 1, 24, 2, 25, 3]), Uint8Array.from([26, 0, 0, 0, 0, 0, 0, 0])];
   assert.equal(makeCode(() => tiradas.shift()), 'A2B3-C4D5');
+});
+
+test('correo de la compra: sección del segundo teléfono en los 7 idiomas; si el pase es de un solo teléfono, no sale', () => {
+  const base = { nombre: 'Teotihuacán', codigo: 'ABCD-2345', dias: 30, plazo: 30 };
+  const enlaceSegundo = enlaceDelPase({ base: 'https://xolotli.com', sitio: 'teotihuacan', codigo: 'ABCD-2345' });
+  assert.equal(enlaceSegundo, 'https://xolotli.com/sitio/teotihuacan?pase=ABCD-2345');
+  for (const idioma of IDIOMAS_CORREO) {
+    const enlace = enlaceDelPase({ base: 'https://xolotli.com', sitio: 'teotihuacan', idioma, codigo: 'ABCD-2345' });
+    const m = correoDeCompra({ ...base, idioma, enlace, enlaceSegundo, telefonos: 2 });
+    assert.ok(m.html.includes('cid:qr-segundo-telefono') && m.html.includes(`>${enlaceSegundo}</a>`), idioma);
+    assert.ok(m.text.includes(enlaceSegundo) && !/QR/.test(m.text), `${idioma}: el texto sin imagen no habla de un QR`);
+    assert.ok(!/undefined|NaN/.test(m.text + m.html), idioma);
+    const uno = correoDeCompra({ ...base, idioma, enlace, enlaceSegundo, telefonos: 1 });
+    assert.ok(!uno.attachments && !uno.html.includes('cid:') && !uno.text.includes(enlaceSegundo), idioma);
+  }
 });

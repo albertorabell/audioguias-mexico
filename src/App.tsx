@@ -1,7 +1,7 @@
 import { PlanGuide } from './components/PlanGuide';
 import { computePlan } from './config/mnaGeo';
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { X } from 'lucide-react';
+import { QrCode, X } from 'lucide-react';
 import { SiteSummary, SiteManifest, SiteRoute, PieceData, SiteLicense, Room } from './types';
 import { getSiteLicense, activatePass, revokePass, hasActivePass, isFreeAccess, isFreeSite, setFreeAccess, setFreeSites, setPaySites, setCurrentSite } from './utils/license';
 import { fetchAccessMode, readPaymentReturn, redeemPendingSession, refreshPendingPasses, RETRYABLE_ERRORS, capturePromoFromUrl, capturePassFromUrl, redeemCode, fetchAliado, confirmarAporte } from './utils/payments';
@@ -257,7 +257,7 @@ export default function App() {
   const [isLoadingSites, setIsLoadingSites] = useState(true);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const paymentCheckedRef = useRef(false);
-  const [paymentNotice, setPaymentNotice] = useState<{ kind: 'info' | 'success' | 'error'; text: string } | null>(null);
+  const [paymentNotice, setPaymentNotice] = useState<{ kind: 'info' | 'success' | 'error'; text: string; /** Sitio del pase recién comprado: el aviso ofrece activar el segundo teléfono. */ paseDe?: string } | null>(null);
   const [currentLicense, setCurrentLicense] = useState<SiteLicense | null>(null);
   const [licenseVersion, setLicenseVersion] = useState(0);
 
@@ -379,7 +379,7 @@ export default function App() {
       if (result.ok) {
         setLicenseVersion((v) => v + 1);
         const days = Math.round((result.data.expires_at - Date.now()) / 86400000) || PASS_DAYS;
-        setPaymentNotice({ kind: 'success', text: t.paywall.notice.success(days) });
+        setPaymentNotice({ kind: 'success', text: t.paywall.notice.success(days), paseDe: result.data.code ? result.data.site_id : undefined });
       } else if (returned || !RETRYABLE_ERRORS.includes(result.error)) {
         setPaymentNotice({ kind: 'error', text: t.paywall.errors[result.error] });
       } else {
@@ -529,6 +529,18 @@ export default function App() {
       setPaywallCombo(comboId);
       openPaywall();
     }
+  };
+
+  /** Botón del aviso «Pago confirmado»: abre la ventana del pase, donde está el QR para el segundo teléfono. */
+  const mostrarSegundoTelefono = async (paseDe: string) => {
+    setPaymentNotice(null);
+    const conPase = (id: string) => !!getSiteLicense(id)?.code;
+    if (!selectedSite || !conPase(selectedSite.id)) {
+      const sitio = rawSites.find((s) => s.id.toLowerCase() === paseDe.toLowerCase()) || rawSites.find((s) => s.status !== 'coming_soon' && conPase(s.id));
+      if (!sitio) return;
+      await handleSelectSite(sitio);
+    }
+    setPaywallOpen(true);
   };
 
   const handleSelectSite = async (s: SiteSummary) => {
@@ -1180,7 +1192,20 @@ export default function App() {
                     paymentNotice.kind === 'success' ? 'border-jade/60' : paymentNotice.kind === 'error' ? 'border-tezontle/60' : 'border-line-strong'
                   }`}
                 >
-                  <span className="flex-1 text-ui font-semibold text-ink pt-0.5">{paymentNotice.text}</span>
+                  <div className="flex-1 pt-0.5">
+                    <p className="text-ui font-semibold text-ink">{paymentNotice.text}</p>
+                    {paymentNotice.paseDe && (
+                      <button
+                        id="btn-segundo-telefono"
+                        type="button"
+                        onClick={() => void mostrarSegundoTelefono(paymentNotice.paseDe!)}
+                        className="mt-2.5 min-h-11 px-4 rounded-full inline-flex items-center gap-2 text-ui font-semibold border border-line-strong text-ink cursor-pointer active:bg-surface"
+                      >
+                        <QrCode className="w-4 h-4 shrink-0" />
+                        <span>{t.paywall.notice.segundo}</span>
+                      </button>
+                    )}
+                  </div>
                   <button type="button" onClick={() => setPaymentNotice(null)} aria-label={t.app.dismissAria} className="btn-icon -my-2 text-ink-3 shrink-0">
                     <X className="w-4 h-4" />
                   </button>

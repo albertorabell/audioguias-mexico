@@ -317,6 +317,7 @@ export const IT_GROUPS: Record<string, any> = {
       success: (h: number) => `Pagamento confermato! Il tuo pass di ${h} giorni è già attivo.`,
       cancelled: 'Il pagamento è stato annullato. Non è stato addebitato nulla.',
       codeOk: 'Pass attivato su questo dispositivo.',
+      segundo: 'Attiva il secondo telefono',
     },
   },
   ui: {
