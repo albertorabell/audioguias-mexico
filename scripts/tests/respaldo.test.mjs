@@ -18,3 +18,8 @@ test('respaldo: un texto más largo que una celda de Google se corta con aviso',
   assert.ok(fila[4].length < 46000);
   assert.match(fila[4], /cortado/);
 });
+
+test('respaldo: alemán, portugués, italiano y japonés salen con su idioma, no como español; los campos que solo terminan parecido no se confunden', () => {
+  const f = filasDeTexto('pieza', 'p1', { titulo: 'Piedra', titulo_de: 'Stein', titulo_pt: 'Pedra', titulo_it: 'Pietra', titulo_ja: '石', piece_id: 'p1', foto_url: 'https://x' });
+  assert.deepEqual(f.map((x) => [x[2], x[3]]), [['titulo', 'es'], ['titulo', 'de'], ['titulo', 'pt'], ['titulo', 'it'], ['titulo', 'ja'], ['piece_id', 'es'], ['foto_url', 'es']]);
+});

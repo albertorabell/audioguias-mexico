@@ -87,8 +87,22 @@ async function apiEscribir(url, metodo, cuerpo) {
   throw ultimo;
 }
 
-/** Borra una pestaña y la vuelve a llenar con `filas` (texto tal cual, sin interpretar fórmulas). La hoja debe tener filas de sobra. */
+/** Si la pestaña no tiene lugar para tantas filas o columnas, la agranda con `margen` filas de más. Nunca la achica. Devuelve true si la agrandó. */
+export async function asegurarFilas(spreadsheetId, pestana, filas, columnas = 1, margen = 5000) {
+  const url = `https://sheets.googleapis.com/v4/spreadsheets/${spreadsheetId}`;
+  const meta = await api(`${url}?fields=${encodeURIComponent('sheets.properties(sheetId,title,gridProperties)')}`, 'https://www.googleapis.com/auth/spreadsheets');
+  const p = (meta.sheets || []).map((s) => s.properties).find((x) => x?.title === pestana);
+  if (!p) throw new Error(`No existe la pestaña «${pestana}» en la hoja de cálculo.`);
+  const { rowCount = 0, columnCount = 0 } = p.gridProperties || {};
+  if (rowCount >= filas && columnCount >= columnas) return false;
+  const gridProperties = { rowCount: rowCount >= filas ? rowCount : filas + margen, columnCount: Math.max(columnCount, columnas) };
+  await apiEscribir(`${url}:batchUpdate`, 'POST', { requests: [{ updateSheetProperties: { properties: { sheetId: p.sheetId ?? 0, gridProperties }, fields: 'gridProperties.rowCount,gridProperties.columnCount' } }] });
+  return true;
+}
+
+/** Borra una pestaña y la vuelve a llenar con `filas` (texto tal cual, sin interpretar fórmulas). Primero le hace lugar: así no se queda a medias. */
 export async function reemplazarPestana(spreadsheetId, pestana, filas, tamanoLote = 1500) {
+  await asegurarFilas(spreadsheetId, pestana, filas.length, filas.reduce((m, f) => Math.max(m, f.length), 1));
   const q = encodeURIComponent(`'${pestana.replace(/'/g, "''")}'`);
   const base = `https://sheets.googleapis.com/v4/spreadsheets/${spreadsheetId}/values`;
   await apiEscribir(`${base}/${q}:clear`, 'POST', {});
