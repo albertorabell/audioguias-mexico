@@ -1,5 +1,5 @@
 // Búsqueda de la pestaña «Buscar»: tolera acentos, variantes de escritura (Pakal/Pacal, Chacmool/Chac Mool),
-// una letra equivocada y nombres populares en los 7 idiomas («calendario azteca» → Piedra del Sol).
+// una letra equivocada y nombres populares en los 8 idiomas («calendario azteca» → Piedra del Sol).
 // Es JavaScript simple para poder probarlo sin compilar.
 
 /** Quita acentos y mayúsculas: «Teotihuacán» → «teotihuacan». */

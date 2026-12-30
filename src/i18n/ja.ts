@@ -317,6 +317,7 @@ export const JA_GROUPS: Record<string, any> = {
       success: (h: number) => `支払いを確認しました！${h}日間のパスが有効になりました。`,
       cancelled: '支払いはキャンセルされました。請求は発生していません。',
       codeOk: 'この端末でパスが有効になりました。',
+      segundo: '2台目のスマートフォンで有効にする',
     },
   },
   ui: {

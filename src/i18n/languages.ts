@@ -14,7 +14,7 @@ export interface LanguageOption {
 export const LANG_STORAGE_KEY = 'audioguias_lang';
 
 /**
- * La primera visita usa el idioma del teléfono (los siete idiomas ya tienen textos y audios completos).
+ * La primera visita usa el idioma del teléfono (los ocho idiomas ya tienen textos y audios completos).
  * Con false, todo visitante nuevo vería español.
  */
 export const AUTO_DETECT_LANGUAGE = true;
