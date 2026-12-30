@@ -22,6 +22,8 @@ export function resumir(conteos, dias) {
   const fallosPantalla = {};
   const porOrigen = {};
   const porAliado = {};
+  const falloAudio = {};
+  const pases = {};
   const primerAudio = {};
   const rutaParadas = {};
   const muestraGuias = {};
@@ -34,6 +36,15 @@ export function resumir(conteos, dias) {
       if (e === 'app_error') {
         fallosTipo[k || '(sin tipo, antes del 10-dic)'] = (fallosTipo[k || '(sin tipo, antes del 10-dic)'] || 0) + n;
         if (p) fallosPantalla[p] = (fallosPantalla[p] || 0) + n;
+      }
+      if (e === 'audio_error') {
+        const clave = [s, p].filter(Boolean).join(' / ') || '(sin dato)';
+        falloAudio[clave] = (falloAudio[clave] || 0) + n;
+      }
+      // Pases de pago o de cortesía: comprados, empezados (primer audio o texto de pago), recuperados y códigos usados
+      if (['purchase', 'pass_start', 'pass_recover', 'code_redeem'].includes(e)) {
+        const clave = `${{ purchase: 'comprados', pass_start: 'empezados a usar', pass_recover: 'recuperados por correo', code_redeem: 'códigos canjeados' }[e]}${s ? ` · ${s}` : ''}`;
+        pases[clave] = (pases[clave] || 0) + n;
       }
       if (e === 'first_audio' && k) primerAudio[k] = (primerAudio[k] || 0) + n;
       if (e === 'guide_sample') {
@@ -88,6 +99,12 @@ export function resumir(conteos, dias) {
     '',
     '## Fallos de la app (pantalla donde pasó)',
     ...lista(fallosPantalla),
+    '',
+    '## Audios que fallaron (sitio / parada)',
+    ...lista(falloAudio),
+    '',
+    '## Pases',
+    ...lista(pases),
     '',
     '## Aliados y QR (etiqueta del enlace)',
     ...lista(porAliado),
