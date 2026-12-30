@@ -8,6 +8,10 @@ on:
         description: 'Cuántos días atrás (1 a 90)'
         type: string
         default: '30'
+      sitio:
+        description: 'Detalle de un sitio (por ejemplo teotihuacan). Vacío = ninguno'
+        type: string
+        default: ''
 
 permissions:
   contents: read
@@ -25,4 +29,5 @@ jobs:
           PAGOS_API_URL: ${{ vars.PAGOS_API_URL }}
           STATS_KEY: ${{ secrets.STATS_KEY }}
           DIAS: ${{ inputs.dias }}
+          SITIO: ${{ inputs.sitio }}
         run: node scripts/resumen-uso.mjs "$DIAS"

@@ -128,6 +128,40 @@ export function resumir(conteos, dias) {
   return lineas.join('\n');
 }
 
+/** Visitas a toda la web según Cloudflare: páginas, de dónde llegan y países (cifras redondeadas: es un muestreo). */
+export function resumirWeb(web) {
+  if (!web || !web.configurado) return '## Visitas web (Cloudflare)\n(sin configurar)';
+  const lista = (filas) => ((filas || []).length ? filas.map((f) => `- ${f.clave}: ${f.cargas}${f.visitas == null ? '' : ` · visitas ${f.visitas}`}`) : ['(todavía no hay datos)']);
+  return ['## Web: páginas (cargas)', ...lista(web.paginas), '', '## Web: página de la que venían', ...lista(web.origenes), '', '## Web: países', ...lista(web.paises)].join('\n');
+}
+
+/** Todo lo que pasó en un sitio, día por día, tal como se contó. */
+export function detalleDeSitio(conteos, sitio) {
+  const lineas = [`## Detalle por día: ${sitio}`];
+  for (const [dia, c] of Object.entries(conteos || {}).sort()) {
+    const filas = Object.entries(c).filter(([k]) => k.split('|')[1] === sitio).sort((a, b) => b[1] - a[1]);
+    lineas.push(`### ${dia}`, ...(filas.length ? filas.map(([k, n]) => `- ${k}: ${n}`) : ['(sin datos)']));
+  }
+  return lineas.join('\n');
+}
+
+/** Origen, idioma y país de las aperturas, por día. */
+export function origenPorDia(conteos) {
+  const lineas = ['## Aperturas por día: origen, idioma y país'];
+  for (const [dia, c] of Object.entries(conteos || {}).sort()) {
+    const cuenta = (evento, campo) => {
+      const o = {};
+      for (const [k, n] of Object.entries(c)) {
+        const p = k.split('|');
+        if (p[0] === evento && p[campo]) o[p[campo]] = (o[p[campo]] || 0) + n;
+      }
+      return Object.entries(o).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(', ') || '—';
+    };
+    lineas.push(`- ${dia}: ${cuenta('app_open', 5)} | ${cuenta('app_open', 3)} | ${cuenta('visit_country', 5)}`);
+  }
+  return lineas.join('\n');
+}
+
 async function main() {
   const base = String(process.env.PAGOS_API_URL || '').replace(/\/+$/, '');
   const key = process.env.STATS_KEY;
@@ -142,7 +176,9 @@ async function main() {
     process.exit(1);
   }
   const { conteos } = await res.json();
-  const texto = resumir(conteos, dias);
+  const sitio = String(process.env.SITIO || '').trim().toLowerCase();
+  const web = await fetch(`${base}/analitica?dias=${Math.min(dias, 30)}`, { headers: { Authorization: `Bearer ${key}` } }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const texto = [resumir(conteos, dias), origenPorDia(conteos), resumirWeb(web), ...(/^[a-z0-9_]{2,40}$/.test(sitio) ? [detalleDeSitio(conteos, sitio)] : [])].join('\n\n');
   console.log(texto);
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, texto + '\n');
 }
