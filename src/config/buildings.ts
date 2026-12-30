@@ -41,7 +41,7 @@ export function insideOutline(lng: number, lat: number, o: [number, number][]): 
   return inside;
 }
 
-/** Textos del mapa real para los edificios, en los 7 idiomas. */
+/** Textos del mapa real para los edificios, en los 8 idiomas. */
 export const BUILDING_UI: Record<PlanLang, { enter: string; inside: (n: number) => string; youAreIn: (b: string) => string; seePlan: string; nextInside: (n: number) => string }> = {
   es: { enter: 'Entrar', inside: (n) => (n === 1 ? '1 parada adentro' : `${n} paradas adentro`), youAreIn: (b) => `Estás en ${b}`, seePlan: 'Ver el plano', nextInside: (n) => `Tu siguiente parada (${n}) está adentro` },
   en: { enter: 'Go inside', inside: (n) => (n === 1 ? '1 stop inside' : `${n} stops inside`), youAreIn: (b) => `You are at ${b}`, seePlan: 'See the floor plan', nextInside: (n) => `Your next stop (${n}) is inside` },
