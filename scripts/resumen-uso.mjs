@@ -145,9 +145,9 @@ export function detalleDeSitio(conteos, sitio) {
   return lineas.join('\n');
 }
 
-/** Origen, idioma y país de las aperturas, por día. */
+/** Origen, idioma, país y aparato de las aperturas, por día. */
 export function origenPorDia(conteos) {
-  const lineas = ['## Aperturas por día: origen, idioma y país'];
+  const lineas = ['## Aperturas por día: origen, idioma, país y aparato'];
   for (const [dia, c] of Object.entries(conteos || {}).sort()) {
     const cuenta = (evento, campo) => {
       const o = {};
@@ -157,7 +157,14 @@ export function origenPorDia(conteos) {
       }
       return Object.entries(o).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(', ') || '—';
     };
-    lineas.push(`- ${dia}: ${cuenta('app_open', 5)} | ${cuenta('app_open', 3)} | ${cuenta('visit_country', 5)}`);
+    lineas.push(`- ${dia}: ${cuenta('app_open', 5)} | ${cuenta('app_open', 3)} | ${cuenta('visit_country', 5)} | ${cuenta('app_open', 6)}`);
+    // Juntos: sirve para notar robots (por ejemplo, muchas aperturas «escritorio-chrome» en un idioma que no va con el país)
+    const juntos = {};
+    for (const [k, n] of Object.entries(c)) {
+      const p = k.split('|');
+      if (p[0] === 'app_open') juntos[[p[3], p[5], p[6]].filter(Boolean).join(' ')] = n + (juntos[[p[3], p[5], p[6]].filter(Boolean).join(' ')] || 0);
+    }
+    for (const [k, n] of Object.entries(juntos).sort((a, b) => b[1] - a[1]).slice(0, 8)) if (n > 1) lineas.push(`  - ${k}: ${n}`);
   }
   return lineas.join('\n');
 }
