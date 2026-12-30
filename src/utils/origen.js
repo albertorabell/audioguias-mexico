@@ -87,7 +87,7 @@ const SIN_PISTA = ['desconocido', 'app-instalada'];
  */
 export function anotarOrigen(datos) {
   try {
-    if (navigator.globalPrivacyControl) return; // la persona pidió en su navegador que no se guarde nada de esto
+    if (typeof navigator !== 'undefined' && navigator.globalPrivacyControl) return; // la persona pidió en su navegador que no se guarde nada de esto
     const d = datos || {
       search: window.location.search,
       referrer: document.referrer,
