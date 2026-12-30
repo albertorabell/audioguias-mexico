@@ -209,8 +209,10 @@
       if (c === 'XX' || c === 'T1') return 'No se sabe';
       try { return (regionNames && regionNames.of(c)) || c; } catch (e) { return c; }
     }, 'Todavía no hay datos de país (empiezan a contarse desde la última actualización).');
-    var srcNames = { app_instalada: 'Abren la app instalada', qr: 'Un QR o enlace con código', buscador: 'Un buscador (Google, Bing…)', ia: 'Un asistente de IA (ChatGPT, Perplexity…)', redes: 'Redes sociales', otro_sitio: 'Otra página web', desde_guia: 'Una guía o página de xolotli.com', directo: 'Escribieron la dirección o la tenían guardada' };
+    var srcNames = { app_instalada: 'Abren la app instalada', qr: 'Un QR o enlace con código', buscador: 'Un buscador (Google, Bing…)', ia: 'Un asistente de IA (ChatGPT, Perplexity…)', redes: 'Redes sociales', otro_sitio: 'Otra página web', desde_guia: 'Una guía o página de xolotli.com', regreso_pago: 'Regresan de pagar', directo: 'No se sabe (escribieron la dirección o tocaron el enlace dentro de una app)' };
     tally($('sources'), 'app_open', function (k) { return srcNames[k] || k; }, 'Todavía no hay datos de origen.');
+    var buyNames = { desconocido: 'No se sabe (el navegador no lo dijo)', 'sin-dato': 'Sin dato (compra anterior a este conteo)', 'app-instalada': 'La app instalada', qr: 'Un QR o enlace con código', chatgpt: 'ChatGPT', google: 'Google', reddit: 'Reddit', facebook: 'Facebook', 'facebook-instagram': 'Facebook o Instagram', instagram: 'Instagram', whatsapp: 'WhatsApp', correo: 'Un correo', 'otro-sitio': 'Otra página web', 'otra-app': 'Otra app' };
+    tally($('buySources'), 'compra_origen', function (k) { return buyNames[k] || k; }, 'Todavía no hay compras con origen anotado.');
     var scrNames = { inicio: 'Inicio', salas: 'Salas o zonas', recorridos: 'Recorridos', mapa: 'Mapa', buscar: 'Buscar', sala: 'Dentro de una sala', ficha: 'Ficha de una obra o parada', asistente: 'Asistente de recorrido', fin_recorrido: 'Final de un recorrido' };
     tally($('screens'), 'screen_view', function (k) { return scrNames[k] || k; }, 'Todavía no hay datos de pantallas.');
     // Fallos de la app (pantalla de «Ha ocurrido un detalle inesperado»): tipo y pantalla donde pasó

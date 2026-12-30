@@ -364,7 +364,7 @@ const EVENTS = new Set([
   'screen_view', 'visit_country', 'audio_stop', 'util_si', 'util_no',
   'pass_code_shared', 'sample_play', 'app_error', 'visitor_new',
   'first_audio', 'audio_error', 'paywall_block', 'free_end', 'route_stop', 'ally_visit', 'second_audio', 'pass_start', 'pass_recover', 'guide_sample', 'sample_tap', 'sample_half', 'review',
-  'aporte_ver', 'aporte_ir', 'aporte_ok',
+  'aporte_ver', 'aporte_ir', 'aporte_ok', 'compra_origen',
 ]);
 const PIECE_RE = /^[a-z0-9_]{3,60}$/;
 // Dispositivo anónimo: «sistema-navegador» con listas cerradas (nada del texto del navegador ni del modelo).
@@ -455,7 +455,7 @@ async function handleEvent(request, env, cfg, cors) {
   // Solo desde la app (sitio permitido): evita que cualquiera infle los números con un script suelto
   if (!cors['Access-Control-Allow-Origin']) return json({ error: 'origin_not_allowed' }, 403);
   const body = await readJson(request);
-  if (!body || typeof body.e !== 'string' || !EVENTS.has(body.e) || body.e === 'purchase' || body.e === 'aporte_ok' || body.e === 'refund' || body.e === 'visit_country') return json({ error: 'bad_request' }, 400, cors);
+  if (!body || typeof body.e !== 'string' || !EVENTS.has(body.e) || body.e === 'purchase' || body.e === 'compra_origen' || body.e === 'aporte_ok' || body.e === 'refund' || body.e === 'visit_country') return json({ error: 'bad_request' }, 400, cors);
   const book = await loadBook(env, cfg);
   // Sin sitio (por ejemplo, la pantalla de inicio) el evento se cuenta sin sitio, no en el primero de la lista
   const site = siteKey(body.s);
@@ -972,6 +972,13 @@ function quote(env, book, siteId, lang, currency) {
   return usable(priceId) ? { priceId } : { error: 'not_configured' };
 }
 
+/** Origen y primera página que manda la app (src/utils/origen.js). Solo pasa lo que tiene la forma esperada. */
+function limpiarOrigen(body) {
+  const origen = typeof body.origen === 'string' && /^[a-z0-9][a-z0-9._-]{1,39}$/.test(body.origen) ? body.origen : 'sin-dato';
+  const entrada = typeof body.entrada === 'string' && /^\/[A-Za-z0-9/_-]{0,119}$/.test(body.entrada) ? body.entrada : '';
+  return { origen, ...(entrada ? { entrada } : {}) };
+}
+
 async function handleCheckout(request, env, cfg, cors) {
   const body = await readJson(request);
   if (!body) return json({ error: 'bad_request' }, 400, cors);
@@ -1026,6 +1033,11 @@ async function handleCheckout(request, env, cfg, cors) {
   params.set('client_reference_id', deviceId);
   params.set('metadata[site_id]', siteId);
   params.set('metadata[device_id]', deviceId);
+  // De dónde llegó la persona la primera vez y qué página abrió primero. Va en la sesión y en el pago, para verlo en el panel de Stripe.
+  for (const [dato, valor] of Object.entries(limpiarOrigen(body))) {
+    params.set(`metadata[${dato}]`, valor);
+    params.set(`payment_intent_data[metadata][${dato}]`, valor);
+  }
   if (aliado) {
     params.set('metadata[aliado]', aliadoSlug);
     params.set('metadata[aliado_off]', String(aliado.off));
@@ -1120,6 +1132,8 @@ async function createPassFromSession(env, cfg, book, session) {
   await env.PASES.put(codeKey(pass.code), sessionId, { expirationTtl: Math.ceil(passState(pass, cfg).expiresAt / 1000 - Date.now() / 1000) + 7 * 86400 });
   await savePass(env, cfg, sessionId, pass);
   await countEvent(env, 'purchase', { s: site, k: String(session.currency || '').toLowerCase() });
+  // Aparte y sin nada que lo una a la persona: cuántas compras trajo cada medio
+  await countEvent(env, 'compra_origen', { s: site, k: String(session.metadata?.origen || 'sin-dato').replace(/[^a-z0-9_-]/g, '-').slice(0, 20) });
   await recordAllySale(env, session);
   return pass;
 }

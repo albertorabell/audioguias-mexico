@@ -1,12 +1,14 @@
 import { slugDeRuta } from './aliado';
 import { slugOperador } from './operador';
+import { anotarOrigen } from './origen';
 import { PAYMENTS_API_URL } from '../config/payments';
 import { clasificarDispositivo } from './dispositivo';
 
 /**
  * Conteo anónimo de uso. Solo se manda el nombre del evento y, si aplica, la obra, el idioma, el tipo de audio y el tipo de dispositivo
  * (iPhone, Android o computadora, y la familia del navegador; nunca el modelo ni el texto completo del navegador).
- * NO se manda ningún identificador de dispositivo ni de persona, y no se guardan cookies ni nada en el teléfono.
+ * NO se manda ningún identificador de dispositivo ni de persona, y no se guardan cookies. Aparte, el teléfono guarda una nota de cómo
+ * llegó la persona la primera vez (origen.js), que no viaja con estos conteos: solo con la compra de un pase.
  * Además, al cerrar la app se manda UN resumen de la visita (pantallas por las que pasó, cuántos audios, cuánto tiempo);
  * ese resumen vive solo en memoria y tampoco lleva identificador. Ver el aviso de privacidad (src/i18n/aviso.ts).
  * Si no hay servidor de cobro configurado, no hace nada. Nunca debe romper la app: todo falla en silencio.
@@ -49,7 +51,7 @@ export type AnalyticsEvent =
  * De dónde llegó la persona, en una categoría muy general (nunca la dirección completa ni ningún código).
  * Se calcula al cargar el módulo, antes de que la app quite ?c= de la dirección.
  */
-export type TrafficSource = 'app_instalada' | 'qr' | 'buscador' | 'ia' | 'redes' | 'otro_sitio' | 'desde_guia' | 'directo';
+export type TrafficSource = 'app_instalada' | 'qr' | 'buscador' | 'ia' | 'redes' | 'otro_sitio' | 'desde_guia' | 'regreso_pago' | 'directo';
 
 /** Asistentes de IA que recomiendan la app (ChatGPT, Perplexity, Copilot, Gemini, Claude…): por su etiqueta utm_source o su dirección. */
 const IA_RE = /(chatgpt|openai|perplexity|copilot|gemini|claude|meta\.ai|phind|you\.com|deepseek|mistral|grok)/;
@@ -80,6 +82,8 @@ export function classifySource(search: string, referrer: string, ownHost: string
   // Vienen de una página del propio sitio (por ejemplo una guía pública que enlaza a la app): no es «directo»
   if (host && host === ownHost.toLowerCase().replace(/^www\./, '')) return 'desde_guia';
   if (!host) return 'directo';
+  // Regresa de pagar en Stripe: es la misma persona, no alguien que llegó desde «otra página»
+  if (/(^|\.)stripe\.com$/.test(host)) return 'regreso_pago';
   if (esAsistenteIA(host)) return 'ia';
   if (/(^|\.)(google|bing|duckduckgo|yahoo|ecosia|baidu|yandex)\./.test(host) || host === 'search.brave.com') return 'buscador';
   if (/(^|\.)(facebook|instagram|tiktok|twitter|x|t|reddit|linkedin|pinterest|youtube|whatsapp|wa)\.(com|co|me|net)$/.test(host) || host === 't.co' || host === 'l.facebook.com') return 'redes';
@@ -91,6 +95,8 @@ try {
   if (typeof window !== 'undefined') {
     const standalone = !!(window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || (navigator as any).standalone === true;
     SOURCE = classifySource(window.location.search, document.referrer, window.location.hostname, standalone, window.location.pathname);
+    // Nota en el teléfono para saber de dónde vino una compra (ver origen.js). Se anota aquí, antes de que la app cambie la dirección.
+    anotarOrigen();
   }
 } catch {
   /* sin acceso a la dirección: se queda en «directo» */

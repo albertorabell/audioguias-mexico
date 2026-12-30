@@ -559,6 +559,7 @@ ${cuerpo}
 </main>
 <footer data-nosnippet><p><a href="/">Xolotli</a>: ${esc(pie)}</p></footer>
 </div>
+<script src="/origen.js" defer></script>
 ${muestra ? '<script src="/guias-muestra.js" defer></script>\n' : ''}${terminos ? '<script src="/guias-terminos.js" defer></script>\n' : ''}${guion ? `<script src="${guion}" defer></script>\n` : ''}</body>
 </html>
 `;
@@ -1672,4 +1673,11 @@ export function armarGuiaDestino({ lang, versiones, enlaceGuia, hub = null }) {
 ${meta.lead ? `<p class="lead">${esc(meta.lead)}</p>\n` : ''}${meta.revisado ? `<p class="nota">${esc(meta.revisado)}</p>\n` : ''}${indice.length > 2 ? `<nav class="indice" aria-label="${esc(DESTINO_ETIQUETAS.indice[lang])}"><strong>${esc(DESTINO_ETIQUETAS.indice[lang])}</strong>\n<ol>${indice.map((h) => `<li><a href="#${h.id}">${esc(h.texto)}</a></li>`).join('')}</ol></nav>\n` : ''}${html}
 ${hub ? `<p class="nota"><a href="${esc(hub.url)}">${esc(hub.nombre)}</a></p>\n` : ''}<p class="cta"><a class="boton" href="${lang === 'es' || lang === 'ja' ? '/' : `/${lang}/`}">${esc(HUB_ETIQUETAS.todas[lang])}</a></p>`;
   return { html: plantilla({ lang, titulo: meta.titulo, descripcion, url, hreflang, portada: '', jsonld, selector, cuerpo: cuerpoHtml, pie: T[lang].pie, terminos: html.includes('class="term"') }), url, titulo: meta.titulo, descripcion, idiomas };
+}
+
+/** Convierte src/utils/origen.js (un módulo sin dependencias) en un guion suelto para las páginas de guía: lo mismo, y al final anota. */
+export function guionDeOrigen(modulo) {
+  if (/^\s*import\s/m.test(modulo)) throw new Error('src/utils/origen.js no debe importar nada: se usa también fuera de la app');
+  const cuerpo = modulo.replace(/^\s*\/\/.*\n/gm, '').replace(/^export /gm, '');
+  return `(function () {\n${cuerpo}\nanotarOrigen();\n})();\n`;
 }

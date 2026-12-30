@@ -24,6 +24,7 @@ export function resumir(conteos, dias) {
   const porAliado = {};
   const falloAudio = {};
   const pases = {};
+  const compraOrigen = {};
   const primerAudio = {};
   const rutaParadas = {};
   const muestraGuias = {};
@@ -46,6 +47,7 @@ export function resumir(conteos, dias) {
         const clave = `${{ purchase: 'comprados', pass_start: 'empezados a usar', pass_recover: 'recuperados por correo', code_redeem: 'códigos canjeados' }[e]}${s ? ` · ${s}` : ''}`;
         pases[clave] = (pases[clave] || 0) + n;
       }
+      if (e === 'compra_origen' && k) compraOrigen[k] = (compraOrigen[k] || 0) + n;
       if (e === 'first_audio' && k) primerAudio[k] = (primerAudio[k] || 0) + n;
       if (e === 'guide_sample') {
         const clave = [s, p].filter(Boolean).join(' / ') || '(sin dato)';
@@ -105,6 +107,9 @@ export function resumir(conteos, dias) {
     '',
     '## Pases',
     ...lista(pases),
+    '',
+    '## De dónde vino cada compra (la primera vez que abrieron xolotli.com)',
+    ...lista(compraOrigen),
     '',
     '## Aliados y QR (etiqueta del enlace)',
     ...lista(porAliado),

@@ -4,6 +4,7 @@ import { PASS_HOURS } from '../config/pass';
 import { activatePass, getOrCreateDeviceId, getSiteLicense, pendingLicenses } from './license';
 import { getAssetUrl } from './urlHelper';
 import { slugOperador } from './operador';
+import { origenGuardado } from './origen';
 import { rutaDe } from './rutas';
 import { codigoDePase } from './codigoPase';
 import type { SiteLicense } from '../types';
@@ -93,7 +94,9 @@ export async function fetchAccessMode(): Promise<{ free: boolean; paySites: stri
 /** Pide la página de pago de Stripe. Si sale bien, hay que mandar al visitante a `url`. */
 export async function startCheckout(siteId: string, lang: SupportedLanguage, promo?: string, currency?: 'mxn' | 'usd', aliado?: string): Promise<PaymentResult<{ url: string }>> {
   const returnUrl = `${window.location.origin}${window.location.pathname}`;
-  const r = await post('/checkout', { siteId: siteId.toLowerCase(), lang, deviceId: getOrCreateDeviceId(), returnUrl, ...(promo ? { promo } : {}), ...(currency ? { currency } : {}), ...(aliado ? { aliado } : {}) });
+  // De dónde llegó la primera vez y por qué página entró (origen.js): queda anotado en la compra, en Stripe
+  const nota = origenGuardado();
+  const r = await post('/checkout', { siteId: siteId.toLowerCase(), lang, deviceId: getOrCreateDeviceId(), returnUrl, ...(promo ? { promo } : {}), ...(currency ? { currency } : {}), ...(aliado ? { aliado } : {}), ...(nota || {}) });
   if (!r.ok) return r;
   if (typeof r.data?.url !== 'string' || !/^https:\/\//.test(r.data.url)) return { ok: false, error: 'stripe_error' };
   // Se anota antes de salir a Stripe: si paga y cierra la ventana sin volver, el pase se activa solo al abrir la app otra vez en este teléfono
