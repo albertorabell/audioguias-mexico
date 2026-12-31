@@ -8,6 +8,7 @@
  * - Sin uso de pause/resume en móviles (solo en escritorio).
  */
 
+import { esInterrupcion, motivoDelFallo } from './audioFallos';
 import { getAssetUrl } from './urlHelper';
 import { track } from './analytics';
 import { stripLinks } from './pieceLinks';
@@ -508,6 +509,12 @@ class TTSPlayer {
         const fallBackToSpeech = () => {
           if (fellBack || this.htmlAudio !== audio) return;
           fellBack = true;
+          const codigo = audio.error?.code;
+          // Si la persona ya lo había pausado, no se arranca otra voz: queda detenido y el próximo toque empieza de nuevo
+          if (this.isPaused) {
+            this.stop();
+            return;
+          }
           if (audio.crossOrigin && !meta?.noCors) {
             // Antes de rendirse a la voz del teléfono: el mismo MP3, sin CORS
             this.cleanupHtmlAudio();
@@ -516,7 +523,7 @@ class TTSPlayer {
           }
           console.warn('HTML5 Audio falló al cargar MP3, activando síntesis de voz');
           // Se anota para que no parezca que sonó el MP3: el MP3 falló y se lee con la voz del teléfono
-          track('audio_error', { p: meta?.pieceId, l: meta?.lang, k: 'mp3_a_voz' });
+          track('audio_error', { p: meta?.pieceId, l: meta?.lang, k: motivoDelFallo({ enLinea: typeof navigator === 'undefined' || navigator.onLine !== false, codigo }) });
           this.cleanupHtmlAudio();
           this.playSpeechSynthesis(text, title, onEnd, meta);
         };
@@ -528,7 +535,14 @@ class TTSPlayer {
         this.setupMediaSession(title, meta?.artworkUrl);
         this.notify();
 
-        audio.play().catch(fallBackToSpeech);
+        audio.play().catch((error) => {
+          if (!esInterrupcion(error)) return fallBackToSpeech();
+          // Pausa antes de que empezara a sonar, o el teléfono no dejó arrancar: el MP3 está bien. Solo queda en pausa.
+          if (this.htmlAudio === audio && audio.paused && !this.isPaused) {
+            this.isPaused = true;
+            this.notify();
+          }
+        });
         return;
       } catch {
         this.cleanupHtmlAudio();

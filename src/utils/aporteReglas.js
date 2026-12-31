@@ -4,12 +4,13 @@
 export const APORTE_TRAS = 8;
 
 /**
- * @param {{ encendido: boolean, sitio: string, vistos: string[], aliado: boolean, finDeRuta: boolean, oidas: number }} x
+ * @param {{ encendido: boolean, sitio: string, vistos: string[], aliado: boolean, finDeRuta: boolean, oidas: number, dePago?: boolean, conPase?: boolean }} x
  * `vistos`: sitios donde la persona ya dijo «ahora no» o ya pagó. `aliado`: llegó con el enlace de un hotel u operador
- * (a esa persona ya la invitó alguien; no se le pide dinero encima).
+ * (a esa persona ya la invitó alguien; no se le pide dinero encima). `dePago`: hoy ese sitio se cobra. `conPase`: ya tiene un
+ * pase de ese sitio. En los dos casos no sale: a quien ya pagó no se le vuelve a pedir dinero.
  */
-export function tocaAporte({ encendido, sitio, vistos, aliado, finDeRuta, oidas }) {
-  if (!encendido || !sitio || aliado || vistos.includes(sitio)) return false;
+export function tocaAporte({ encendido, sitio, vistos, aliado, finDeRuta, oidas, dePago = false, conPase = false }) {
+  if (!encendido || !sitio || aliado || dePago || conPase || vistos.includes(sitio)) return false;
   return finDeRuta || oidas >= APORTE_TRAS;
 }
 

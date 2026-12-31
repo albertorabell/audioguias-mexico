@@ -19,6 +19,12 @@ test('no sale si está apagado ni a quien llegó invitado por un hotel u operado
   assert.equal(tocaAporte({ ...base, finDeRuta: true, aliado: true }), false);
 });
 
+test('no le pide dinero a quien ya pagó: ni en un sitio que se cobra ni con pase activo', () => {
+  assert.equal(tocaAporte({ ...base, finDeRuta: true, dePago: true }), false);
+  assert.equal(tocaAporte({ ...base, finDeRuta: true, conPase: true }), false);
+  assert.equal(tocaAporte({ ...base, finDeRuta: true, dePago: false, conPase: false }), true);
+});
+
 test('regreso de Stripe: limpia la dirección y solo acepta sesiones con forma válida', () => {
   assert.deepEqual(leerRegresoAporte('?aporte=ok&session_id=cs_test_ABCDEFGHIJ12&x=1'), { estado: 'ok', sesion: 'cs_test_ABCDEFGHIJ12', resto: '?x=1' });
   assert.deepEqual(leerRegresoAporte('?aporte=cancelado'), { estado: 'cancelado', sesion: '', resto: '' });

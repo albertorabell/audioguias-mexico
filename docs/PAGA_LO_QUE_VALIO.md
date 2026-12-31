@@ -9,6 +9,7 @@ pagaría antes de poner precio.
 - Aparece al terminar una ruta, o al final de una parada después de escuchar 8 en el mismo sitio.
 - Con «Ahora no» no vuelve a salir en ese sitio. Después de pagar, tampoco.
 - No le sale a quien llegó con el enlace de un hotel u operador: a esa persona ya la invitó alguien.
+- No sale en los sitios que hoy se cobran, ni a quien tiene un pase de ese sitio: a quien ya pagó no se le pide más dinero.
 - Sin internet no aparece.
 
 ## La meta
