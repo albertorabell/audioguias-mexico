@@ -47,8 +47,10 @@ for (const [id, cfg] of Object.entries(PAGINAS)) {
   }
   const cover = piezas.find((p) => p.piece_id === sitio.cover_piece_id)?.image_filename || sitio.cover_image || '';
   const portada = cover && existe(`images/pieces/${cover}`) ? `/images/pieces/${cover}` : '';
+  // Autor y licencia de la foto de portada: los de la pieza que la trae
+  const portadaFoto = (portada && piezas.find((p) => p.image_filename === cover)) || null;
   const idiomas = IDIOMAS.filter((l) => idiomaDisponible({ sitio, manifiesto, cfg }, l));
-  hechas.push({ id, cfg, sitio, manifiesto, salas, piezas, portada, idiomas });
+  hechas.push({ id, cfg, sitio, manifiesto, salas, piezas, portada, portadaFoto, idiomas });
 }
 
 const grupos = [];
@@ -137,7 +139,7 @@ for (const h of hechas) {
     // Clip de la primera pieza gratis que tenga uno en este idioma (hoy: la Piedra del Sol del MNA)
     const conClip = gratis.map((p) => ({ p, src: clipDe(hayClip, p.piece_id, lang) })).find((x) => x.src);
     const muestraPieza = conClip?.src || '';
-    const { html, url } = armarPagina({ sitio: h.sitio, manifiesto: h.manifiesto, salas: h.salas, piezas: h.piezas, cfg: h.cfg, lang, idiomas: h.idiomas, otras: otrasSinCerca, cerca, portada: h.portada, portadaSrcset: await srcsetDe(h.portada), gratisEnlaces, muestra: h.cfg.proximamente ? '' : muestraPieza, muestraPieza: conClip?.p.piece_id || '' });
+    const { html, url } = armarPagina({ sitio: h.sitio, manifiesto: h.manifiesto, salas: h.salas, piezas: h.piezas, cfg: h.cfg, lang, idiomas: h.idiomas, otras: otrasSinCerca, cerca, portada: h.portada, portadaSrcset: await srcsetDe(h.portada), portadaFoto: h.portadaFoto, gratisEnlaces, muestra: h.cfg.proximamente ? '' : muestraPieza, muestraPieza: conClip?.p.piece_id || '' });
     escribir(direccion(h.cfg.slugs[lang], lang), html);
     pedirOg(url, nombreEn(h, lang), OG_LEMA[lang], h.portada);
     grupo.push({ lang, url });
@@ -155,7 +157,7 @@ for (const h of hechas) {
       // Hasta 3 paradas gratis hermanas en el mismo idioma: primero las de la misma sala, luego las demás
       const mismaSala = (q) => (q.room_id || q.roomId) === (p.room_id || p.roomId);
       const hermanas = paginasPieza(lang).filter((q) => q !== p).sort((a, b) => Number(mismaSala(b)) - Number(mismaSala(a))).slice(0, 3).map((q) => ({ titulo: tituloDePieza(q, lang), url: direccionPieza(h.cfg, q, lang) }));
-      const { html, url } = armarPiezaPagina({ sitio: h.sitio, manifiesto: h.manifiesto, cfg: h.cfg, pieza: p, sala, lang, idiomas: langs, portada: fotoDe(p) || h.portada, portadaSrcset: await srcsetDe(fotoDe(p) || h.portada), muestra: clipDe(hayClip, p.piece_id, lang), hermanas });
+      const { html, url } = armarPiezaPagina({ sitio: h.sitio, manifiesto: h.manifiesto, cfg: h.cfg, pieza: p, sala, lang, idiomas: langs, portada: fotoDe(p) || h.portada, portadaSrcset: await srcsetDe(fotoDe(p) || h.portada), portadaFoto: fotoDe(p) ? p : h.portadaFoto, muestra: clipDe(hayClip, p.piece_id, lang), hermanas });
       escribir(direccionPieza(h.cfg, p, lang), html);
       pedirOg(url, tituloDePieza(p, lang), nombreEn(h, lang), fotoDe(p) || h.portada);
       g.push({ lang, url });
