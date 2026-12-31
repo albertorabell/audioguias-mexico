@@ -7,6 +7,7 @@
 
 import { stripLinks } from '../src/utils/pieceLinks.js';
 import { aDigitos } from '../src/utils/numerosPantalla.js';
+import { autorDeFoto, enlaceLicencia } from '../src/utils/licenciaFoto.js';
 import { ogNombre } from './og-lib.mjs';
 import { readFileSync } from 'node:fs';
 
@@ -502,6 +503,7 @@ a{color:var(--acento)}
 .muestra-btn[aria-pressed=true]{background:var(--acento);color:#fff}
 ul.otras{list-style:none;padding:0}
 .tabla{overflow-x:auto;margin:1rem 0}
+.credito{font:.8125rem system-ui,sans-serif;color:var(--ink2);margin:.4rem 0 0}
 .foto{margin:1.25rem 0}
 .foto img{display:block;width:100%;height:auto;max-height:30rem;object-fit:cover;border-radius:12px;background:var(--linea)}
 .foto figcaption{font-size:.875rem;color:var(--ink2);margin-top:.4rem}
@@ -569,7 +571,7 @@ ${muestra ? '<script src="/guias-muestra.js" defer></script>\n' : ''}${terminos 
  * Arma el HTML de la página de un sitio en un idioma.
  * datos: { sitio, manifiesto, salas, piezas, cfg (de PAGINAS), lang, idiomas (los que sí salen), otras: [{ nombre, url }], portada }
  */
-export function armarPagina({ sitio, manifiesto = {}, salas = [], piezas = [], cfg, lang = 'es', idiomas = [lang], otras = [], cerca = [], portada = '', portadaSrcset = '', gratisEnlaces = [], muestra = '', muestraPieza = '' }) {
+export function armarPagina({ sitio, manifiesto = {}, salas = [], piezas = [], cfg, lang = 'es', idiomas = [lang], otras = [], cerca = [], portada = '', portadaSrcset = '', portadaFoto = null, gratisEnlaces = [], muestra = '', muestraPieza = '' }) {
   const t = T[lang];
   const slug = cfg.slugs[lang];
   const url = `${DOMINIO}${direccion(slug, lang)}`;
@@ -693,7 +695,7 @@ ${notaDePrecio(lang, sitio.id, precio ? t.precio(precio) : '', gratis.length ? t
   const cuerpo = `<h1>${esc(t.h1(nombre))}</h1>
 ${lead ? `<p class="lead">${esc(lead)}</p>` : ''}
 ${botonMuestra(lang, muestra, { sitio: sitio.id, pieza: muestraPieza })}
-${portada ? `<img class="portada" src="${esc(portada)}"${portadaSrcset ? ` srcset="${esc(portadaSrcset)}" sizes="(min-width: 42rem) 632px, calc(100vw - 2.5rem)"` : ''} alt="${esc(nombre)}" width="1200" height="800" fetchpriority="high">` : ''}
+${portada ? `<img class="portada" src="${esc(portada)}"${portadaSrcset ? ` srcset="${esc(portadaSrcset)}" sizes="(min-width: 42rem) 632px, calc(100vw - 2.5rem)"` : ''} alt="${esc(nombre)}" width="1200" height="800" fetchpriority="high">${creditoFoto(lang, portadaFoto)}` : ''}
 ${cta()}
 ${paraDos}
 ${intro ? `<h2>${esc(t.sobre(aireLibre))}</h2>\n${textoEnHtml(intro)}` : ''}
@@ -863,7 +865,7 @@ export const direccionPieza = (cfg, p, lang) => `${direccion(cfg.slugs[lang], la
 /**
  * Página de una pieza gratis. datos: { sitio, cfg, pieza, sala, lang, idiomas (en los que esta pieza tiene página), idiomasSitio, portada }
  */
-export function armarPiezaPagina({ sitio, manifiesto = {}, cfg, pieza, sala = null, lang = 'es', idiomas = [lang], portada = '', portadaSrcset = '', muestra = '', hermanas = [] }) {
+export function armarPiezaPagina({ sitio, manifiesto = {}, cfg, pieza, sala = null, lang = 'es', idiomas = [lang], portada = '', portadaSrcset = '', portadaFoto = null, muestra = '', hermanas = [] }) {
   const t = T[lang];
   const nombre = (lang === 'es' ? sitio.name : sitio[`name_${lang}`] || cfg.nombres?.[lang]) || sitio.name;
   const nombrePieza = tituloDePieza(pieza, lang);
@@ -916,7 +918,7 @@ ${nota}`;
 <h1>${esc(nombrePieza)}</h1>
 ${gancho ? `<p class="lead">${esc(gancho)}</p>` : ''}
 ${botonMuestra(lang, muestra, { sitio: sitio.id, pieza: pieza.piece_id })}
-${portada ? `<img class="portada" src="${esc(portada)}"${portadaSrcset ? ` srcset="${esc(portadaSrcset)}" sizes="(min-width: 42rem) 632px, calc(100vw - 2.5rem)"` : ''} alt="${esc(nombrePieza)}" width="1200" height="800" fetchpriority="high">` : ''}
+${portada ? `<img class="portada" src="${esc(portada)}"${portadaSrcset ? ` srcset="${esc(portadaSrcset)}" sizes="(min-width: 42rem) 632px, calc(100vw - 2.5rem)"` : ''} alt="${esc(nombrePieza)}" width="1200" height="800" fetchpriority="high">${creditoFoto(lang, portadaFoto)}` : ''}
 <p class="cta"><a class="boton" href="${esc(abrir)}">${esc(t.piezaCta(nombre))}</a></p>
 ${nota}
 <h2>${esc(t.pzUbic)}</h2>
@@ -1584,6 +1586,20 @@ export function separarGlosario(md) {
 
 const CREDITO_FOTO = { es: 'Foto:', en: 'Photo:', fr: 'Photo :', pl: 'Fot.', de: 'Foto:', pt: 'Foto:', it: 'Foto:', ja: '写真：' };
 const FOTO_MD = /^!\[([^\]]*)\]\((\/images\/[^)\s]+)(?:\s+"([^"]*)")?\)\s*$/;
+
+/**
+ * Crédito de la foto principal de una página pública, con enlaces al original y a la licencia (las CC BY y CC BY-SA lo exigen).
+ * foto: { foto_autor, foto_licencia, foto_url } de la pieza. Sin autor devuelve '' (no se inventa un crédito).
+ */
+export function creditoFoto(lang, foto) {
+  const autor = autorDeFoto(foto?.foto_autor);
+  if (!autor) return '';
+  const licencia = String(foto.foto_licencia || '').trim();
+  const nombre = /^https:\/\//.test(foto.foto_url || '') ? `<a href="${esc(foto.foto_url)}">${esc(autor)}</a>` : esc(autor);
+  const dir = enlaceLicencia(licencia);
+  const lic = dir ? `<a href="${dir}" rel="license">${esc(licencia)}</a>` : esc(licencia);
+  return `<p class="credito">${CREDITO_FOTO[lang] || 'Foto:'} ${nombre}${licencia ? `, ${lic}` : ''}</p>`;
+}
 
 /** Markdown sencillo a HTML. Devuelve { html, indice: [{ id, texto }] } con los títulos «## ». */
 export function mdEnHtml(md, { enlaceGuia, lang = 'es' } = {}) {

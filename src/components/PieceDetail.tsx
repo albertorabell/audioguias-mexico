@@ -28,6 +28,7 @@ import { aDigitos } from '../utils/numerosPantalla.js';
 import { portadaTexts } from '../i18n/portada';
 import { consumeKeepAudio, keepAudioOnLeave } from '../utils/audioKeep';
 import { marcarVisitada } from '../utils/visitadas';
+import { autorDeFoto, enlaceLicencia } from '../utils/licenciaFoto';
 import { track, noteAudio, setAudioProbe, noteFirstAudio, noteAudioPiece } from '../utils/analytics';
 
 setAudioProbe(() => ttsPlayer.getState().isPlaying);
@@ -536,12 +537,19 @@ export const PieceDetail: React.FC<PieceDetailProps> = ({
               {tp.photoBy}{' '}
               {piece.foto_url && /^https?:\/\//i.test(piece.foto_url) ? (
                 <a href={piece.foto_url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
-                  {piece.foto_autor}
+                  {autorDeFoto(piece.foto_autor)}
                 </a>
               ) : (
-                piece.foto_autor
+                autorDeFoto(piece.foto_autor)
               )}
-              {piece.foto_licencia ? ` · ${piece.foto_licencia}` : ''}
+              {piece.foto_licencia ? ' · ' : ''}
+              {piece.foto_licencia && enlaceLicencia(piece.foto_licencia) ? (
+                <a href={enlaceLicencia(piece.foto_licencia)} target="_blank" rel="noopener noreferrer license" className="underline underline-offset-2">
+                  {piece.foto_licencia}
+                </a>
+              ) : (
+                piece.foto_licencia
+              )}
             </figcaption>
           )}
         </figure>
