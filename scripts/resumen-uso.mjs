@@ -22,6 +22,9 @@ export function resumir(conteos, dias) {
   const fallosPantalla = {};
   const porOrigen = {};
   const porAliado = {};
+  const falloAudio = {};
+  const pases = {};
+  const compraOrigen = {};
   const primerAudio = {};
   const rutaParadas = {};
   const muestraGuias = {};
@@ -35,6 +38,16 @@ export function resumir(conteos, dias) {
         fallosTipo[k || '(sin tipo, antes del 10-dic)'] = (fallosTipo[k || '(sin tipo, antes del 10-dic)'] || 0) + n;
         if (p) fallosPantalla[p] = (fallosPantalla[p] || 0) + n;
       }
+      if (e === 'audio_error') {
+        const clave = [s, p].filter(Boolean).join(' / ') || '(sin dato)';
+        falloAudio[clave] = (falloAudio[clave] || 0) + n;
+      }
+      // Pases de pago o de cortesía: comprados, empezados (primer audio o texto de pago), recuperados y códigos usados
+      if (['purchase', 'pass_start', 'pass_recover', 'code_redeem'].includes(e)) {
+        const clave = `${{ purchase: 'comprados', pass_start: 'empezados a usar', pass_recover: 'recuperados por correo', code_redeem: 'códigos canjeados' }[e]}${s ? ` · ${s}` : ''}`;
+        pases[clave] = (pases[clave] || 0) + n;
+      }
+      if (e === 'compra_origen' && k) compraOrigen[k] = (compraOrigen[k] || 0) + n;
       if (e === 'first_audio' && k) primerAudio[k] = (primerAudio[k] || 0) + n;
       if (e === 'guide_sample') {
         const clave = [s, p].filter(Boolean).join(' / ') || '(sin dato)';
@@ -89,6 +102,15 @@ export function resumir(conteos, dias) {
     '## Fallos de la app (pantalla donde pasó)',
     ...lista(fallosPantalla),
     '',
+    '## Audios que fallaron (sitio / parada)',
+    ...lista(falloAudio),
+    '',
+    '## Pases',
+    ...lista(pases),
+    '',
+    '## De dónde vino cada compra (la primera vez que abrieron xolotli.com)',
+    ...lista(compraOrigen),
+    '',
     '## Aliados y QR (etiqueta del enlace)',
     ...lista(porAliado),
     '',
@@ -111,6 +133,47 @@ export function resumir(conteos, dias) {
   return lineas.join('\n');
 }
 
+/** Visitas a toda la web según Cloudflare: páginas, de dónde llegan y países (cifras redondeadas: es un muestreo). */
+export function resumirWeb(web) {
+  if (!web || !web.configurado) return '## Visitas web (Cloudflare)\n(sin configurar)';
+  const lista = (filas) => ((filas || []).length ? filas.map((f) => `- ${f.clave}: ${f.cargas}${f.visitas == null ? '' : ` · visitas ${f.visitas}`}`) : ['(todavía no hay datos)']);
+  return ['## Web: páginas (cargas)', ...lista(web.paginas), '', '## Web: página de la que venían', ...lista(web.origenes), '', '## Web: países', ...lista(web.paises)].join('\n');
+}
+
+/** Todo lo que pasó en un sitio, día por día, tal como se contó. */
+export function detalleDeSitio(conteos, sitio) {
+  const lineas = [`## Detalle por día: ${sitio}`];
+  for (const [dia, c] of Object.entries(conteos || {}).sort()) {
+    const filas = Object.entries(c).filter(([k]) => k.split('|')[1] === sitio).sort((a, b) => b[1] - a[1]);
+    lineas.push(`### ${dia}`, ...(filas.length ? filas.map(([k, n]) => `- ${k}: ${n}`) : ['(sin datos)']));
+  }
+  return lineas.join('\n');
+}
+
+/** Origen, idioma, país y aparato de las aperturas, por día. */
+export function origenPorDia(conteos) {
+  const lineas = ['## Aperturas por día: origen, idioma, país y aparato'];
+  for (const [dia, c] of Object.entries(conteos || {}).sort()) {
+    const cuenta = (evento, campo) => {
+      const o = {};
+      for (const [k, n] of Object.entries(c)) {
+        const p = k.split('|');
+        if (p[0] === evento && p[campo]) o[p[campo]] = (o[p[campo]] || 0) + n;
+      }
+      return Object.entries(o).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(', ') || '—';
+    };
+    lineas.push(`- ${dia}: ${cuenta('app_open', 5)} | ${cuenta('app_open', 3)} | ${cuenta('visit_country', 5)} | ${cuenta('app_open', 6)}`);
+    // Juntos: sirve para notar robots (por ejemplo, muchas aperturas «escritorio-chrome» en un idioma que no va con el país)
+    const juntos = {};
+    for (const [k, n] of Object.entries(c)) {
+      const p = k.split('|');
+      if (p[0] === 'app_open') juntos[[p[3], p[5], p[6]].filter(Boolean).join(' ')] = n + (juntos[[p[3], p[5], p[6]].filter(Boolean).join(' ')] || 0);
+    }
+    for (const [k, n] of Object.entries(juntos).sort((a, b) => b[1] - a[1]).slice(0, 8)) if (n > 1) lineas.push(`  - ${k}: ${n}`);
+  }
+  return lineas.join('\n');
+}
+
 async function main() {
   const base = String(process.env.PAGOS_API_URL || '').replace(/\/+$/, '');
   const key = process.env.STATS_KEY;
@@ -125,7 +188,9 @@ async function main() {
     process.exit(1);
   }
   const { conteos } = await res.json();
-  const texto = resumir(conteos, dias);
+  const sitio = String(process.env.SITIO || '').trim().toLowerCase();
+  const web = await fetch(`${base}/analitica?dias=${Math.min(dias, 30)}`, { headers: { Authorization: `Bearer ${key}` } }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const texto = [resumir(conteos, dias), origenPorDia(conteos), resumirWeb(web), ...(/^[a-z0-9_]{2,40}$/.test(sitio) ? [detalleDeSitio(conteos, sitio)] : [])].join('\n\n');
   console.log(texto);
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, texto + '\n');
 }

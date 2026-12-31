@@ -7,7 +7,7 @@ import { hacerOg, ogNombre } from './og-lib.mjs';
 import path from 'node:path';
 import { TERMS, TERMS_UPDATED } from '../src/i18n/terminos.js';
 import { PRIVACY } from '../src/i18n/privacidad.js';
-import { PAGINAS, IDIOMAS, IDIOMAS_GUIAS, DOMINIO, detalleDeSitio, armarPagina, armarSitemap, direccion, idiomaDisponible, armarPiezaPagina, piezaPublicable, direccionPieza, tituloDePieza, clipDe, armarLlms, armarMapaGuias, ajustes, HUBS, armarHub, direccionHub, leerGuiaDestino, armarGuiaDestino, direccionDestino, recortar, OG_LEMA, armarPortadaEstatica, inyectarPortada, armarPortadaIdioma, hreflangPortadas, direccionPortada } from './seo-lib.mjs';
+import { PAGINAS, IDIOMAS, IDIOMAS_GUIAS, DOMINIO, detalleDeSitio, armarPagina, armarSitemap, direccion, idiomaDisponible, armarPiezaPagina, piezaPublicable, direccionPieza, tituloDePieza, clipDe, armarLlms, armarMapaGuias, ajustes, HUBS, armarHub, direccionHub, leerGuiaDestino, armarGuiaDestino, direccionDestino, recortar, OG_LEMA, armarPortadaEstatica, inyectarPortada, armarPortadaIdioma, hreflangPortadas, direccionPortada, guionDeOrigen } from './seo-lib.mjs';
 
 import { armarCalendario, IDIOMAS_CALENDARIO } from './calendario-lib.mjs';
 
@@ -17,6 +17,9 @@ const existe = (rel) => fs.existsSync(path.join(DIST, rel));
 
 // Dirección del servidor de cobro: ahí se cuentan (de forma anónima) los toques del botón «Escuchar 30 s»
 ajustes.api = process.env.VITE_PAYMENTS_API_URL || '';
+
+// Las páginas de guía anotan de dónde llegó la persona con el mismo código que la app (src/utils/origen.js), sin copiarlo a mano
+fs.writeFileSync(path.join(DIST, 'origen.js'), guionDeOrigen(fs.readFileSync(path.resolve('src/utils/origen.js'), 'utf-8')));
 
 const SEO_DIR = path.resolve('.seo-data');
 // Sitios aún sin publicar en la app (solo «próximamente»): sus datos viven en .seo-data/, fuera de lo que se publica

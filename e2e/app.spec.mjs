@@ -345,6 +345,20 @@ test('cobro: la ventana muestra el precio real, y "Pagar" manda a Stripe con los
   expect(checkout.body.deviceId).toMatch(/^[A-Za-z0-9_-]{8,}$/);
 });
 
+test('cobro: la compra lleva de dónde llegó la persona la primera vez, aunque vuelva después sin pista', async ({ page }) => {
+  const api = await simularCobro(page);
+  await page.goto('/sitio/mna', { referer: 'https://www.reddit.com/' });
+  await page.goto('/');
+  await abrirPieza(page, FREE.title);
+  await page.locator('#btn-unlock-pass-nav').click();
+  await Promise.all([page.waitForURL(/checkout\.stripe\.com/), page.locator('#btn-stripe-checkout').click()]);
+  const checkout = api.calls.find((c) => c.path === '/checkout');
+  expect(checkout.body.origen).toBe('reddit');
+  expect(checkout.body.entrada).toBe('/sitio/mna');
+  // La nota no viaja en ninguna otra petición (ni en los conteos anónimos)
+  expect(api.calls.filter((c) => c.path !== '/checkout' && JSON.stringify(c.body || {}).includes('"entrada"'))).toEqual([]);
+});
+
 test('inicio del sitio: invita a escuchar las obras gratis antes de comprar y abre la obra', async ({ page }) => {
   await simularCobro(page);
   await page.goto('/');

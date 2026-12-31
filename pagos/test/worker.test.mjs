@@ -124,6 +124,40 @@ test('/checkout crea la sesión de Stripe con los datos correctos (español → 
   assert.equal(r.headers.get('Access-Control-Allow-Origin'), ORIGIN);
 });
 
+test('/checkout: el origen y la primera página quedan en la sesión y en el pago de Stripe; lo raro se descarta', async () => {
+  const pedir = async (extra) => {
+    stripeCalls.length = 0;
+    const r = await call('/checkout', { body: { siteId: 'mna', lang: 'es', deviceId: DEV1, returnUrl: `${ORIGIN}/audioguias-mexico/`, ...extra } });
+    assert.equal(r.status, 200);
+    return new URLSearchParams(stripeCalls.find((c) => c.url.endsWith('/v1/checkout/sessions')).body);
+  };
+  let p = await pedir({ origen: 'reddit', entrada: '/fr/guides/zone-archeologique-de-teotihuacan/' });
+  assert.equal(p.get('metadata[origen]'), 'reddit');
+  assert.equal(p.get('metadata[entrada]'), '/fr/guides/zone-archeologique-de-teotihuacan/');
+  assert.equal(p.get('payment_intent_data[metadata][origen]'), 'reddit');
+  assert.equal(p.get('payment_intent_data[metadata][entrada]'), '/fr/guides/zone-archeologique-de-teotihuacan/');
+  // App sin actualizar o datos con otra forma: la compra sigue igual, sin dato
+  p = await pedir({});
+  assert.equal(p.get('metadata[origen]'), 'sin-dato');
+  assert.equal(p.get('metadata[entrada]'), null);
+  p = await pedir({ origen: '<b>x</b>', entrada: 'https://malo.example/?correo=a@b.com' });
+  assert.equal(p.get('metadata[origen]'), 'sin-dato');
+  assert.equal(p.get('metadata[entrada]'), null);
+});
+
+test('compra_origen: cada compra suma una vez al medio que la trajo; la app no puede inventarla', async () => {
+  env.STATS_KEY = 'k';
+  env.STRIPE_WEBHOOK_SECRET = WH;
+  const aviso = (id, metadata) => ({ type: 'checkout.session.completed', data: { object: { id, payment_status: 'paid', created: Math.floor(Date.now() / 1000), metadata: { site_id: 'mna', ...metadata }, customer_details: { email: 'a@b.com' }, currency: 'mxn' } } });
+  await enviarWebhook(aviso('cs_test_ORIGEN1234567', { origen: 'blogdeviajes.com' }));
+  await enviarWebhook(aviso('cs_test_ORIGEN1234567', { origen: 'blogdeviajes.com' }));
+  await enviarWebhook(aviso('cs_test_ORIGEN7654321', {}));
+  assert.equal((await call('/evento', { body: { e: 'compra_origen', s: 'mna', k: 'reddit' } })).status, 400);
+  const { conteos } = await (await call('/estadisticas', { method: 'GET', origin: null, headers: { Authorization: 'Bearer k' } })).json();
+  const filas = Object.fromEntries(Object.entries(Object.values(conteos)[0]).filter(([k]) => k.startsWith('compra_origen')));
+  assert.deepEqual(filas, { 'compra_origen|mna||||blogdeviajes-com': 1, 'compra_origen|mna||||sin-dato': 1 });
+});
+
 test('/checkout: alemán, portugués e italiano llegan a un pago en su idioma (antes salía en español)', async () => {
   for (const [lang, locale] of [['de', 'de'], ['pt', 'pt-BR'], ['it', 'it'], ['fr', 'fr'], ['pl', 'pl']]) {
     stripeCalls.length = 0;

@@ -29,5 +29,6 @@ test('privacidad: 7 idiomas con las mismas secciones y los plazos reales', async
     assert.ok(todo.includes(CONTACT), `${l}: lleva el correo de contacto`);
     assert.ok(/90/.test(todo) && /60/.test(todo), `${l}: plazos de 60 y 90 días`);
     assert.ok(/Resend/.test(todo) && /Stripe/.test(todo), `${l}: nombra a Stripe y Resend`);
+    assert.ok(/chatgpt/.test(todo) && /30/.test(todo), `${l}: explica la nota de cómo llegaste (30 días)`);
   }
 });
