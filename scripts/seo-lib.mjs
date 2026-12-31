@@ -680,6 +680,7 @@ export function armarPagina({ sitio, manifiesto = {}, salas = [], piezas = [], c
 
   const bloqueAntes = antes.map((a) => `<h3>${esc(a.titulo)}</h3>\n${textoEnHtml(a.texto)}`).join('\n');
 
+  const paraDos = !cfg.proximamente && !esGratisHoy(sitio.id) && PARA_DOS[lang] ? `<p class="nota"><strong>${esc(PARA_DOS[lang])}</strong></p>` : '';
   const cta = () => cfg.proximamente
     ? `<p class="nota"><strong>${esc(t.pronto)}</strong></p>`
     : `<p class="cta"><a class="boton" href="${esc(abrir)}">${esc(t.abrir)}</a></p>
@@ -694,6 +695,7 @@ ${lead ? `<p class="lead">${esc(lead)}</p>` : ''}
 ${botonMuestra(lang, muestra, { sitio: sitio.id, pieza: muestraPieza })}
 ${portada ? `<img class="portada" src="${esc(portada)}"${portadaSrcset ? ` srcset="${esc(portadaSrcset)}" sizes="(min-width: 42rem) 632px, calc(100vw - 2.5rem)"` : ''} alt="${esc(nombre)}" width="1200" height="800" fetchpriority="high">` : ''}
 ${cta()}
+${paraDos}
 ${intro ? `<h2>${esc(t.sobre(aireLibre))}</h2>\n${textoEnHtml(intro)}` : ''}
 ${principal ? `<h2>${esc(t.queVer(nombre, lang === 'es' ? cfg.articulo : '', principal.nombreL))}</h2>\n<p>${esc(t.queVerSub(contar(lang, principal.stops.length, aireLibre), duracion(minutosDe(principal))))}</p>\n<ol>\n${queVer}\n</ol>` : ''}
 ${rutas.length ? `<h2>${esc(t.recorridos)}</h2>\n<p>${esc(t.recorridosSub(aireLibre))}</p>\n<ul>\n${listaRutas}\n</ul>` : ''}
@@ -1293,6 +1295,17 @@ const fraseGratisGeneral = (lang) => (PROMO_GRATIS ? PORTADA[lang].gratis : GRAT
  * Lo que va debajo del botón «Abrir la audioguía»: mientras todo sea gratis, «Por tiempo limitado, todos los recorridos son gratis»
  * (sin precio al lado, para no dar dos mensajes a la vez); al cobrar, el precio y las paradas de prueba.
  */
+/** Lo que da una compra, en los sitios que se cobran: sale junto al precio, arriba de la página del sitio. */
+const PARA_DOS = {
+  es: 'Una compra, dos teléfonos, dos idiomas. Escuchen juntos, sin internet y a su ritmo.',
+  en: 'One purchase, two phones, two languages. Listen together, offline, at your own pace.',
+  fr: 'Un seul achat, deux téléphones, deux langues. Écoutez ensemble, hors ligne, à votre rythme.',
+  pl: 'Jeden zakup, dwa telefony, dwa języki. Słuchajcie razem, bez internetu, we własnym tempie.',
+  de: 'Ein Kauf, zwei Handys, zwei Sprachen. Hört zusammen, offline und in eurem Tempo.',
+  pt: 'Uma compra, dois celulares, dois idiomas. Ouçam juntos, sem internet e no seu ritmo.',
+  it: 'Un acquisto, due telefoni, due lingue. Ascoltate insieme, offline e al vostro ritmo.',
+};
+
 function notaDePrecio(lang, siteId, precioTexto = '', gratisTexto = '') {
   if (esGratisHoy(siteId)) return `<p class="nota"><strong>${esc(fraseGratisSitio(lang))}</strong> ${esc(PORTADA[lang].nota)}</p>`;
   return `<p class="nota">${esc(precioTexto)}${esc(gratisTexto)}</p>`;

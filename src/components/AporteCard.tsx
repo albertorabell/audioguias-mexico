@@ -5,6 +5,7 @@ import { aporteTexts } from '../i18n/aporte';
 import { aliadoGuardado } from '../utils/aliado';
 import { getAnalyticsSite, track } from '../utils/analytics';
 import { fetchAportes, iniciarAporte, MontosAporte } from '../utils/payments';
+import { hasActivePass, isFreeAccess, isFreeSite } from '../utils/license';
 import { tocaAporte } from '../utils/aporteReglas';
 import { paradasOidas } from './ReviewCard';
 
@@ -46,7 +47,7 @@ export const AporteCard: React.FC<{ finDeRuta?: boolean }> = ({ finDeRuta = fals
     return () => { vivo = false; };
   }, []);
 
-  const visible = !cerrada && tocaAporte({ encendido: !!montos, sitio: site, vistos: vistos(), aliado: !!aliadoGuardado(), finDeRuta, oidas: paradasOidas(site) });
+  const visible = !cerrada && tocaAporte({ encendido: !!montos, sitio: site, vistos: vistos(), aliado: !!aliadoGuardado(), finDeRuta, oidas: paradasOidas(site), dePago: !isFreeAccess() && !isFreeSite(site), conPase: !!site && hasActivePass(site) });
   useEffect(() => {
     if (!visible || contada.current) return;
     contada.current = true;
