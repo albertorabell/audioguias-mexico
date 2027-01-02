@@ -23,7 +23,7 @@ const NOMBRE = {
 export const aportesActivos = (env) => String(env.APORTES ?? '0').trim() === '1' && Boolean(env.STRIPE_SECRET_KEY);
 
 /** Datos para Stripe, o null si el monto o la moneda no son de la lista. */
-export function datosDeAporte({ monto, moneda, lang, locale, siteId, base }) {
+export function datosDeAporte({ monto, moneda, lang, locale, siteId, sitio = siteId, base }) {
   const cur = moneda === 'usd' ? 'usd' : moneda === 'mxn' ? 'mxn' : '';
   if (!cur || !MONTOS[cur].includes(monto)) return null;
   const p = new URLSearchParams();
@@ -38,6 +38,9 @@ export function datosDeAporte({ monto, moneda, lang, locale, siteId, base }) {
   p.set('locale', locale);
   p.set('metadata[tipo]', 'aporte');
   p.set('metadata[aporte_sitio]', siteId);
+  // Para el correo que Stripe le manda a Alberto por cada pago
+  p.set('payment_intent_data[description]', `Xolotli · Aporte voluntario · ${sitio}`);
+  p.set('payment_intent_data[metadata][sitio]', sitio);
   return p;
 }
 

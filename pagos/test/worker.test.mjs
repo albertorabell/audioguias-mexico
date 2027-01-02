@@ -136,6 +136,9 @@ test('/checkout: el origen y la primera página quedan en la sesión y en el pag
   assert.equal(p.get('metadata[entrada]'), '/fr/guides/zone-archeologique-de-teotihuacan/');
   assert.equal(p.get('payment_intent_data[metadata][origen]'), 'reddit');
   assert.equal(p.get('payment_intent_data[metadata][entrada]'), '/fr/guides/zone-archeologique-de-teotihuacan/');
+  // El nombre del sitio viaja en el pago: sale en el correo de Stripe por cada venta
+  assert.match(p.get('payment_intent_data[metadata][sitio]'), /\S/);
+  assert.equal(p.get('payment_intent_data[description]'), `Xolotli · ${p.get('payment_intent_data[metadata][sitio]')}`);
   // App sin actualizar o datos con otra forma: la compra sigue igual, sin dato
   p = await pedir({});
   assert.equal(p.get('metadata[origen]'), 'sin-dato');
