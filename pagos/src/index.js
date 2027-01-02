@@ -1038,6 +1038,10 @@ async function handleCheckout(request, env, cfg, cors) {
     params.set(`metadata[${dato}]`, valor);
     params.set(`payment_intent_data[metadata][${dato}]`, valor);
   }
+  // Qué sitio compró, con su nombre: así lo dice el correo que Stripe le manda a Alberto por cada venta (antes solo traía el número del pago)
+  const sitio = nombreDelPase(book, siteId, 'es');
+  params.set('payment_intent_data[description]', `Xolotli · ${sitio}`);
+  params.set('payment_intent_data[metadata][sitio]', sitio);
   if (aliado) {
     params.set('metadata[aliado]', aliadoSlug);
     params.set('metadata[aliado_off]', String(aliado.off));
@@ -1079,7 +1083,7 @@ async function handleAporte(request, env, cfg, cors) {
   }
   if (!cfg.origins.includes(ret.origin)) return json({ error: 'bad_return_url' }, 400, cors);
   const lang = normalizeLang(body.lang);
-  const params = datosDeAporte({ monto: body.monto, moneda: body.moneda, lang, locale: STRIPE_LOCALES[lang], siteId, base: `${ret.origin}${ret.pathname}` });
+  const params = datosDeAporte({ monto: body.monto, moneda: body.moneda, lang, locale: STRIPE_LOCALES[lang], siteId, sitio: nombreDelPase(book, siteId, 'es'), base: `${ret.origin}${ret.pathname}` });
   if (!params) return json({ error: 'bad_request' }, 400, cors);
   try {
     const session = await stripeCall(env, 'POST', 'checkout/sessions', params);
